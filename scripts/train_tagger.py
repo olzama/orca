@@ -355,6 +355,8 @@ def main():
     ap.add_argument('--lr', type=float, default=3e-5)
     ap.add_argument('--head-lr', type=float, default=1e-3)
     ap.add_argument('--limit', type=int, default=None, help='use only this many training sentences')
+    ap.add_argument('--sample', type=int, default=None, help='use a random sample of this many training sentences (--seed)')
+    ap.add_argument('--raw-repeat', type=int, default=1, help='repeat the --raw-rejections sentences this many times per epoch')
     ap.add_argument('--seed', type=int, default=1)
     ap.add_argument('--lora', type=int, default=0, help='adapter rank; freezes the encoder')
     ap.add_argument('--bilstm', type=int, default=0, help='hidden size of a BiLSTM over the encoder')
@@ -385,6 +387,8 @@ def main():
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
     train = read(os.path.join(args.data, 'train.jsonl'), args.limit)
+    if args.sample and args.sample < len(train):      # a random sample, unlike --limit (the first N)
+        train = random.Random(args.seed).sample(train, args.sample)
     dev = read(os.path.join(args.data, 'dev.jsonl'))
     test = read(os.path.join(args.data, 'test.jsonl'))
     leaf_itos, leaf_stoi, leaf_counts = vocab(train, 'leaf')
@@ -428,7 +432,7 @@ def main():
         raw = read_raw_rejections(args.raw_rejections, leaf_stoi, tree_stoi)
         print(f'raw-text rejections: {sum(len(s["rawrej"]) for s in raw)} rejected labels on {len(raw)} sentences '
               f'(no gold), {args.raw_loss}, weight {args.raw_weight}', flush=True)
-        train = train + raw         # mixed into the shuffled batches; the schedule counts them
+        train = train + raw * args.raw_repeat         # mixed into the shuffled batches; the schedule counts them
     steps = args.epochs * math.ceil(len(train) / args.batch)
     warm = int(0.05 * steps)
     sched = torch.optim.lr_scheduler.LambdaLR(
