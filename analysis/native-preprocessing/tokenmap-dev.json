@@ -1,0 +1,17 @@
+{
+ "profiles": "/mnt/kesha/orca/data/profiles-2025/dev/*/",
+ "items": 2267,
+ "compared": 2264,
+ "identical": 2264,
+ "counts": {
+  "sentences": 2267,
+  "identical": 2264,
+  "no ACE chart": 3
+ },
+ "seconds": {
+  "ace_or_cache": 0.2,
+  "orca_load": 16.7,
+  "orca_preprocess_and_mapping": 169.3
+ },
+ "differences": []
+}
