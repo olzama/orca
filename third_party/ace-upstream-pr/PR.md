@@ -1,4 +1,4 @@
-Opened as https://github.com/delph-in/ace/pull/2 from olzama's fork, branch per-item-disable (commit 20ddb9e on top of main 31afda8: 0001-Add-per-item-disable-change-the-disabled-lexemes-L-b.patch in this folder). Revision 2 answers the review: a second commit, not pushed yet (0002-per-item-disable-acknowledge-directives-stricter-mat.patch; the reply is REPLY.md). This text is the PR description updated for revision 2. Push and edit the PR only with Olga's approval.
+Opened as https://github.com/delph-in/ace/pull/2 from olzama's fork olzama/ace-orca, branch per-item-disable. Revision 2 (commit ac0d04e, patch 0002) pushed and this description set on 30 Nov 2026; reply posted (REPLY.md).
 
 # Add --per-item-disable: change the disabled lexemes (-L) between inputs
 

@@ -1,4 +1,4 @@
-Draft reply to the review of https://github.com/delph-in/ace/pull/2 (arademaker, inline comments on main.c and one general comment). Not posted; post only with Olga's approval, after pushing the second commit (0002-per-item-disable-acknowledge-directives-stricter-mat.patch) to the fork's per-item-disable branch.
+Reply to the review of https://github.com/delph-in/ace/pull/2, posted 30 Nov 2026 (issuecomment-7284401626) after pushing commit ac0d04e.
 
 ---
 
