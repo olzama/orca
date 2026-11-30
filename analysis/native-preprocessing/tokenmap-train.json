@@ -1,0 +1,18 @@
+{
+ "profiles": "/home/olga/orca/data/profiles-2025/train/*/",
+ "shards": 10,
+ "items": 91749,
+ "compared": 91549,
+ "identical": 91549,
+ "counts": {
+  "sentences": 91749,
+  "identical": 91549,
+  "no ACE chart": 200
+ },
+ "seconds_summed_over_shards": {
+  "ace_or_cache": 11.5,
+  "orca_load": 134.3,
+  "orca_preprocess_and_mapping": 1522.2
+ },
+ "differences": []
+}
