@@ -5,8 +5,8 @@
  "grammar": "/mnt/kesha/orca/data/ace/erg-2025.dat",
  "config": "/mnt/kesha/orca/data/erg/2025/ace/config.tdl",
  "seconds": {
-  "ace_all_items": 0.4,
-  "orca_load": 0.36,
+  "ace_all_items": 0.2,
+  "orca_load": 0.17,
   "orca_all_items": 0.5
  },
  "counts": {

@@ -39,6 +39,7 @@ GRAMMAR = f'{ROOT}/data/ace/erg-2025.dat'
 CONFIG = f'{ROOT}/data/erg/2025/ace/config.tdl'
 PROFILES = f'{ROOT}/data/profiles-2025/dev'
 OUT = 'analysis/native-preprocessing/phase1.json'
+SENTINEL = 'Zqxsentinel'
 
 YY = re.compile(r'\((\d+), (\d+), (\d+), <(-?\d+):(-?\d+)>, 1, "((?:\\.|[^"\\])*)", 0, "null"'
                 r'((?:, "(?:\\.|[^"\\])*" [^ ,)]+)*)\)')
@@ -75,11 +76,13 @@ def items(pattern):
 
 def ace_lattices(texts):
     """ACE's :p-input for each text, run in one process (one core)."""
-    inp = ''.join(t.replace('\n', ' ') + '\n' for t in texts)
+    # Items do not always print one blank-line-separated record each, so a one-word
+    # sentinel item follows every text and the output is cut at the sentinels' lattices.
+    inp = ''.join(t.replace('\n', ' ') + '\n' + SENTINEL + '\n' for t in texts)
     p = subprocess.run([ACE, '-g', GRAMMAR, '--tsdb-stdout', '--max-chart-megabytes=1'],
                        input=inp, capture_output=True, text=True)
-    body = p.stdout.split('\n', 1)[1] if p.stdout.startswith('NOTE') else p.stdout
-    records = [r for r in body.split('\n\n') if r.strip()]
+    cut = re.compile(r'\(:p-input \. "[^"]*?\\"' + SENTINEL + r'\\"[^\n]*')
+    records = cut.split(p.stdout)[:-1]
     assert len(records) == len(texts), (len(records), len(texts))
     out = []
     for r in records:

@@ -1,12 +1,13 @@
 {
+ "profiles": "/mnt/kesha/orca/data/profiles-2025/dev/*/",
  "items": 2267,
  "ace": "/home/olga/delphin/tools/ACE/ace-0.9.34/ace",
  "grammar": "/mnt/kesha/orca/data/ace/erg-2025.dat",
  "config": "/mnt/kesha/orca/data/erg/2025/ace/config.tdl",
  "seconds": {
-  "ace_all_items": 25.6,
-  "orca_load": 0.19,
-  "orca_all_items": 29.3
+  "ace_all_items": 23.0,
+  "orca_load": 0.17,
+  "orca_all_items": 16.7
  },
  "counts": {
   "ACE, items with a gold tree: sentences": 2062,

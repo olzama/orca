@@ -1,0 +1,39 @@
+{
+ "profiles": "/mnt/kesha/orca/data/profiles-2025/train/*/",
+ "items": 91749,
+ "ace": "/home/olga/delphin/tools/ACE/ace-0.9.34/ace",
+ "grammar": "/mnt/kesha/orca/data/ace/erg-2025.dat",
+ "config": "/mnt/kesha/orca/data/erg/2025/ace/config.tdl",
+ "seconds": {
+  "ace_all_items": 1312.4,
+  "orca_load": 0.37,
+  "orca_all_items": 1060.8
+ },
+ "counts": {
+  "ACE, items with a gold tree: no reference lattice": 1,
+  "ACE, items with a gold tree: sentences": 86334,
+  "ACE, items with a gold tree: token tags identical": 1626189,
+  "ACE, items with a gold tree: tokens and tags identical": 86334,
+  "ACE, items with a gold tree: tokens compared for tags": 1626189,
+  "ACE, items with a gold tree: tokens identical": 86334,
+  "ACE: no reference lattice": 1,
+  "ACE: sentences": 91748,
+  "ACE: token tags identical": 1761825,
+  "ACE: tokens and tags identical": 91748,
+  "ACE: tokens compared for tags": 1761825,
+  "ACE: tokens identical": 91748,
+  "profile p-input vs ACE: no reference lattice": 59,
+  "profile p-input vs ACE: sentences": 91690,
+  "profile p-input vs ACE: token tags identical": 1758800,
+  "profile p-input vs ACE: tokens and tags identical": 91690,
+  "profile p-input vs ACE: tokens compared for tags": 1758800,
+  "profile p-input vs ACE: tokens identical": 91690,
+  "profile p-input: no reference lattice": 59,
+  "profile p-input: sentences": 91690,
+  "profile p-input: token tags identical": 1758800,
+  "profile p-input: tokens and tags identical": 91690,
+  "profile p-input: tokens compared for tags": 1758800,
+  "profile p-input: tokens identical": 91690
+ },
+ "differences": {}
+}
