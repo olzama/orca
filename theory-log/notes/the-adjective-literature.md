@@ -389,7 +389,7 @@ Key: **[V]** verified from the primary text or publisher page; **[S]** checked o
 - Wunderlich, D. 1987. Vermeide Pronomen – Vermeide leere Kategorien. [S, via Müller 2022]
 - Zamaraeva, O., L. S. Allegue & C. Gómez-Rodríguez. 2023/2024. Spanish Resource Grammar version 2023. arXiv:2309.13318. [V; the paper does not discuss *lo* + adjective]
 
-Local files: the ERG types are in `/mnt/kesha/orca/data/erg/2025/lextypes.tdl` (`n_-_c-pl-def_le` around line 8851, `n_-_m-def_le` at 8160). The SRG ellipsis types are in `/mnt/kesha/grammars/srg-build/src/srtypes.tdl` (lines 2439–2535). The ACE test input and output are in `/tmp/claude-1001/-mnt-kesha-orca/6a7d5c31-3d07-4fe8-9d15-9d50ab5e962b/scratchpad/ss.txt` and `out.txt` in the same folder. No repo files were changed.
+Local files: the ERG types are in `/mnt/kesha/orca/data/erg/2025/lextypes.tdl` (`n_-_c-pl-def_le` around line 8851, `n_-_m-def_le` at 8160). The SRG ellipsis types are in `/mnt/kesha/grammars/srg-build/src/srtypes.tdl` (lines 2439–2535). The ACE test input and output are in `the-adjective-literature-ace/ss.txt` and `out.txt` next to this file.
 
 ---
 
