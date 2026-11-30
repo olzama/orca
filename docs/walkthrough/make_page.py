@@ -269,7 +269,8 @@ def chain():
         ch = f'{ex - prev:+,}' if prev is not None else ''
         rows.append(f'<tr><td>{name}</td>' + td(pct(ex, N), True) + td(ch) + td(pct(an, N)) + '</tr>')
         prev = ex
-    gains = [v['on']['exact'] - v['off']['exact'] for v in wf.values() if 'on' in v and 'off' in v]
+    sf = (load(f'{ORCA}/analysis/tag-from-supertagger/seeds-fallback.json') or {}).get('fallback gain', {})   # local ERG
+    gains = [sf[k]['same MRS'] for k in ('seed 1', 'seed 2', 'seed 3') if k in sf]
     t = table([(f'Redwoods dev ({N:,} sentences), raw text, one tagger', ''), ('Same meaning as gold', 'n hl'), ('Change, sentences', 'n'), ('Any analysis', 'n')], rows)
     return (t + notes('Each row adds one change to the parser and keeps the ones above; the tagger (DeBERTa-v3 large, all training data) is the same throughout, so the changes come from the parser alone.',
                       'Changes of a few sentences are within run-to-run spread' + (f'; the last step was checked on three training runs of the tagger and helped on each ({", ".join(f"{g:+d}" for g in gains)})' if len(gains) > 1 else '') + '.',
@@ -878,18 +879,21 @@ def exp_replay_rate():
 
 
 def exp_seeds():
-    """Three training seeds of the headline tagger on the local ERG: seed 1 is the headline run; seeds 2 and 3 were
-    rerun with the same code (analysis/tag-from-supertagger/seed-reruns.json, retry mode off as in the headline)."""
-    sr = load(f'{ORCA}/analysis/tag-from-supertagger/seed-reruns.json')
-    if not sr:
+    """Three training seeds of the headline tagger on the local ERG: seed 1 is the headline run; seeds 2 and 3 come from
+    analysis/tag-from-supertagger/seeds-fallback.json (word fallback on, as in the headline), run on another machine."""
+    sf = (load(f'{ORCA}/analysis/tag-from-supertagger/seeds-fallback.json') or {}).get('runs')
+    if not sf:
         return ''
     runs = [(1, BEST['counts']['same MRS'], BEST['counts']['with MRS'], BEST['counts'].get('gold MRS among accepted'))]
-    runs += [(k, sr[f'dev seed{k} off']['same MRS'], sr[f'dev seed{k} off']['any analysis'], sr[f'dev seed{k} off'].get('gold among accepted')) for k in (2, 3)]
+    runs += [(k, sf[f'seed {k}, fallback on']['same MRS'], sf[f'seed {k}, fallback on']['any analysis'], sf[f'seed {k}, fallback on'].get('gold among accepted')) for k in (2, 3)]
     cell = lambda x: td(pct(x, N)) if x is not None else td(na('not rerun'))
     rows = [f'<tr><td>DeBERTa-v3 large, all data, seed {k}' + (' (the headline)' if k == 1 else '') + '</td>' + td(pct(ex, N), True) + td(pct(an, N)) + cell(ga) + '</tr>'
             for k, ex, an, ga in runs]
+    d1 = sf.get('seed 1, fallback on', {}).get('same MRS')
+    other = (f'Seeds 2 and 3 were run on another machine, where seed 1 gives {d1:,} instead of {BEST["counts"]["same MRS"]:,} (GPU-level differences in the tagger\'s scores).'
+             if d1 is not None and d1 != BEST['counts']['same MRS'] else 'Seeds 2 and 3 were run on another machine.')
     t = table([('Tagger', ''), ('Same meaning as gold', 'n hl'), ('Any analysis', 'n'), ('Gold among the analyses found', 'n')], rows)
-    return (t + notes('Redwoods dev, raw text, current parser defaults. The runs differ only in the random seed of training; everything else, data and recipe included, is the same.'))
+    return (t + notes('Redwoods dev, raw text, current parser defaults. The runs differ only in the random seed of training; everything else, data and recipe included, is the same.', other))
 
 
 def exp_hybrid():
