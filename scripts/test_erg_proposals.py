@@ -26,7 +26,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ORCA = os.path.join(HERE, '..')
-ACE = '/home/olga/delphin/tools/ACE/ace-0.9.34/ace'
+ACE = os.environ.get('ORCA_ACE', '/home/olga/delphin/tools/ACE/ace-0.9.34/ace')
 ERG = os.path.join(ORCA, 'data/erg/2025')
 BASE_DAT = os.path.join(ORCA, 'data/ace/erg-2025.dat')
 PROP = os.path.join(ORCA, 'data/erg-proposals')
@@ -102,7 +102,7 @@ def dev_sample(n, seed=7, split='dev'):
 def parse(a):
     dat = os.path.join(a.build, 'erg-proposals.dat')
     sents = [('motivating', i, s) for i, s in MOTIVATING] + [('dev', i, s) for i, s in dev_sample(a.n, split=a.split)]
-    jobs = [(g, d, kind, i, s) for kind, i, s in sents for g, d in (('base', BASE_DAT), ('new', dat))]
+    jobs = [(g, d, kind, i, s) for kind, i, s in sents for g, d in (('base', a.base or BASE_DAT), ('new', a.new or dat))]
     out = {}
     with concurrent.futures.ProcessPoolExecutor(a.workers) as ex:
         for (g, d, kind, i, s), r in zip(jobs, ex.map(parse_one, [(d, s) for g, d, kind, i, s in jobs], chunksize=4)):
@@ -153,6 +153,8 @@ def main():
     ap.add_argument('--build', default='/mnt/kesha/grammars/erg-proposals-build')
     ap.add_argument('--n', type=int, default=300)
     ap.add_argument('--workers', type=int, default=3)
+    ap.add_argument('--base', help='grammar image to compare against (default data/ace/erg-2025.dat)')
+    ap.add_argument('--new', help='grammar image with the changes (default BUILD/erg-proposals.dat)')
     ap.add_argument('--split', default='dev', help='profiles-2025 split for the regression sample')
     ap.add_argument('--out', help='report file (default analysis/diagnosis/gaps1/proposals-test.json)')
     a = ap.parse_args()
