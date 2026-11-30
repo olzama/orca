@@ -141,6 +141,7 @@ def lkb_run(a, home, profiles, tag):
     lisp = os.path.join(a.dir, f'run-{tag}.lisp')
     open(lisp, 'w').write(text)
     env = dict(os.environ, LD_LIBRARY_PATH=os.path.join(LKBDIR, 'lib/linux.x86.64'))
+    env.pop('DISPLAY', None)      # with a display LKB starts its GUI, and loading a grammar can then crash in CLIM (O104 n-best run, 30 Nov)
     with open(os.path.join(a.dir, 'lkb.log'), 'a') as log:
         log.write(f'\n##### {time.ctime()} {tag}: {" ".join(profiles)}\n')
         log.flush()
