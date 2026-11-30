@@ -10,6 +10,10 @@ from .dag import Node, UnificationFailure, deref
 from .grammar import ARGS, CONS, DELETED_DAUGHTERS, NULL, TOKENS_LAST, TOKENS_LIST, ReplayFailure
 from . import _fastdag as C
 
+# The core holds one grammar's callbacks and caches at a time (C.init). A FastGrammar takes the core back with
+# activate() when another one has used it since: on construction and in reset(), which starts every parse.
+_ACTIVE = None
+
 
 class _Trail:
     """Stands in for the list `Unifier.trail`: `del trail[m:]` keeps the
@@ -49,7 +53,7 @@ class FastGrammar:
         self.tag_from_supertagger = False
         self.retag_exclude = frozenset()      # tags never given this way (e.g. NNP: a lower-case word as a name)
         self._required_tags = None
-        C.init(self._glb, self._constraint)
+        self.activate()
         self.null_name = grammar.NULL
         self.NULL, self.CONS = self.tid(grammar.NULL), self.tid(grammar.CONS)
         self.F = {f: self.fid(f) for f in (ARGS, 'FIRST', 'REST') + DELETED_DAUGHTERS}
@@ -123,7 +127,14 @@ class FastGrammar:
     def arcs(self, n):
         return [(self.feat_names[f], v) for f, v in C.arcs(n)]
 
+    def activate(self):
+        global _ACTIVE
+        if _ACTIVE is not self:
+            C.init(self._glb, self._constraint)
+            _ACTIVE = self
+
     def reset(self):
+        self.activate()
         C.reset()
         self._tokens.clear()
         self.leaf_memo.clear()

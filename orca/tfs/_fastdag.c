@@ -351,6 +351,11 @@ static PyObject *py_init(PyObject *self, PyObject *args) {
     if (!PyArg_ParseTuple(args, "OO", &g, &c)) return NULL;
     Py_XDECREF(glb_cb); Py_XDECREF(cons_cb);
     Py_INCREF(g); Py_INCREF(c); glb_cb = g; cons_cb = c;
+    /* the glb and constraint caches are keyed by type ids, which belong to one grammar: start them afresh
+       (templates stay: their indices are kept by the grammar that registered them) */
+    for (int64_t i = 0; i < gcap; i++) gkey[i] = -1;
+    gfill = 0;
+    for (int32_t i = 0; i < ncons; i++) cons_tpl[i] = -2;
     Py_RETURN_NONE;
 }
 
