@@ -41,6 +41,7 @@ before a call of `TokenMapper.map` must not be used after it.
 """
 import re
 import warnings
+from array import array
 
 import regex
 from delphin import tdl
@@ -64,44 +65,70 @@ def _unesc(s):
 # feature structures as text
 
 
-def canonical(fg, node):
-    """A structure as text, fully expanded: `type [ F v ... ]` with features
-    in alphabetical order, `#n= v` at the first occurrence of a shared node
-    and `#n` after it, strings with their quotes (inner quotes and
-    backslashes escaped)."""
-    names, feats = fg.type_names, fg.feat_names
-    expand, arcs_of, type_of = C.expand, C.arcs, C.type
-    first, refs, out = {}, [], []
+def _ranks(fg):
+    """Tell the core to order features by name (as the text form does)."""
+    n = len(fg.feat_names)
+    if getattr(fg, '_ranked', -1) != n:
+        order = sorted(range(n), key=lambda f: fg.feat_names[f])
+        ranks = [0] * n
+        for r, f in enumerate(order):
+            ranks[f] = r
+        C.set_feature_ranks(ranks)
+        fg._ranked = n
 
-    def walk(n):
-        n = expand(n)
-        if not isinstance(n, int):
-            raise UnificationFailure([], 'expand', str(n))
-        if n in first:
-            refs.append((len(out), n))
-            out.append(None)                       # a reference, numbered below
+
+def encode(fg, node):
+    """The core's canonical encoding of a structure (bytes; see encode in
+    _fastdag.c): equal for two structures exactly when they are the same
+    up to node identity. Expands the structure everywhere."""
+    _ranks(fg)
+    r = C.encode(node)
+    if not isinstance(r, bytes):
+        fg._check(r)
+    return r
+
+
+def text_of(fg, enc):
+    """The text form of an encoded structure: `type [ F v ... ]` with
+    features in alphabetical order, `#n= v` at the first occurrence of a
+    shared node and `#n` after it, strings with their quotes (inner quotes
+    and backslashes escaped)."""
+    a = array('i')
+    a.frombytes(enc)
+    names, feats = fg.type_names, fg.feat_names
+    refs = sorted({-x - 1 for x in a if x < 0})
+    tag = {idx: k + 1 for k, idx in enumerate(refs)}
+    out, pos, order = [], 0, 0
+
+    def node():
+        nonlocal pos, order
+        x = a[pos]
+        pos += 1
+        if x < 0:
+            out.append(f'#{tag[-x - 1]}')
             return
-        first[n] = len(out)
-        out.append(None)                           # the place of a tag, if the node is shared
-        t = names[type_of(n)]
+        idx, order = order, order + 1
+        if idx in tag:
+            out.append(f'#{tag[idx]}=')
+        t = names[x]
         out.append(f'"{_esc(t[1:-1])}"' if t[0] == '"' else t)
-        arcs = arcs_of(n)
-        if arcs:
+        k = a[pos]
+        pos += 1
+        if k:
             out.append('[')
-            for f, v in sorted(arcs, key=lambda a: feats[a[0]]):
-                out.append(feats[f])
-                walk(v)
+            for _ in range(k):
+                out.append(feats[a[pos]])
+                pos += 1
+                node()
             out.append(']')
 
-    walk(node)
-    if refs:
-        tag = {}
-        for n in sorted({n for _, n in refs}, key=first.get):
-            tag[n] = len(tag) + 1
-            out[first[n]] = f'#{tag[n]}='
-        for i, n in refs:
-            out[i] = f'#{tag[n]}'
-    return ' '.join([x for x in out if x])
+    node()
+    return ' '.join(out)
+
+
+def canonical(fg, node):
+    """A structure as text, fully expanded (text_of its encoding)."""
+    return text_of(fg, encode(fg, node))
 
 
 def build(fg, text):
@@ -241,6 +268,7 @@ class Rule:
         self.position = parse_position(pos[1:-1]) if pos.startswith('"') else []
         # constraints checked while matching (no output side)
         self.checks = [c for c in self.position if 'O' not in (c.lhs[0], c.rhs[0])]
+        self.backrefs = '${' in tdl.format(mapper.fg.g.instances[name])
         self.regex = [[] for _ in range(self.nslots)]      # per slot: [(feature ids, label, compiled)]
         for path, pat in mapper.rule_regexes(name):
             slot = self._slot(path)
@@ -296,10 +324,10 @@ class Vertex:
 
 
 class Edge:
-    __slots__ = ('frm', 'to', 'text', 'node', 'form', 'cfrom', 'cto', 'strings')
+    __slots__ = ('frm', 'to', 'key', 'node', 'form', 'cfrom', 'cto', 'strings')
 
-    def __init__(self, frm, to, text, node, form, cfrom, cto):
-        self.frm, self.to, self.text, self.node = frm, to, text, node
+    def __init__(self, frm, to, key, node, form, cfrom, cto):
+        self.frm, self.to, self.key, self.node = frm, to, key, node
         self.form, self.cfrom, self.cto = form, cfrom, cto
         self.strings = {}
 
@@ -400,12 +428,16 @@ class TokenMapper:
     match starts, and so is the last check made for an edge a rule has just
     added. A first candidate that does not unify with that leftover is
     rejected. This changes results (e.g. which of two near-identical name
-    tokens `uniq_tmr` removes), so the mapper keeps ACE's generations: a
-    bump undoes the core's trail back to `self.gm`, and nothing else is
-    undone."""
+    tokens `uniq_tmr` removes), so by default (`ace_compatible=True`) the
+    mapper keeps ACE's generations: a bump undoes the core's trail back to
+    `self.gm`, and nothing else is undone. This is what the treebank's token
+    charts were made with. With `ace_compatible=False`, every check starts
+    from a clean state (nothing left over from earlier checks), which is
+    what the rules mean."""
 
-    def __init__(self, fg):
+    def __init__(self, fg, ace_compatible=True):
         self.fg = fg
+        self.ace_compatible = ace_compatible
         g = fg.g
         self.names = [n for n, s in g.status.items() if s == 'token-mapping-rule']
         self.rules = [Rule(self, n) for n in self.names]
@@ -416,6 +448,7 @@ class TokenMapper:
                     paths[label] = ids
         self.string_paths = paths           # every path a rule's regex reads
         self.stats = {'applications': 0}
+        self._texts = {}
         self.trace = None           # a list: (rule, input forms, output texts) of every application
 
     def rule_regexes(self, name):
@@ -440,13 +473,11 @@ class TokenMapper:
     def bump(self):
         C.undo(self.gm)
 
-    def _edge(self, frm, to, text, node=None):
-        """A new lattice edge (its structure built from text if not given);
-        call only when no temporary unification is in force (the structure
-        is made permanent)."""
+    def _edge(self, frm, to, key, node):
+        """A new lattice edge with its structure and that structure's
+        encoding; call only when no temporary unification is in force (the
+        structure is made permanent)."""
         fg = self.fg
-        if node is None:
-            node = build(fg, text)
         strings = {label: _string_at(fg, node, ids) for label, ids in self.string_paths.items()}
         for f in ('+FORM', '+FROM', '+TO'):
             strings.setdefault(f, _string_at(fg, node, [fg.fid(f)]))
@@ -455,7 +486,7 @@ class TokenMapper:
         def num(s):
             m = re.match(r'-?\d+', s or '')
             return int(m.group()) if m else 0
-        e = Edge(frm, to, text, node, strings['+FORM'], num(strings['+FROM']), num(strings['+TO']))
+        e = Edge(frm, to, key, node, strings['+FORM'], num(strings['+FROM']), num(strings['+TO']))
         e.strings = strings
         return e
 
@@ -467,8 +498,8 @@ class TokenMapper:
         self.gm = C.mark()
         lat = Lattice(len(tokens))
         for i, (form, cfrom, cto, text) in enumerate(tokens):
-            text = canonical(fg, build(fg, text))
-            lat.add(self._edge(lat.vertices[i], lat.vertices[i + 1], text))
+            node = build(fg, text)
+            lat.add(self._edge(lat.vertices[i], lat.vertices[i + 1], encode(fg, node), node))
         self.spots = {}
         for r in self.rules:
             R = fg.instance(r.name)
@@ -484,7 +515,16 @@ class TokenMapper:
                 if not self._apply(lat, r, possible):
                     break
         lat.sort()
-        return [(e.frm.id, e.to.id, e.cfrom, e.cto, e.text) for e in lat.edges]
+        texts = self._texts
+        if len(texts) > 200000:
+            texts.clear()
+        out = []
+        for e in lat.edges:
+            t = texts.get(e.key)
+            if t is None:
+                t = texts[e.key] = text_of(fg, e.key)
+            out.append((e.frm.id, e.to.id, e.cfrom, e.cto, t))
+        return out
 
     def _regex(self, r, k, e, caps):
         found = {}
@@ -537,6 +577,8 @@ class TokenMapper:
             if not self._regex(r, k, slots[k], caps):
                 return False
         spots = self.spots[r.name]
+        if not self.ace_compatible:
+            self.bump()
         for k in range(frm, to):
             if not isinstance(C.unify(spots[k], slots[k].node), int):
                 self.bump()
@@ -577,7 +619,10 @@ class TokenMapper:
             spots = self.spots[r.name]
             copies = [C.copy(spots[r.nslots + i]) for i in range(r.noutput)]
             self.bump()
-            outs = [canonical(self.fg, c) for c in copies]      # expanded for good: no unification in force
+            if r.backrefs:
+                for c in copies:
+                    self._fill(r, caps, c)
+            outs = [encode(self.fg, c) for c in copies]      # expanded for good: no unification in force
             self.gm = C.mark()
             return self._output(lat, r, possible, slots, caps, outs, copies)
         if have:
@@ -610,21 +655,23 @@ class TokenMapper:
             s = ''.join(c.upper() if len(c.upper()) == 1 else c for c in s)
         return s
 
-    def _fill(self, r, caps, text):
-        def sub(mt):
-            return _esc(self._backref(r, caps, _unesc(mt.group(1))))
-
-        def string(q):
-            body = q.group(1)
-            return '"' + BACKREF.sub(sub, body) + '"' if '${' in body else q.group(0)
-        return re.sub(r'"((?:\\.|[^"\\])*)"', string, text)
+    def _fill(self, r, caps, node):
+        """Fill in the ${...} strings of a copied output (ACE's replace_backrefs)."""
+        fg, seen, stack = self.fg, set(), [node]
+        while stack:
+            n = C.deref(stack.pop())
+            if n in seen:
+                continue
+            seen.add(n)
+            t = fg.type_names[C.type(n)]
+            if t[0] == '"' and '${' in t:
+                body = BACKREF.sub(lambda m: self._backref(r, caps, m.group(1)), t[1:-1])
+                C.set_type(n, fg.tid('"' + body + '"'))
+            stack.extend(v for _, v in C.arcs(n))
 
     def _output(self, lat, r, possible, slots, caps, outs, nodes):
         """ACE's lattice_mapping_rule_output (called right after a bump).
-        `nodes` are the copied outputs; one with a ${...} string is rebuilt
-        from its filled-in text."""
-        nodes = [None if '${' in t else n for t, n in zip(outs, nodes)]
-        outs = [self._fill(r, caps, t) if '${' in t else t for t in outs]
+        `outs` are the encodings of the copied outputs `nodes`."""
         frm, to = [None] * r.noutput, [None] * r.noutput
         for c in r.position:
             (lw, li), (rw, ri) = c.lhs, c.rhs
@@ -658,7 +705,7 @@ class TokenMapper:
                 if e.to is not to[i]:
                     continue
                 self.bump()                     # each comparison is a new generation in ACE
-                if e.text == t:
+                if e.key == t:
                     same = e
                     break
             if same is not None:

@@ -367,6 +367,7 @@ class PosTagger:
         # trans[t, j, k] = pprob[t*ntags + j, k]: from state (k, t) to (t, j)
         self.trans = self.pprob.reshape(ntags, ntags, ntags)
         self.stop = self.tag_index['.']
+        self._tr = None
 
     def _lookup(self, word):
         for i in self.buckets.get(_hash(word), ()):
@@ -424,7 +425,67 @@ class PosTagger:
         return out
 
     def tag(self, forms):
-        """One tag per token form (hmm.c viterbi_decode)."""
+        """One tag per token form (hmm.c viterbi_decode).
+
+        Only states with a finite score are followed: a known word has a
+        few possible tags, so a step costs tens of additions instead of
+        46 x 46 x 46. This gives the same result as the full computation
+        (`_tag_dense`, which hmm.c does) because a state with score -inf
+        can only matter when every state has it; then the full computation
+        is run. Ties are broken as in hmm.c: the last predecessor state
+        (by number) reaching the maximum, and the first final state."""
+        n, T = len(forms), self.ntags
+        if not n:
+            return []
+        if self._tr is None:
+            self._tr = self.trans.tolist()            # _tr[t][j][s]
+        tr, inf, low = self._tr, float('inf'), -99999999.0
+        rows = [(e - self.tagprob).tolist() for e, _ in self.emissions(forms)]
+        row, cur = rows[0], {}
+        for j in range(T):                            # from the state (".", ".")
+            v = row[j] + tr[0][j][0]
+            if v > -inf:
+                cur[j] = v                            # state index t*T + j, here t = 0
+        backs = []
+        for i in range(1, n):
+            preds = {}
+            for k in sorted(cur):
+                if cur[k] >= low:                     # hmm.c skips predecessors below -99999999
+                    preds.setdefault(k % T, []).append((k // T, cur[k]))
+            row = rows[i]
+            js = [j for j in range(T) if row[j] > -inf]
+            new, bk = {}, {}
+            for t, plist in preds.items():
+                trt = tr[t]
+                for j in js:
+                    trow, pj = trt[j], row[j]
+                    best, bs = -inf, None
+                    for s, sc in plist:
+                        p = (pj + trow[s]) + sc
+                        if p >= best:
+                            best, bs = p, s
+                    if best > -inf:
+                        new[t * T + j] = best
+                        bk[t * T + j] = bs * T + t
+            if not new:
+                return self._tag_dense(forms)
+            cur = new
+            backs.append(bk)
+        best, k = -inf, None
+        for x in sorted(cur):
+            if cur[x] > best:
+                best, k = cur[x], x
+        if k is None:
+            return self._tag_dense(forms)
+        out = [0] * n
+        for i in range(n - 1, -1, -1):
+            out[i] = k % T
+            if i:
+                k = backs[i - 1][k]
+        return [self.tags[t] for t in out]
+
+    def _tag_dense(self, forms):
+        """hmm.c viterbi_decode over all states (numpy)."""
         n, T = len(forms), self.ntags
         if not n:
             return []
