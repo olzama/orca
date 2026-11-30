@@ -92,13 +92,22 @@ class Lexicon:
         if not self.tag_rules:
             self.undo.update(identity)      # the ERG: irregular forms (irregs.tab) are found through these rules
         self.irregular: Dict[tuple, List[str]] = collections.defaultdict(list)
-        irregs = os.path.join(grammar_dir, 'irregs.tab')
-        if os.path.exists(irregs):
-            with open(irregs, encoding='utf-8') as f:
-                for line in f:
-                    parts = line.split()
-                    if len(parts) == 3 and not line.startswith(';'):
-                        self.irregular[(parts[0].lower(), parts[1].lower())].append(parts[2].lower())
+        # the irregular-forms files the grammar's ACE configuration lists (irregs.tab, and in Orca's local
+        # ERG irregs-orca.tab), else irregs.tab
+        files = ['irregs.tab']
+        cfg = os.path.join(grammar_dir, 'ace', 'config.tdl')
+        if os.path.exists(cfg):
+            m = re.search(r'^irregular-forms\s*:=\s*(.+?)\.\s*$', open(cfg, encoding='utf-8').read(), re.M)
+            if m:
+                files = [os.path.relpath(os.path.normpath(os.path.join(grammar_dir, 'ace', f)), grammar_dir) for f in m.group(1).split()]
+        for name in files:
+            irregs = os.path.join(grammar_dir, name)
+            if os.path.exists(irregs):
+                with open(irregs, encoding='utf-8') as f:
+                    for line in f:
+                        parts = line.split()
+                        if len(parts) == 3 and not line.startswith(';'):
+                            self.irregular[(parts[0].lower(), parts[1].lower())].append(parts[2].lower())
 
     @staticmethod
     def _invert(match, repl, letter_sets, prefix=False, wild_cards=None):
