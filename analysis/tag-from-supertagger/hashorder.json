@@ -1,0 +1,44 @@
+{
+ "dev": {
+  "items": 2062,
+  "same MRS (or as ACE) per hash seed": {
+   "11": 1548,
+   "22": 1548,
+   "33": 1548
+  },
+  "items that differ between hash seeds": 0,
+  "examples": [],
+  "O119": 1549,
+  "items whose MRS differs from O119": 2,
+  "of those, same-MRS gained / lost": [
+   0,
+   1
+  ],
+  "changed examples": [
+   "ecpa/2288608",
+   "ws212/1000007400090"
+  ]
+ },
+ "news": {
+  "items": 1000,
+  "same MRS (or as ACE) per hash seed": {
+   "11": 614,
+   "22": 614,
+   "33": 614
+  },
+  "items that differ between hash seeds": 0,
+  "examples": [],
+  "O119": 615,
+  "items whose MRS differs from O119": 4,
+  "of those, same-MRS gained / lost": [
+   1,
+   2
+  ],
+  "changed examples": [
+   "news-NYT-2025-human__NYT-2025-human-042/22105",
+   "news-NYT-2025-human__NYT-2025-human-044/23272",
+   "news-NYT-2025-human__NYT-2025-human-046/23952",
+   "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33408"
+  ]
+ }
+}

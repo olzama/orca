@@ -148,17 +148,20 @@ class Lexicon:
         stem = [(kind, groups.get(x) if kind == 'var' else wild_cards[x] if kind == 'wild' else x) for kind, x in elements(match)]
         return re.compile('^' + regex if prefix else regex + '$'), stem, prefix
 
-    def stems(self, word, rule) -> set:
-        """Spellings from which the rule could have produced the word."""
-        out = set(self.irregular.get((word, rule), ()))
+    def stems(self, word, rule) -> list:
+        """Spellings from which the rule could have produced the word, in a fixed order: irregular forms as the
+        irregular-forms files list them, then the rule's spelling patterns in the order the grammar gives them.
+        (The order decides which of two entries of the same type is tried first, e.g. mate_v1 or mat_v1 for
+        "mating"; a set made it depend on Python's per-process string hashing.)"""
+        out = dict.fromkeys(self.irregular.get((word, rule), ()))
         for regex, stem, prefix in self.undo.get(rule, ()):
             m = regex.search(word)
             if m and all(kind != 'var' or g is not None for kind, g in stem):
                 options = [[x] if kind == 'lit' else list(x) if kind == 'wild' else [m.group(x)] for kind, x in stem]
                 for part in itertools.product(*options):
                     part = ''.join(part)
-                    out.add(part + word[m.end():] if prefix else word[:m.start()] + part)
-        return out
+                    out[part + word[m.end():] if prefix else word[:m.start()] + part] = None
+        return list(out)
 
     def lookup(self, forms, lextype, lexrules) -> List[str]:
         """Entries of the type that can surface as these words under these
@@ -200,18 +203,19 @@ class Lexicon:
         return found
 
     def _spellings(self, forms, lexrules):
-        """The spellings (tuples of lowercased words) the entry could have, undoing the lexical rules."""
+        """The spellings (tuples of lowercased words) the entry could have, undoing the lexical rules, in a fixed
+        order (a dict used as an ordered set)."""
         words = [f.lower().replace('\\', '') for f in forms]
-        spellings = {tuple(words)}
+        spellings = {tuple(words): None}       # an ordered set: the order is that of stems(), not of string hashes
         rule_map = getattr(self, 'rule_map', {})
         for rule in lexrules:
             rule = rule_map.get(rule, rule)
             if rule in self.undo:
-                new = set()
+                new = {}
                 for sp in spellings:
                     for i, w in enumerate(sp):
                         for stem in self.stems(w, rule):
-                            new.add(sp[:i] + (stem,) + sp[i + 1:])
+                            new[sp[:i] + (stem,) + sp[i + 1:]] = None
                 if new or not self.tag_rules:
                     spellings = new
                 # else: SRG-style rules match the POS tag (%suffix (vmm03p vmm03p0)), not the word, which is
