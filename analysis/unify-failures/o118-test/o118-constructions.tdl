@@ -1,0 +1,8 @@
+
+;; O118 test (Orca, not ERG): see adj_nominal_def_phrase in syntax.tdl
+n_aj-def_c := adj_nominal_def_phrase &
+"""
+Adjective phrase as definite nominal
+<ex>[The impoverished] need help.
+"""
+  [ RNAME najd ].
