@@ -1,0 +1,11 @@
+;;; -*- Mode: tdl; Coding: utf-8; -*-
+;;;
+;;; O118 variant c1: rule instance (loaded in the :instance :status rule
+;;; block of english.tdl, after constructions.tdl).  Types in c1.tdl.
+
+aj_prt-det-pos_c := partitive_adj_pos_nocomp_rule &
+"""
+Partitive from positive adj, no complement (O118 c1, Orca)
+<ex>[The impoverished] need help.
+"""
+  [ RNAME panpos ].

@@ -1,0 +1,7148 @@
+{
+ "variants": [
+  "a",
+  "c1",
+  "c2"
+ ],
+ "suite": {
+  "a": {
+   "items": 101,
+   "parsed": 45,
+   "ok nominal items": 67,
+   "ok nominal: intended reading among readings": 16,
+   "ok nominal: intended reading first": 15,
+   "starred items": 25,
+   "starred: no nominal in best reading": 24,
+   "starred: nominal in some reading": 1,
+   "attributive/other controls": 9,
+   "controls: no nominal in best reading": 9,
+   "correct (all items)": 48,
+   "mean readings (parsed items)": 7.2,
+   "total parse time s": 6.1,
+   "correct by group": {
+    "adverb": [
+     1,
+     8
+    ],
+    "predicative-only": [
+     0,
+     5
+    ],
+    "attributive-only": [
+     4,
+     4
+    ],
+    "how": [
+     2,
+     2
+    ],
+    "outer modification": [
+     2,
+     5
+    ],
+    "specifier": [
+     10,
+     14
+    ],
+    "number": [
+     7,
+     10
+    ],
+    "coordination": [
+     2,
+     7
+    ],
+    "participle": [
+     1,
+     7
+    ],
+    "unlisted H": [
+     0,
+     6
+    ],
+    "unlisted A": [
+     0,
+     8
+    ],
+    "attributive control": [
+     6,
+     6
+    ],
+    "noun/verb": [
+     3,
+     5
+    ],
+    "anaphoric": [
+     4,
+     4
+    ],
+    "not human": [
+     2,
+     2
+    ],
+    "complement": [
+     1,
+     3
+    ],
+    "listed": [
+     2,
+     3
+    ],
+    "comparative": [
+     1,
+     2
+    ]
+   }
+  },
+  "c1": {
+   "items": 101,
+   "parsed": 92,
+   "ok nominal items": 67,
+   "ok nominal: intended reading among readings": 57,
+   "ok nominal: intended reading first": 57,
+   "starred items": 25,
+   "starred: no nominal in best reading": 8,
+   "starred: nominal in some reading": 17,
+   "attributive/other controls": 9,
+   "controls: no nominal in best reading": 8,
+   "correct (all items)": 73,
+   "mean readings (parsed items)": 12.1,
+   "total parse time s": 7.9,
+   "correct by group": {
+    "adverb": [
+     8,
+     8
+    ],
+    "predicative-only": [
+     4,
+     5
+    ],
+    "attributive-only": [
+     0,
+     4
+    ],
+    "how": [
+     0,
+     2
+    ],
+    "outer modification": [
+     3,
+     5
+    ],
+    "specifier": [
+     12,
+     14
+    ],
+    "number": [
+     6,
+     10
+    ],
+    "coordination": [
+     6,
+     7
+    ],
+    "participle": [
+     6,
+     7
+    ],
+    "unlisted H": [
+     6,
+     6
+    ],
+    "unlisted A": [
+     8,
+     8
+    ],
+    "attributive control": [
+     6,
+     6
+    ],
+    "noun/verb": [
+     3,
+     5
+    ],
+    "anaphoric": [
+     1,
+     4
+    ],
+    "not human": [
+     0,
+     2
+    ],
+    "complement": [
+     1,
+     3
+    ],
+    "listed": [
+     2,
+     3
+    ],
+    "comparative": [
+     1,
+     2
+    ]
+   }
+  },
+  "c2": {
+   "items": 101,
+   "parsed": 94,
+   "ok nominal items": 67,
+   "ok nominal: intended reading among readings": 64,
+   "ok nominal: intended reading first": 51,
+   "starred items": 25,
+   "starred: no nominal in best reading": 8,
+   "starred: nominal in some reading": 17,
+   "attributive/other controls": 9,
+   "controls: no nominal in best reading": 8,
+   "correct (all items)": 67,
+   "mean readings (parsed items)": 19.9,
+   "total parse time s": 9.6,
+   "correct by group": {
+    "adverb": [
+     7,
+     8
+    ],
+    "predicative-only": [
+     5,
+     5
+    ],
+    "attributive-only": [
+     2,
+     4
+    ],
+    "how": [
+     0,
+     2
+    ],
+    "outer modification": [
+     5,
+     5
+    ],
+    "specifier": [
+     12,
+     14
+    ],
+    "number": [
+     5,
+     10
+    ],
+    "coordination": [
+     3,
+     7
+    ],
+    "participle": [
+     4,
+     7
+    ],
+    "unlisted H": [
+     5,
+     6
+    ],
+    "unlisted A": [
+     4,
+     8
+    ],
+    "attributive control": [
+     6,
+     6
+    ],
+    "noun/verb": [
+     3,
+     5
+    ],
+    "anaphoric": [
+     1,
+     4
+    ],
+    "not human": [
+     0,
+     2
+    ],
+    "complement": [
+     1,
+     3
+    ],
+    "listed": [
+     2,
+     3
+    ],
+    "comparative": [
+     2,
+     2
+    ]
+   }
+  }
+ },
+ "suite items": [
+  {
+   "id": 1,
+   "judgment": "ok",
+   "sentence": "The obscenely rich are getting richer.",
+   "span": "obscenely rich",
+   "reading": "H",
+   "group": "adverb",
+   "note": "people who are obscenely rich (A&S)",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 3,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 3,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 2,
+   "judgment": "ok",
+   "sentence": "The seemingly mundane matters.",
+   "span": "seemingly mundane",
+   "reading": "A",
+   "group": "adverb",
+   "note": "that which seems mundane matters (FINDINGS family A)",
+   "a": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 3,
+   "judgment": "ok",
+   "sentence": "The desperately poor need help.",
+   "span": "desperately poor",
+   "reading": "H",
+   "group": "adverb",
+   "note": "listed poor_n1 cannot take an adverb",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 4,
+   "judgment": "ok",
+   "sentence": "The criminally insane were confined.",
+   "span": "criminally insane",
+   "reading": "H",
+   "group": "adverb",
+   "note": "usage: criminally insane",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 5,
+   "judgment": "ok",
+   "sentence": "The truly destitute were given shelter.",
+   "span": "truly destitute",
+   "reading": "H",
+   "group": "adverb",
+   "note": "",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 6,
+   "judgment": "ok",
+   "sentence": "The merely skeptical are easier to convince.",
+   "span": "merely skeptical",
+   "reading": "H",
+   "group": "adverb",
+   "note": "A&S ex. 3c",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 7,
+   "judgment": "ok",
+   "sentence": "The almost impossible became routine.",
+   "span": "almost impossible",
+   "reading": "A",
+   "group": "adverb",
+   "note": "G; listed impossible_n1 is bare only",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 3,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 9,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 9,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 8,
+   "judgment": "ok",
+   "sentence": "The very poor suffer most.",
+   "span": "very poor",
+   "reading": "H",
+   "group": "adverb",
+   "note": "status quo: very_a1 modifies listed poor_n1",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 9,
+   "judgment": "ok",
+   "sentence": "The barely awake were yawning.",
+   "span": "barely awake",
+   "reading": "H",
+   "group": "predicative-only",
+   "note": "A&S p. 46",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 10,
+   "judgment": "ok",
+   "sentence": "The genuinely sorry will be forgiven.",
+   "span": "genuinely sorry",
+   "reading": "H",
+   "group": "predicative-only",
+   "note": "A&S p. 46",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 11,
+   "judgment": "ok",
+   "sentence": "Only the glad remained.",
+   "span": "glad",
+   "reading": "H",
+   "group": "predicative-only",
+   "note": "A&S p. 46 (the glad)",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 6,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 6,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 12,
+   "judgment": "ok",
+   "sentence": "The half asleep were not disturbed.",
+   "span": "half asleep",
+   "reading": "H",
+   "group": "predicative-only",
+   "note": "asleep is the ERG's aj_-_i-prd_le type",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 12,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 12,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 13,
+   "judgment": "ok",
+   "sentence": "The well were sent home.",
+   "span": "well",
+   "reading": "H",
+   "group": "predicative-only",
+   "note": "well = healthy, well_adj aj_-_i-prd_le",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 3,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 14,
+   "judgment": "*",
+   "sentence": "The alleged were arrested.",
+   "span": "alleged",
+   "reading": "H",
+   "group": "attributive-only",
+   "note": "A&S ex. 18",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 3,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_pas-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 15,
+   "judgment": "*",
+   "sentence": "The former were replaced.",
+   "span": "former",
+   "reading": "H",
+   "group": "attributive-only",
+   "note": "A&S ex. 18 (the ERG has former_n1 for 'the former' = the first-mentioned; that is not this construction)",
+   "a": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 2,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 16,
+   "judgment": "*",
+   "sentence": "The mere were ignored.",
+   "span": "mere",
+   "reading": "H",
+   "group": "attributive-only",
+   "note": "A&S (the mere)",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   }
+  },
+  {
+   "id": 17,
+   "judgment": "*",
+   "sentence": "The utter were shocked.",
+   "span": "utter",
+   "reading": "H",
+   "group": "attributive-only",
+   "note": "ours",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   }
+  },
+  {
+   "id": 18,
+   "judgment": "*",
+   "sentence": "The how ambitious are happy.",
+   "span": "how ambitious",
+   "reading": "H",
+   "group": "how",
+   "note": "A&S ex. 20",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 19,
+   "judgment": "*",
+   "sentence": "The however ambitious will pay.",
+   "span": "however ambitious",
+   "reading": "H",
+   "group": "how",
+   "note": "A&S ex. 20",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 6,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 6,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 20,
+   "judgment": "ok",
+   "sentence": "The worried well crowd the clinics.",
+   "span": "well",
+   "reading": "H",
+   "group": "outer modification",
+   "note": "A&S ex. 36: worried modifies the nominal",
+   "a": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 10,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 14,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 21,
+   "judgment": "ok",
+   "sentence": "The worriedly well crowd the clinics.",
+   "span": "worriedly well",
+   "reading": "H",
+   "group": "outer modification",
+   "note": "A&S ex. 36: inner adverb, other meaning",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 22,
+   "judgment": "ok",
+   "sentence": "The lazy rich do nothing.",
+   "span": "rich",
+   "reading": "H",
+   "group": "outer modification",
+   "note": "A&S (the lazy rich)",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 23,
+   "judgment": "ok",
+   "sentence": "The unconventionally beautiful were photographed.",
+   "span": "unconventionally beautiful",
+   "reading": "H",
+   "group": "outer modification",
+   "note": "A&S ex. 38",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 24,
+   "judgment": "ok",
+   "sentence": "The undeserving poor were blamed.",
+   "span": "poor",
+   "reading": "H",
+   "group": "outer modification",
+   "note": "A&S (the undeserving poor)",
+   "a": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 5,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 25,
+   "judgment": "ok",
+   "sentence": "Most of Asia's newly rich are investing in art.",
+   "span": "newly rich",
+   "reading": "H",
+   "group": "specifier",
+   "note": "A&S p. 46",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 35,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 35,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 42,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 42,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 26,
+   "judgment": "ok",
+   "sentence": "Their dead were buried at sea.",
+   "span": "dead",
+   "reading": "H",
+   "group": "specifier",
+   "note": "A&S (your dead), listed dead_n1",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 27,
+   "judgment": "ok",
+   "sentence": "Those poor who were included in the surveys were interviewed.",
+   "span": "poor",
+   "reading": "H",
+   "group": "specifier",
+   "note": "A&S p. 47 (with relative clause)",
+   "a": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 28,
+   "judgment": "ok",
+   "sentence": "The country's poor need help.",
+   "span": "poor",
+   "reading": "H",
+   "group": "specifier",
+   "note": "usage: God's poor, America's poor",
+   "a": {
+    "parsed": true,
+    "readings": 5,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 5,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 5,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 29,
+   "judgment": "ok",
+   "sentence": "The country's destitute need help.",
+   "span": "destitute",
+   "reading": "H",
+   "group": "specifier",
+   "note": "unlisted adjective",
+   "a": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 5,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 5,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 30,
+   "judgment": "ok",
+   "sentence": "Those destitute who were included in the surveys were interviewed.",
+   "span": "destitute",
+   "reading": "H",
+   "group": "specifier",
+   "note": "A&S p. 47; unlisted adjective",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 31,
+   "judgment": "*",
+   "sentence": "Those poor are leaving.",
+   "span": "poor",
+   "reading": "H",
+   "group": "specifier",
+   "note": "A&S p. 47: a demonstrative needs a relative clause",
+   "a": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 32,
+   "judgment": "*",
+   "sentence": "Those destitute are leaving.",
+   "span": "destitute",
+   "reading": "H",
+   "group": "specifier",
+   "note": "A&S p. 47; unlisted adjective",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 33,
+   "judgment": "*",
+   "sentence": "Some very poor were included.",
+   "span": "very poor",
+   "reading": "H",
+   "group": "specifier",
+   "note": "A&S: no quantifiers",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c2": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   }
+  },
+  {
+   "id": 34,
+   "judgment": "*",
+   "sentence": "Some very ambitious were included.",
+   "span": "very ambitious",
+   "reading": "H",
+   "group": "specifier",
+   "note": "A&S: no quantifiers; unlisted adjective",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c2": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   }
+  },
+  {
+   "id": 35,
+   "judgment": "*",
+   "sentence": "A poor arrived.",
+   "span": "poor",
+   "reading": "H",
+   "group": "specifier",
+   "note": "A&S ex. 3",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c2": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   }
+  },
+  {
+   "id": 36,
+   "judgment": "*",
+   "sentence": "A destitute arrived.",
+   "span": "destitute",
+   "reading": "H",
+   "group": "specifier",
+   "note": "A&S ex. 3; unlisted adjective",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c2": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   }
+  },
+  {
+   "id": 37,
+   "judgment": "*",
+   "sentence": "Three rich arrived.",
+   "span": "rich",
+   "reading": "H",
+   "group": "specifier",
+   "note": "Borer & Roy",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 38,
+   "judgment": "*",
+   "sentence": "Three destitute arrived.",
+   "span": "destitute",
+   "reading": "H",
+   "group": "specifier",
+   "note": "Borer & Roy; unlisted adjective",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c2": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   }
+  },
+  {
+   "id": 39,
+   "judgment": "ok",
+   "sentence": "The rich are getting richer.",
+   "span": "rich",
+   "reading": "H",
+   "group": "number",
+   "note": "plural agreement",
+   "a": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 40,
+   "judgment": "*",
+   "sentence": "The rich is getting richer.",
+   "span": "rich",
+   "reading": "H",
+   "group": "number",
+   "note": "* on the nominal reading; the ERG also has the name Rich",
+   "a": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 3,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 3,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 41,
+   "judgment": "ok",
+   "sentence": "The unknown is frightening.",
+   "span": "unknown",
+   "reading": "A",
+   "group": "number",
+   "note": "singular agreement",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 14,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 12,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 10,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 42,
+   "judgment": "*",
+   "sentence": "The unknown are frightening.",
+   "span": "unknown",
+   "reading": "A",
+   "group": "number",
+   "note": "* as abstract nominal (fine only as plural of the count noun 'an unknown')",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 12,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 12,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 43,
+   "judgment": "ok",
+   "sentence": "The impoverished are struggling.",
+   "span": "impoverished",
+   "reading": "H",
+   "group": "number",
+   "note": "",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 44,
+   "judgment": "*",
+   "sentence": "The impoverished is struggling.",
+   "span": "impoverished",
+   "reading": "H",
+   "group": "number",
+   "note": "* on the nominal reading",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 45,
+   "judgment": "ok",
+   "sentence": "The unexpected has happened.",
+   "span": "unexpected",
+   "reading": "A",
+   "group": "number",
+   "note": "",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 3,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 46,
+   "judgment": "*",
+   "sentence": "The unexpected have happened.",
+   "span": "unexpected",
+   "reading": "A",
+   "group": "number",
+   "note": "* on the abstract reading",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 3,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 47,
+   "judgment": "ok",
+   "sentence": "The wounded were evacuated.",
+   "span": "wounded",
+   "reading": "H",
+   "group": "number",
+   "note": "listed wounded_n1",
+   "a": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 3,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 48,
+   "judgment": "*",
+   "sentence": "The wounded was evacuated.",
+   "span": "wounded",
+   "reading": "H",
+   "group": "number",
+   "note": "* on the nominal reading",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_pas-abs_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 49,
+   "judgment": "ok",
+   "sentence": "The boundary between the real and the simulated is blurred.",
+   "span": "simulated",
+   "reading": "A",
+   "group": "coordination",
+   "note": "FINDINGS family A",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_pas-hum_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 50,
+   "judgment": "ok",
+   "sentence": "The boundary between the real and the simulated is blurred.",
+   "span": "real",
+   "reading": "A",
+   "group": "coordination",
+   "note": "listed real_n1 is human plural only",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 4,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 3,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 8,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 51,
+   "judgment": "ok",
+   "sentence": "The rescuer and the rescued met again.",
+   "span": "rescued",
+   "reading": "H",
+   "group": "coordination",
+   "note": "FINDINGS family A",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 26,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 20,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 36,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_pas-hum_c"
+    ],
+    "readings with nominal on span": 20,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 52,
+   "judgment": "ok",
+   "sentence": "The sick and the dying were cared for.",
+   "span": "dying",
+   "reading": "H",
+   "group": "coordination",
+   "note": "G: the sick and the dying",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 6,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 53,
+   "judgment": "ok",
+   "sentence": "The sociable but unattractive are often overlooked.",
+   "span": "sociable but unattractive",
+   "reading": "H",
+   "group": "coordination",
+   "note": "A&S: coordination inside the AP",
+   "a": {
+    "parsed": true,
+    "readings": 22,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-ncp_c"
+    ],
+    "readings with nominal on span": 22,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 54,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 33,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 47,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 32,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 54,
+   "judgment": "ok",
+   "sentence": "The rich and powerful meet in Davos.",
+   "span": "rich and powerful",
+   "reading": "H",
+   "group": "coordination",
+   "note": "both have listed entries; inner coordination",
+   "a": {
+    "parsed": true,
+    "readings": 26,
+    "intended rank": 2,
+    "best reading nominal": [],
+    "readings with nominal on span": 12,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 30,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 14,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 34,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 16,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 55,
+   "judgment": "ok",
+   "sentence": "The old and the young came.",
+   "span": "young",
+   "reading": "H",
+   "group": "coordination",
+   "note": "listed old_n2, young_n2",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 6,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 6,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 56,
+   "judgment": "ok",
+   "sentence": "The impoverished need help.",
+   "span": "impoverished",
+   "reading": "H",
+   "group": "participle",
+   "note": "FINDINGS family A",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 57,
+   "judgment": "ok",
+   "sentence": "The oppressed rose up against the regime.",
+   "span": "oppressed",
+   "reading": "H",
+   "group": "participle",
+   "note": "G",
+   "a": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 19,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 16,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 19,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_pas-abs_c"
+    ],
+    "readings with nominal on span": 16,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 58,
+   "judgment": "ok",
+   "sentence": "The wounded were taken to the hospital.",
+   "span": "wounded",
+   "reading": "H",
+   "group": "participle",
+   "note": "listed wounded_n1",
+   "a": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 3,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 9,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 9,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 6,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 6,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 59,
+   "judgment": "ok",
+   "sentence": "The privileged rarely notice it.",
+   "span": "privileged",
+   "reading": "H",
+   "group": "participle",
+   "note": "FINDINGS family A",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 60,
+   "judgment": "ok",
+   "sentence": "The besieged ran out of food.",
+   "span": "besieged",
+   "reading": "H",
+   "group": "participle",
+   "note": "usage",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 16,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 16,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 16,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_pas-abs_c"
+    ],
+    "readings with nominal on span": 16,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 61,
+   "judgment": "ok",
+   "sentence": "The condemned were executed at dawn.",
+   "span": "condemned",
+   "reading": "H",
+   "group": "participle",
+   "note": "usage",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_pas-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 62,
+   "judgment": "ok",
+   "sentence": "The marginalized need help.",
+   "span": "marginalized",
+   "reading": "H",
+   "group": "participle",
+   "note": "usage (unknown to the ERG)",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   }
+  },
+  {
+   "id": 63,
+   "judgment": "ok",
+   "sentence": "The wicked flourish for a while.",
+   "span": "wicked",
+   "reading": "H",
+   "group": "unlisted H",
+   "note": "usage H list",
+   "a": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 10,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 6,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 64,
+   "judgment": "ok",
+   "sentence": "The righteous will be rewarded.",
+   "span": "righteous",
+   "reading": "H",
+   "group": "unlisted H",
+   "note": "usage H list",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 65,
+   "judgment": "ok",
+   "sentence": "The deaf communicate in sign language.",
+   "span": "deaf",
+   "reading": "H",
+   "group": "unlisted H",
+   "note": "usage H list",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 66,
+   "judgment": "ok",
+   "sentence": "The guilty were punished.",
+   "span": "guilty",
+   "reading": "H",
+   "group": "unlisted H",
+   "note": "usage H list",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 67,
+   "judgment": "ok",
+   "sentence": "The ignorant are easily fooled.",
+   "span": "ignorant",
+   "reading": "H",
+   "group": "unlisted H",
+   "note": "usage H list",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 68,
+   "judgment": "ok",
+   "sentence": "Only the learned could read it.",
+   "span": "learned",
+   "reading": "H",
+   "group": "unlisted H",
+   "note": "usage H list",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 24,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 24,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 16,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_pas-hum_c"
+    ],
+    "readings with nominal on span": 16,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 69,
+   "judgment": "ok",
+   "sentence": "The infinite cannot be grasped.",
+   "span": "infinite",
+   "reading": "A",
+   "group": "unlisted A",
+   "note": "usage A list",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 70,
+   "judgment": "ok",
+   "sentence": "Political leaders are judged by how they handle the unexpected.",
+   "span": "unexpected",
+   "reading": "A",
+   "group": "unlisted A",
+   "note": "FINDINGS family A (NYT)",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 288,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 288,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 500,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 500,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 71,
+   "judgment": "ok",
+   "sentence": "Travelers in search of the picturesque came to the valley.",
+   "span": "picturesque",
+   "reading": "A",
+   "group": "unlisted A",
+   "note": "usage A list",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 16,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 16,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 72,
+   "judgment": "ok",
+   "sentence": "The mysterious has always attracted her.",
+   "span": "mysterious",
+   "reading": "A",
+   "group": "unlisted A",
+   "note": "usage A list",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 5,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 5,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 5,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 5,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 73,
+   "judgment": "ok",
+   "sentence": "The uncanny is not just a concept.",
+   "span": "uncanny",
+   "reading": "A",
+   "group": "unlisted A",
+   "note": "FINDINGS family A",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 74,
+   "judgment": "ok",
+   "sentence": "They crave the unfamiliar.",
+   "span": "unfamiliar",
+   "reading": "A",
+   "group": "unlisted A",
+   "note": "FINDINGS family A",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 75,
+   "judgment": "ok",
+   "sentence": "This author delves into the surreal.",
+   "span": "surreal",
+   "reading": "A",
+   "group": "unlisted A",
+   "note": "FINDINGS family A",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 76,
+   "judgment": "ok",
+   "sentence": "He sought the sublime in nature.",
+   "span": "sublime",
+   "reading": "A",
+   "group": "unlisted A",
+   "note": "usage A list",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 6,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 77,
+   "judgment": "ok",
+   "sentence": "The poor people of the area need help.",
+   "span": "poor",
+   "reading": "N",
+   "group": "attributive control",
+   "note": "poor modifies people",
+   "a": {
+    "parsed": true,
+    "readings": 16,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 6,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 16,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 6,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 20,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 10,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 78,
+   "judgment": "ok",
+   "sentence": "The rich man left early.",
+   "span": "rich",
+   "reading": "N",
+   "group": "attributive control",
+   "note": "",
+   "a": {
+    "parsed": true,
+    "readings": 59,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 17,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 71,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 17,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 109,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 31,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 79,
+   "judgment": "ok",
+   "sentence": "The wounded soldiers left the field.",
+   "span": "wounded",
+   "reading": "N",
+   "group": "attributive control",
+   "note": "",
+   "a": {
+    "parsed": true,
+    "readings": 28,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 12,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 52,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 36,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 52,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 36,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 80,
+   "judgment": "ok",
+   "sentence": "The impoverished families need help.",
+   "span": "impoverished",
+   "reading": "N",
+   "group": "attributive control",
+   "note": "",
+   "a": {
+    "parsed": true,
+    "readings": 6,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 7,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 7,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 81,
+   "judgment": "ok",
+   "sentence": "The unexpected guest arrived late.",
+   "span": "unexpected",
+   "reading": "N",
+   "group": "attributive control",
+   "note": "",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 82,
+   "judgment": "ok",
+   "sentence": "The obscenely rich investors bought the island.",
+   "span": "obscenely rich",
+   "reading": "N",
+   "group": "attributive control",
+   "note": "",
+   "a": {
+    "parsed": true,
+    "readings": 19,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 5,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 31,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 5,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 58,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 15,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 83,
+   "judgment": "ok",
+   "sentence": "The poor people the area.",
+   "span": "poor",
+   "reading": "H",
+   "group": "noun/verb",
+   "note": "the poor populate the area (usage overgeneration sample)",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   }
+  },
+  {
+   "id": 84,
+   "judgment": "ok",
+   "sentence": "The dynamic turn in semantics changed the field.",
+   "span": "dynamic",
+   "reading": "N",
+   "group": "noun/verb",
+   "note": "turn is a noun here, not a verb",
+   "a": {
+    "parsed": true,
+    "readings": 12,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 24,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 12,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 24,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 12,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 85,
+   "judgment": "ok",
+   "sentence": "The privileged benefit from the system.",
+   "span": "privileged",
+   "reading": "H",
+   "group": "noun/verb",
+   "note": "benefit is the verb (FINDINGS family A)",
+   "a": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 86,
+   "judgment": "ok",
+   "sentence": "The old man the boats.",
+   "span": "old",
+   "reading": "H",
+   "group": "noun/verb",
+   "note": "garden path: old people man the boats; listed old_n2",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 87,
+   "judgment": "ok",
+   "sentence": "The complex houses married soldiers.",
+   "span": "complex",
+   "reading": "N",
+   "group": "noun/verb",
+   "note": "garden path: complex is a noun",
+   "a": {
+    "parsed": true,
+    "readings": 12,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 14,
+    "intended rank": 2,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 14,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 88,
+   "judgment": "*",
+   "sentence": "She chose the blue.",
+   "span": "blue",
+   "reading": "A",
+   "group": "anaphoric",
+   "note": "* meaning 'the blue one' (G, Borer & Roy fn. 6); the color-noun reading of hdn_color_c is fine",
+   "a": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 2,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 3,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 89,
+   "judgment": "*",
+   "sentence": "I bought the red car and she bought the blue.",
+   "span": "blue",
+   "reading": "A",
+   "group": "anaphoric",
+   "note": "* meaning 'the blue car'",
+   "a": {
+    "parsed": true,
+    "readings": 23,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "cl-cl_crd-t_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 46,
+    "intended rank": 2,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 23,
+    "correct": false,
+    "best top rule": "cl-cl_crd-t_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 69,
+    "intended rank": 3,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 46,
+    "correct": false,
+    "best top rule": "cl-cl_crd-t_c"
+   }
+  },
+  {
+   "id": 90,
+   "judgment": "*",
+   "sentence": "Of the two shirts, I prefer the cheap.",
+   "span": "cheap",
+   "reading": "A",
+   "group": "anaphoric",
+   "note": "* meaning 'the cheap one'",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 15,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 15,
+    "correct": false,
+    "best top rule": "aj-hd_scp_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 42,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 42,
+    "correct": false,
+    "best top rule": "aj-hd_scp_c"
+   }
+  },
+  {
+   "id": 91,
+   "judgment": "ok",
+   "sentence": "She chose the blue one.",
+   "span": "blue",
+   "reading": "N",
+   "group": "anaphoric",
+   "note": "control: one-anaphora",
+   "a": {
+    "parsed": true,
+    "readings": 11,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 18,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 7,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 27,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 14,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 92,
+   "judgment": "*",
+   "sentence": "The wide arose.",
+   "span": "wide",
+   "reading": "H",
+   "group": "not human",
+   "note": "DPF comment in syntax.tdl",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 93,
+   "judgment": "*",
+   "sentence": "The widespread were counted.",
+   "span": "widespread",
+   "reading": "H",
+   "group": "not human",
+   "note": "A&S p. 45: only groups can be widespread",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "aj_prt-det-pos_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 94,
+   "judgment": "ok",
+   "sentence": "The compulsively addicted to chocolate need help.",
+   "span": "compulsively addicted to chocolate",
+   "reading": "H",
+   "group": "complement",
+   "note": "A&S accept AP complements (G disagrees)",
+   "a": {
+    "parsed": true,
+    "readings": 12,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 21,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 53,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_pas-hum_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 95,
+   "judgment": "*",
+   "sentence": "The interested in the life of the beaver met.",
+   "span": "interested in the life of the beaver",
+   "reading": "H",
+   "group": "complement",
+   "note": "G stars it (A&S would accept)",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 52,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 290,
+    "intended rank": 5,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 42,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 96,
+   "judgment": "ok",
+   "sentence": "The hard of hearing need captions.",
+   "span": "hard of hearing",
+   "reading": "H",
+   "group": "complement",
+   "note": "common phrase",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 14,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 54,
+    "intended rank": 16,
+    "best reading nominal": [],
+    "readings with nominal on span": 5,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   }
+  },
+  {
+   "id": 97,
+   "judgment": "ok",
+   "sentence": "The faithful gathered in the square.",
+   "span": "faithful",
+   "reading": "H",
+   "group": "listed",
+   "note": "lexicalized: religious believers; listed faithful_n1 should stay",
+   "a": {
+    "parsed": true,
+    "readings": 6,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 6,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 15,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 9,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 64,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 24,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 98,
+   "judgment": "ok",
+   "sentence": "The few who came enjoyed it.",
+   "span": "few",
+   "reading": "H",
+   "group": "listed",
+   "note": "lexicalized, listed few_n1",
+   "a": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-nc_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-nc_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-nc_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 99,
+   "judgment": "ok",
+   "sentence": "The elect will be saved.",
+   "span": "elect",
+   "reading": "H",
+   "group": "listed",
+   "note": "lexicalized (theology); not listed in the ERG",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 100,
+   "judgment": "ok",
+   "sentence": "The poorer suffer most.",
+   "span": "poorer",
+   "reading": "H",
+   "group": "comparative",
+   "note": "G ex. 37; existing aj_prt-det-nc_c",
+   "a": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c1": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  },
+  {
+   "id": 101,
+   "judgment": "ok",
+   "sentence": "The oldest arose.",
+   "span": "oldest",
+   "reading": "H",
+   "group": "comparative",
+   "note": "control: existing superlative partitive",
+   "a": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-nc_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c1": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-nc_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-nc_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   }
+  }
+ ],
+ "t3": {
+  "a": {
+   "items": 68,
+   "parsed": 1,
+   "parsed, best reading not a fragment": 1,
+   "best reading has a the+adjective nominal": 1,
+   "best reading uses a new rule": 0,
+   "time s": 81.9
+  },
+  "c1": {
+   "items": 68,
+   "parsed": 53,
+   "parsed, best reading not a fragment": 51,
+   "best reading has a the+adjective nominal": 53,
+   "best reading uses a new rule": 53,
+   "time s": 180.0
+  },
+  "c2": {
+   "items": 68,
+   "parsed": 54,
+   "parsed, best reading not a fragment": 52,
+   "best reading has a the+adjective nominal": 54,
+   "best reading uses a new rule": 54,
+   "time s": 239.1
+  }
+ },
+ "t3 items": [
+  {
+   "variant": "a",
+   "id": "gen-pilot1/1837",
+   "target": "unprepared",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_-_c-pl-def_le"
+   ]
+  },
+  {
+   "variant": "a",
+   "id": "gen-round3/1667",
+   "target": "the roadside .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/42918",
+   "target": "ordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/44060",
+   "target": "unexpected",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Mistral7B_i-2025-llm/8756",
+   "target": "ordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "TinyLlama-2025-llm/2305",
+   "target": "the infamous",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/42478",
+   "target": "the perfect",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/41674",
+   "target": "beloved",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "TinyLlama-2025-llm/11329",
+   "target": "unheard",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/4486",
+   "target": "an early",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen32B-2025-llm/30484",
+   "target": "the squat ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Mistral7B_i-2025-llm/13517",
+   "target": "a cheerful",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/33635",
+   "target": "surreal",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/16720",
+   "target": "the surreal",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "NYT-2025-human/13322",
+   "target": "a dangerous",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen32B-2025-llm/14803",
+   "target": "the deeply heartfelt .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/31720",
+   "target": "ordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "NYT-2025-human/9170",
+   "target": "privileged",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen72B-2025-llm/18015",
+   "target": "visible",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen72B-2025-llm/10443",
+   "target": "ordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "TinyLlama-2025-llm/10555",
+   "target": "hilarious",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Llama70B-2025-llm/8293",
+   "target": "the soon -",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen32B-2025-llm/3587",
+   "target": "ordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen72B-2025-llm/23240",
+   "target": "tangible",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen32B-2025-llm/2576",
+   "target": "undead",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen72B-2025-llm/13970",
+   "target": "ordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Llama70B-2025-llm/30657",
+   "target": "clear",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Quen14B-2025-llm/12835",
+   "target": "the impoverished .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen72B-2025-llm/34389",
+   "target": "a vibrant ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "TinyLlama-2025-llm/16120",
+   "target": "the unfamiliar ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Llama70B-2025-llm/13760",
+   "target": "ordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen72B-2025-llm/14366",
+   "target": "unexpected",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "TinyLlama-2025-llm/27134",
+   "target": "the uncanny",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen72B-2025-llm/6744",
+   "target": "ordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "TinyLlama-2025-llm/41853",
+   "target": "the worse .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Llama70B-2025-llm/22533",
+   "target": "seemingly",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen72B-2025-llm/28932",
+   "target": "unexpected",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Mistral7B_i-2025-llm/32689",
+   "target": "voiceless",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "NYT-2025-human/13616",
+   "target": "illegal",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Mistral7B_i-2025-llm/15717",
+   "target": "the unfamiliar ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "TinyLlama-2025-llm/24334",
+   "target": "the unexpected .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Mistral7B_i-2025-llm/26159",
+   "target": "ordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/47830",
+   "target": "for",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/3357",
+   "target": "untouched",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/33964",
+   "target": "bureaucratic",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Mistral7B_i-2025-llm/24569",
+   "target": "broken",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "NYT-2025-human/19981",
+   "target": "unexpected",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen32B-2025-llm/946",
+   "target": "the everyday .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen32B-2025-llm/16953",
+   "target": "underprivileged",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Llama70B-2025-llm/28166",
+   "target": "truly",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Llama70B-2025-llm/7669",
+   "target": "the unseen",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Qwen72B-2025-llm/21552",
+   "target": "uncanny",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Mistral7B_i-2025-llm/35752",
+   "target": "a massive ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/9910",
+   "target": "the seemingly mundane",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Llama70B-2025-llm/1120",
+   "target": "a backseat .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Llama70B-2025-llm/11167",
+   "target": "undead",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/25303",
+   "target": "ordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Mistral7B_i-2025-llm/39017",
+   "target": "undead",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/4610",
+   "target": "extraordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/9244",
+   "target": "extraordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/17992",
+   "target": "a pragmatic",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Llama70B-2025-llm/8842",
+   "target": "the worse ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/44480",
+   "target": "the everyday ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/27899",
+   "target": "unexpected",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Mistral7B_i-2025-llm/29451",
+   "target": "free",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Mistral7B_i-2025-llm/23294",
+   "target": "extraordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "GPT4o-2025-llm/5900",
+   "target": "the extraordinary .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "a",
+   "id": "Mistral7B_i-2025-llm/1921",
+   "target": "scorned",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "gen-pilot1/1837",
+   "target": "unprepared",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "gen-round3/1667",
+   "target": "the roadside .",
+   "readings": 1,
+   "root": "r_cl-frg_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/42918",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/44060",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_-_m-def_le",
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Mistral7B_i-2025-llm/8756",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "TinyLlama-2025-llm/2305",
+   "target": "the infamous",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/42478",
+   "target": "the perfect",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/41674",
+   "target": "beloved",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "TinyLlama-2025-llm/11329",
+   "target": "unheard",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/4486",
+   "target": "an early",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen32B-2025-llm/30484",
+   "target": "the squat ,",
+   "readings": 1,
+   "root": "cl-cl_runon_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Mistral7B_i-2025-llm/13517",
+   "target": "a cheerful",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/33635",
+   "target": "surreal",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/16720",
+   "target": "the surreal",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "NYT-2025-human/13322",
+   "target": "a dangerous",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen32B-2025-llm/14803",
+   "target": "the deeply heartfelt .",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/31720",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "NYT-2025-human/9170",
+   "target": "privileged",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen72B-2025-llm/18015",
+   "target": "visible",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen72B-2025-llm/10443",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "TinyLlama-2025-llm/10555",
+   "target": "hilarious",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "aj_prt-det-pos_c",
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Llama70B-2025-llm/8293",
+   "target": "the soon -",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen32B-2025-llm/3587",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen72B-2025-llm/23240",
+   "target": "tangible",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen32B-2025-llm/2576",
+   "target": "undead",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen72B-2025-llm/13970",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Llama70B-2025-llm/30657",
+   "target": "clear",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "Quen14B-2025-llm/12835",
+   "target": "the impoverished .",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen72B-2025-llm/34389",
+   "target": "a vibrant ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "TinyLlama-2025-llm/16120",
+   "target": "the unfamiliar ,",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Llama70B-2025-llm/13760",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen72B-2025-llm/14366",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "TinyLlama-2025-llm/27134",
+   "target": "the uncanny",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen72B-2025-llm/6744",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "TinyLlama-2025-llm/41853",
+   "target": "the worse .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "Llama70B-2025-llm/22533",
+   "target": "seemingly",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen72B-2025-llm/28932",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Mistral7B_i-2025-llm/32689",
+   "target": "voiceless",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "NYT-2025-human/13616",
+   "target": "illegal",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "Mistral7B_i-2025-llm/15717",
+   "target": "the unfamiliar ,",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "TinyLlama-2025-llm/24334",
+   "target": "the unexpected .",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Mistral7B_i-2025-llm/26159",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "n_-_m-def_le"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/47830",
+   "target": "for",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/3357",
+   "target": "untouched",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/33964",
+   "target": "bureaucratic",
+   "readings": 1,
+   "root": "hd-aj_scp-pr-mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Mistral7B_i-2025-llm/24569",
+   "target": "broken",
+   "readings": 1,
+   "root": "cl-cl_crd-t_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "NYT-2025-human/19981",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "cl-cl_crd-t_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen32B-2025-llm/946",
+   "target": "the everyday .",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen32B-2025-llm/16953",
+   "target": "underprivileged",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Llama70B-2025-llm/28166",
+   "target": "truly",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Llama70B-2025-llm/7669",
+   "target": "the unseen",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Qwen72B-2025-llm/21552",
+   "target": "uncanny",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "n_-_m-def_le"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Mistral7B_i-2025-llm/35752",
+   "target": "a massive ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/9910",
+   "target": "the seemingly mundane",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Llama70B-2025-llm/1120",
+   "target": "a backseat .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "Llama70B-2025-llm/11167",
+   "target": "undead",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/25303",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Mistral7B_i-2025-llm/39017",
+   "target": "undead",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/4610",
+   "target": "extraordinary",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/9244",
+   "target": "extraordinary",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/17992",
+   "target": "a pragmatic",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "Llama70B-2025-llm/8842",
+   "target": "the worse ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/44480",
+   "target": "the everyday ,",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/27899",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Mistral7B_i-2025-llm/29451",
+   "target": "free",
+   "readings": 1,
+   "root": "cl-cl_crd-t_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Mistral7B_i-2025-llm/23294",
+   "target": "extraordinary",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c",
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "GPT4o-2025-llm/5900",
+   "target": "the extraordinary .",
+   "readings": 1,
+   "root": "vp_nfin-frg_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c1",
+   "id": "Mistral7B_i-2025-llm/1921",
+   "target": "scorned",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "aj_prt-det-pos_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "gen-pilot1/1837",
+   "target": "unprepared",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "gen-round3/1667",
+   "target": "the roadside .",
+   "readings": 1,
+   "root": "r_cl-frg_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/42918",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/44060",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c",
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Mistral7B_i-2025-llm/8756",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "TinyLlama-2025-llm/2305",
+   "target": "the infamous",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/42478",
+   "target": "the perfect",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/41674",
+   "target": "beloved",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "TinyLlama-2025-llm/11329",
+   "target": "unheard",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/4486",
+   "target": "an early",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen32B-2025-llm/30484",
+   "target": "the squat ,",
+   "readings": 1,
+   "root": "cl-cl_runon_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Mistral7B_i-2025-llm/13517",
+   "target": "a cheerful",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/33635",
+   "target": "surreal",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/16720",
+   "target": "the surreal",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "NYT-2025-human/13322",
+   "target": "a dangerous",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen32B-2025-llm/14803",
+   "target": "the deeply heartfelt .",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/31720",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "NYT-2025-human/9170",
+   "target": "privileged",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen72B-2025-llm/18015",
+   "target": "visible",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen72B-2025-llm/10443",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "TinyLlama-2025-llm/10555",
+   "target": "hilarious",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_aj-hum_c",
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Llama70B-2025-llm/8293",
+   "target": "the soon -",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen32B-2025-llm/3587",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen72B-2025-llm/23240",
+   "target": "tangible",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_pas-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen32B-2025-llm/2576",
+   "target": "undead",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen72B-2025-llm/13970",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Llama70B-2025-llm/30657",
+   "target": "clear",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "Quen14B-2025-llm/12835",
+   "target": "the impoverished .",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen72B-2025-llm/34389",
+   "target": "a vibrant ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "TinyLlama-2025-llm/16120",
+   "target": "the unfamiliar ,",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Llama70B-2025-llm/13760",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen72B-2025-llm/14366",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "TinyLlama-2025-llm/27134",
+   "target": "the uncanny",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen72B-2025-llm/6744",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "TinyLlama-2025-llm/41853",
+   "target": "the worse .",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Llama70B-2025-llm/22533",
+   "target": "seemingly",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen72B-2025-llm/28932",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Mistral7B_i-2025-llm/32689",
+   "target": "voiceless",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "NYT-2025-human/13616",
+   "target": "illegal",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "Mistral7B_i-2025-llm/15717",
+   "target": "the unfamiliar ,",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "TinyLlama-2025-llm/24334",
+   "target": "the unexpected .",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Mistral7B_i-2025-llm/26159",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c",
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/47830",
+   "target": "for",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/3357",
+   "target": "untouched",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/33964",
+   "target": "bureaucratic",
+   "readings": 1,
+   "root": "hd-aj_scp-pr-mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Mistral7B_i-2025-llm/24569",
+   "target": "broken",
+   "readings": 1,
+   "root": "cl-cl_crd-t_c",
+   "nominals in best": [
+    "n_pas-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "NYT-2025-human/19981",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "cl-cl_crd-t_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen32B-2025-llm/946",
+   "target": "the everyday .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen32B-2025-llm/16953",
+   "target": "underprivileged",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Llama70B-2025-llm/28166",
+   "target": "truly",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Llama70B-2025-llm/7669",
+   "target": "the unseen",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Qwen72B-2025-llm/21552",
+   "target": "uncanny",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_-_m-def_le"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Mistral7B_i-2025-llm/35752",
+   "target": "a massive ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/9910",
+   "target": "the seemingly mundane",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Llama70B-2025-llm/1120",
+   "target": "a backseat .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "Llama70B-2025-llm/11167",
+   "target": "undead",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/25303",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Mistral7B_i-2025-llm/39017",
+   "target": "undead",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/4610",
+   "target": "extraordinary",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/9244",
+   "target": "extraordinary",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/17992",
+   "target": "a pragmatic",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "Llama70B-2025-llm/8842",
+   "target": "the worse ,",
+   "readings": 1,
+   "root": "hd-aj_scp-pr-mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/44480",
+   "target": "the everyday ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/27899",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-hum_c",
+    "n_pas-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Mistral7B_i-2025-llm/29451",
+   "target": "free",
+   "readings": 1,
+   "root": "cl-cl_crd-t_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Mistral7B_i-2025-llm/23294",
+   "target": "extraordinary",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "GPT4o-2025-llm/5900",
+   "target": "the extraordinary .",
+   "readings": 1,
+   "root": "vp_nfin-frg_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2",
+   "id": "Mistral7B_i-2025-llm/1921",
+   "target": "scorned",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_pas-hum_c"
+   ]
+  }
+ ],
+ "regression": {
+  "c1-dev-report.json": {
+   "items": 2267,
+   "parsed base": 2187,
+   "parsed new": 2185,
+   "lost (parsed by base only)": [
+    "ws212/1000007201550",
+    "ws212/1000007201570",
+    "ws212/1000007202580",
+    "ws212/1000007400400",
+    "ws212/1000007400420",
+    "ws212/1000007400920",
+    "ws212/1000007401940",
+    "ws212/1000007600770"
+   ],
+   "gained (parsed by new only)": [
+    "ecpa/2258809",
+    "ecpa/2271008",
+    "ecpa/2272908",
+    "ws212/1000007400710",
+    "ws212/1000007400950",
+    "ws212/1000007600090"
+   ],
+   "first MRS changed (both parsed)": [
+    "ecpa/2216008",
+    "ecpa/2217508",
+    "ecpa/2234708",
+    "ecpa/2237809",
+    "ecpa/2239909",
+    "ecpa/2280908",
+    "ecpa/2282409",
+    "ws212/1000007200470",
+    "ws212/1000007201950",
+    "ws212/1000007202040",
+    "ws212/1000007202180",
+    "ws212/1000007202480",
+    "ws212/1000007400020",
+    "ws212/1000007401180",
+    "ws212/1000007401680",
+    "ws212/1000007401970",
+    "ws212/1000007500070",
+    "ws212/1000007600100",
+    "ws212/1000007600280",
+    "ws212/1000007600610",
+    "ws212/1000007600640"
+   ],
+   "time base s": 1160.5,
+   "time new s": 1244.0,
+   "resource failures base": 29,
+   "resource failures new": 37,
+   "new rule in best reading": [
+    "ecpa/2216008",
+    "ecpa/2217508",
+    "ecpa/2234708",
+    "ecpa/2237809",
+    "ecpa/2239909",
+    "ecpa/2258809",
+    "ecpa/2271008",
+    "ecpa/2272908",
+    "ecpa/2280908",
+    "ecpa/2282409",
+    "ws212/1000007200470",
+    "ws212/1000007201950",
+    "ws212/1000007202040",
+    "ws212/1000007202180",
+    "ws212/1000007202480",
+    "ws212/1000007400020",
+    "ws212/1000007400710",
+    "ws212/1000007400950",
+    "ws212/1000007401180",
+    "ws212/1000007401680",
+    "ws212/1000007401970",
+    "ws212/1000007500070",
+    "ws212/1000007600090",
+    "ws212/1000007600100",
+    "ws212/1000007600280",
+    "ws212/1000007600610",
+    "ws212/1000007600640"
+   ]
+  },
+  "c2-dev-report.json": {
+   "items": 2267,
+   "parsed base": 2187,
+   "parsed new": 2180,
+   "lost (parsed by base only)": [
+    "ws212/1000007201430",
+    "ws212/1000007201550",
+    "ws212/1000007202580",
+    "ws212/1000007400240",
+    "ws212/1000007400400",
+    "ws212/1000007400420",
+    "ws212/1000007400920",
+    "ws212/1000007401940",
+    "ws212/1000007600420",
+    "ws212/1000007600770",
+    "ws212/1000007600810"
+   ],
+   "gained (parsed by new only)": [
+    "ecpa/2258809",
+    "ecpa/2271008",
+    "ws212/1000007400710",
+    "ws212/1000007600090"
+   ],
+   "first MRS changed (both parsed)": [
+    "ecpa/2217508",
+    "ecpa/2234708",
+    "ecpa/2280908",
+    "ecpa/2282409",
+    "ws212/1000007201950",
+    "ws212/1000007202040",
+    "ws212/1000007400020",
+    "ws212/1000007400120",
+    "ws212/1000007401310",
+    "ws212/1000007401680",
+    "ws212/1000007600100",
+    "ws212/1000007600280",
+    "ws212/1000007600610"
+   ],
+   "time base s": 1227.5,
+   "time new s": 1430.5,
+   "resource failures base": 29,
+   "resource failures new": 41,
+   "new rule in best reading": [
+    "ecpa/2217508",
+    "ecpa/2234708",
+    "ecpa/2258809",
+    "ecpa/2271008",
+    "ecpa/2280908",
+    "ecpa/2282409",
+    "ws212/1000007201950",
+    "ws212/1000007202040",
+    "ws212/1000007400020",
+    "ws212/1000007400120",
+    "ws212/1000007400710",
+    "ws212/1000007401310",
+    "ws212/1000007401680",
+    "ws212/1000007600090",
+    "ws212/1000007600100",
+    "ws212/1000007600280",
+    "ws212/1000007600610"
+   ]
+  },
+  "c1-test-report.json": {
+   "items": 9881,
+   "parsed base": 9390,
+   "parsed new": 9353,
+   "lost (parsed by base only)": [
+    "cb/1430",
+    "cb/3310",
+    "cb/3640",
+    "cb/5170",
+    "cb/5880",
+    "cb/6280",
+    "cb/7680",
+    "jhk/3046293",
+    "jhk/3046313",
+    "jhu/3046303",
+    "jhu/3046323",
+    "rondane/3301078",
+    "rondane/3301111",
+    "ws213/1000007900020",
+    "ws213/1000007900220",
+    "ws213/1000007901340",
+    "ws213/1000008000580",
+    "ws213/1000008001070",
+    "ws213/1000008200240",
+    "ws214/1000008600110",
+    "ws214/1000008800200",
+    "ws214/1000008800600",
+    "ws214/1000008801020",
+    "ws214/1000008801780",
+    "ws214/1000008802100",
+    "ws214/1000008900430",
+    "wsj23/22303001",
+    "wsj23/22306017",
+    "wsj23/22309017",
+    "wsj23/22314007",
+    "wsj23/22331034",
+    "wsj23/22332001",
+    "wsj23/22334002",
+    "wsj23/22343004",
+    "wsj23/22344001",
+    "wsj23/22345002",
+    "wsj23/22361016",
+    "wsj23/22364001",
+    "wsj23/22364003",
+    "wsj23/22365016",
+    "wsj23/22366020",
+    "wsj23/22372005",
+    "wsj23/22397032"
+   ],
+   "gained (parsed by new only)": [
+    "cb/6700",
+    "petet/312",
+    "rondane/3300187",
+    "rondane/3300909",
+    "ws213/1000008000420",
+    "wsj23/22367014"
+   ],
+   "first MRS changed (both parsed)": [
+    "cb/1750",
+    "cb/1840",
+    "cb/1860",
+    "cb/2520",
+    "cb/2890",
+    "cb/3220",
+    "cb/3280",
+    "cb/3550",
+    "cb/3560",
+    "cb/3820",
+    "cb/3990",
+    "cb/4190",
+    "cb/4470",
+    "cb/4520",
+    "cb/4860",
+    "cb/5550",
+    "cb/5780",
+    "cb/5890",
+    "cb/6040",
+    "cb/6140",
+    "cb/6270",
+    "cb/6290",
+    "cb/6600",
+    "cb/6710",
+    "cb/6720",
+    "cb/6770",
+    "cb/7380",
+    "cb/7410",
+    "cb/7820",
+    "cb/8410",
+    "cb/8440",
+    "cb/8600",
+    "cb/8690",
+    "ecpr/2435208",
+    "jhk/3035721",
+    "jhk/3046253",
+    "jhu/3000983",
+    "jhu/3001112",
+    "jhu/3001113",
+    "jhu/3015233",
+    "jhu/3015311",
+    "jhu/3024882",
+    "jhu/3025123",
+    "jhu/3035652",
+    "jhu/3046363",
+    "jhu/3046501",
+    "petet/159",
+    "petet/243",
+    "petet/273",
+    "petet/511",
+    "petet/543",
+    "rondane/3300043",
+    "rondane/3300056",
+    "rondane/3300085",
+    "rondane/3300111",
+    "rondane/3300133",
+    "rondane/3300135",
+    "rondane/3300204",
+    "rondane/3300230",
+    "rondane/3300247",
+    "rondane/3300253",
+    "rondane/3300302",
+    "rondane/3300324",
+    "rondane/3300367",
+    "rondane/3300391",
+    "rondane/3300512",
+    "rondane/3300535",
+    "rondane/3300570",
+    "rondane/3300632",
+    "rondane/3300666",
+    "rondane/3300683",
+    "rondane/3300684",
+    "rondane/3300697",
+    "rondane/3300703",
+    "rondane/3300708",
+    "rondane/3300757",
+    "rondane/3300789",
+    "rondane/3300815",
+    "rondane/3300929",
+    "rondane/3300958",
+    "rondane/3301027",
+    "rondane/3301040",
+    "rondane/3301091",
+    "rondane/3301095",
+    "rondane/3301127",
+    "rondane/3301146",
+    "rondane/3301160",
+    "rondane/3301162",
+    "rondane/3301165",
+    "rondane/3301200",
+    "rondane/3301214",
+    "rondane/3301232",
+    "rondane/3301294",
+    "rondane/3301330",
+    "rondane/3301340",
+    "tgk/3600592",
+    "tgk/3600711",
+    "tgk/3600712",
+    "tgk/3601121",
+    "tgk/3601122",
+    "tgu/3500831",
+    "vm32/1320054",
+    "vm32/1320215",
+    "vm32/1320272",
+    "vm32/1320584",
+    "vm32/1320754",
+    "ws213/1000007800060",
+    "ws213/1000007800500",
+    "ws213/1000007801240",
+    "ws213/1000007801900",
+    "ws213/1000007801930",
+    "ws213/1000007900650",
+    "ws213/1000007900930",
+    "ws213/1000008000250",
+    "ws213/1000008000520",
+    "ws213/1000008000940",
+    "ws213/1000008002090",
+    "ws213/1000008300490",
+    "ws213/1000008301420",
+    "ws213/1000008301440",
+    "ws213/1000008400600",
+    "ws214/1000008700030",
+    "ws214/1000008800070",
+    "ws214/1000008800620",
+    "ws214/1000008800800",
+    "ws214/1000008800860",
+    "ws214/1000008801120",
+    "ws214/1000008801660",
+    "ws214/1000008801740",
+    "ws214/1000008901560",
+    "ws214/1000008901700",
+    "ws214/1000009000280",
+    "ws214/1000009000320",
+    "ws214/1000009001420",
+    "ws214/1000009001700",
+    "wsj23/22300008",
+    "wsj23/22300052",
+    "wsj23/22300072",
+    "wsj23/22304002",
+    "wsj23/22306012",
+    "wsj23/22314025",
+    "wsj23/22314045",
+    "wsj23/22316022",
+    "wsj23/22320027",
+    "wsj23/22327007",
+    "wsj23/22337010",
+    "wsj23/22337034",
+    "wsj23/22338011",
+    "wsj23/22338014",
+    "wsj23/22339003",
+    "wsj23/22339010",
+    "wsj23/22341013",
+    "wsj23/22342012",
+    "wsj23/22343001",
+    "wsj23/22346013",
+    "wsj23/22346021",
+    "wsj23/22346024",
+    "wsj23/22347012",
+    "wsj23/22347028",
+    "wsj23/22351023",
+    "wsj23/22351031",
+    "wsj23/22351048",
+    "wsj23/22359005",
+    "wsj23/22361025",
+    "wsj23/22361039",
+    "wsj23/22362024",
+    "wsj23/22366010",
+    "wsj23/22366027",
+    "wsj23/22369001",
+    "wsj23/22369042",
+    "wsj23/22377034",
+    "wsj23/22377055",
+    "wsj23/22379042",
+    "wsj23/22381015",
+    "wsj23/22382003",
+    "wsj23/22382008",
+    "wsj23/22382009",
+    "wsj23/22385001",
+    "wsj23/22386004",
+    "wsj23/22387030",
+    "wsj23/22392004",
+    "wsj23/22398003",
+    "wsj23/22398023",
+    "wsj23/22399001",
+    "wsj23/22399021"
+   ],
+   "time base s": 12120.0,
+   "time new s": 12753.4,
+   "resource failures base": 340,
+   "resource failures new": 382,
+   "new rule in best reading": [
+    "cb/1750",
+    "cb/1840",
+    "cb/1860",
+    "cb/2520",
+    "cb/2890",
+    "cb/3220",
+    "cb/3280",
+    "cb/3540",
+    "cb/3550",
+    "cb/3560",
+    "cb/3820",
+    "cb/3990",
+    "cb/4190",
+    "cb/4470",
+    "cb/4520",
+    "cb/4860",
+    "cb/5550",
+    "cb/5780",
+    "cb/5890",
+    "cb/6040",
+    "cb/6140",
+    "cb/6270",
+    "cb/6290",
+    "cb/6600",
+    "cb/6700",
+    "cb/6710",
+    "cb/6720",
+    "cb/6770",
+    "cb/7380",
+    "cb/7410",
+    "cb/7820",
+    "cb/8410",
+    "cb/8440",
+    "cb/8600",
+    "cb/8690",
+    "ecpr/2435208",
+    "jhk/3035721",
+    "jhk/3046253",
+    "jhu/3000983",
+    "jhu/3001112",
+    "jhu/3001113",
+    "jhu/3015233",
+    "jhu/3015311",
+    "jhu/3024882",
+    "jhu/3025123",
+    "jhu/3035652",
+    "jhu/3046363",
+    "jhu/3046501",
+    "petet/159",
+    "petet/243",
+    "petet/273",
+    "petet/312",
+    "petet/511",
+    "petet/543",
+    "rondane/3300043",
+    "rondane/3300056",
+    "rondane/3300085",
+    "rondane/3300111",
+    "rondane/3300133",
+    "rondane/3300135",
+    "rondane/3300187",
+    "rondane/3300204",
+    "rondane/3300230",
+    "rondane/3300247",
+    "rondane/3300253",
+    "rondane/3300302",
+    "rondane/3300324",
+    "rondane/3300367",
+    "rondane/3300391",
+    "rondane/3300512",
+    "rondane/3300535",
+    "rondane/3300570",
+    "rondane/3300632",
+    "rondane/3300666",
+    "rondane/3300683",
+    "rondane/3300684",
+    "rondane/3300697",
+    "rondane/3300703",
+    "rondane/3300708",
+    "rondane/3300757",
+    "rondane/3300789",
+    "rondane/3300815",
+    "rondane/3300909",
+    "rondane/3300929",
+    "rondane/3300958",
+    "rondane/3301027",
+    "rondane/3301040",
+    "rondane/3301091",
+    "rondane/3301095",
+    "rondane/3301127",
+    "rondane/3301146",
+    "rondane/3301160",
+    "rondane/3301162",
+    "rondane/3301165",
+    "rondane/3301200",
+    "rondane/3301214",
+    "rondane/3301232",
+    "rondane/3301294",
+    "rondane/3301330",
+    "rondane/3301340",
+    "tgk/3600592",
+    "tgk/3600711",
+    "tgk/3600712",
+    "tgk/3601121",
+    "tgk/3601122",
+    "tgu/3500831",
+    "vm32/1320054",
+    "vm32/1320215",
+    "vm32/1320272",
+    "vm32/1320584",
+    "vm32/1320754",
+    "ws213/1000007800060",
+    "ws213/1000007800500",
+    "ws213/1000007801240",
+    "ws213/1000007801900",
+    "ws213/1000007801930",
+    "ws213/1000007900650",
+    "ws213/1000007900930",
+    "ws213/1000008000250",
+    "ws213/1000008000520",
+    "ws213/1000008000940",
+    "ws213/1000008002090",
+    "ws213/1000008300490",
+    "ws213/1000008301420",
+    "ws213/1000008301440",
+    "ws213/1000008400600",
+    "ws214/1000008700030",
+    "ws214/1000008800070",
+    "ws214/1000008800620",
+    "ws214/1000008800800",
+    "ws214/1000008800860",
+    "ws214/1000008801120",
+    "ws214/1000008801660",
+    "ws214/1000008801740",
+    "ws214/1000008901560",
+    "ws214/1000008901700",
+    "ws214/1000009000280",
+    "ws214/1000009000320",
+    "ws214/1000009001420",
+    "ws214/1000009001700",
+    "wsj23/22300008",
+    "wsj23/22300052",
+    "wsj23/22300072",
+    "wsj23/22304002",
+    "wsj23/22306012",
+    "wsj23/22314025",
+    "wsj23/22314045",
+    "wsj23/22316022",
+    "wsj23/22320027",
+    "wsj23/22327007",
+    "wsj23/22337010",
+    "wsj23/22337034",
+    "wsj23/22338011",
+    "wsj23/22338014",
+    "wsj23/22339003",
+    "wsj23/22339010",
+    "wsj23/22341013",
+    "wsj23/22342012",
+    "wsj23/22343001",
+    "wsj23/22346013",
+    "wsj23/22346021",
+    "wsj23/22346024",
+    "wsj23/22347012",
+    "wsj23/22347028",
+    "wsj23/22351023",
+    "wsj23/22351031",
+    "wsj23/22351048",
+    "wsj23/22356003",
+    "wsj23/22359005",
+    "wsj23/22361025",
+    "wsj23/22361039",
+    "wsj23/22362024",
+    "wsj23/22366010",
+    "wsj23/22366027",
+    "wsj23/22367014",
+    "wsj23/22369001",
+    "wsj23/22369042",
+    "wsj23/22377034",
+    "wsj23/22377055",
+    "wsj23/22379042",
+    "wsj23/22381015",
+    "wsj23/22382003",
+    "wsj23/22382008",
+    "wsj23/22382009",
+    "wsj23/22385001",
+    "wsj23/22386004",
+    "wsj23/22387030",
+    "wsj23/22392004",
+    "wsj23/22398003",
+    "wsj23/22398023",
+    "wsj23/22399001",
+    "wsj23/22399021"
+   ]
+  },
+  "c2-test-report.json": {
+   "items": 9881,
+   "parsed base": 9390,
+   "parsed new": 9327,
+   "lost (parsed by base only)": [
+    "cb/1430",
+    "cb/1750",
+    "cb/1960",
+    "cb/3310",
+    "cb/3620",
+    "cb/3640",
+    "cb/5170",
+    "cb/6280",
+    "cb/7680",
+    "cb/7840",
+    "cb/8460",
+    "jhk/3046293",
+    "jhk/3046313",
+    "jhu/3046303",
+    "jhu/3046323",
+    "rondane/3300002",
+    "rondane/3301078",
+    "rondane/3301111",
+    "ws213/1000007800020",
+    "ws213/1000007801340",
+    "ws213/1000007900020",
+    "ws213/1000007900220",
+    "ws213/1000007901340",
+    "ws213/1000008001070",
+    "ws213/1000008200240",
+    "ws213/1000008400510",
+    "ws214/1000008600110",
+    "ws214/1000008800200",
+    "ws214/1000008800410",
+    "ws214/1000008800520",
+    "ws214/1000008800600",
+    "ws214/1000008801020",
+    "ws214/1000008801780",
+    "ws214/1000008801790",
+    "ws214/1000008802100",
+    "ws214/1000008900430",
+    "wsj23/22300022",
+    "wsj23/22303001",
+    "wsj23/22306017",
+    "wsj23/22309017",
+    "wsj23/22314007",
+    "wsj23/22314015",
+    "wsj23/22315001",
+    "wsj23/22330003",
+    "wsj23/22330011",
+    "wsj23/22331034",
+    "wsj23/22332001",
+    "wsj23/22341027",
+    "wsj23/22343004",
+    "wsj23/22343034",
+    "wsj23/22344001",
+    "wsj23/22345002",
+    "wsj23/22347029",
+    "wsj23/22353006",
+    "wsj23/22358005",
+    "wsj23/22358007",
+    "wsj23/22361016",
+    "wsj23/22363011",
+    "wsj23/22364001",
+    "wsj23/22364003",
+    "wsj23/22365016",
+    "wsj23/22366020",
+    "wsj23/22372005",
+    "wsj23/22379008",
+    "wsj23/22379013",
+    "wsj23/22379047",
+    "wsj23/22387038",
+    "wsj23/22392004",
+    "wsj23/22397032"
+   ],
+   "gained (parsed by new only)": [
+    "cb/6700",
+    "petet/312",
+    "rondane/3300909",
+    "rondane/3301064",
+    "ws214/1000008801580",
+    "wsj23/22367014"
+   ],
+   "first MRS changed (both parsed)": [
+    "cb/1860",
+    "cb/2890",
+    "cb/3200",
+    "cb/3220",
+    "cb/3540",
+    "cb/3550",
+    "cb/3560",
+    "cb/3990",
+    "cb/4190",
+    "cb/4470",
+    "cb/4860",
+    "cb/5550",
+    "cb/5780",
+    "cb/5810",
+    "cb/5890",
+    "cb/6040",
+    "cb/6140",
+    "cb/6600",
+    "cb/6690",
+    "cb/6710",
+    "cb/6720",
+    "cb/6770",
+    "cb/6810",
+    "cb/6990",
+    "cb/7380",
+    "cb/7410",
+    "cb/7570",
+    "cb/7820",
+    "cb/8370",
+    "cb/8410",
+    "cb/8440",
+    "cb/8470",
+    "cb/8690",
+    "ecpr/2435208",
+    "jhk/3035721",
+    "jhu/3024882",
+    "jhu/3025123",
+    "jhu/3035652",
+    "jhu/3046381",
+    "petet/159",
+    "petet/507",
+    "petet/543",
+    "rondane/3300085",
+    "rondane/3300111",
+    "rondane/3300133",
+    "rondane/3300204",
+    "rondane/3300215",
+    "rondane/3300230",
+    "rondane/3300247",
+    "rondane/3300253",
+    "rondane/3300307",
+    "rondane/3300324",
+    "rondane/3300433",
+    "rondane/3300535",
+    "rondane/3300570",
+    "rondane/3300625",
+    "rondane/3300697",
+    "rondane/3300703",
+    "rondane/3300757",
+    "rondane/3300815",
+    "rondane/3300845",
+    "rondane/3300892",
+    "rondane/3301055",
+    "rondane/3301112",
+    "rondane/3301146",
+    "rondane/3301160",
+    "rondane/3301162",
+    "rondane/3301294",
+    "rondane/3301330",
+    "rondane/3301351",
+    "tgk/3600711",
+    "tgk/3601121",
+    "tgk/3601122",
+    "tgu/3500781",
+    "vm32/1320041",
+    "vm32/1320215",
+    "vm32/1320584",
+    "ws213/1000007800060",
+    "ws213/1000007800500",
+    "ws213/1000007801240",
+    "ws213/1000007801360",
+    "ws213/1000007801900",
+    "ws213/1000007801930",
+    "ws213/1000007900650",
+    "ws213/1000008000250",
+    "ws213/1000008001950",
+    "ws213/1000008002090",
+    "ws213/1000008300490",
+    "ws213/1000008300510",
+    "ws213/1000008301420",
+    "ws213/1000008301440",
+    "ws213/1000008400490",
+    "ws214/1000008800620",
+    "ws214/1000008800860",
+    "ws214/1000008801120",
+    "ws214/1000008801430",
+    "ws214/1000008801740",
+    "ws214/1000008901560",
+    "ws214/1000009000320",
+    "ws214/1000009000430",
+    "ws214/1000009001700",
+    "ws214/1000009001780",
+    "wsj23/22300008",
+    "wsj23/22300052",
+    "wsj23/22300072",
+    "wsj23/22304002",
+    "wsj23/22306012",
+    "wsj23/22312002",
+    "wsj23/22314045",
+    "wsj23/22316022",
+    "wsj23/22320027",
+    "wsj23/22327007",
+    "wsj23/22337010",
+    "wsj23/22337034",
+    "wsj23/22338011",
+    "wsj23/22339003",
+    "wsj23/22339010",
+    "wsj23/22341013",
+    "wsj23/22342012",
+    "wsj23/22343001",
+    "wsj23/22346013",
+    "wsj23/22346024",
+    "wsj23/22347012",
+    "wsj23/22347028",
+    "wsj23/22350015",
+    "wsj23/22351023",
+    "wsj23/22351031",
+    "wsj23/22351037",
+    "wsj23/22351048",
+    "wsj23/22356003",
+    "wsj23/22359005",
+    "wsj23/22361025",
+    "wsj23/22361036",
+    "wsj23/22365002",
+    "wsj23/22366024",
+    "wsj23/22366027",
+    "wsj23/22366028",
+    "wsj23/22366031",
+    "wsj23/22366036",
+    "wsj23/22366043",
+    "wsj23/22369001",
+    "wsj23/22376063",
+    "wsj23/22377034",
+    "wsj23/22377055",
+    "wsj23/22379042",
+    "wsj23/22381015",
+    "wsj23/22385001",
+    "wsj23/22386004",
+    "wsj23/22398023",
+    "wsj23/22399021"
+   ],
+   "time base s": 12303.2,
+   "time new s": 13967.4,
+   "resource failures base": 340,
+   "resource failures new": 409,
+   "new rule in best reading": [
+    "cb/1860",
+    "cb/2890",
+    "cb/3200",
+    "cb/3220",
+    "cb/3540",
+    "cb/3550",
+    "cb/3560",
+    "cb/3990",
+    "cb/4190",
+    "cb/4470",
+    "cb/4860",
+    "cb/5550",
+    "cb/5780",
+    "cb/5810",
+    "cb/5890",
+    "cb/6040",
+    "cb/6140",
+    "cb/6600",
+    "cb/6690",
+    "cb/6700",
+    "cb/6710",
+    "cb/6720",
+    "cb/6770",
+    "cb/6810",
+    "cb/6990",
+    "cb/7380",
+    "cb/7410",
+    "cb/7570",
+    "cb/7820",
+    "cb/8370",
+    "cb/8410",
+    "cb/8440",
+    "cb/8470",
+    "cb/8690",
+    "ecpr/2435208",
+    "jhk/3035721",
+    "jhu/3024882",
+    "jhu/3025123",
+    "jhu/3035652",
+    "jhu/3046381",
+    "petet/159",
+    "petet/312",
+    "petet/507",
+    "petet/543",
+    "rondane/3300085",
+    "rondane/3300111",
+    "rondane/3300133",
+    "rondane/3300204",
+    "rondane/3300215",
+    "rondane/3300230",
+    "rondane/3300247",
+    "rondane/3300253",
+    "rondane/3300307",
+    "rondane/3300324",
+    "rondane/3300433",
+    "rondane/3300535",
+    "rondane/3300570",
+    "rondane/3300625",
+    "rondane/3300697",
+    "rondane/3300703",
+    "rondane/3300757",
+    "rondane/3300815",
+    "rondane/3300845",
+    "rondane/3300892",
+    "rondane/3300909",
+    "rondane/3301055",
+    "rondane/3301064",
+    "rondane/3301112",
+    "rondane/3301146",
+    "rondane/3301160",
+    "rondane/3301162",
+    "rondane/3301294",
+    "rondane/3301330",
+    "rondane/3301351",
+    "tgk/3600711",
+    "tgk/3601121",
+    "tgk/3601122",
+    "tgu/3500781",
+    "vm32/1320041",
+    "vm32/1320215",
+    "vm32/1320584",
+    "ws213/1000007800060",
+    "ws213/1000007800500",
+    "ws213/1000007801240",
+    "ws213/1000007801360",
+    "ws213/1000007801900",
+    "ws213/1000007801930",
+    "ws213/1000007900650",
+    "ws213/1000008000250",
+    "ws213/1000008001950",
+    "ws213/1000008002090",
+    "ws213/1000008300490",
+    "ws213/1000008300510",
+    "ws213/1000008301420",
+    "ws213/1000008301440",
+    "ws213/1000008400490",
+    "ws214/1000008800620",
+    "ws214/1000008800860",
+    "ws214/1000008801120",
+    "ws214/1000008801430",
+    "ws214/1000008801580",
+    "ws214/1000008801740",
+    "ws214/1000008901560",
+    "ws214/1000009000320",
+    "ws214/1000009000430",
+    "ws214/1000009001700",
+    "ws214/1000009001780",
+    "wsj23/22300008",
+    "wsj23/22300052",
+    "wsj23/22300072",
+    "wsj23/22304002",
+    "wsj23/22306012",
+    "wsj23/22312002",
+    "wsj23/22314045",
+    "wsj23/22316022",
+    "wsj23/22320027",
+    "wsj23/22327007",
+    "wsj23/22337010",
+    "wsj23/22337034",
+    "wsj23/22338011",
+    "wsj23/22339003",
+    "wsj23/22339010",
+    "wsj23/22341013",
+    "wsj23/22342012",
+    "wsj23/22343001",
+    "wsj23/22346013",
+    "wsj23/22346024",
+    "wsj23/22347012",
+    "wsj23/22347028",
+    "wsj23/22350015",
+    "wsj23/22351023",
+    "wsj23/22351031",
+    "wsj23/22351037",
+    "wsj23/22351048",
+    "wsj23/22356003",
+    "wsj23/22359005",
+    "wsj23/22361025",
+    "wsj23/22361036",
+    "wsj23/22365002",
+    "wsj23/22366024",
+    "wsj23/22366027",
+    "wsj23/22366028",
+    "wsj23/22366031",
+    "wsj23/22366036",
+    "wsj23/22366043",
+    "wsj23/22367014",
+    "wsj23/22369001",
+    "wsj23/22376063",
+    "wsj23/22377034",
+    "wsj23/22377055",
+    "wsj23/22379042",
+    "wsj23/22381015",
+    "wsj23/22385001",
+    "wsj23/22386004",
+    "wsj23/22398023",
+    "wsj23/22399021"
+   ]
+  }
+ }
+}

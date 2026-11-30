@@ -1,0 +1,221 @@
+[
+ {
+  "id": "ecpa/2282409",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:digital"
+  ],
+  "sentence": "the Digital Elph S100 has been recommend to me."
+ },
+ {
+  "id": "ws212/1000007401180",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:yers <ъ> and <ь>"
+  ],
+  "sentence": "The ⌊>yer>⌋s <ъ> and <ь> originally indicated the pronunciation of ⌊/ultra-short/⌋ or ⌊/reduced/⌋ ⌊λ/ŭ/¦/ŭ/¦IPAλ⌋, ⌊λ/ĭ/¦/ĭ/¦IPAλ⌋."
+ },
+ {
+  "id": "ws212/1000007202040",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:supervised",
+   "aj_prt-det-pos_c:unsupervised"
+  ],
+  "sentence": "There are two types of training in neural networks used by different networks, ⌊>supervised>⌋ and ⌊>unsupervised>⌋ training, with supervised being the most common one."
+ },
+ {
+  "id": "ecpa/2217508",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:past"
+  ],
+  "sentence": "looking for IBM Thinkpad you had in the past"
+ },
+ {
+  "id": "ws212/1000007600640",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:basic )"
+  ],
+  "sentence": "⌊#Let x = x + y; (early ⌊>BASIC>⌋)#⌋"
+ },
+ {
+  "id": "ws212/1000007400020",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:most widely spoken"
+  ],
+  "sentence": "⌊∗Russian∗⌋ (⌊>⌊λрусский язык¦ru¦русский язык¦Langλ⌋>⌋ ⌊↓(↓⌋⌊>⌊↓help↓⌋>⌋⌊↓•↓⌋⌊>⌊↓info↓⌋>⌋⌊↓)↓⌋, ⌊>transliteration>⌋: ⌊/⌊λrusskiy yazyk¦ru¦ALA¦russkiy yazyk¦Translλ⌋/⌋, ⌊λ⌊↓Russian pronunciation:↓⌋ ⌊>[ˈruskʲɪj jɪˈzɨk>⌋]¦ˈruskʲɪj jɪˈzɨk¦IPA-ruλ⌋) is the most geographically widespread language of ⌊>Eurasia>⌋, the most widely spoken of the ⌊>Slavic languages>⌋, and the largest ⌊>native language>⌋ in ⌊>Europe>⌋."
+ },
+ {
+  "id": "ecpa/2234708",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:sportstuff"
+  ],
+  "sentence": "do you sell the sportstuff h20 playstation?"
+ },
+ {
+  "id": "ws212/1000007500070",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:mid -"
+  ],
+  "sentence": "With its origin in the ⌊>Georgetown>⌋ machine translation effort, SYSTRAN was one of the few machine translation systems to survive the major decrease of funding after the ⌊>ALPAC Report>⌋ of the mid-1960's."
+ },
+ {
+  "id": "ws212/1000007202480",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:future"
+  ],
+  "sentence": "Vendors such as ⌊>Stratavia>⌋ and their ⌊>Data Palette>⌋ product offer predictive analytics as part of their automation platform, predicting how resources will behave in the future and automate the environment accordingly."
+ },
+ {
+  "id": "ws212/1000007202180",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:polynomial ,"
+  ],
+  "sentence": "There are a number of types of SVM such as linear, polynomial, sigmoid etc."
+ },
+ {
+  "id": "ecpa/2271008",
+  "status": "gained",
+  "rule spans": [
+   "aj_prt-det-pos_c:toshiba satellite laptop still"
+  ],
+  "sentence": "Is the toshiba satellite laptop still begin sold on your website?"
+ },
+ {
+  "id": "ws212/1000007600280",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:dynamic"
+  ],
+  "sentence": "⌊=The dynamic turn in semantics¦3=⌋"
+ },
+ {
+  "id": "ecpa/2237809",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:true ?"
+  ],
+  "sentence": "True?"
+ },
+ {
+  "id": "ecpa/2280908",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:brand - new"
+  ],
+  "sentence": "do you sell the brand-new Siemens S40?"
+ },
+ {
+  "id": "ws212/1000007200470",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:strengthening"
+  ],
+  "sentence": "This directly leads to higher profitability per customer and strengthening of the customer relationship."
+ },
+ {
+  "id": "ws212/1000007201950",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:underlying"
+  ],
+  "sentence": "In other cases, the underlying relationships can be very complex and the mathematical form of the dependencies unknown."
+ },
+ {
+  "id": "ecpa/2272908",
+  "status": "gained",
+  "rule spans": [
+   "aj_prt-det-pos_c:searching"
+  ],
+  "sentence": "searching for new laptop loaded with pentium 4 -"
+ },
+ {
+  "id": "ws212/1000007600090",
+  "status": "gained",
+  "rule spans": [
+   "aj_prt-det-pos_c:semantic ,",
+   "aj_prt-det-pos_c:semiotic ,",
+   "aj_prt-det-pos_c:pragmatic ,"
+  ],
+  "sentence": "The degree to which a theorist subscribes to the literal-figurative distinction decreases as one moves from the ⌊>formal semantic>⌋, ⌊>semiotic>⌋, ⌊>pragmatic>⌋, to the ⌊>cognitive semantic>⌋ traditions."
+ },
+ {
+  "id": "ws212/1000007600610",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:semantic"
+  ],
+  "sentence": "For instance, the following statements use different syntaxes (languages), but result in the same semantic:"
+ },
+ {
+  "id": "ecpa/2258809",
+  "status": "gained",
+  "rule spans": [
+   "aj_prt-det-pos_c:sell batteris"
+  ],
+  "sentence": "Do you sell batteris or Toshiba satellites?"
+ },
+ {
+  "id": "ecpa/2216008",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:IBM Thinkpad needed ."
+  ],
+  "sentence": "IBM Thinkpad needed."
+ },
+ {
+  "id": "ws212/1000007401680",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:philologist"
+  ],
+  "sentence": "He was contradicted by the philologist Grot, who distinctly heard the s lengthened or doubled)."
+ },
+ {
+  "id": "ws212/1000007400950",
+  "status": "gained",
+  "rule spans": [
+   "aj_prt-det-pos_c:ě²"
+  ],
+  "sentence": "Also, the second palatalization of ⌊>velar>⌋s did not occur there, so the so-called ⌊∗ě²∗⌋ (from the Proto-Slavonic diphthong *ai) did not cause ⌊λ/k, g, x/¦/k, g, x/¦IPAλ⌋ to shift to ⌊λ/ʦ, ʣ, s/¦/ʦ, ʣ, s/¦IPAλ⌋; therefore where ⌊>Standard Russian>⌋ has ⌊∗ц∗⌋епь (\"chain\"), the form ⌊∗к∗⌋епь ⌊λ[kʲepʲ]¦[kʲepʲ]¦IPAλ⌋ is attested in earlier texts."
+ },
+ {
+  "id": "ws212/1000007401970",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:scientific ,"
+  ],
+  "sentence": "Political circumstances and Soviet accomplishments in military, scientific, and technological matters (especially cosmonautics), gave Russian a world-wide prestige, especially during the middle third of the twentieth century."
+ },
+ {
+  "id": "ecpa/2239909",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:fast ."
+  ],
+  "sentence": "Fast."
+ },
+ {
+  "id": "ws212/1000007600100",
+  "status": "changed",
+  "rule spans": [
+   "aj_prt-det-pos_c:word ⌊/semantic/⌋"
+  ],
+  "sentence": "The word ⌊/semantic/⌋ in its modern sense is considered to have first appeared in ⌊>French>⌋ as ⌊/sémantique/⌋ in ⌊>Michel Bréal>⌋'s 1897 book, ⌊/Essai de sémantique'./⌋"
+ },
+ {
+  "id": "ws212/1000007400710",
+  "status": "gained",
+  "rule spans": [
+   "aj_prt-det-pos_c:unrecognized"
+  ],
+  "sentence": "It is also an official language of ⌊>Belarus>⌋, ⌊>Kazakhstan>⌋, ⌊>Kyrgyzstan>⌋, an unofficial but widely spoken language in ⌊>Ukraine>⌋ and the de facto official language of the ⌊>unrecognized>⌋ of ⌊>Transnistria>⌋, ⌊>South Ossetia>⌋ and ⌊>Abkhazia>⌋."
+ }
+]

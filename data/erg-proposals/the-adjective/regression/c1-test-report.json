@@ -1,0 +1,3628 @@
+{
+ "summary": {
+  "items": 9881,
+  "parsed base": 9390,
+  "parsed new": 9353,
+  "lost (parsed by base only)": [
+   "cb/1430",
+   "cb/3310",
+   "cb/3640",
+   "cb/5170",
+   "cb/5880",
+   "cb/6280",
+   "cb/7680",
+   "jhk/3046293",
+   "jhk/3046313",
+   "jhu/3046303",
+   "jhu/3046323",
+   "rondane/3301078",
+   "rondane/3301111",
+   "ws213/1000007900020",
+   "ws213/1000007900220",
+   "ws213/1000007901340",
+   "ws213/1000008000580",
+   "ws213/1000008001070",
+   "ws213/1000008200240",
+   "ws214/1000008600110",
+   "ws214/1000008800200",
+   "ws214/1000008800600",
+   "ws214/1000008801020",
+   "ws214/1000008801780",
+   "ws214/1000008802100",
+   "ws214/1000008900430",
+   "wsj23/22303001",
+   "wsj23/22306017",
+   "wsj23/22309017",
+   "wsj23/22314007",
+   "wsj23/22331034",
+   "wsj23/22332001",
+   "wsj23/22334002",
+   "wsj23/22343004",
+   "wsj23/22344001",
+   "wsj23/22345002",
+   "wsj23/22361016",
+   "wsj23/22364001",
+   "wsj23/22364003",
+   "wsj23/22365016",
+   "wsj23/22366020",
+   "wsj23/22372005",
+   "wsj23/22397032"
+  ],
+  "gained (parsed by new only)": [
+   "cb/6700",
+   "petet/312",
+   "rondane/3300187",
+   "rondane/3300909",
+   "ws213/1000008000420",
+   "wsj23/22367014"
+  ],
+  "first MRS changed (both parsed)": [
+   "cb/1750",
+   "cb/1840",
+   "cb/1860",
+   "cb/2520",
+   "cb/2890",
+   "cb/3220",
+   "cb/3280",
+   "cb/3550",
+   "cb/3560",
+   "cb/3820",
+   "cb/3990",
+   "cb/4190",
+   "cb/4470",
+   "cb/4520",
+   "cb/4860",
+   "cb/5550",
+   "cb/5780",
+   "cb/5890",
+   "cb/6040",
+   "cb/6140",
+   "cb/6270",
+   "cb/6290",
+   "cb/6600",
+   "cb/6710",
+   "cb/6720",
+   "cb/6770",
+   "cb/7380",
+   "cb/7410",
+   "cb/7820",
+   "cb/8410",
+   "cb/8440",
+   "cb/8600",
+   "cb/8690",
+   "ecpr/2435208",
+   "jhk/3035721",
+   "jhk/3046253",
+   "jhu/3000983",
+   "jhu/3001112",
+   "jhu/3001113",
+   "jhu/3015233",
+   "jhu/3015311",
+   "jhu/3024882",
+   "jhu/3025123",
+   "jhu/3035652",
+   "jhu/3046363",
+   "jhu/3046501",
+   "petet/159",
+   "petet/243",
+   "petet/273",
+   "petet/511",
+   "petet/543",
+   "rondane/3300043",
+   "rondane/3300056",
+   "rondane/3300085",
+   "rondane/3300111",
+   "rondane/3300133",
+   "rondane/3300135",
+   "rondane/3300204",
+   "rondane/3300230",
+   "rondane/3300247",
+   "rondane/3300253",
+   "rondane/3300302",
+   "rondane/3300324",
+   "rondane/3300367",
+   "rondane/3300391",
+   "rondane/3300512",
+   "rondane/3300535",
+   "rondane/3300570",
+   "rondane/3300632",
+   "rondane/3300666",
+   "rondane/3300683",
+   "rondane/3300684",
+   "rondane/3300697",
+   "rondane/3300703",
+   "rondane/3300708",
+   "rondane/3300757",
+   "rondane/3300789",
+   "rondane/3300815",
+   "rondane/3300929",
+   "rondane/3300958",
+   "rondane/3301027",
+   "rondane/3301040",
+   "rondane/3301091",
+   "rondane/3301095",
+   "rondane/3301127",
+   "rondane/3301146",
+   "rondane/3301160",
+   "rondane/3301162",
+   "rondane/3301165",
+   "rondane/3301200",
+   "rondane/3301214",
+   "rondane/3301232",
+   "rondane/3301294",
+   "rondane/3301330",
+   "rondane/3301340",
+   "tgk/3600592",
+   "tgk/3600711",
+   "tgk/3600712",
+   "tgk/3601121",
+   "tgk/3601122",
+   "tgu/3500831",
+   "vm32/1320054",
+   "vm32/1320215",
+   "vm32/1320272",
+   "vm32/1320584",
+   "vm32/1320754",
+   "ws213/1000007800060",
+   "ws213/1000007800500",
+   "ws213/1000007801240",
+   "ws213/1000007801900",
+   "ws213/1000007801930",
+   "ws213/1000007900650",
+   "ws213/1000007900930",
+   "ws213/1000008000250",
+   "ws213/1000008000520",
+   "ws213/1000008000940",
+   "ws213/1000008002090",
+   "ws213/1000008300490",
+   "ws213/1000008301420",
+   "ws213/1000008301440",
+   "ws213/1000008400600",
+   "ws214/1000008700030",
+   "ws214/1000008800070",
+   "ws214/1000008800620",
+   "ws214/1000008800800",
+   "ws214/1000008800860",
+   "ws214/1000008801120",
+   "ws214/1000008801660",
+   "ws214/1000008801740",
+   "ws214/1000008901560",
+   "ws214/1000008901700",
+   "ws214/1000009000280",
+   "ws214/1000009000320",
+   "ws214/1000009001420",
+   "ws214/1000009001700",
+   "wsj23/22300008",
+   "wsj23/22300052",
+   "wsj23/22300072",
+   "wsj23/22304002",
+   "wsj23/22306012",
+   "wsj23/22314025",
+   "wsj23/22314045",
+   "wsj23/22316022",
+   "wsj23/22320027",
+   "wsj23/22327007",
+   "wsj23/22337010",
+   "wsj23/22337034",
+   "wsj23/22338011",
+   "wsj23/22338014",
+   "wsj23/22339003",
+   "wsj23/22339010",
+   "wsj23/22341013",
+   "wsj23/22342012",
+   "wsj23/22343001",
+   "wsj23/22346013",
+   "wsj23/22346021",
+   "wsj23/22346024",
+   "wsj23/22347012",
+   "wsj23/22347028",
+   "wsj23/22351023",
+   "wsj23/22351031",
+   "wsj23/22351048",
+   "wsj23/22359005",
+   "wsj23/22361025",
+   "wsj23/22361039",
+   "wsj23/22362024",
+   "wsj23/22366010",
+   "wsj23/22366027",
+   "wsj23/22369001",
+   "wsj23/22369042",
+   "wsj23/22377034",
+   "wsj23/22377055",
+   "wsj23/22379042",
+   "wsj23/22381015",
+   "wsj23/22382003",
+   "wsj23/22382008",
+   "wsj23/22382009",
+   "wsj23/22385001",
+   "wsj23/22386004",
+   "wsj23/22387030",
+   "wsj23/22392004",
+   "wsj23/22398003",
+   "wsj23/22398023",
+   "wsj23/22399001",
+   "wsj23/22399021"
+  ],
+  "time base s": 12120.0,
+  "time new s": 12753.4,
+  "resource failures base": 340,
+  "resource failures new": 382,
+  "new rule in best reading": [
+   "cb/1750",
+   "cb/1840",
+   "cb/1860",
+   "cb/2520",
+   "cb/2890",
+   "cb/3220",
+   "cb/3280",
+   "cb/3540",
+   "cb/3550",
+   "cb/3560",
+   "cb/3820",
+   "cb/3990",
+   "cb/4190",
+   "cb/4470",
+   "cb/4520",
+   "cb/4860",
+   "cb/5550",
+   "cb/5780",
+   "cb/5890",
+   "cb/6040",
+   "cb/6140",
+   "cb/6270",
+   "cb/6290",
+   "cb/6600",
+   "cb/6700",
+   "cb/6710",
+   "cb/6720",
+   "cb/6770",
+   "cb/7380",
+   "cb/7410",
+   "cb/7820",
+   "cb/8410",
+   "cb/8440",
+   "cb/8600",
+   "cb/8690",
+   "ecpr/2435208",
+   "jhk/3035721",
+   "jhk/3046253",
+   "jhu/3000983",
+   "jhu/3001112",
+   "jhu/3001113",
+   "jhu/3015233",
+   "jhu/3015311",
+   "jhu/3024882",
+   "jhu/3025123",
+   "jhu/3035652",
+   "jhu/3046363",
+   "jhu/3046501",
+   "petet/159",
+   "petet/243",
+   "petet/273",
+   "petet/312",
+   "petet/511",
+   "petet/543",
+   "rondane/3300043",
+   "rondane/3300056",
+   "rondane/3300085",
+   "rondane/3300111",
+   "rondane/3300133",
+   "rondane/3300135",
+   "rondane/3300187",
+   "rondane/3300204",
+   "rondane/3300230",
+   "rondane/3300247",
+   "rondane/3300253",
+   "rondane/3300302",
+   "rondane/3300324",
+   "rondane/3300367",
+   "rondane/3300391",
+   "rondane/3300512",
+   "rondane/3300535",
+   "rondane/3300570",
+   "rondane/3300632",
+   "rondane/3300666",
+   "rondane/3300683",
+   "rondane/3300684",
+   "rondane/3300697",
+   "rondane/3300703",
+   "rondane/3300708",
+   "rondane/3300757",
+   "rondane/3300789",
+   "rondane/3300815",
+   "rondane/3300909",
+   "rondane/3300929",
+   "rondane/3300958",
+   "rondane/3301027",
+   "rondane/3301040",
+   "rondane/3301091",
+   "rondane/3301095",
+   "rondane/3301127",
+   "rondane/3301146",
+   "rondane/3301160",
+   "rondane/3301162",
+   "rondane/3301165",
+   "rondane/3301200",
+   "rondane/3301214",
+   "rondane/3301232",
+   "rondane/3301294",
+   "rondane/3301330",
+   "rondane/3301340",
+   "tgk/3600592",
+   "tgk/3600711",
+   "tgk/3600712",
+   "tgk/3601121",
+   "tgk/3601122",
+   "tgu/3500831",
+   "vm32/1320054",
+   "vm32/1320215",
+   "vm32/1320272",
+   "vm32/1320584",
+   "vm32/1320754",
+   "ws213/1000007800060",
+   "ws213/1000007800500",
+   "ws213/1000007801240",
+   "ws213/1000007801900",
+   "ws213/1000007801930",
+   "ws213/1000007900650",
+   "ws213/1000007900930",
+   "ws213/1000008000250",
+   "ws213/1000008000520",
+   "ws213/1000008000940",
+   "ws213/1000008002090",
+   "ws213/1000008300490",
+   "ws213/1000008301420",
+   "ws213/1000008301440",
+   "ws213/1000008400600",
+   "ws214/1000008700030",
+   "ws214/1000008800070",
+   "ws214/1000008800620",
+   "ws214/1000008800800",
+   "ws214/1000008800860",
+   "ws214/1000008801120",
+   "ws214/1000008801660",
+   "ws214/1000008801740",
+   "ws214/1000008901560",
+   "ws214/1000008901700",
+   "ws214/1000009000280",
+   "ws214/1000009000320",
+   "ws214/1000009001420",
+   "ws214/1000009001700",
+   "wsj23/22300008",
+   "wsj23/22300052",
+   "wsj23/22300072",
+   "wsj23/22304002",
+   "wsj23/22306012",
+   "wsj23/22314025",
+   "wsj23/22314045",
+   "wsj23/22316022",
+   "wsj23/22320027",
+   "wsj23/22327007",
+   "wsj23/22337010",
+   "wsj23/22337034",
+   "wsj23/22338011",
+   "wsj23/22338014",
+   "wsj23/22339003",
+   "wsj23/22339010",
+   "wsj23/22341013",
+   "wsj23/22342012",
+   "wsj23/22343001",
+   "wsj23/22346013",
+   "wsj23/22346021",
+   "wsj23/22346024",
+   "wsj23/22347012",
+   "wsj23/22347028",
+   "wsj23/22351023",
+   "wsj23/22351031",
+   "wsj23/22351048",
+   "wsj23/22356003",
+   "wsj23/22359005",
+   "wsj23/22361025",
+   "wsj23/22361039",
+   "wsj23/22362024",
+   "wsj23/22366010",
+   "wsj23/22366027",
+   "wsj23/22367014",
+   "wsj23/22369001",
+   "wsj23/22369042",
+   "wsj23/22377034",
+   "wsj23/22377055",
+   "wsj23/22379042",
+   "wsj23/22381015",
+   "wsj23/22382003",
+   "wsj23/22382008",
+   "wsj23/22382009",
+   "wsj23/22385001",
+   "wsj23/22386004",
+   "wsj23/22387030",
+   "wsj23/22392004",
+   "wsj23/22398003",
+   "wsj23/22398023",
+   "wsj23/22399001",
+   "wsj23/22399021"
+  ]
+ },
+ "motivating": [
+  {
+   "id": "ecpa/2214708",
+   "sentence": "i'd love a laptop with a 17 in screen.",
+   "readings before": 0,
+   "readings after": 0,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2260208",
+   "sentence": "I want to get a 17\" monitor, probably a ViewSonic.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2273108",
+   "sentence": "Have any notebooks with a 12 \" screen for under $700.00?",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2224708",
+   "sentence": "I'm looking for a Toshiba 12345 laptop with DVD drive, 17\" monitor, and 20 gig or bigger disk drive.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "ecpa/2237908",
+   "sentence": "I need a laptop with a couple gigs of storage and space for 512K of memory.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "ecpa/2301608",
+   "sentence": "I would appreciate if you could inform me as soon as the new Nikon digital camera with 5 megapixel is available.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-pilot1/1561",
+   "sentence": "Hi team, just a quick heads-up that the Salesforce migration has been postponed until Monday.",
+   "readings before": 0,
+   "readings after": 0,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/1501",
+   "sentence": "Is the sauce vegan or merely vegetarian?",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-round2/409",
+   "sentence": "He sat by the loch, sipping a dram of Laphroaig and watching the gloaming settle.",
+   "readings before": 0,
+   "readings after": 0,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/189",
+   "sentence": "Revelers douse one another with colored powder.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "ecpa/2242408",
+   "sentence": "You advertize computers on your website.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/289",
+   "sentence": "This quarter, our team will migrate the legacy monolith to microservices.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-round3/597",
+   "sentence": "Analysts now consider it likely that the two companies will merge.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-pilot1/1837",
+   "sentence": "Anyone who has lived in Chicago in January knows that the wind off the lake is cruel to the unprepared.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2219409",
+   "sentence": "This got bust, so I got a Panasonic model instead.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2205908",
+   "sentence": "What is the top of line digital camera that you sell?",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-pilot1/1523",
+   "sentence": "He swaddled the baby in a soft muslin.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-pilot1/1589",
+   "sentence": "She ordered an ultrasound and a full bloodwork panel.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/1959",
+   "sentence": "By 1960 the mill was producing specialty steels for bridges.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  }
+ ],
+ "dev regression": {
+  "n": 9881,
+  "same readings and first MRS": 9647,
+  "changed": [
+   {
+    "id": "wsj23/22398023",
+    "sentence": "Searle continued to operate in the red through the first half of the year, but Monsanto has said it expects Searle to post a profit for all of 1989.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22341013",
+    "sentence": "Mr. Sweig said he estimated that Lilly's earnings for the quarter jumped about 20%, largely because of the performance of its new anti-depressant Prozac.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhu/3046323",
+    "sentence": "They coincide as far as a junction in Nørdstedalen, where the left fork climbs to Fortundalsbreen, which has guiding in the summer - sign up at either Nørdstedalseter or Sota Sæter - with the markers continuing on the far side of the glacier.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "rondane/3301214",
+    "sentence": "The going was tough over the boulder slopes and the steep bands of rock not exactly obvious on the map hampered progress further.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22369042",
+    "sentence": "The best moments in the show occur at the beginning and the end (and occasionally in the middle), when Mr. Mason slips into his standup mode and starts meting out that old-fashioned Jewish mischief to other people as well as to himself.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/8440",
+    "sentence": "I first read the retrospective after the first public version of this essay was substantially complete, and was surprised to discover that Brooks attributed bazaar-like practices to Microsoft!",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22316022",
+    "sentence": "Japan, the EC, Brazil, Mexico and South Korea provide about 80% of the steel imported to the U.S. under the quota program.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "tgk/3600711",
+    "sentence": "Uppermost in the gully you'll find pinnacles about 1300 m elevation, Jutulgubben and Jutulkjerringa, which are fine climbing, on the left side, whilst on the right, you can continue further up the northwest flank of Skarfjell.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22399001",
+    "sentence": "The following were among Friday's offerings and pricings in the U.S. and non-U.S. capital markets, with terms and syndicate manager, as compiled by Dow Jones Capital Markets Report:",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22361016",
+    "sentence": "Mr. Burt nonetheless paid the penalty as if he had lost, agreeing to spend a day with West German Foreign Minister Hans-Dietrich Genscher frying and selling their combined weight in potato pancakes.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "cb/6710",
+    "sentence": "The size of that variance has always raised an awkward question: would individual projects, and the field as a whole, be better off without more than 50% of the least able in it?",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22334002",
+    "sentence": "The real estate and thrift concern, operating under bankruptcy-law proceedings, said it told the SEC it couldn't provide financial statements by the end of its first extension \"without unreasonable burden or expense.\"",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "rondane/3300391",
+    "sentence": "This is a steep, rocky section of trail with \"rope and fences at more exposed places\", but once the top of the climb is reached the views are expansive.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22364001",
+    "sentence": "Inland Steel Industries Inc. expects to report that third-quarter earnings dropped more than 50% from the previous quarter as a result of reduced sales volume and increased costs.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws213/1000008000420",
+    "sentence": "Clarke was so impressed by the demonstration that he used it in the climactic scene of his screenplay for his novel ⌊/⌊>2001: A Space Odyssey>⌋/⌋, where the ⌊>HAL 9000>⌋ computer sings the same song as it is being put to sleep by astronaut ⌊>Dave Bowman>⌋.",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     "ran out of RAM while unpacking",
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22366027",
+    "sentence": "Like their younger counterparts, the older elderly are less likely to live with other relatives.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008800620",
+    "sentence": "His preference was motivated, however, not so much by a desire to embrace the foreign, as by a nationalist desire to oppose France's cultural domination and to promote ⌊>German literature>⌋.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/7820",
+    "sentence": "The authors compared Linux's development of a Unix-like operating system to ``chasing taillights'', and opined ``(once a project has achieved \"parity\" with the state-of-the-art), the level of management necessary to push towards new frontiers becomes massive.''",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/5550",
+    "sentence": "A certain base level of design and coding skill is required, of course, but I expect almost anybody seriously thinking of launching a bazaar effort will already be above that minimum.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhu/3046363",
+    "sentence": "From Nørdstedalseter there is also a marked trail west to Arentzbu at the top of Mørkrisdalen.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300684",
+    "sentence": "This morning hike high above Aurland to the summit of Prest, where you'll enjoy bird's eye views over the entire length of the Aurlandsfjord and the tundra of the high vidda which stretches away to the east.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000009000320",
+    "sentence": "These questions replace our original, 'Can machines think?'\"",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22366020",
+    "sentence": "A new Census Bureau study of the noninstitutionalized population shows that 64% of people aged 65 to 74 were living with a spouse in 1988, up from 59% in 1970.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "rondane/3300367",
+    "sentence": "Further down the trail a short detour will bring us to Vetlahelvete (Little Hell Cave), a domed water-filled cave lit through a narrow opening at its top.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "tgu/3500831",
+    "sentence": "If you wish to have an overview of all lesser routes, school busses, special agreements with taxis and the like, that are available in various places, you should contact the local companies.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/6040",
+    "sentence": "The former works admirably in a military parade, but it is worth nothing where real life is concerned, and the aim can be achieved only through the severe effort of many converging wills.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "tgk/3601122",
+    "sentence": "You may obtain detailed route information by calling the toll free number 177.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008800070",
+    "sentence": "Translation is fraught with the potential for \"⌊>spilling over>⌋\" of ⌊>idiom>⌋s and ⌊>usage>⌋s from one language into the other, since both languages repose within the single brain of the translator.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000009000280",
+    "sentence": "In this game, both the man and the woman aim to convince the guests that they are the other.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301160",
+    "sentence": "Along the ridge you have a spectacular view of the deep green lake Gjende at 984 m on your left, the blue lake Bessvatn at 1373 m on your right.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "vm32/1320215",
+    "sentence": "oh, it is not that bad.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22369001",
+    "sentence": "Of all the ethnic tensions in America, which is the most troublesome right now?",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/5780",
+    "sentence": "Gerald Weinberg's classic The Psychology of Computer Programming supplied what, in hindsight, we can see as a vital correction to Brooks.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000007800060",
+    "sentence": "It is estimated that the combined total of native and non-native Spanish speakers is approximately 500 million, likely making it the third most spoken language by total number of speakers (after ⌊>English>⌋ and ⌊>Chinese>⌋).",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22306017",
+    "sentence": "Windsor Fund's John Neff and Mutual Series' Michael Price said they had raised their cash levels to more than 20% and 30%, respectively, this year.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "rondane/3300958",
+    "sentence": "Delicious!",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000008000940",
+    "sentence": "High-speed synthesized speech is used by the visually impaired to quickly navigate computers using a ⌊>screen reader>⌋.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22343001",
+    "sentence": "The Bronx has a wonderful botanical garden, a great zoo, its own charming Little Italy (on Arthur Avenue) and, of course, the Yankees.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22365016",
+    "sentence": "In July, the company reported that booming sales of new personal computers from Apple and IBM had resulted in net income more than doubling for its fourth quarter ended June 30 to $7.4 million, or 23 cents a share.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "wsj23/22345002",
+    "sentence": "Assuming that the market doesn't head into a bottomless free fall, some executives think Friday's action could prove a harbinger of good news -- as a sign that the leveraged buy-out and takeover frenzy of recent years may be abating.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while building forest"
+    ]
+   },
+   {
+    "id": "jhu/3001112",
+    "sentence": "The choices are numerous, and whether you choose one or the other, you will find that most tourist lodges have both ambiance and style and are far more than just a place to eat and sleep before you go onwards.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/3560",
+    "sentence": "But for complex bugs, the accent will be on the \"random\".",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhu/3046501",
+    "sentence": "Unmarked.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "vm32/1320054",
+    "sentence": "do you want to leave during the day or early or later?",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000008002090",
+    "sentence": "Speech synthesis techniques are used as well in the entertainment productions such as games, anime and similar.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/4190",
+    "sentence": "Interestingly enough, you will quickly find that if you are completely and self-deprecatingly truthful about how much you owe other people, the world at large will treat you as though you did every bit of the invention yourself and are just being becomingly modest about your innate genius.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000008000580",
+    "sentence": "During database creation, each recorded utterance is segmented into some or all of the following: individual ⌊>phone>⌋s, ⌊>diphone>⌋s, half-phones, ⌊>syllable>⌋s, ⌊>morpheme>⌋s, ⌊>word>⌋s, ⌊>phrase>⌋s, and ⌊>sentence>⌋s.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws213/1000007900020",
+    "sentence": "⌊∗Speech recognition∗⌋ (also known as ⌊∗automatic speech recognition∗⌋ or ⌊∗computer speech recognition∗⌋) converts spoken words to machine-readable input (for example, to keypresses, using the binary code for a string of ⌊>character>⌋ codes).",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws213/1000008301440",
+    "sentence": "The discrepancy can arise from subtle variations in experimental design, such as differences in the patient groups or research protocols, that are not easily understood by the non-expert.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301232",
+    "sentence": "This peak being a rise above the other rises on the undulating plateaus proved to be challenging navigation wise.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/6770",
+    "sentence": "I address the psychological and social reasons for being skeptical of this claim in Homesteading the Noosphere.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22382008",
+    "sentence": "The FDA has said it presented evidence it uncovered to the company indicating that Bolar substituted the brand-name product for its own to gain government approval to sell generic versions of Macrodantin.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhu/3015233",
+    "sentence": "From Maurvangen the going is easy up into the pass, and the view from here back at Jotunheimen alone is worth the trip.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22381015",
+    "sentence": "\"I was buying at the close (Friday) and I'll be buying again because I know we're getting good value,\" said Frederick A. Moran, president of Moran Asset Management Inc., Greenwich, Conn.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000008200240",
+    "sentence": "Language models are typically approximated by smoothed ⌊/n/⌋-gram models, and similar approaches have been applied to translation models, but there is additional complexity due to different sentence lengths and word orders in the languages.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while building forest"
+    ]
+   },
+   {
+    "id": "ws213/1000008000250",
+    "sentence": "This was followed by the ⌊>bellows>⌋-operated \"acoustic-mechanical speech machine\" by ⌊>Wolfgang von Kempelen>⌋ of ⌊>Vienna>⌋, ⌊>Austria>⌋, described in a 1791 paper.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22386004",
+    "sentence": "\"I think on Monday the small (investors) are going to panic and sell,\" predicted Mr. Sullivan, whose investments include AMR Corp.'s American Airlines unit and several mutual funds.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008901560",
+    "sentence": "This standard enables the interchange of translation memories between translation suppliers.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "tgk/3600712",
+    "sentence": "At the top of the channel, at about 1300 m elevation, you have the Jutulgubben and Jutulkjerringa pinnacles, which are good to climb, on the left side, while one can continue on the right side up the northwestern flank of Skarfjell.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300815",
+    "sentence": "The mountain tops stood out sharply against the blue sky and mirrored in the blue waters of the lakes.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhu/3024882",
+    "sentence": "Here on the whole you need only pick and choose.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22320027",
+    "sentence": "To be sure, Kao wouldn't have an easy time taking U.S. market share away from the mighty P&G, which has about 23% of the market.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/1840",
+    "sentence": "If I switched, I'd be throwing away the coding I'd already done in exchange for a better development base.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300535",
+    "sentence": "I did not find words in my vocabulary to express the exposure down to my left.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "petet/159",
+    "sentence": "Gannett's 83 daily and 35 non-daily newspapers reported a 3% increase in advertising and circulation revenue.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "petet/511",
+    "sentence": "Mrs. Ward says that when the cheating was discovered, she wanted to avoid the morale-damaging public disclosure that a trial would bring.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008801780",
+    "sentence": "The same point, but also including ⌊>listening>⌋ to the ⌊>spoken language>⌋, had earlier been made in 1783 by ⌊>Onufry Andrzej Kopczyński>⌋, member of ⌊>Poland>⌋'s Society for Elementary Books, who was called \"the last Latin poet.\"",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while building forest"
+    ]
+   },
+   {
+    "id": "cb/5880",
+    "sentence": "The developer who uses only his or her own brain in a closed project is going to fall behind the developer who knows how to create an open, evolutionary context in which feedback exploring the design space, code contributions, bug-spotting, and other improvements come from hundreds (perhaps thousands) of people.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while building forest"
+    ]
+   },
+   {
+    "id": "cb/6280",
+    "sentence": "This is not to say that individual vision and brilliance will no longer matter; rather, I think that the cutting edge of open-source software will belong to people who start from individual vision and brilliance, then amplify it through the effective construction of voluntary communities of interest.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while building forest"
+    ]
+   },
+   {
+    "id": "vm32/1320754",
+    "sentence": "how about middle of December?",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000007800500",
+    "sentence": "Spanish evolved from ⌊>Vulgar Latin>⌋, with major ⌊>influences from Arabic>⌋ in vocabulary during the ⌊>Andalusian>⌋ period and minor surviving influences from ⌊>Basque>⌋ and ⌊>Celtiberian>⌋, as well as ⌊>Germanic languages>⌋ via the ⌊>Visigoths>⌋.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300302",
+    "sentence": "Bird Watching and Overland Day!",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22359005",
+    "sentence": "Approximately 85% of the total consisted of nonperforming commercial real estate assets.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000007900650",
+    "sentence": "Significant advances in the state-of-the-art in CSR have been achieved, and current efforts are focused on integrating speech recognition and natural language processing to allow spoken language interaction with a naval resource management system.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301340",
+    "sentence": "Driving",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22385001",
+    "sentence": "The following U.S. Treasury, corporate and municipal offerings are tentatively scheduled for sale this week, according to Dow Jones Capital Markets Report:",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/5170",
+    "sentence": "It's nowhere near a general-purpose language; the things it says simply are not very complicated, so there's little potential for confusion in moving mentally between a tiny subset of English and the actual control language.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "cb/8410",
+    "sentence": "I quoted several bits from Frederick P. Brooks's classic The Mythical Man-Month because, in many respects, his insights have yet to be improved upon.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300929",
+    "sentence": "At the top Ron and Nandy have grown numb from waiting for us in the cold wind.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300085",
+    "sentence": "The many historic trails in Lærdal are splendid hiking trails and national tourist attractions in their own right.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300204",
+    "sentence": "Please have your pack ready upon arrival at Otta, any extra luggage will be safely stored and brought to you at the end of the trek.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008800800",
+    "sentence": "Competent translation entails the judicious blending of dynamic and formal ⌊>equivalents>⌋.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22332001",
+    "sentence": "Citing a payment from a supplier and strong sales of certain data-storage products, Maxtor Corp. said earnings and revenue jumped in its second quarter ended Sept. 24.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "cb/8600",
+    "sentence": "Particular thanks to Jeff Dutky <dutky@wam.umd.edu>, who suggested the ``debugging is parallelizable'' formulation, and helped develop the analysis that proceeds from it.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008901700",
+    "sentence": "The ability to specify the segmentation rules that were used in the previous translation increases the leveraging that can be achieved.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22351023",
+    "sentence": "The repositioning bid is aimed at CNN's unsteady viewership -- and what may happen to it as the cable-TV news market grows more competitive.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008900430",
+    "sentence": "⌊#In cases where all or part of the translation process is outsourced or handled by freelance translators working off-site, the off-site workers require special tools to be able to work with the texts generated by the translation memory manager.#⌋",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while building forest"
+    ]
+   },
+   {
+    "id": "ws214/1000008800200",
+    "sentence": "Newcomers to translation sometimes proceed as if translation were an ⌊>exact science>⌋ — as if consistent, one-to-one ⌊>correlation>⌋s existed between the words and phrases of different languages, rendering translations fixed and identically reproducible, much as in ⌊>cryptography>⌋.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "rondane/3300253",
+    "sentence": "Some have served as remote weather stations, others as wilderness survival cabins, and a few as upscale resort getaways that for generations have passed down from one family member to the next.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000007801900",
+    "sentence": "⌊•⌊#Initial ⌊λ/f/¦/f/¦IPAλ⌋, when it had evolved into a vacillating ⌊λ/h/¦/h/¦IPAλ⌋, was lost in most words (although this etymological ⌊/h-/⌋ is preserved in spelling and in some Andalusian dialects is still aspirated).#⌋",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22392004",
+    "sentence": "The No. 2 auto maker disclosed last month that it wants to buy as much as 15% of the British luxury-car maker, the maximum allowed under current United Kingdom government restrictions.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhu/3015311",
+    "sentence": "The alternative to the trip over the top is a somewhat shorter trip down into the valley alongside the two lakes.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "vm32/1320584",
+    "sentence": "there is one plane leaving at eight thirty and the next one would be at twelve.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/6700",
+    "sentence": "She spends most of her time organizing the deployment of the other 95%, and has thus observed first-hand the well-known variance of a factor of one hundred in productivity between the most able programmers and the merely competent.",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300135",
+    "sentence": "Fannaråhytta is famous for its above-the-clouds panoramic views.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300324",
+    "sentence": "This ferry ride, approximately three hours long, affords great views of the Norwegian coast as we pull away from the knife-edge archipelago, and increasingly dramatic views of the Norwegian coast as we approach Bodø.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/3310",
+    "sentence": "Practically, there is a huge difference in leverage for the developer between the kind of bug report that just reports externally-visible symptoms and the kind that hooks directly to the developer's source-code–based mental representation of the program.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws214/1000008801740",
+    "sentence": "The first ⌊>Europe>⌋an to assume that one translates satisfactorily only toward his own language may have been ⌊>Martin Luther>⌋, translator of the ⌊/⌊>Bible>⌋/⌋ into ⌊>German>⌋.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22339003",
+    "sentence": "Canadian investment rules require that big foreign takeovers meet that standard.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300708",
+    "sentence": "After dinner in Fjærland, you might choose to take an evening walk on your own to enjoy a serene fjordscape of glacier-clad mountains rising from the sea.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22327007",
+    "sentence": "While Hong Kong companies have in the past issued warrants on their own shares, Salomon's warrants are the first here to be issued by a third party.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/3550",
+    "sentence": "For simple and easily reproducible bugs, then, the accent will be on the \"semi\" rather than the \"random\"; debugging skill and intimacy with the code and its architecture will matter a lot.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhk/3046293",
+    "sentence": "They coincide as far as a junction in Nørdstedalen, where the left fork climbs to Fortundalsbreen, which has guiding in the summer - sign up at either Nørdstedalseter or Sota Sæter - with the markers continuing on the far side of the glacier.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws213/1000007901340",
+    "sentence": "In speech recognition, the hidden Markov model would output a sequence of ⌊/n/⌋-dimensional real-valued vectors (with ⌊/n/⌋ being a small integer, such as 10), outputting one of these every 10 milliseconds.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "rondane/3300909",
+    "sentence": "Finally we get also down: legs trembling from the strenuous descend.",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ecpr/2435208",
+    "sentence": "Whoa, was this phone wrong!",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301111",
+    "sentence": "When the children accompanied by one of the mothers would come downhill to this point, which they incredibly did in the dark, at this point the sun would be high enough that there was light for the children to proceed the remaining hour on their own.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws213/1000008400600",
+    "sentence": "⌊=Stochastic/probabilistic grammars/network theories¦3=⌋",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300230",
+    "sentence": "We believe that this is largely due to the environment in which they live, an environment that serves as the resource for one adventure after the next.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300697",
+    "sentence": "Travel by vehicle to Fjærland where you'll spend the next two nights.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300632",
+    "sentence": "Dinner included",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008600110",
+    "sentence": "The analysis and processing of various types of corpora are also the subject of much work in ⌊>computational linguistics>⌋, ⌊>speech recognition>⌋ and ⌊>machine translation>⌋, where they are often used to create ⌊>hidden Markov model>⌋s for POS-tagging and other purposes.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "cb/6270",
+    "sentence": "I think the future of open-source software will increasingly belong to people who know how to play Linus's game, people who leave behind the cathedral and embrace the bazaar.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000007900930",
+    "sentence": "Speech recognition is used in ⌊>deaf>⌋ ⌊>telephony>⌋, such as ⌊>spinvox>⌋ voice-to-text voicemail, ⌊>relay services>⌋, and ⌊>captioned telephone>⌋.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22351031",
+    "sentence": "Its strategy in the past has been to serve as a TV wire service.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22304002",
+    "sentence": "The week's total was up 6.2% from 274,963 tons a year earlier.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301165",
+    "sentence": "Only a short section of the route about 1 km from the top is quite steep.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301040",
+    "sentence": "Our guide was Torger Møller-Foss, of Hallingdal Mountaineering, a Norwegian who can trace his family back 500 years and who earns his living as a farmer, a timber man, a game warden, and a mountaineering guide.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000008001070",
+    "sentence": "The system, first marketed in 1994, provides full articulatory-based text-to-speech conversion using a waveguide or transmission-line analog of the human oral and nasal tracts controlled by Carré's \"distinctive region model\".",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "wsj23/22344001",
+    "sentence": "Gulf Resources & Chemical Corp. said it agreed to pay $1.5 million as part of an accord with the Environmental Protection Agency regarding an environmental cleanup of a defunct smelter the company formerly operated in Idaho.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "wsj23/22309017",
+    "sentence": "Mr. Stram said Enron is considering building gas-fired power plants in the U.K. capable of producing about 500 megawatts of power at a cost of about $300 million to $400 million.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "cb/8690",
+    "sentence": "Finally, Linus Torvalds's comments were helpful and his early endorsement very encouraging.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22361025",
+    "sentence": "The cream of the British crop, the literary dramas that are shown on U.S. public television as \"Masterpiece Theater,\" make up a relatively small part of British air time.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22347012",
+    "sentence": "Last term alone he cast 52 dissenting votes in 133 decisions, with the contentious flag-burning ruling as his only big victory.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300133",
+    "sentence": "Although the miles covered are few, this is a challenging day of hiking.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/5890",
+    "sentence": "But the traditional Unix world was prevented from pushing this approach to the ultimate by several factors.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22300072",
+    "sentence": "It's going to bring the debate right back to the forefront.\"",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008700030",
+    "sentence": "High quality information is typically derived through the dividing of patterns and trends through means such as ⌊>statistical pattern learning>⌋.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhu/3025123",
+    "sentence": "The road over Valdresflya intersects just past the beautiful Nedre Leirungen lake.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22337034",
+    "sentence": "The news-weekly has faced heightened competition from rival Time magazine and a relatively flat magazine advertising market.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhu/3000983",
+    "sentence": "At some huts food is served, in others you bring your own and prepare it in the hut's kitchen, but you never go hungry.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "petet/543",
+    "sentence": "Gannett's 83 daily and 35 non-daily newspapers reported a 3% increase in advertising and circulation revenue.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22300008",
+    "sentence": "The finger-pointing has already begun.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300666",
+    "sentence": "The nineteenth-century farmhouse at the top commands a stupendous view of the cobalt waters of the Aurlandsfjord.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22397032",
+    "sentence": "That wasn't the case in 1987, when the dollar was so weak that some economists and government officials seriously worried that it might collapse, producing panic among foreign investors and diminishing the flow of foreign capital to the U.S.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "wsj23/22387030",
+    "sentence": "The competitive sniping can get pretty petty at times.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22347028",
+    "sentence": "He concluded his remarks by quoting, emotionally and at some length, according to those present, the late Martin Luther King's famous \"I Have a Dream\" speech from the 1963 March on Washington.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/1750",
+    "sentence": "So spending time looking for someone else's almost-good-enough is more likely to give you good results in the Linux world than anywhere else.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301127",
+    "sentence": "Strands of wire are strung the full length of the \"fence\", perhaps three of them, one above the other.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/3220",
+    "sentence": "It's one thing to observe in the large that the bazaar style greatly accelerates debugging and code evolution.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22351048",
+    "sentence": "That's such a departure from the past that many in the industry are skeptical CNN will follow through with its investigative commitment, especially after it sees the cost of producing in-depth pieces.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22346013",
+    "sentence": "But on average, Manhattan retail rents have dropped 10% to 15% in the past six months alone, experts say.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhu/3046303",
+    "sentence": "They coincide as far as a junction in Nørdstedalen, where the left fork climbs to Fortundalsbreen, which has guiding in the summer - sign up at either Nørdstedalseter or Sota Sæter - with the markers continuing on the far side of the glacier.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "petet/243",
+    "sentence": "Mrs. Ward says that when the cheating was discovered, she wanted to avoid the morale-damaging public disclosure that a trial would bring.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "tgk/3600592",
+    "sentence": "Continue along the ridge toward the east from the summit and along the ridge to the top of Nebba.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "vm32/1320272",
+    "sentence": "I will write that down that you want to take that train.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008801020",
+    "sentence": "The first fine translations into English were made by England's first great poet, the 14th-century ⌊>Geoffrey Chaucer>⌋, who adapted from the ⌊>Italian>⌋ of ⌊>Giovanni Boccaccio>⌋ in his own ⌊/⌊>Knight's Tale>⌋/⌋ and ⌊/⌊>Troilus and Criseyde>⌋/⌋; began a translation of the ⌊>French-language>⌋ ⌊/⌊>Roman de la Rose>⌋/⌋; and completed a translation of ⌊>Boethius>⌋ from the ⌊>Latin>⌋.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "wsj23/22331034",
+    "sentence": "A spokesman for the U.S. Attorney's office said extradition proceedings are \"just beginning\" for the other two defendants in the case, Eric Anthony Abrahams, former Jamaican tourism minister, and Jamaican businessman Arnold Foote Jr.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "wsj23/22337010",
+    "sentence": "Gannett's 83 daily and 35 non-daily newspapers reported a 3% increase in advertising and circulation revenue.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhu/3035652",
+    "sentence": "The trail continues further into the valley, and you should also allow yourself a side trip to the impressive Vettisfossen before you cross Utla on a bridge and set to the precipitous Brendeteigen.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22314025",
+    "sentence": "By many accounts, an early hint of a price rout in the making came at the start of this year.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22362024",
+    "sentence": "Thomson feels the future of its defense business depends on building cooperation with other Europeans.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/7410",
+    "sentence": "Examples of successful open-source, bazaar development predating the Internet explosion and unrelated to the Unix and Internet traditions have existed.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300789",
+    "sentence": "After a rather exposed climb with views into the lake and the Memuru valley, the path continuous on a kind of plateau, with lots of lakes on different levels and other landscape elements left by the ice.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22366010",
+    "sentence": "The Northeast has been holding its own in the population race.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008800860",
+    "sentence": "Translation of ⌊>literary works>⌋ (⌊>novel>⌋s, ⌊>short stories>⌋, ⌊>plays>⌋, ⌊>poems>⌋, etc.) is considered a literary pursuit in its own right.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "petet/312",
+    "sentence": "Somebody could be done the undone.",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/4520",
+    "sentence": "And in the process, the fetchmail design acquired an identity of its own, different from the ancestral popclient.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhk/3035721",
+    "sentence": "Hurrungane is a wilderness area in Jotunheimen National Park with the least accommodation possible for the public.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22300052",
+    "sentence": "At 3:30 p.m., at the end of the \"cooling off\" period, the average was down 114.76 points.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22346021",
+    "sentence": "It is also no comfort to landlords and small New York retailers when the future of larger department stores, which anchor retail neighborhoods, are in doubt.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22382009",
+    "sentence": "Bolar has denied that it switched the brand-name product for its own in such testing.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22314007",
+    "sentence": "The stock, having lost nearly a quarter of its value since Sept. 1, closed at $34.375 share, down $1.125, in New York Stock Exchange composite trading Friday.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "rondane/3301091",
+    "sentence": "The way begins high up and winds down into a lush valley sprinkled liberally with gushing threads of water cascading down from the snowfields at the top and making rainbows in the sun.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/6600",
+    "sentence": "Apparently worthy goals, all of these; but under the open-source model, and in its surrounding social context, they can begin to seem strangely irrelevant.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/1860",
+    "sentence": "POP3 is the most commonly used of the post-office server protocols, but not the only one.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301200",
+    "sentence": "It was tough going through the woods and once above the trees the going was easier but still tough.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22367014",
+    "sentence": "Introducing pool, argued Councilwoman Riley Reinker, would be \"dangerous.",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008801660",
+    "sentence": "⌊#生善故—#⌋•⌋",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22306012",
+    "sentence": "Some shareholders have held off until today because any fund exchanges made after Friday's close would take place at today's closing prices.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300703",
+    "sentence": "The term støl refers to a summer farm where herds graze and milking and cheese-making is done.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301162",
+    "sentence": "Also, if you tend to get dizzy when looking down, you should consider walking it in the opposite direction of that described here.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/3820",
+    "sentence": "My version of popclient had yet to develop an identity of its own.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300247",
+    "sentence": "The wildlife in Jotunheimen and Rondane includes rabbit, red fox, arctic fox, lynx, wolverine and various smaller animals (mice, weasels, lemmings) as well as different birds such as sparrow and eagle.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/2520",
+    "sentence": "Linus's open development policy was the very opposite of cathedral-building.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22377034",
+    "sentence": "(Of course, we've also got a judiciary that seeks the same objective.)",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008800600",
+    "sentence": "In his seminal lecture \"On the Different Methods of Translation\" (1813) he distinguished between translation methods that move \"the writer toward [the reader],\" i.e., ⌊>transparency>⌋, and those that move the \"reader toward [the author],\" i.e., an extreme ⌊>fidelity>⌋ to the foreignness of the ⌊>source text>⌋.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "petet/273",
+    "sentence": "Mrs. Ward says that when the cheating was discovered, she wanted to avoid the morale-damaging public disclosure that a trial would bring.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000008300490",
+    "sentence": "Even when statistics is correctly applied, the results can be difficult for the non-expert to interpret.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/7380",
+    "sentence": "In Programming Pearls, the noted computer-science aphorist Jon Bentley comments on Brooks's observation with ``If you plan to throw one away, you will throw away two.''.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/4860",
+    "sentence": "The unexpected use for multidrop fetchmail is to run mailing lists with the list kept, and alias expansion done, on the client side of the Internet connection.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/3280",
+    "sentence": "The underlying problem here is a mismatch between the tester's and the developer's mental models of the program; the tester, on the outside looking in, and the developer on the inside looking out.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000008801120",
+    "sentence": "⌊>France>⌋'s ⌊/⌊>Pléiade>⌋/⌋, ⌊>England>⌋'s ⌊>Tudor>⌋ poets, and the ⌊>Elizabethan>⌋ translators adapted themes by ⌊>Horace>⌋, ⌊>Ovid>⌋, ⌊>Petrarch>⌋ and modern Latin writers, forming a new poetic style on those models.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22382003",
+    "sentence": "Vitarine won approval to market a version of a blood pressure medicine but acknowledged that it substituted a SmithKline Beecham PLC product as its own in tests.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/6140",
+    "sentence": "Voluntary cultures that work this way are not actually uncommon; one other in which I have long participated is science fiction fandom, which unlike hackerdom has long explicitly recognized ``egoboo'' (ego-boosting, or the enhancement of one's reputation among other fans) as the basic drive behind volunteer activity.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/4470",
+    "sentence": "The moral?",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22338014",
+    "sentence": "That means two plants -- one in Scarborough, Ontario, and the other in Lordstown, Ohio -- probably will be shut down after the end of 1991.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22303001",
+    "sentence": "A consortium of private investors operating as LJH Funding Co. said it has made a $409 million cash bid for most of L.J. Hooker Corp.'s real-estate and shopping-center holdings.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "wsj23/22379042",
+    "sentence": "\"We were just starting to get the public's confidence back,\" lamented Mr. Mullins of Dean Witter.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300683",
+    "sentence": "Breakfast included",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22364003",
+    "sentence": "The company said normal seasonal softness and lost orders caused by prolonged labor talks reduced shipments by 200,000 tons in the latest quarter, compared with the second quarter.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while building forest"
+    ]
+   },
+   {
+    "id": "ws214/1000008802100",
+    "sentence": "⌊>Computer-assisted translation>⌋ (CAT), also called \"computer-⌊/aided/⌋ translation,\" \"machine-aided human translation (MAHT)\" and \"interactive translation,\" is a form of translation wherein a human translator creates a target text with the assistance of a computer program.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "wsj23/22372005",
+    "sentence": "But Senate supporters of the trimmer legislation said that other bills would soon be moving through Congress that could carry some of the measures that had been cast aside, including a capital-gains tax cut.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws214/1000009001700",
+    "sentence": "A modification of the Turing test, where the objective or one or more of the roles have been reversed between computers and humans, is termed a ⌊>reverse Turing test>⌋.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22346024",
+    "sentence": "But, despite the recent softening, for many of these retailers there's still been too big a jump from the rental rates of the late 1970s, when their leases were signed.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301027",
+    "sentence": "At the other side Finse Hut is waiting for us.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000007900220",
+    "sentence": "Back-End SR or Deferred SR is where the provider dictates into a digital dictation system, and the voice is routed through a speech-recognition machine and the recognized draft document is routed along with the original voice file to the MT/editor, who edits the draft and finalizes the report.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while building forest"
+    ]
+   },
+   {
+    "id": "tgk/3601121",
+    "sentence": "Detailed schedule information is available upon calling the free number 177.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000008000520",
+    "sentence": "Concatenative synthesis is based on the ⌊>concatenation>⌋ (or stringing together) of segments of recorded speech.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhu/3001113",
+    "sentence": "There are many options, and whatever your choice, you will find that most huts have a spirit and a style all their own and provide far more than a place to eat and sleep along the way.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22361039",
+    "sentence": "Thus, Europe has begun the recent crusade to produce more worthy shows of its own, programs with broader appeal.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300111",
+    "sentence": "Please have your pack ready upon arrival at Otta, any extra luggage will be safely stored and brought to you at the end of the trek.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301146",
+    "sentence": "In addition to the DNT accommodation, a few lodges run by private enterprise are available, the standard varies.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22343004",
+    "sentence": "In a lovely, novelistic memoir, \"Sleeping Arrangements\" (Knopf, 195 pages, $18.95), she remembers an exotic playground, peopled mainly by Jewish eccentrics and the occasional Catholic (real oddballs like her sexpot friend, the hell-kitten Diana, age five).",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "cb/2890",
+    "sentence": "Thus the long release intervals, and the inevitable disappointment when long-awaited releases are not perfect.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/1430",
+    "sentence": "The Internet's native mail forwarding protocol, SMTP (Simple Mail Transfer Protocol), wouldn't suit, because it works best when machines are connected full-time, while my personal machine isn't always on the Internet, and doesn't have a static IP address.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while building forest"
+    ]
+   },
+   {
+    "id": "rondane/3300512",
+    "sentence": "The climb to the top was steep, but unproblematic.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000007801930",
+    "sentence": "⌊#The ⌊>voiced alveolar fricative>⌋ ⌊λ/z/¦/z/¦IPAλ⌋ which existed as a separate phoneme in medieval Spanish merged with its voiceless counterpart ⌊λ/s/¦/s/¦IPAλ⌋.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301095",
+    "sentence": "Torger left us and went on ahead to take care of some things and we proceeded on our own.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22339010",
+    "sentence": "Mr. Andre issued the ruling based on a recommendation by Investment Canada.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301294",
+    "sentence": "In most of the more remote parts of Norway, the only way to travel public is to use bus.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/7680",
+    "sentence": "De Marco and Lister cited research showing that this scheduling policy (\"wake me up when it's done\") produces not only the highest quality but, on average, shorter delivery times than either \"realistic\" or \"aggressive\" scheduling.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws213/1000007801240",
+    "sentence": "In Africa, Spanish is official in the UN-recognised but Moroccan-occupied ⌊>Western Sahara>⌋ (co-official ⌊>Arabic>⌋) and ⌊>Equatorial Guinea>⌋ (co-official ⌊>French>⌋ and ⌊>Portuguese>⌋).",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/3990",
+    "sentence": "Actually, when I revised in late May 1997 I found the list was beginning to lose members from its high of close to 300 for an interesting reason.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhk/3046253",
+    "sentence": "Onward?",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000008301420",
+    "sentence": "If various studies appear to contradict one another, then the public may come to distrust such studies.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22314045",
+    "sentence": "But others came away thinking he had given something less than his usual straight-from-the-shoulder performance.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/6720",
+    "sentence": "Thoughtful managers have understood for a long time that if conventional software management's only function were to convert the least able from a net loss to a marginal win, the game might not be worth the candle.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300187",
+    "sentence": "This is a longer day of hiking as we weave our through a fir forest and down to Bjornhollia.",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300570",
+    "sentence": "It was just me and this tricky move.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/6290",
+    "sentence": "Perhaps this is not only the future of open-source software.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22398003",
+    "sentence": "Once the chief beneficiaries of the industry's now fading boom, these producers also will be reporting against exceptionally strong performances in the 1988 third quarter.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22338011",
+    "sentence": "Against that backdrop, UAW Vice President Stephen P. Yokich, who recently became head of the union's GM department, issued a statement Friday blasting GM's \"flagrant insensitivity\" toward union members.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301078",
+    "sentence": "Later, through binoculars, I saw that they were indeed people, roped together as we were, standing still because they were braced to hold whoever was on the end of the rope that extended down into the crevasse.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "wsj23/22342012",
+    "sentence": "Its high for the past year was $16.375 a share.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "jhk/3046313",
+    "sentence": "They coincide as far as a junction in Nørdstedalen, where the left fork climbs to Fortundalsbreen, which has guiding in the summer - sign up at either Nørdstedalseter or Sota Sæter - with the markers continuing on the far side of the glacier.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "cb/3640",
+    "sentence": "Having studied Linus's behavior and formed a theory about why it was successful, I made a conscious decision to test this theory on my new (admittedly much less complex and ambitious) project.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "rondane/3300757",
+    "sentence": "The area is unspoiled and, compared to the Alps, still quiet and wild imho.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300043",
+    "sentence": "DNT route from Stondalen to Sinjarheim in Aurlandsdalen, continuing to Østerbø or Vassbygdi or to Myrdal/Hallingskeid.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22399021",
+    "sentence": "The collateral is being sold by a thrift institution.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3301330",
+    "sentence": "At these times, the only light during the day is a red coloured light around noon.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300056",
+    "sentence": "Down again to Sele and on to either Lie farm or Vikesland and Aurland centre.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws214/1000009001420",
+    "sentence": "Perhaps intelligence and consciousness, for example, are such that neither one necessarily implies the other.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22377055",
+    "sentence": "The subcommittee, Congress and the American public have every right to draw the adverse inference and to concur with Mr. Pierce's own belief that his testimony could help convict him of a crime.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   }
+  ]
+ }
+}

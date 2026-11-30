@@ -1,0 +1,118 @@
+# O118 "the + adjective" test suite.  One item per line, tab-separated:
+#   judgment   ok or * (the judgment for the reading named in the next columns)
+#   sentence
+#   span       the words the construction is about (without the determiner)
+#   reading    H  human plural nominal headed by the span ("people who are X")
+#              A  abstract singular nominal ("that which is X")
+#              N  no such nominal: the span keeps its ordinary analysis
+#   group
+#   note       intended reading and source of the judgment
+# For ok + H/A the intended reading is found when a reading has a nominal of
+# that kind over the span (listed n_-_c-pl-def_le / n_-_m-def_le entry, the
+# ERG's aj_prt-det-* rules, or the variant's new rule; for c2 the human or
+# abstract rule must match H or A).  For * items and N items the variant is
+# right when the best reading has no such nominal over the span.
+# Judgments: A&S = Arnold & Spencer 2015; G = Guenther 2018; DPF = ERG
+# comment; usage = Orca usage survey (analysis/unify-failures/the-adjective);
+# otherwise ours.
+ok	The obscenely rich are getting richer.	obscenely rich	H	adverb	people who are obscenely rich (A&S)
+ok	The seemingly mundane matters.	seemingly mundane	A	adverb	that which seems mundane matters (FINDINGS family A)
+ok	The desperately poor need help.	desperately poor	H	adverb	listed poor_n1 cannot take an adverb
+ok	The criminally insane were confined.	criminally insane	H	adverb	usage: criminally insane
+ok	The truly destitute were given shelter.	truly destitute	H	adverb
+ok	The merely skeptical are easier to convince.	merely skeptical	H	adverb	A&S ex. 3c
+ok	The almost impossible became routine.	almost impossible	A	adverb	G; listed impossible_n1 is bare only
+ok	The very poor suffer most.	very poor	H	adverb	status quo: very_a1 modifies listed poor_n1
+ok	The barely awake were yawning.	barely awake	H	predicative-only	A&S p. 46
+ok	The genuinely sorry will be forgiven.	genuinely sorry	H	predicative-only	A&S p. 46
+ok	Only the glad remained.	glad	H	predicative-only	A&S p. 46 (the glad)
+ok	The half asleep were not disturbed.	half asleep	H	predicative-only	asleep is the ERG's aj_-_i-prd_le type
+ok	The well were sent home.	well	H	predicative-only	well = healthy, well_adj aj_-_i-prd_le
+*	The alleged were arrested.	alleged	H	attributive-only	A&S ex. 18
+*	The former were replaced.	former	H	attributive-only	A&S ex. 18 (the ERG has former_n1 for 'the former' = the first-mentioned; that is not this construction)
+*	The mere were ignored.	mere	H	attributive-only	A&S (the mere)
+*	The utter were shocked.	utter	H	attributive-only	ours
+*	The how ambitious are happy.	how ambitious	H	how	A&S ex. 20
+*	The however ambitious will pay.	however ambitious	H	how	A&S ex. 20
+ok	The worried well crowd the clinics.	well	H	outer modification	A&S ex. 36: worried modifies the nominal
+ok	The worriedly well crowd the clinics.	worriedly well	H	outer modification	A&S ex. 36: inner adverb, other meaning
+ok	The lazy rich do nothing.	rich	H	outer modification	A&S (the lazy rich)
+ok	The unconventionally beautiful were photographed.	unconventionally beautiful	H	outer modification	A&S ex. 38
+ok	The undeserving poor were blamed.	poor	H	outer modification	A&S (the undeserving poor)
+ok	Most of Asia's newly rich are investing in art.	newly rich	H	specifier	A&S p. 46
+ok	Their dead were buried at sea.	dead	H	specifier	A&S (your dead), listed dead_n1
+ok	Those poor who were included in the surveys were interviewed.	poor	H	specifier	A&S p. 47 (with relative clause)
+ok	The country's poor need help.	poor	H	specifier	usage: God's poor, America's poor
+ok	The country's destitute need help.	destitute	H	specifier	unlisted adjective
+ok	Those destitute who were included in the surveys were interviewed.	destitute	H	specifier	A&S p. 47; unlisted adjective
+*	Those poor are leaving.	poor	H	specifier	A&S p. 47: a demonstrative needs a relative clause
+*	Those destitute are leaving.	destitute	H	specifier	A&S p. 47; unlisted adjective
+*	Some very poor were included.	very poor	H	specifier	A&S: no quantifiers
+*	Some very ambitious were included.	very ambitious	H	specifier	A&S: no quantifiers; unlisted adjective
+*	A poor arrived.	poor	H	specifier	A&S ex. 3
+*	A destitute arrived.	destitute	H	specifier	A&S ex. 3; unlisted adjective
+*	Three rich arrived.	rich	H	specifier	Borer & Roy
+*	Three destitute arrived.	destitute	H	specifier	Borer & Roy; unlisted adjective
+ok	The rich are getting richer.	rich	H	number	plural agreement
+*	The rich is getting richer.	rich	H	number	* on the nominal reading; the ERG also has the name Rich
+ok	The unknown is frightening.	unknown	A	number	singular agreement
+*	The unknown are frightening.	unknown	A	number	* as abstract nominal (fine only as plural of the count noun 'an unknown')
+ok	The impoverished are struggling.	impoverished	H	number
+*	The impoverished is struggling.	impoverished	H	number	* on the nominal reading
+ok	The unexpected has happened.	unexpected	A	number
+*	The unexpected have happened.	unexpected	A	number	* on the abstract reading
+ok	The wounded were evacuated.	wounded	H	number	listed wounded_n1
+*	The wounded was evacuated.	wounded	H	number	* on the nominal reading
+ok	The boundary between the real and the simulated is blurred.	simulated	A	coordination	FINDINGS family A
+ok	The boundary between the real and the simulated is blurred.	real	A	coordination	listed real_n1 is human plural only
+ok	The rescuer and the rescued met again.	rescued	H	coordination	FINDINGS family A
+ok	The sick and the dying were cared for.	dying	H	coordination	G: the sick and the dying
+ok	The sociable but unattractive are often overlooked.	sociable but unattractive	H	coordination	A&S: coordination inside the AP
+ok	The rich and powerful meet in Davos.	rich and powerful	H	coordination	both have listed entries; inner coordination
+ok	The old and the young came.	young	H	coordination	listed old_n2, young_n2
+ok	The impoverished need help.	impoverished	H	participle	FINDINGS family A
+ok	The oppressed rose up against the regime.	oppressed	H	participle	G
+ok	The wounded were taken to the hospital.	wounded	H	participle	listed wounded_n1
+ok	The privileged rarely notice it.	privileged	H	participle	FINDINGS family A
+ok	The besieged ran out of food.	besieged	H	participle	usage
+ok	The condemned were executed at dawn.	condemned	H	participle	usage
+ok	The marginalized need help.	marginalized	H	participle	usage (unknown to the ERG)
+ok	The wicked flourish for a while.	wicked	H	unlisted H	usage H list
+ok	The righteous will be rewarded.	righteous	H	unlisted H	usage H list
+ok	The deaf communicate in sign language.	deaf	H	unlisted H	usage H list
+ok	The guilty were punished.	guilty	H	unlisted H	usage H list
+ok	The ignorant are easily fooled.	ignorant	H	unlisted H	usage H list
+ok	Only the learned could read it.	learned	H	unlisted H	usage H list
+ok	The infinite cannot be grasped.	infinite	A	unlisted A	usage A list
+ok	Political leaders are judged by how they handle the unexpected.	unexpected	A	unlisted A	FINDINGS family A (NYT)
+ok	Travelers in search of the picturesque came to the valley.	picturesque	A	unlisted A	usage A list
+ok	The mysterious has always attracted her.	mysterious	A	unlisted A	usage A list
+ok	The uncanny is not just a concept.	uncanny	A	unlisted A	FINDINGS family A
+ok	They crave the unfamiliar.	unfamiliar	A	unlisted A	FINDINGS family A
+ok	This author delves into the surreal.	surreal	A	unlisted A	FINDINGS family A
+ok	He sought the sublime in nature.	sublime	A	unlisted A	usage A list
+ok	The poor people of the area need help.	poor	N	attributive control	poor modifies people
+ok	The rich man left early.	rich	N	attributive control
+ok	The wounded soldiers left the field.	wounded	N	attributive control
+ok	The impoverished families need help.	impoverished	N	attributive control
+ok	The unexpected guest arrived late.	unexpected	N	attributive control
+ok	The obscenely rich investors bought the island.	obscenely rich	N	attributive control
+ok	The poor people the area.	poor	H	noun/verb	the poor populate the area (usage overgeneration sample)
+ok	The dynamic turn in semantics changed the field.	dynamic	N	noun/verb	turn is a noun here, not a verb
+ok	The privileged benefit from the system.	privileged	H	noun/verb	benefit is the verb (FINDINGS family A)
+ok	The old man the boats.	old	H	noun/verb	garden path: old people man the boats; listed old_n2
+ok	The complex houses married soldiers.	complex	N	noun/verb	garden path: complex is a noun
+*	She chose the blue.	blue	A	anaphoric	* meaning 'the blue one' (G, Borer & Roy fn. 6); the color-noun reading of hdn_color_c is fine
+*	I bought the red car and she bought the blue.	blue	A	anaphoric	* meaning 'the blue car'
+*	Of the two shirts, I prefer the cheap.	cheap	A	anaphoric	* meaning 'the cheap one'
+ok	She chose the blue one.	blue	N	anaphoric	control: one-anaphora
+*	The wide arose.	wide	H	not human	DPF comment in syntax.tdl
+*	The widespread were counted.	widespread	H	not human	A&S p. 45: only groups can be widespread
+ok	The compulsively addicted to chocolate need help.	compulsively addicted to chocolate	H	complement	A&S accept AP complements (G disagrees)
+*	The interested in the life of the beaver met.	interested in the life of the beaver	H	complement	G stars it (A&S would accept)
+ok	The hard of hearing need captions.	hard of hearing	H	complement	common phrase
+ok	The faithful gathered in the square.	faithful	H	listed	lexicalized: religious believers; listed faithful_n1 should stay
+ok	The few who came enjoyed it.	few	H	listed	lexicalized, listed few_n1
+ok	The elect will be saved.	elect	H	listed	lexicalized (theology); not listed in the ERG
+ok	The poorer suffer most.	poorer	H	comparative	G ex. 37; existing aj_prt-det-nc_c
+ok	The oldest arose.	oldest	H	comparative	control: existing superlative partitive

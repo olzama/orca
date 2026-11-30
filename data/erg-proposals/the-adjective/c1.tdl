@@ -1,0 +1,98 @@
+;;; -*- Mode: tdl; Coding: utf-8; -*-
+;;;
+;;; O118 variant c1 (Orca, not ERG): the ERG's partitive family widened to
+;;; positive adjectives and participles.  Loaded in the :type block of
+;;; english.tdl after flags.tdl; the rule instance is in c1-rules.tdl.
+;;;
+;;; What: a sibling of partitive_adj_lex_nocomp_phrase (|the oldest|) and
+;;; partitive_adj_phr_nocomp_phrase (|the most beautiful|) in syntax.tdl,
+;;; for adjectives in the positive degree, including the attributive
+;;; participles made by v_j-nb-pas-tr_dlr and its siblings: |the
+;;; impoverished|, |the seemingly mundane|, |the oppressed|.  Like the
+;;; family it builds an N-bar with HEAD partn and MIN part_nc_rel, whose
+;;; obligatory specifier is a definite determiner (expressed_synsem, --MIN
+;;; def_q_rel, LEX +: |the|, |these|, |their|, |Asia's|; the possessive
+;;; phrase passes LEX + too, tested),
+;;; whose number and person come from the AGR of the adjective's MOD target
+;;; (left open, so both |the X is| and |the X are|), and whose semantics is
+;;; generic_entity_rel with the adjective's predicate on its index (as for
+;;; |the oldest| and |the red one|).
+;;;
+;;; Why this models the MOD-based ("empty noun") analysis: the family's
+;;; daughter must have a MOD value (the unexpressed noun it modifies), and
+;;; this variant adds the constraints the ERG puts on a prenominal adjective
+;;; in adj_head_int_phrase / adj_n_int_phrase: PRD - and LEX +.  So what can
+;;; stand before a noun can stand before the understood noun: attributive-only
+;;; adjectives are in (|the alleged|), predicative-only ones (PRD +,
+;;; |asleep|) and adjectives with complements are out.
+;;;
+;;; The sibling cannot simply inherit partitive_adj_nocomp_phrase.  Its
+;;; parent partitive_intadj_phrase requires the daughter to have SPR
+;;; *anti_list* and SPEC < anti_synsem_min >; the first excludes every bare
+;;; positive adjective (its optional degree specifier is still on SPR;
+;;; tested: |the impoverished| fails, |the very rich| passes) and the second
+;;; every participle (SPEC < >).  So the type below inherits the family's two
+;;; basic types (basic_partitive_num_phrase, basic_partitive_num_nocomp_phrase)
+;;; and repeats the mother constraints of partitive_intadj_phrase and
+;;; partitive_adj_nocomp_phrase (copied from syntax.tdl).  On the daughter it
+;;; differs from the family as follows:
+;;;   HEAD adj         positive degree (the lexical comparatives and
+;;;                    superlatives are compar_or_superl_adj, left to
+;;;                    aj_prt-det-nc_c)
+;;;   ALTMIN pos_or_no_altmin   excludes superl_rel and comp_rel, so |the
+;;;                    most beautiful| stays with aj_prt-det-ncp_c
+;;;   SPR *olist*      instead of *anti_list*
+;;;   no SPEC constraint
+;;;   no MODIFD.LPERIPH na_or_+ (partitive_intadj_phrase has it): it blocks
+;;;                    adverbs such as |barely|, |merely|, which modify
+;;;                    prenominal adjectives freely (|the barely awake
+;;;                    child|), so an empty-noun analysis must allow them
+;;;   PRD -, LEX +     the prenominal-adjective constraints
+;;;   MODIFD and the flags of flags.tdl identified, so adjectives with a
+;;;                    listed nominal entry (|poor|) feed the rule only when
+;;;                    modified (|the desperately poor|).
+;;;
+;;; Source: syntax.tdl partitive_adj_nocomp_phrase and its parents (ERG 2025,
+;;; local copy data/erg/2025); Orca roadmap O118.
+
+;; ALTMIN of a positive adjective: unconstrained, or comp_or_meas_rel for
+;; adjectives with -er comparatives (|tall|); not superl_rel or comp_rel.
+pos_or_no_altmin := predsort.
+pos_meas_altmin := pos_or_no_altmin & comp_or_meas_rel.
+
+partitive_adj_pos_nocomp_phrase := basic_partitive_num_phrase &
+                                   basic_partitive_num_nocomp_phrase &
+  [ SYNSEM [ LOCAL [ CAT [ HEAD [ MINORS [ MIN part_nc_rel,
+                                           ALTMIN explicit_q_rel & abstract_q_rel ],
+                                  CASE #case ],
+                           VAL [ SPR < canonical_synsem & expressed_synsem &
+                                       [ --MIN def_q_rel,
+                                         LOCAL.CAT.HEAD det,
+                                         OPT - ] >,
+                                 SPCMPS < > ],
+                           HS-LEX - ],
+                     CONT.HOOK.INDEX.PNG #png,
+                     AGR #agr & [ PNG #png ] ],
+             NONLOC.QUE.LIST #que,
+             MODIFD notmod ],
+    ARGS < [ SYNSEM [ LOCAL [ CAT [ HEAD adj &
+                                         [ MOD < synsem &
+                                                 [ LOCAL.AGR #agr ] >,
+                                           MINORS.ALTMIN pos_or_no_altmin,
+                                           CASE #case,
+                                           PRD -,
+                                           --NOMJ-H #mod,
+                                           --NOMJ-A #mod ],
+                                    VAL.SPR *olist* ] ],
+                      NONLOC.QUE.LIST #que,
+                      MODIFD #mod,
+                      LEX + ] ] >,
+    C-CONT [ HOOK.LTOP #nhand,
+             RELS <! [ LBL #nhand ] !>,
+             HCONS <! !>,
+             ICONS <! !> ] ].
+
+partitive_adj_pos_nocomp_rule := partitive_adj_pos_nocomp_phrase & rule.
+
+;; ctype for the new construction (as in ctype.tdl)
+panpos := unary_ctype. ;; aj_prt-det-pos_c (O118 c1)

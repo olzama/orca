@@ -1,0 +1,677 @@
+{
+ "summary": {
+  "items": 2267,
+  "parsed base": 2187,
+  "parsed new": 2185,
+  "lost (parsed by base only)": [
+   "ws212/1000007201550",
+   "ws212/1000007201570",
+   "ws212/1000007202580",
+   "ws212/1000007400400",
+   "ws212/1000007400420",
+   "ws212/1000007400920",
+   "ws212/1000007401940",
+   "ws212/1000007600770"
+  ],
+  "gained (parsed by new only)": [
+   "ecpa/2258809",
+   "ecpa/2271008",
+   "ecpa/2272908",
+   "ws212/1000007400710",
+   "ws212/1000007400950",
+   "ws212/1000007600090"
+  ],
+  "first MRS changed (both parsed)": [
+   "ecpa/2216008",
+   "ecpa/2217508",
+   "ecpa/2234708",
+   "ecpa/2237809",
+   "ecpa/2239909",
+   "ecpa/2280908",
+   "ecpa/2282409",
+   "ws212/1000007200470",
+   "ws212/1000007201950",
+   "ws212/1000007202040",
+   "ws212/1000007202180",
+   "ws212/1000007202480",
+   "ws212/1000007400020",
+   "ws212/1000007401180",
+   "ws212/1000007401680",
+   "ws212/1000007401970",
+   "ws212/1000007500070",
+   "ws212/1000007600100",
+   "ws212/1000007600280",
+   "ws212/1000007600610",
+   "ws212/1000007600640"
+  ],
+  "time base s": 1160.5,
+  "time new s": 1244.0,
+  "resource failures base": 29,
+  "resource failures new": 37,
+  "new rule in best reading": [
+   "ecpa/2216008",
+   "ecpa/2217508",
+   "ecpa/2234708",
+   "ecpa/2237809",
+   "ecpa/2239909",
+   "ecpa/2258809",
+   "ecpa/2271008",
+   "ecpa/2272908",
+   "ecpa/2280908",
+   "ecpa/2282409",
+   "ws212/1000007200470",
+   "ws212/1000007201950",
+   "ws212/1000007202040",
+   "ws212/1000007202180",
+   "ws212/1000007202480",
+   "ws212/1000007400020",
+   "ws212/1000007400710",
+   "ws212/1000007400950",
+   "ws212/1000007401180",
+   "ws212/1000007401680",
+   "ws212/1000007401970",
+   "ws212/1000007500070",
+   "ws212/1000007600090",
+   "ws212/1000007600100",
+   "ws212/1000007600280",
+   "ws212/1000007600610",
+   "ws212/1000007600640"
+  ]
+ },
+ "motivating": [
+  {
+   "id": "ecpa/2214708",
+   "sentence": "i'd love a laptop with a 17 in screen.",
+   "readings before": 0,
+   "readings after": 0,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2260208",
+   "sentence": "I want to get a 17\" monitor, probably a ViewSonic.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2273108",
+   "sentence": "Have any notebooks with a 12 \" screen for under $700.00?",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2224708",
+   "sentence": "I'm looking for a Toshiba 12345 laptop with DVD drive, 17\" monitor, and 20 gig or bigger disk drive.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "ecpa/2237908",
+   "sentence": "I need a laptop with a couple gigs of storage and space for 512K of memory.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "ecpa/2301608",
+   "sentence": "I would appreciate if you could inform me as soon as the new Nikon digital camera with 5 megapixel is available.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-pilot1/1561",
+   "sentence": "Hi team, just a quick heads-up that the Salesforce migration has been postponed until Monday.",
+   "readings before": 0,
+   "readings after": 0,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/1501",
+   "sentence": "Is the sauce vegan or merely vegetarian?",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-round2/409",
+   "sentence": "He sat by the loch, sipping a dram of Laphroaig and watching the gloaming settle.",
+   "readings before": 0,
+   "readings after": 0,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/189",
+   "sentence": "Revelers douse one another with colored powder.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "ecpa/2242408",
+   "sentence": "You advertize computers on your website.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/289",
+   "sentence": "This quarter, our team will migrate the legacy monolith to microservices.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-round3/597",
+   "sentence": "Analysts now consider it likely that the two companies will merge.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-pilot1/1837",
+   "sentence": "Anyone who has lived in Chicago in January knows that the wind off the lake is cruel to the unprepared.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2219409",
+   "sentence": "This got bust, so I got a Panasonic model instead.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2205908",
+   "sentence": "What is the top of line digital camera that you sell?",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-pilot1/1523",
+   "sentence": "He swaddled the baby in a soft muslin.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-pilot1/1589",
+   "sentence": "She ordered an ultrasound and a full bloodwork panel.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/1959",
+   "sentence": "By 1960 the mill was producing specialty steels for bridges.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  }
+ ],
+ "dev regression": {
+  "n": 2267,
+  "same readings and first MRS": 2232,
+  "changed": [
+   {
+    "id": "ecpa/2282409",
+    "sentence": "the Digital Elph S100 has been recommend to me.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007202580",
+    "sentence": "⌊•⌊#Ghent University, Belgium: ⌊> Master of Marketing Analysis>⌋, an 8-month advanced master degree taught in English with strong emphasis on applications of predictive analytics in Analytical CRM.#⌋•⌋",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws212/1000007401180",
+    "sentence": "The ⌊>yer>⌋s <ъ> and <ь> originally indicated the pronunciation of ⌊/ultra-short/⌋ or ⌊/reduced/⌋ ⌊λ/ŭ/¦/ŭ/¦IPAλ⌋, ⌊λ/ĭ/¦/ĭ/¦IPAλ⌋.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007202040",
+    "sentence": "There are two types of training in neural networks used by different networks, ⌊>supervised>⌋ and ⌊>unsupervised>⌋ training, with supervised being the most common one.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ecpa/2217508",
+    "sentence": "looking for IBM Thinkpad you had in the past",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007600640",
+    "sentence": "⌊#Let x = x + y; (early ⌊>BASIC>⌋)#⌋",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007400020",
+    "sentence": "⌊∗Russian∗⌋ (⌊>⌊λрусский язык¦ru¦русский язык¦Langλ⌋>⌋ ⌊↓(↓⌋⌊>⌊↓help↓⌋>⌋⌊↓•↓⌋⌊>⌊↓info↓⌋>⌋⌊↓)↓⌋, ⌊>transliteration>⌋: ⌊/⌊λrusskiy yazyk¦ru¦ALA¦russkiy yazyk¦Translλ⌋/⌋, ⌊λ⌊↓Russian pronunciation:↓⌋ ⌊>[ˈruskʲɪj jɪˈzɨk>⌋]¦ˈruskʲɪj jɪˈzɨk¦IPA-ruλ⌋) is the most geographically widespread language of ⌊>Eurasia>⌋, the most widely spoken of the ⌊>Slavic languages>⌋, and the largest ⌊>native language>⌋ in ⌊>Europe>⌋.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ecpa/2234708",
+    "sentence": "do you sell the sportstuff h20 playstation?",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007500070",
+    "sentence": "With its origin in the ⌊>Georgetown>⌋ machine translation effort, SYSTRAN was one of the few machine translation systems to survive the major decrease of funding after the ⌊>ALPAC Report>⌋ of the mid-1960's.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007202480",
+    "sentence": "Vendors such as ⌊>Stratavia>⌋ and their ⌊>Data Palette>⌋ product offer predictive analytics as part of their automation platform, predicting how resources will behave in the future and automate the environment accordingly.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007202180",
+    "sentence": "There are a number of types of SVM such as linear, polynomial, sigmoid etc.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ecpa/2271008",
+    "sentence": "Is the toshiba satellite laptop still begin sold on your website?",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007600280",
+    "sentence": "⌊=The dynamic turn in semantics¦3=⌋",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ecpa/2237809",
+    "sentence": "True?",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ecpa/2280908",
+    "sentence": "do you sell the brand-new Siemens S40?",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007400400",
+    "sentence": "Following the break-up of ⌊>1991>⌋, several of the newly independent states have encouraged their native languages, which has partly reversed the privileged status of Russian, though its role as the language of post-Soviet national intercourse throughout the region has continued.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws212/1000007200470",
+    "sentence": "This directly leads to higher profitability per customer and strengthening of the customer relationship.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007201950",
+    "sentence": "In other cases, the underlying relationships can be very complex and the mathematical form of the dependencies unknown.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ecpa/2272908",
+    "sentence": "searching for new laptop loaded with pentium 4 -",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007600770",
+    "sentence": "In ⌊>psychology>⌋, ⌊/⌊>semantic memory>⌋/⌋ is memory for meaning, in other words, the aspect of memory that preserves only the ⌊/gist/⌋, the general significance, of remembered experience, while ⌊>episodic memory>⌋ is memory for the ephemeral details, the individual features, or the unique particulars of experience.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws212/1000007600090",
+    "sentence": "The degree to which a theorist subscribes to the literal-figurative distinction decreases as one moves from the ⌊>formal semantic>⌋, ⌊>semiotic>⌋, ⌊>pragmatic>⌋, to the ⌊>cognitive semantic>⌋ traditions.",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007600610",
+    "sentence": "For instance, the following statements use different syntaxes (languages), but result in the same semantic:",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007400920",
+    "sentence": "Some of these features (e.g. a ⌊>debuccalized>⌋ or ⌊>lenited>⌋ ⌊λ/g/¦/g/¦IPAλ⌋ and palatalized final ⌊λ/tʲ/¦/tʲ/¦IPAλ⌋ in 3rd person forms of verbs) are also present in modern ⌊>Ukrainian>⌋, indicating either a linguistic continuum or strong influence one way or the other.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while building forest"
+    ]
+   },
+   {
+    "id": "ws212/1000007400420",
+    "sentence": "Similarly, in ⌊>Estonia>⌋, the Soviet-era immigrants and their Russian-speaking descendants constitute 25,6% of the country's current population and 58,6% of the native Estonian population is also able to speak Russian.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ecpa/2258809",
+    "sentence": "Do you sell batteris or Toshiba satellites?",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ecpa/2216008",
+    "sentence": "IBM Thinkpad needed.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007201570",
+    "sentence": "The Normal distribution, being a symmetric distribution, takes positive as well as negative values, but duration by its very nature cannot be negative and therefore normality cannot be assumed when dealing with duration/survival data.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while building forest"
+    ]
+   },
+   {
+    "id": "ws212/1000007401680",
+    "sentence": "He was contradicted by the philologist Grot, who distinctly heard the s lengthened or doubled).",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007401940",
+    "sentence": "Even modern readers of younger age may only experience slight difficulties understanding some words in Pushkin’s texts, since only few words used by Pushkin became archaic or changed meaning.",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ws212/1000007400950",
+    "sentence": "Also, the second palatalization of ⌊>velar>⌋s did not occur there, so the so-called ⌊∗ě²∗⌋ (from the Proto-Slavonic diphthong *ai) did not cause ⌊λ/k, g, x/¦/k, g, x/¦IPAλ⌋ to shift to ⌊λ/ʦ, ʣ, s/¦/ʦ, ʣ, s/¦IPAλ⌋; therefore where ⌊>Standard Russian>⌋ has ⌊∗ц∗⌋епь (\"chain\"), the form ⌊∗к∗⌋епь ⌊λ[kʲepʲ]¦[kʲepʲ]¦IPAλ⌋ is attested in earlier texts.",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007401970",
+    "sentence": "Political circumstances and Soviet accomplishments in military, scientific, and technological matters (especially cosmonautics), gave Russian a world-wide prestige, especially during the middle third of the twentieth century.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007201550",
+    "sentence": "These techniques were primarily developed in the medical and biological sciences, but they are also widely used in the social sciences like economics, as well as in engineering (reliability and failure time analysis).",
+    "readings": [
+     1,
+     0
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     "ran out of RAM while unpacking"
+    ]
+   },
+   {
+    "id": "ecpa/2239909",
+    "sentence": "Fast.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007600100",
+    "sentence": "The word ⌊/semantic/⌋ in its modern sense is considered to have first appeared in ⌊>French>⌋ as ⌊/sémantique/⌋ in ⌊>Michel Bréal>⌋'s 1897 book, ⌊/Essai de sémantique'./⌋",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws212/1000007400710",
+    "sentence": "It is also an official language of ⌊>Belarus>⌋, ⌊>Kazakhstan>⌋, ⌊>Kyrgyzstan>⌋, an unofficial but widely spoken language in ⌊>Ukraine>⌋ and the de facto official language of the ⌊>unrecognized>⌋ of ⌊>Transnistria>⌋, ⌊>South Ossetia>⌋ and ⌊>Abkhazia>⌋.",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   }
+  ]
+ }
+}

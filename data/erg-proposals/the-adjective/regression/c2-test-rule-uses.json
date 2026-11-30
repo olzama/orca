@@ -1,0 +1,1256 @@
+[
+ {
+  "id": "wsj23/22398023",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:red"
+  ],
+  "sentence": "Searle continued to operate in the red through the first half of the year, but Monsanto has said it expects Searle to post a profit for all of 1989."
+ },
+ {
+  "id": "petet/507",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:ungodly"
+  ],
+  "sentence": "That is the answer the ungodly will always make when the Church points its fingers at their sins."
+ },
+ {
+  "id": "wsj23/22341013",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:depressant"
+  ],
+  "sentence": "Mr. Sweig said he estimated that Lilly's earnings for the quarter jumped about 20%, largely because of the performance of its new anti-depressant Prozac."
+ },
+ {
+  "id": "cb/8440",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:retrospective after the first public version of this essay"
+  ],
+  "sentence": "I first read the retrospective after the first public version of this essay was substantially complete, and was surprised to discover that Brooks attributed bazaar-like practices to Microsoft!"
+ },
+ {
+  "id": "wsj23/22316022",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:steel imported"
+  ],
+  "sentence": "Japan, the EC, Brazil, Mexico and South Korea provide about 80% of the steel imported to the U.S. under the quota program."
+ },
+ {
+  "id": "tgk/3600711",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:right ,"
+  ],
+  "sentence": "Uppermost in the gully you'll find pinnacles about 1300 m elevation, Jutulgubben and Jutulkjerringa, which are fine climbing, on the left side, whilst on the right, you can continue further up the northwest flank of Skarfjell."
+ },
+ {
+  "id": "wsj23/22366028",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:older"
+  ],
+  "sentence": "Only 17% of those aged 75 and older lived with relatives other than spouses in 1988, down from 26% in 1970."
+ },
+ {
+  "id": "cb/6710",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:least able in it ?"
+  ],
+  "sentence": "The size of that variance has always raised an awkward question: would individual projects, and the field as a whole, be better off without more than 50% of the least able in it?"
+ },
+ {
+  "id": "wsj23/22366027",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:elderly"
+  ],
+  "sentence": "Like their younger counterparts, the older elderly are less likely to live with other relatives."
+ },
+ {
+  "id": "ws214/1000008800620",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:foreign ,"
+  ],
+  "sentence": "His preference was motivated, however, not so much by a desire to embrace the foreign, as by a nationalist desire to oppose France's cultural domination and to promote ⌊>German literature>⌋."
+ },
+ {
+  "id": "cb/7820",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:state - of - the - art ) ,"
+  ],
+  "sentence": "The authors compared Linux's development of a Unix-like operating system to ``chasing taillights'', and opined ``(once a project has achieved \"parity\" with the state-of-the-art), the level of management necessary to push towards new frontiers becomes massive.''"
+ },
+ {
+  "id": "cb/5550",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:minimum ."
+  ],
+  "sentence": "A certain base level of design and coding skill is required, of course, but I expect almost anybody seriously thinking of launching a bazaar effort will already be above that minimum."
+ },
+ {
+  "id": "ws214/1000009000320",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:original ,"
+  ],
+  "sentence": "These questions replace our original, 'Can machines think?'\""
+ },
+ {
+  "id": "wsj23/22366024",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:65 to 74"
+  ],
+  "sentence": "In 1988, 10% of those aged 65 to 74 lived with relatives other than spouses, down from 15% in 1970."
+ },
+ {
+  "id": "cb/6040",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:former"
+  ],
+  "sentence": "The former works admirably in a military parade, but it is worth nothing where real life is concerned, and the aim can be achieved only through the severe effort of many converging wills."
+ },
+ {
+  "id": "tgk/3601122",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:toll free"
+  ],
+  "sentence": "You may obtain detailed route information by calling the toll free number 177."
+ },
+ {
+  "id": "rondane/3301160",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-hum_c:left ,",
+   "n_aj-hum_c:right ."
+  ],
+  "sentence": "Along the ridge you have a spectacular view of the deep green lake Gjende at 984 m on your left, the blue lake Bessvatn at 1373 m on your right."
+ },
+ {
+  "id": "vm32/1320215",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:bad ."
+  ],
+  "sentence": "oh, it is not that bad."
+ },
+ {
+  "id": "wsj23/22369001",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:most troublesome right now ?"
+  ],
+  "sentence": "Of all the ethnic tensions in America, which is the most troublesome right now?"
+ },
+ {
+  "id": "cb/5780",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:classic"
+  ],
+  "sentence": "Gerald Weinberg's classic The Psychology of Computer Programming supplied what, in hindsight, we can see as a vital correction to Brooks."
+ },
+ {
+  "id": "rondane/3301112",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:so"
+  ],
+  "sentence": "A half hour or so further up along the trail we came to a small log farmhouse that had been built under the protective overhang of an enormous boulder."
+ },
+ {
+  "id": "ws213/1000007800060",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:total"
+  ],
+  "sentence": "It is estimated that the combined total of native and non-native Spanish speakers is approximately 500 million, likely making it the third most spoken language by total number of speakers (after ⌊>English>⌋ and ⌊>Chinese>⌋)."
+ },
+ {
+  "id": "wsj23/22343001",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:charming"
+  ],
+  "sentence": "The Bronx has a wonderful botanical garden, a great zoo, its own charming Little Italy (on Arthur Avenue) and, of course, the Yankees."
+ },
+ {
+  "id": "cb/5810",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-hum_c:thought of"
+  ],
+  "sentence": "Weinberg's choice of terminology has perhaps prevented his analysis from gaining the acceptance it deserved—one has to smile at the thought of describing Internet hackers as ``egoless''."
+ },
+ {
+  "id": "cb/3560",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:“ random ” ."
+  ],
+  "sentence": "But for complex bugs, the accent will be on the \"random\"."
+ },
+ {
+  "id": "ws213/1000008002090",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:similar ."
+  ],
+  "sentence": "Speech synthesis techniques are used as well in the entertainment productions such as games, anime and similar."
+ },
+ {
+  "id": "cb/4190",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:world at large"
+  ],
+  "sentence": "Interestingly enough, you will quickly find that if you are completely and self-deprecatingly truthful about how much you owe other people, the world at large will treat you as though you did every bit of the invention yourself and are just being becomingly modest about your innate genius."
+ },
+ {
+  "id": "ws213/1000008301440",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:non - expert ."
+  ],
+  "sentence": "The discrepancy can arise from subtle variations in experimental design, such as differences in the patient groups or research protocols, that are not easily understood by the non-expert."
+ },
+ {
+  "id": "ws213/1000008001950",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:most recent"
+  ],
+  "sentence": "The most recent is ⌊>Speech Synthesis Markup Language>⌋ (SSML), which became a ⌊>W3C recommendation>⌋ in 2004."
+ },
+ {
+  "id": "cb/6770",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:psychological"
+  ],
+  "sentence": "I address the psychological and social reasons for being skeptical of this claim in Homesteading the Noosphere."
+ },
+ {
+  "id": "wsj23/22381015",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:close"
+  ],
+  "sentence": "\"I was buying at the close (Friday) and I'll be buying again because I know we're getting good value,\" said Frederick A. Moran, president of Moran Asset Management Inc., Greenwich, Conn."
+ },
+ {
+  "id": "ws213/1000008000250",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:“ acoustic -",
+   "n_pas-abs_c:described in a 1791 paper ."
+  ],
+  "sentence": "This was followed by the ⌊>bellows>⌋-operated \"acoustic-mechanical speech machine\" by ⌊>Wolfgang von Kempelen>⌋ of ⌊>Vienna>⌋, ⌊>Austria>⌋, described in a 1791 paper."
+ },
+ {
+  "id": "wsj23/22356003",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-hum_c:freed"
+  ],
+  "sentence": "Most of those freed had spent at least 25 years in prison."
+ },
+ {
+  "id": "wsj23/22386004",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:small"
+  ],
+  "sentence": "\"I think on Monday the small (investors) are going to panic and sell,\" predicted Mr. Sullivan, whose investments include AMR Corp.'s American Airlines unit and several mutual funds."
+ },
+ {
+  "id": "ws214/1000008901560",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:standard"
+  ],
+  "sentence": "This standard enables the interchange of translation memories between translation suppliers."
+ },
+ {
+  "id": "tgu/3500781",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:most practical ,"
+  ],
+  "sentence": "Some have cars and think they're the most practical, while others don't have cars and depend on public transportation."
+ },
+ {
+  "id": "rondane/3300815",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-hum_c:mirrored in the blue waters of the lakes ."
+  ],
+  "sentence": "The mountain tops stood out sharply against the blue sky and mirrored in the blue waters of the lakes."
+ },
+ {
+  "id": "jhu/3024882",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:whole"
+  ],
+  "sentence": "Here on the whole you need only pick and choose."
+ },
+ {
+  "id": "wsj23/22320027",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:mighty"
+  ],
+  "sentence": "To be sure, Kao wouldn't have an easy time taking U.S. market share away from the mighty P&G, which has about 23% of the market."
+ },
+ {
+  "id": "rondane/3300535",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-abs_c:left ."
+  ],
+  "sentence": "I did not find words in my vocabulary to express the exposure down to my left."
+ },
+ {
+  "id": "rondane/3300307",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:most scenic in the world ."
+  ],
+  "sentence": "The highways and byways traveled on this day are among the most scenic in the world."
+ },
+ {
+  "id": "petet/159",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:daily"
+  ],
+  "sentence": "Gannett's 83 daily and 35 non-daily newspapers reported a 3% increase in advertising and circulation revenue."
+ },
+ {
+  "id": "ws213/1000007800500",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:minor"
+  ],
+  "sentence": "Spanish evolved from ⌊>Vulgar Latin>⌋, with major ⌊>influences from Arabic>⌋ in vocabulary during the ⌊>Andalusian>⌋ period and minor surviving influences from ⌊>Basque>⌋ and ⌊>Celtiberian>⌋, as well as ⌊>Germanic languages>⌋ via the ⌊>Visigoths>⌋."
+ },
+ {
+  "id": "wsj23/22359005",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:total"
+  ],
+  "sentence": "Approximately 85% of the total consisted of nonperforming commercial real estate assets."
+ },
+ {
+  "id": "ws213/1000007900650",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:state - of - the - art"
+  ],
+  "sentence": "Significant advances in the state-of-the-art in CSR have been achieved, and current efforts are focused on integrating speech recognition and natural language processing to allow spoken language interaction with a naval resource management system."
+ },
+ {
+  "id": "cb/6810",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:longer"
+  ],
+  "sentence": "Having a conventional management structure solely in order to motivate, then, is probably good tactics but bad strategy; a short-term win, but in the longer term a surer loss."
+ },
+ {
+  "id": "wsj23/22385001",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:corporate"
+  ],
+  "sentence": "The following U.S. Treasury, corporate and municipal offerings are tentatively scheduled for sale this week, according to Dow Jones Capital Markets Report:"
+ },
+ {
+  "id": "cb/8410",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:classic"
+  ],
+  "sentence": "I quoted several bits from Frederick P. Brooks's classic The Mythical Man-Month because, in many respects, his insights have yet to be improved upon."
+ },
+ {
+  "id": "rondane/3300085",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:right ."
+  ],
+  "sentence": "The many historic trails in Lærdal are splendid hiking trails and national tourist attractions in their own right."
+ },
+ {
+  "id": "ws214/1000008801580",
+  "status": "gained",
+  "rule spans": [
+   "n_aj-abs_c:greater",
+   "n_aj-abs_c:greater"
+  ],
+  "sentence": "In general, the greater the contact and exchange that has existed between two languages, or between both and a third one, the greater is the ratio of ⌊>metaphrase>⌋ to ⌊>paraphrase>⌋ that may be used in translating between them."
+ },
+ {
+  "id": "rondane/3300204",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:pack ready"
+  ],
+  "sentence": "Please have your pack ready upon arrival at Otta, any extra luggage will be safely stored and brought to you at the end of the trek."
+ },
+ {
+  "id": "wsj23/22312002",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:well"
+  ],
+  "sentence": "The well flowed at a rate of 2.016 million cubic feet of gas a day through a 16 64-inch opening at depths between 5,782 and 5,824 feet."
+ },
+ {
+  "id": "rondane/3301351",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:most important"
+  ],
+  "sentence": "The most important is: drive with care."
+ },
+ {
+  "id": "cb/3200",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:more attractive ."
+  ],
+  "sentence": "This tactic is not yet systematically imitated by most Linux hackers, but perhaps it should be; the fact that either choice is available makes both more attractive."
+ },
+ {
+  "id": "wsj23/22351023",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:viewership –"
+  ],
+  "sentence": "The repositioning bid is aimed at CNN's unsteady viewership -- and what may happen to it as the cable-TV news market grows more competitive."
+ },
+ {
+  "id": "cb/7570",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-hum_c:expected"
+  ],
+  "sentence": "Above that, however, the combination of Linus's Law and Hasler's Law suggests there is a large-project range in which the costs and problems of traditional management rise much faster than the expected cost from duplication of effort."
+ },
+ {
+  "id": "rondane/3300253",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:next ."
+  ],
+  "sentence": "Some have served as remote weather stations, others as wilderness survival cabins, and a few as upscale resort getaways that for generations have passed down from one family member to the next."
+ },
+ {
+  "id": "ws213/1000007801900",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:etymological"
+  ],
+  "sentence": "⌊•⌊#Initial ⌊λ/f/¦/f/¦IPAλ⌋, when it had evolved into a vacillating ⌊λ/h/¦/h/¦IPAλ⌋, was lost in most words (although this etymological ⌊/h-/⌋ is preserved in spelling and in some Andalusian dialects is still aspirated).#⌋"
+ },
+ {
+  "id": "vm32/1320584",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:next"
+  ],
+  "sentence": "there is one plane leaving at eight thirty and the next one would be at twelve."
+ },
+ {
+  "id": "cb/6700",
+  "status": "gained",
+  "rule spans": [
+   "n_aj-abs_c:merely competent ."
+  ],
+  "sentence": "She spends most of her time organizing the deployment of the other 95%, and has thus observed first-hand the well-known variance of a factor of one hundred in productivity between the most able programmers and the merely competent."
+ },
+ {
+  "id": "rondane/3300324",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:norwegian"
+  ],
+  "sentence": "This ferry ride, approximately three hours long, affords great views of the Norwegian coast as we pull away from the knife-edge archipelago, and increasingly dramatic views of the Norwegian coast as we approach Bodø."
+ },
+ {
+  "id": "ws214/1000008801740",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:european"
+  ],
+  "sentence": "The first ⌊>Europe>⌋an to assume that one translates satisfactorily only toward his own language may have been ⌊>Martin Luther>⌋, translator of the ⌊/⌊>Bible>⌋/⌋ into ⌊>German>⌋."
+ },
+ {
+  "id": "wsj23/22339003",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:standard ."
+  ],
+  "sentence": "Canadian investment rules require that big foreign takeovers meet that standard."
+ },
+ {
+  "id": "wsj23/22327007",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:past"
+  ],
+  "sentence": "While Hong Kong companies have in the past issued warrants on their own shares, Salomon's warrants are the first here to be issued by a third party."
+ },
+ {
+  "id": "vm32/1320041",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:bad ."
+  ],
+  "sentence": "well, it doesn't sound that bad."
+ },
+ {
+  "id": "cb/3550",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:“ random ” ;"
+  ],
+  "sentence": "For simple and easily reproducible bugs, then, the accent will be on the \"semi\" rather than the \"random\"; debugging skill and intimacy with the code and its architecture will matter a lot."
+ },
+ {
+  "id": "rondane/3300909",
+  "status": "gained",
+  "rule spans": [
+   "n_aj-abs_c:strenuous"
+  ],
+  "sentence": "Finally we get also down: legs trembling from the strenuous descend."
+ },
+ {
+  "id": "ecpr/2435208",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:phone wrong !"
+  ],
+  "sentence": "Whoa, was this phone wrong!"
+ },
+ {
+  "id": "rondane/3300230",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:next ."
+  ],
+  "sentence": "We believe that this is largely due to the environment in which they live, an environment that serves as the resource for one adventure after the next."
+ },
+ {
+  "id": "rondane/3300697",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:next"
+  ],
+  "sentence": "Travel by vehicle to Fjærland where you'll spend the next two nights."
+ },
+ {
+  "id": "wsj23/22351031",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:past"
+  ],
+  "sentence": "Its strategy in the past has been to serve as a TV wire service."
+ },
+ {
+  "id": "wsj23/22304002",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:total"
+  ],
+  "sentence": "The week's total was up 6.2% from 274,963 tons a year earlier."
+ },
+ {
+  "id": "ws214/1000008801430",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-hum_c:inserted into concert programs ,"
+  ],
+  "sentence": "The most familiar types are translations presented as subtitles projected during ⌊>opera>⌋ performances, those inserted into concert programs, and those that accompany commercial audio CDs of vocal music."
+ },
+ {
+  "id": "cb/8690",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:endorsement very encouraging ."
+  ],
+  "sentence": "Finally, Linus Torvalds's comments were helpful and his early endorsement very encouraging."
+ },
+ {
+  "id": "wsj23/22361025",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:cream"
+  ],
+  "sentence": "The cream of the British crop, the literary dramas that are shown on U.S. public television as \"Masterpiece Theater,\" make up a relatively small part of British air time."
+ },
+ {
+  "id": "wsj23/22347012",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:flag - burning"
+  ],
+  "sentence": "Last term alone he cast 52 dissenting votes in 133 decisions, with the contentious flag-burning ruling as his only big victory."
+ },
+ {
+  "id": "rondane/3300133",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:miles covered"
+  ],
+  "sentence": "Although the miles covered are few, this is a challenging day of hiking."
+ },
+ {
+  "id": "cb/5890",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:ultimate"
+  ],
+  "sentence": "But the traditional Unix world was prevented from pushing this approach to the ultimate by several factors."
+ },
+ {
+  "id": "wsj23/22300072",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:debate right"
+  ],
+  "sentence": "It's going to bring the debate right back to the forefront.\""
+ },
+ {
+  "id": "cb/6990",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:not so easy as to be boring ,",
+   "n_aj-abs_c:not too hard to achieve ."
+  ],
+  "sentence": "Human beings generally take pleasure in a task when it falls in a sort of optimal-challenge zone; not so easy as to be boring, not too hard to achieve."
+ },
+ {
+  "id": "cb/6690",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:so"
+  ],
+  "sentence": "My friend, familiar with both the open-source world and large closed projects, believes that open source has been successful partly because its culture only accepts the most talented 5% or so of the programming population."
+ },
+ {
+  "id": "jhu/3025123",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:beautiful"
+  ],
+  "sentence": "The road over Valdresflya intersects just past the beautiful Nedre Leirungen lake."
+ },
+ {
+  "id": "wsj23/22337034",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:news - weekly"
+  ],
+  "sentence": "The news-weekly has faced heightened competition from rival Time magazine and a relatively flat magazine advertising market."
+ },
+ {
+  "id": "ws214/1000009001780",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:more explicit ,"
+  ],
+  "sentence": "To make this more explicit, the challenge would be for the computer to be able to determine if it were interacting with a human or another computer."
+ },
+ {
+  "id": "petet/543",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:daily"
+  ],
+  "sentence": "Gannett's 83 daily and 35 non-daily newspapers reported a 3% increase in advertising and circulation revenue."
+ },
+ {
+  "id": "wsj23/22300008",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:finger - pointing"
+  ],
+  "sentence": "The finger-pointing has already begun."
+ },
+ {
+  "id": "wsj23/22347028",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:present ,"
+  ],
+  "sentence": "He concluded his remarks by quoting, emotionally and at some length, according to those present, the late Martin Luther King's famous \"I Have a Dream\" speech from the 1963 March on Washington."
+ },
+ {
+  "id": "cb/3220",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:large"
+  ],
+  "sentence": "It's one thing to observe in the large that the bazaar style greatly accelerates debugging and code evolution."
+ },
+ {
+  "id": "wsj23/22351048",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:past"
+  ],
+  "sentence": "That's such a departure from the past that many in the industry are skeptical CNN will follow through with its investigative commitment, especially after it sees the cost of producing in-depth pieces."
+ },
+ {
+  "id": "wsj23/22346013",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:past"
+  ],
+  "sentence": "But on average, Manhattan retail rents have dropped 10% to 15% in the past six months alone, experts say."
+ },
+ {
+  "id": "wsj23/22366043",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:affluent"
+  ],
+  "sentence": "Many of the affluent aren't comfortable with themselves, either."
+ },
+ {
+  "id": "wsj23/22337010",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:daily"
+  ],
+  "sentence": "Gannett's 83 daily and 35 non-daily newspapers reported a 3% increase in advertising and circulation revenue."
+ },
+ {
+  "id": "jhu/3035652",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:precipitous"
+  ],
+  "sentence": "The trail continues further into the valley, and you should also allow yourself a side trip to the impressive Vettisfossen before you cross Utla on a bridge and set to the precipitous Brendeteigen."
+ },
+ {
+  "id": "ws214/1000009000430",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:earlier"
+  ],
+  "sentence": "If a keyword is not found, ELIZA responds with either a generic response or by repeating one of the earlier comments."
+ },
+ {
+  "id": "cb/7410",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:unrelated to the unix"
+  ],
+  "sentence": "Examples of successful open-source, bazaar development predating the Internet explosion and unrelated to the Unix and Internet traditions have existed."
+ },
+ {
+  "id": "ws214/1000008800860",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:right ."
+  ],
+  "sentence": "Translation of ⌊>literary works>⌋ (⌊>novel>⌋s, ⌊>short stories>⌋, ⌊>plays>⌋, ⌊>poems>⌋, etc.) is considered a literary pursuit in its own right."
+ },
+ {
+  "id": "petet/312",
+  "status": "gained",
+  "rule spans": [
+   "n_aj-hum_c:undone ."
+  ],
+  "sentence": "Somebody could be done the undone."
+ },
+ {
+  "id": "rondane/3301055",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:more mysterious and impressive ."
+  ],
+  "sentence": "By twilight it seemed all the more mysterious and impressive."
+ },
+ {
+  "id": "jhk/3035721",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:public ."
+  ],
+  "sentence": "Hurrungane is a wilderness area in Jotunheimen National Park with the least accommodation possible for the public."
+ },
+ {
+  "id": "wsj23/22300052",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:average"
+  ],
+  "sentence": "At 3:30 p.m., at the end of the \"cooling off\" period, the average was down 114.76 points."
+ },
+ {
+  "id": "cb/6600",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:social"
+  ],
+  "sentence": "Apparently worthy goals, all of these; but under the open-source model, and in its surrounding social context, they can begin to seem strangely irrelevant."
+ },
+ {
+  "id": "cb/1860",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-hum_c:most commonly used"
+  ],
+  "sentence": "POP3 is the most commonly used of the post-office server protocols, but not the only one."
+ },
+ {
+  "id": "wsj23/22367014",
+  "status": "gained",
+  "rule spans": [
+   "n_aj-hum_c:“ dangerous ."
+  ],
+  "sentence": "Introducing pool, argued Councilwoman Riley Reinker, would be \"dangerous."
+ },
+ {
+  "id": "wsj23/22306012",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:close"
+  ],
+  "sentence": "Some shareholders have held off until today because any fund exchanges made after Friday's close would take place at today's closing prices."
+ },
+ {
+  "id": "cb/3540",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:less likely"
+  ],
+  "sentence": "The more subtle and complex the bug, the less likely that skill will be able to guarantee the relevance of that sample."
+ },
+ {
+  "id": "rondane/3300703",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:cheese - making"
+  ],
+  "sentence": "The term støl refers to a summer farm where herds graze and milking and cheese-making is done."
+ },
+ {
+  "id": "rondane/3301162",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-abs_c:described here ."
+  ],
+  "sentence": "Also, if you tend to get dizzy when looking down, you should consider walking it in the opposite direction of that described here."
+ },
+ {
+  "id": "rondane/3300247",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:smaller"
+  ],
+  "sentence": "The wildlife in Jotunheimen and Rondane includes rabbit, red fox, arctic fox, lynx, wolverine and various smaller animals (mice, weasels, lemmings) as well as different birds such as sparrow and eagle."
+ },
+ {
+  "id": "ws213/1000008300510",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-abs_c:set"
+  ],
+  "sentence": "The set of basic statistical skills (and skepticism) needed by people to deal with information in their everyday lives is referred to as ⌊>statistical literacy>⌋."
+ },
+ {
+  "id": "wsj23/22366036",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:super - rich ."
+  ],
+  "sentence": "Unlike most studies of the affluent market, this survey excluded the super-rich."
+ },
+ {
+  "id": "wsj23/22377034",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:objective . )"
+  ],
+  "sentence": "(Of course, we've also got a judiciary that seeks the same objective.)"
+ },
+ {
+  "id": "wsj23/22365002",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-abs_c:generally considered an industry bellwether ."
+  ],
+  "sentence": "Take Microsoft Corp., the largest maker of personal computer software and generally considered an industry bellwether."
+ },
+ {
+  "id": "ws213/1000007801360",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-abs_c:also spoken by hispanic american resident populations ."
+  ],
+  "sentence": "It now only exists as an influence on the local native languages and also spoken by ⌊>Hispanic American>⌋ resident populations."
+ },
+ {
+  "id": "ws213/1000008300490",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:non - expert"
+  ],
+  "sentence": "Even when statistics is correctly applied, the results can be difficult for the non-expert to interpret."
+ },
+ {
+  "id": "rondane/3300215",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:most common"
+  ],
+  "sentence": "Trains from throughout Europe arrive several times a day at the Oslo Sentrum and the Gardmoen International Airport train stations, the two most common terminus for international trains arriving in Norway."
+ },
+ {
+  "id": "ws213/1000008400490",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-abs_c:left",
+   "n_pas-hum_c:left )"
+  ],
+  "sentence": "NP\\S is read as \" a category that searches to the left (indicated by \\) for a NP (the element on the left) and outputs a sentence (the element on the right)\"."
+ },
+ {
+  "id": "cb/7380",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-hum_c:noted"
+  ],
+  "sentence": "In Programming Pearls, the noted computer-science aphorist Jon Bentley comments on Brooks's observation with ``If you plan to throw one away, you will throw away two.''."
+ },
+ {
+  "id": "cb/4860",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:list kept ,"
+  ],
+  "sentence": "The unexpected use for multidrop fetchmail is to run mailing lists with the list kept, and alias expansion done, on the client side of the Internet connection."
+ },
+ {
+  "id": "ws214/1000008801120",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:Elizabethan"
+  ],
+  "sentence": "⌊>France>⌋'s ⌊/⌊>Pléiade>⌋/⌋, ⌊>England>⌋'s ⌊>Tudor>⌋ poets, and the ⌊>Elizabethan>⌋ translators adapted themes by ⌊>Horace>⌋, ⌊>Ovid>⌋, ⌊>Petrarch>⌋ and modern Latin writers, forming a new poetic style on those models."
+ },
+ {
+  "id": "cb/8370",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-abs_c:input to those who decide"
+  ],
+  "sentence": "Further, the SNAFU principle predicts in authoritarian organizations a progressive disconnect between decision-makers and reality, as more and more of the input to those who decide tends to become pleasant lies."
+ },
+ {
+  "id": "rondane/3301064",
+  "status": "gained",
+  "rule spans": [
+   "n_aj-hum_c:less slack",
+   "n_aj-abs_c:faster"
+  ],
+  "sentence": "We were to proceed in a single line not letting the rope touch ground, since should anyone fall into a crevasse the less slack there was the faster we could brace to stop their fall."
+ },
+ {
+  "id": "cb/6140",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:basic"
+  ],
+  "sentence": "Voluntary cultures that work this way are not actually uncommon; one other in which I have long participated is science fiction fandom, which unlike hackerdom has long explicitly recognized ``egoboo'' (ego-boosting, or the enhancement of one's reputation among other fans) as the basic drive behind volunteer activity."
+ },
+ {
+  "id": "cb/4470",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:moral ?"
+  ],
+  "sentence": "The moral?"
+ },
+ {
+  "id": "wsj23/22379042",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:public"
+  ],
+  "sentence": "\"We were just starting to get the public's confidence back,\" lamented Mr. Mullins of Dean Witter."
+ },
+ {
+  "id": "rondane/3300625",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:most beautiful"
+  ],
+  "sentence": "Enjoy a close encounter with western Norway's convoluted coastline, a landscape that has been called the most beautiful on Earth."
+ },
+ {
+  "id": "ws214/1000009001700",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:objective"
+  ],
+  "sentence": "A modification of the Turing test, where the objective or one or more of the roles have been reversed between computers and humans, is termed a ⌊>reverse Turing test>⌋."
+ },
+ {
+  "id": "rondane/3300433",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:plain ,"
+  ],
+  "sentence": "Crossing this plain, we then descend through woods to the valley of Haverdalen."
+ },
+ {
+  "id": "wsj23/22346024",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:recent"
+  ],
+  "sentence": "But, despite the recent softening, for many of these retailers there's still been too big a jump from the rental rates of the late 1970s, when their leases were signed."
+ },
+ {
+  "id": "tgk/3601121",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:free"
+  ],
+  "sentence": "Detailed schedule information is available upon calling the free number 177."
+ },
+ {
+  "id": "rondane/3300111",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:pack ready"
+  ],
+  "sentence": "Please have your pack ready upon arrival at Otta, any extra luggage will be safely stored and brought to you at the end of the trek."
+ },
+ {
+  "id": "wsj23/22366031",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:well - to - do"
+  ],
+  "sentence": "Careers Count Most For the Well-to-Do"
+ },
+ {
+  "id": "rondane/3301146",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:standard"
+  ],
+  "sentence": "In addition to the DNT accommodation, a few lodges run by private enterprise are available, the standard varies."
+ },
+ {
+  "id": "cb/2890",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:long"
+  ],
+  "sentence": "Thus the long release intervals, and the inevitable disappointment when long-awaited releases are not perfect."
+ },
+ {
+  "id": "cb/8470",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-hum_c:rather unfortunately - labeled concept of “ egoless programming ” ."
+  ],
+  "sentence": "Gerald M. Weinberg's The Psychology Of Computer Programming (New York, Van Nostrand Reinhold 1971) introduced the rather unfortunately-labeled concept of ``egoless programming''."
+ },
+ {
+  "id": "ws213/1000007801930",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:voiceless"
+  ],
+  "sentence": "⌊#The ⌊>voiced alveolar fricative>⌋ ⌊λ/z/¦/z/¦IPAλ⌋ which existed as a separate phoneme in medieval Spanish merged with its voiceless counterpart ⌊λ/s/¦/s/¦IPAλ⌋."
+ },
+ {
+  "id": "wsj23/22339010",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:ruling based"
+  ],
+  "sentence": "Mr. Andre issued the ruling based on a recommendation by Investment Canada."
+ },
+ {
+  "id": "rondane/3301294",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:only way to travel"
+  ],
+  "sentence": "In most of the more remote parts of Norway, the only way to travel public is to use bus."
+ },
+ {
+  "id": "wsj23/22361036",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:most popular ,"
+  ],
+  "sentence": "\"The trend is pretty well established now that local programs are the most popular, with American programs second,\" says Brian Wenham, a former director of programs for the British Broadcasting Corp."
+ },
+ {
+  "id": "wsj23/22351037",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:similar to its “ larry King Live ”"
+  ],
+  "sentence": "And it is exploring other original programs, similar to its \"Larry King Live\" and \"Crossfire\" talk shows, which executives hope will keep people tuned in."
+ },
+ {
+  "id": "ws213/1000007801240",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:un - recognised"
+  ],
+  "sentence": "In Africa, Spanish is official in the UN-recognised but Moroccan-occupied ⌊>Western Sahara>⌋ (co-official ⌊>Arabic>⌋) and ⌊>Equatorial Guinea>⌋ (co-official ⌊>French>⌋ and ⌊>Portuguese>⌋)."
+ },
+ {
+  "id": "cb/3990",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:high"
+  ],
+  "sentence": "Actually, when I revised in late May 1997 I found the list was beginning to lose members from its high of close to 300 for an interesting reason."
+ },
+ {
+  "id": "ws213/1000008301420",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:public"
+  ],
+  "sentence": "If various studies appear to contradict one another, then the public may come to distrust such studies."
+ },
+ {
+  "id": "wsj23/22314045",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:usual"
+  ],
+  "sentence": "But others came away thinking he had given something less than his usual straight-from-the-shoulder performance."
+ },
+ {
+  "id": "cb/6720",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:least able"
+  ],
+  "sentence": "Thoughtful managers have understood for a long time that if conventional software management's only function were to convert the least able from a net loss to a marginal win, the game might not be worth the candle."
+ },
+ {
+  "id": "rondane/3300570",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:tricky"
+  ],
+  "sentence": "It was just me and this tricky move."
+ },
+ {
+  "id": "wsj23/22338011",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:insensitivity ”"
+  ],
+  "sentence": "Against that backdrop, UAW Vice President Stephen P. Yokich, who recently became head of the union's GM department, issued a statement Friday blasting GM's \"flagrant insensitivity\" toward union members."
+ },
+ {
+  "id": "wsj23/22342012",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:high"
+  ],
+  "sentence": "Its high for the past year was $16.375 a share."
+ },
+ {
+  "id": "rondane/3300757",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:still quiet"
+  ],
+  "sentence": "The area is unspoiled and, compared to the Alps, still quiet and wild imho."
+ },
+ {
+  "id": "rondane/3300892",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:open ."
+  ],
+  "sentence": "We quickly put up the tents in the lee of a small hillside and cook for the first time in the open."
+ },
+ {
+  "id": "wsj23/22399021",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:collateral"
+  ],
+  "sentence": "The collateral is being sold by a thrift institution."
+ },
+ {
+  "id": "rondane/3301330",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:only light during the day"
+  ],
+  "sentence": "At these times, the only light during the day is a red coloured light around noon."
+ },
+ {
+  "id": "wsj23/22350015",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-abs_c:guaranteed circulation from 4.6 million"
+  ],
+  "sentence": "However, Time executives used the same explanation when in October 1988 the magazine cut its guaranteed circulation from 4.6 million to 4.3 million."
+ },
+ {
+  "id": "jhu/3046381",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:further out into the valley to heimste lundadalssætri ."
+  ],
+  "sentence": "The route goes along the eastern shore of Lundadalsvatnet and further out into the valley to heimste Lundadalssætri."
+ },
+ {
+  "id": "rondane/3300845",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-hum_c:deep"
+  ],
+  "sentence": "Gushing streams, rivers and waterfalls cascading down steep mountain sides or deep down in the valleys are the hallmarks of the area, especially the Stryn and Loen river systems."
+ },
+ {
+  "id": "wsj23/22376063",
+  "status": "changed",
+  "rule spans": [
+   "n_pas-hum_c:made investors uneasy"
+  ],
+  "sentence": "This has both made investors uneasy and the corporations more vulnerable.\""
+ },
+ {
+  "id": "wsj23/22377055",
+  "status": "changed",
+  "rule spans": [
+   "n_aj-abs_c:public"
+  ],
+  "sentence": "The subcommittee, Congress and the American public have every right to draw the adverse inference and to concur with Mr. Pierce's own belief that his testimony could help convict him of a crime."
+ }
+]

@@ -23,6 +23,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ORCA = os.path.join(HERE, '..')
@@ -80,12 +81,16 @@ def parse_one(args):
     try:
         with ace.ACEParser(dat, executable=ACE, cmdargs=['-1', '--timeout=60', '--max-chart-megabytes=4000',
                                                          '--max-unpack-megabytes=5000'], stderr=subprocess.DEVNULL) as p:
+            t0 = time.time()
             res = p.interact(sent)
+            t1 = time.time()
             rs = res.results()
             return {'readings': res.get('readings'), 'mrs': rs[0].get('mrs') if rs else None,
-                    'derivation': rs[0].get('derivation') if rs else None, 'error': res.get('error') or None}
+                    'derivation': rs[0].get('derivation') if rs else None, 'error': res.get('error') or None,
+                    'time': round(t1 - t0, 3)}
     except Exception as e:
-        return {'readings': None, 'mrs': None, 'derivation': None, 'error': f'{type(e).__name__}: {e}'[:200]}
+        return {'readings': None, 'mrs': None, 'derivation': None, 'error': f'{type(e).__name__}: {e}'[:200],
+                'time': None}
 
 
 def dev_sample(n, seed=7, split='dev'):
@@ -138,11 +143,35 @@ def report(a):
             else:
                 dev['changed'].append({'id': r['id'], 'sentence': r['sentence'], 'readings': [b['readings'], n['readings']],
                                        'first MRS same': same(b['mrs'], n['mrs']), 'errors': [b['error'], n['error']]})
-    res = {'motivating': mot, 'dev regression': dev}
+    # totals over the regression items (parse rate, failures gained/lost, time, memory/time-outs, new rule use)
+    items = [r for r in out.values() if r['kind'] == 'dev']
+    def failed(x):
+        return not x['mrs']
+    def resource(x):
+        e = (x.get('error') or '').lower()
+        return bool(e) and any(k in e for k in ('memory', 'megabytes', 'timeout', 'timed out', 'out of'))
+    rule_re = re.compile(a.rule) if a.rule else None
+    summary = {
+        'items': len(items),
+        'parsed base': sum(1 for r in items if not failed(r['base'])),
+        'parsed new': sum(1 for r in items if not failed(r['new'])),
+        'lost (parsed by base only)': sorted(r['id'] for r in items if not failed(r['base']) and failed(r['new'])),
+        'gained (parsed by new only)': sorted(r['id'] for r in items if failed(r['base']) and not failed(r['new'])),
+        'first MRS changed (both parsed)': sorted(r['id'] for r in items if not failed(r['base']) and not failed(r['new'])
+                                                  and not same(r['base']['mrs'], r['new']['mrs'])),
+        'time base s': round(sum(r['base'].get('time') or 0 for r in items), 1),
+        'time new s': round(sum(r['new'].get('time') or 0 for r in items), 1),
+        'resource failures base': sum(1 for r in items if resource(r['base'])),
+        'resource failures new': sum(1 for r in items if resource(r['new'])),
+        'new rule in best reading': sorted(r['id'] for r in items if rule_re and r['new']['derivation']
+                                           and rule_re.search(r['new']['derivation'])),
+    }
+    res = {'summary': summary, 'motivating': mot, 'dev regression': dev}
     json.dump(res, open(a.out or os.path.join(ORCA, 'analysis/diagnosis/gaps1/proposals-test.json'), 'w'), indent=1, ensure_ascii=False)
     for m in mot:
         print(f"{m['id']:18} {str(m['readings before']):>5} -> {str(m['readings after']):>5}  {'uses proposal' if m['uses a proposal'] else ''}")
     print('dev', dev['n'], 'unchanged', dev['same readings and first MRS'])
+    print(json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in summary.items()}, indent=1))
     for c in dev['changed'][:20]:
         print('  changed', c['id'], c['readings'], c['first MRS same'], c['sentence'][:70])
 
@@ -157,6 +186,7 @@ def main():
     ap.add_argument('--new', help='grammar image with the changes (default BUILD/erg-proposals.dat)')
     ap.add_argument('--split', default='dev', help='profiles-2025 split for the regression sample')
     ap.add_argument('--out', help='report file (default analysis/diagnosis/gaps1/proposals-test.json)')
+    ap.add_argument('--rule', help='report: regex for rule names whose use in the new best reading is counted')
     a = ap.parse_args()
     os.makedirs(a.build, exist_ok=True)
     {'build': build, 'parse': parse, 'report': report}[a.cmd](a)

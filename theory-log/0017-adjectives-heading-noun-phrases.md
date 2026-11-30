@@ -89,8 +89,29 @@ on the predicative-only, attributive-only and *how* items if Arnold & Spencer's 
 survey's numbers suggest both variants recover the human-plural cases equally. Listed entries with lexicalized
 meanings (*the faithful*, *the elect*, *the few*) stay listed.
 
+Result (30 November 2026; TDL, suite, tables and per-item results in `data/erg-proposals/the-adjective/`). c1 is a
+sibling of the partitive rules whose daughter is a positive adjective as it stands before a noun (`PRD -`, `LEX +`),
+with `generic_entity` semantics and number left open. c2 has four rules from predicative phrases (`PRD +` adjective
+phrases and passive VPs, empty `QUE`) to a definite N-bar, human plural with `person` or abstract singular with
+`thing`. In both, an adjective with a listed nominal entry feeds the rule only when modified, so *the poor* keeps
+`poor_n1`. Both variants recover the productive cases the status quo misses, on the suite and on the family-A
+sentences. On the items where the analyses differ, the result follows Arnold & Spencer wherever the ERG's lexicon
+marks the distinction: only c2 builds *The well were sent home.*, *The worried well crowd the clinics.* and *The
+compulsively addicted to chocolate need help.*, and only c2 rejects *The mere were ignored.* and *The utter were
+shocked.* The prediction fails for the *how* items: the ERG's *how* and *however* in these strings are non-WH
+entries, so an empty-WH condition does not block *The how ambitious are happy.* Neither variant knows which
+adjectives allow which reading, so number agreement and *The wide arose.* come out wrong in both, and c2's choice
+between the human and the abstract rule is arbitrary because the ranking model has no features for new rules. On
+Redwoods dev and test both variants change a small number of first readings, none of them to the gold analysis,
+lose a few long items to memory limits and cost parse time.
+
 ## Status
 
 Open. Investigated 30 November 2026 (grammar, literature, usage); rule variants not yet implemented. Dan
 Flickinger, who wrote the restriction, is retired; asking him why plain adjectives are excluded is noted for
 later, with no answer expected.
+
+Variants implemented and tested 30 November 2026 (`data/erg-proposals/the-adjective/README.md`). Recommendation:
+c2, in Orca's grammar copy and only where the tagger predicts it, with the listed entries kept. Not ready for an
+ERG baseline: it first needs ranking data for the human/abstract choice (or a lexical restriction on the two
+readings), a block for the non-WH *how* and *however*, and a decision on passive participles such as *alleged*.

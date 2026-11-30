@@ -1,0 +1,40 @@
+;;; -*- Mode: tdl; Coding: utf-8; -*-
+;;;
+;;; O118 (Orca, not ERG): "the + adjective" nominals.  Shared by variants c1
+;;; and c2.  Loaded in the :type block of english.tdl, after ctype.tdl.
+;;;
+;;; What: two flags on adjective heads that tell the new rules whether the
+;;; adjective already has a listed nominal entry.
+;;;   --NOMJ-H  hasmod on adjectives whose ORTH also has a listed
+;;;             n_-_c-pl-def_le entry (human plural: poor_n1, rich_n2, ...)
+;;;   --NOMJ-A  hasmod on adjectives whose ORTH also has a listed
+;;;             n_-_m-def_le entry (abstract mass: inevitable_n1, ...)
+;;; Every other adjective leaves both flags at xmod (unconstrained).
+;;;
+;;; Why: to avoid two analyses of |the poor| (listed noun _poor_n_1 and the
+;;; new rule).  Each new rule identifies its daughter's MODIFD with the flag
+;;; for its reading, so a flagged adjective cannot feed the rule bare
+;;; (notmod and hasmod do not unify) but can when it is modified (lmod is a
+;;; subtype of hasmod): |*the poor| via the rule, but |the desperately poor|
+;;; via the rule, which no listed entry covers.  The listed entries
+;;; themselves are kept unchanged.
+;;;
+;;; The flags are set on the adjective lexical entries by
+;;; scripts/the_adjective_variants.py (build), which appends
+;;; & [ SYNSEM [ LOCAL.CAT.HEAD.--NOMJ-H hasmod, MODIFD notmod ] ] to each
+;;; such entry in the copy's lexicon.tdl (MODIFD notmod because adjective
+;;; words otherwise leave MODIFD open, so the bare word would pass).
+;;; attr_adj_lexrule (j_att_dlr: |rich| without its optional complement, as
+;;; an attributive adjective) builds a new HEAD, so the addendum below copies
+;;; the flags from its daughter.  Participles made by lexical rules from verbs
+;;; (|the wounded|, |the injured|) cannot be flagged this way, so for the listed
+;;; participles without an adjective entry the duplicate remains.
+;;;
+;;; Source: Orca roadmap O118; theory-log/0017-adjectives-heading-noun-phrases.md
+
+adj_or_intadj :+ [ --NOMJ-H xmod,
+                   --NOMJ-A xmod ].
+
+attr_adj_lexrule :+
+  [ SYNSEM.LOCAL.CAT.HEAD [ --NOMJ-H #h, --NOMJ-A #a ],
+    DTR.SYNSEM.LOCAL.CAT.HEAD [ --NOMJ-H #h, --NOMJ-A #a ] ].

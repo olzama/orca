@@ -1,0 +1,161 @@
+;;; -*- Mode: tdl; Coding: utf-8; -*-
+;;;
+;;; O118 variant c2 (Orca, not ERG): an Arnold & Spencer (2015) style
+;;; construction, expressed in ERG terms.  Loaded in the :type block of
+;;; english.tdl after flags.tdl; the rule instances are in c2-rules.tdl.
+;;;
+;;; What: a non-headed unary rule from a PREDICATIVE phrase to an N-bar whose
+;;; specifier is still to be found.  Arnold & Spencer's nominal-adj-ph (HPSG
+;;; 2015, ex. 56): the daughter is a predicative AP with an unsaturated
+;;; subject and empty WH; the mother is a noun, [DEF +, NUM pl], SPR <[ ]>,
+;;; whose index is the AP's subject index, with RESTR {soa(AP), people_gen(x)}.
+;;; They leave the abstract singular (|the unexpected|) open; here a sister
+;;; rule builds it (singular mass, thing_rel).
+;;;
+;;; ERG terms chosen:
+;;; - Daughter.  "Predicative" is the ERG's HEAD.PRD +, the value the copula's
+;;;   complement has.  Two daughters:
+;;;     adjective phrase  HEAD adj & [ PRD + ], SUBJ < > (ERG adjectives keep
+;;;                       their subject in XARG, not on SUBJ)
+;;;     passive VP        HEAD verb & [ VFORM pas, PRD + ], SUBJ < synsem >
+;;;                       (in the ERG a predicative participle, |they were
+;;;                       oppressed|, is a passive verb, and the participle
+;;;                       adjectives made by v_j-nb-pas-tr_dlr are PRD -,
+;;;                       attributive only, so without this daughter c2 would
+;;;                       lose |the oppressed|, |the wounded|, |the rescued|)
+;;;   Both with COMPS < > (so complements are allowed inside: |the addicted to
+;;;   chocolate|), NONLOC.QUE.LIST < > (Arnold & Spencer's empty WH: blocks
+;;;   |*the how rich| with WH |how|), REL and SLASH empty, untensed.
+;;;   The nominal's index is the daughter's XARG (the AP's subject index; for
+;;;   the passive VP, the passive subject = the patient).
+;;; - Mother.  HEAD partn with MIN part_nc_rel, like the ERG's partitive
+;;;   N-bars (|the oldest|, |the red one|).  partn is the ERG's head type for
+;;;   a nominal built by rule without a noun word; it is a noun type
+;;;   (basic_noun), takes determiners, pre-head adjectives (|the worried
+;;;   well|), relative clauses and PPs like any N-bar, and is kept out of
+;;;   N-N compounds and appositions (DPF 03-may-04 in syntax.tdl), which is
+;;;   where a HEAD noun version (Orca's earlier draft o118-the-adjective.tdl)
+;;;   produced spurious readings.  SPR: one obligatory overt determiner with
+;;;   --MIN def_q_rel: |the|, the demonstratives and the possessives
+;;;   (demonstrative_q_rel and def_poss_q_rel are subtypes of def_q_rel in
+;;;   fundamentals.tdl): |Asia's newly rich|.  Unlike the partitive family,
+;;;   the specifier is not required to be LEX + (in the suite this makes no
+;;;   difference: the possessive phrase passes LEX + in c1 too).  Arnold &
+;;;   Spencer's DEF + is this definite specifier; no quantifiers (|*all very
+;;;   poor|), no articles |a|.
+;;; - Number.  Human rule: PN 3p, DIV + (plural count, as n_-_c-pl-def_le).
+;;;   Abstract rule: PN 3s, DIV + (mass, as n_-_m-def_le).
+;;; - Semantics.  person_rel (human) or thing_rel (abstract) on the index,
+;;;   plus the daughter's own EPs with ARG1 (passive: ARG2) bound to that
+;;;   index, all under one label:
+;;;     |the obscenely rich| = _the_q(x, person(x) & _obscene_a_1(e',e) & _rich_a_in(e,x))
+;;;   person_rel and thing_rel are the ERG's predicates for |someone| and
+;;;   |something| (fundamentals.tdl: person_rel, thing_rel := norm_nom_rel),
+;;;   so the MRS says "people who are rich" and "that which is unexpected",
+;;;   Arnold & Spencer's people_gen.  generic_entity_rel (as in c1) is
+;;;   documented as a cue that anaphora resolution is needed
+;;;   (ErgSemantics_ImplicitNominals), which is wrong for the generic human
+;;;   reading, and it does not separate the human from the abstract reading.
+;;; - Double analyses with listed entries.  The adjective daughter's MODIFD is
+;;;   identified with the flag of flags.tdl for the rule's reading, so an
+;;;   adjective with a listed n_-_c-pl-def_le entry feeds the human rule only
+;;;   when modified (|the desperately poor|), and one with a listed
+;;;   n_-_m-def_le entry likewise for the abstract rule.  The other reading
+;;;   stays open (|the real| has a listed human plural only, so the abstract
+;;;   rule gives |the real and the simulated|).  Passive participles cannot be
+;;;   flagged, so |the wounded| (listed wounded_n1) has both analyses.  No
+;;;   ranking weights are added: the parse-ranking model has no features for
+;;;   the new rules.
+;;;
+;;; Source: Arnold, Doug & Andrew Spencer. 2015. A constructional analysis for
+;;; the skeptical. HPSG 22, 41-60 (ex. 56); ERG 2025 syntax.tdl partitive
+;;; family for the mother; Orca roadmap O118.
+
+the_adj_nominal_phrase := unary_phrase & phrasal &
+  [ SYNSEM [ LOCAL [ CAT [ HEAD partn & [ MOD < >,
+                                          POSS -,
+                                          --BARE -,
+                                          MINORS [ MIN part_nc_rel,
+                                                   ALTMIN explicit_q_rel & abstract_q_rel ] ],
+                           VAL [ SUBJ < >,
+                                 SPR < canonical_synsem & expressed_synsem &
+                                       [ --MIN def_q_rel,
+                                         LOCAL [ CAT [ HEAD det,
+                                                       VAL [ SPR *olist*,
+                                                             COMPS < > ] ],
+                                                 AGR #index ],
+                                         NONLOC.REL.LIST < >,
+                                         OPT - ] >,
+                                 COMPS < >,
+                                 SPEC < anti_synsem_min >,
+                                 SPCMPS < > ],
+                           HC-LEX -,
+                           HS-LEX -,
+                           --SLASHED.BOOL #slashed ],
+                     CONT nom-obj & [ HOOK #hook ],
+                     CONJ cnil,
+                     AGR #index ],
+             NONLOC [ SLASH.LIST #slash,
+                      REL.LIST < > ],
+             MODIFD notmod,
+             PUNCT #punct ],
+    ARGS < [ SYNSEM [ LOCAL [ CAT [ VAL [ COMPS < >,
+                                          SPR *olist* ],
+                                    --SLASHED.BOOL #slashed ],
+                              CONJ cnil,
+                              CONT.HOOK [ LTOP #nhand,
+                                          INDEX event & [ E.TENSE no_tense ],
+                                          XARG #index ] ],
+                      NONLOC [ SLASH.LIST #slash,
+                               REL.LIST < >,
+                               QUE.LIST < > ],
+                      PUNCT #punct &
+                            [ LPUNCT lital_or_pair_or_comma_or_no_punct,
+                              RPUNCT comma_or_rbc_or_clause_or_pair_or_no_punct ] ] ] >,
+    ORTH [ FROM #from, TO #to ],
+    C-CONT [ HOOK #hook & [ LTOP #nhand,
+                            INDEX #index & nonconj_ref-ind ],
+             RELS <! [ LBL #nhand,
+                       ARG0 #index,
+                       CFROM #from, CTO #to ] !>,
+             HCONS <! !>,
+             ICONS <! !> ] ].
+
+;; Readings: human plural and abstract singular.
+the_adj_nominal_hum_phrase := the_adj_nominal_phrase &
+  [ C-CONT [ HOOK.INDEX.PNG [ PN 3p ],
+             RELS.LIST.FIRST.PRED person_rel ],
+    SYNSEM.LOCAL.AGR.DIV + ].
+
+the_adj_nominal_abs_phrase := the_adj_nominal_phrase &
+  [ C-CONT [ HOOK.INDEX.PNG [ PN 3s ],
+             RELS.LIST.FIRST.PRED thing_rel ],
+    SYNSEM.LOCAL.AGR.DIV + ].
+
+;; Daughters: predicative adjective phrase, or passive VP.
+the_adj_nominal_aj_phrase := the_adj_nominal_phrase &
+  [ ARGS < [ SYNSEM [ LOCAL.CAT [ HEAD adj & [ PRD + ],
+                                  VAL.SUBJ < > ] ] ] > ].
+
+the_adj_nominal_pas_phrase := the_adj_nominal_phrase &
+  [ ARGS < [ SYNSEM.LOCAL.CAT [ HEAD verb & [ VFORM pas,
+                                              PRD + ],
+                                VAL.SUBJ < synsem > ] ] > ].
+
+n_aj-hum_rule := the_adj_nominal_hum_phrase & the_adj_nominal_aj_phrase & rule &
+  [ ARGS < [ SYNSEM [ LOCAL.CAT.HEAD.--NOMJ-H #mod,
+                      MODIFD #mod ] ] > ].
+
+n_aj-abs_rule := the_adj_nominal_abs_phrase & the_adj_nominal_aj_phrase & rule &
+  [ ARGS < [ SYNSEM [ LOCAL.CAT.HEAD.--NOMJ-A #mod,
+                      MODIFD #mod ] ] > ].
+
+n_pas-hum_rule := the_adj_nominal_hum_phrase & the_adj_nominal_pas_phrase & rule.
+
+n_pas-abs_rule := the_adj_nominal_abs_phrase & the_adj_nominal_pas_phrase & rule.
+
+;; ctypes for the new constructions (as in ctype.tdl)
+najh := unary_ctype. ;; n_aj-hum_c (O118 c2)
+naja := unary_ctype. ;; n_aj-abs_c (O118 c2)
+npsh := unary_ctype. ;; n_pas-hum_c (O118 c2)
+npsa := unary_ctype. ;; n_pas-abs_c (O118 c2)

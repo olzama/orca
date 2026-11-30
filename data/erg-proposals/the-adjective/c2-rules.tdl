@@ -1,0 +1,32 @@
+;;; -*- Mode: tdl; Coding: utf-8; -*-
+;;;
+;;; O118 variant c2: rule instances (loaded in the :instance :status rule
+;;; block of english.tdl, after constructions.tdl).  Types in c2.tdl.
+
+n_aj-hum_c := n_aj-hum_rule &
+"""
+Human plural nominal from predicative AP (O118 c2, Orca)
+<ex>[The obscenely rich] are getting richer.
+"""
+  [ RNAME najh ].
+
+n_aj-abs_c := n_aj-abs_rule &
+"""
+Abstract singular nominal from predicative AP (O118 c2, Orca)
+<ex>[The unexpected] happened.
+"""
+  [ RNAME naja ].
+
+n_pas-hum_c := n_pas-hum_rule &
+"""
+Human plural nominal from passive VP (O118 c2, Orca)
+<ex>[The oppressed] rose up.
+"""
+  [ RNAME npsh ].
+
+n_pas-abs_c := n_pas-abs_rule &
+"""
+Abstract singular nominal from passive VP (O118 c2, Orca)
+<ex>[The expected] happened.
+"""
+  [ RNAME npsa ].

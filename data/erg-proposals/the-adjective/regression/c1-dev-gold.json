@@ -1,0 +1,253 @@
+{
+ "items": 35,
+ "with gold": 23,
+ "base = gold": 11,
+ "new = gold": 0,
+ "rows": [
+  {
+   "id": "ecpa/2282409",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "the Digital Elph S100 has been recommend to me."
+  },
+  {
+   "id": "ws212/1000007202580",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "⌊•⌊#Ghent University, Belgium: ⌊> Master of Marketing Analysis>⌋, an 8-month advanced master degree taught in English with strong emphasis on applications of predictive analytics in Analytical CRM.#⌋•⌋"
+  },
+  {
+   "id": "ws212/1000007401180",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "The ⌊>yer>⌋s <ъ> and <ь> originally indicated the pronunciation of ⌊/ultra-short/⌋ or ⌊/reduced/⌋ ⌊λ/ŭ/¦/ŭ/¦IPAλ⌋, ⌊λ/ĭ/¦/ĭ/¦IPAλ⌋."
+  },
+  {
+   "id": "ws212/1000007202040",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "There are two types of training in neural networks used by different networks, ⌊>supervised>⌋ and ⌊>unsupervised>⌋ training, with supervised being the most common one."
+  },
+  {
+   "id": "ecpa/2217508",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "looking for IBM Thinkpad you had in the past"
+  },
+  {
+   "id": "ws212/1000007600640",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false,
+   "sentence": "⌊#Let x = x + y; (early ⌊>BASIC>⌋)#⌋"
+  },
+  {
+   "id": "ws212/1000007400020",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "⌊∗Russian∗⌋ (⌊>⌊λрусский язык¦ru¦русский язык¦Langλ⌋>⌋ ⌊↓(↓⌋⌊>⌊↓help↓⌋>⌋⌊↓•↓⌋⌊>⌊↓info↓⌋>⌋⌊↓)↓⌋, ⌊>transliteration>⌋: ⌊/⌊λrusskiy yazyk¦ru¦ALA¦russkiy yazyk¦Translλ⌋/⌋, ⌊λ⌊↓Russian pronunciation:↓⌋ ⌊>[ˈruskʲɪj jɪˈzɨk>⌋]¦ˈruskʲɪj jɪˈzɨk¦IPA-ruλ⌋) is the most geographically widespread language of ⌊>Eurasia>⌋, the most widely spoken of the ⌊>Slavic languages>⌋, and the largest ⌊>native language>⌋ in ⌊>Europe>⌋."
+  },
+  {
+   "id": "ecpa/2234708",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "do you sell the sportstuff h20 playstation?"
+  },
+  {
+   "id": "ws212/1000007500070",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "With its origin in the ⌊>Georgetown>⌋ machine translation effort, SYSTRAN was one of the few machine translation systems to survive the major decrease of funding after the ⌊>ALPAC Report>⌋ of the mid-1960's."
+  },
+  {
+   "id": "ws212/1000007202480",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false,
+   "sentence": "Vendors such as ⌊>Stratavia>⌋ and their ⌊>Data Palette>⌋ product offer predictive analytics as part of their automation platform, predicting how resources will behave in the future and automate the environment accordingly."
+  },
+  {
+   "id": "ws212/1000007202180",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "There are a number of types of SVM such as linear, polynomial, sigmoid etc."
+  },
+  {
+   "id": "ecpa/2271008",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "Is the toshiba satellite laptop still begin sold on your website?"
+  },
+  {
+   "id": "ws212/1000007600280",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false,
+   "sentence": "⌊=The dynamic turn in semantics¦3=⌋"
+  },
+  {
+   "id": "ecpa/2237809",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false,
+   "sentence": "True?"
+  },
+  {
+   "id": "ecpa/2280908",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false,
+   "sentence": "do you sell the brand-new Siemens S40?"
+  },
+  {
+   "id": "ws212/1000007400400",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "Following the break-up of ⌊>1991>⌋, several of the newly independent states have encouraged their native languages, which has partly reversed the privileged status of Russian, though its role as the language of post-Soviet national intercourse throughout the region has continued."
+  },
+  {
+   "id": "ws212/1000007200470",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "This directly leads to higher profitability per customer and strengthening of the customer relationship."
+  },
+  {
+   "id": "ws212/1000007201950",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "In other cases, the underlying relationships can be very complex and the mathematical form of the dependencies unknown."
+  },
+  {
+   "id": "ecpa/2272908",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "searching for new laptop loaded with pentium 4 -"
+  },
+  {
+   "id": "ws212/1000007600770",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "In ⌊>psychology>⌋, ⌊/⌊>semantic memory>⌋/⌋ is memory for meaning, in other words, the aspect of memory that preserves only the ⌊/gist/⌋, the general significance, of remembered experience, while ⌊>episodic memory>⌋ is memory for the ephemeral details, the individual features, or the unique particulars of experience."
+  },
+  {
+   "id": "ws212/1000007600090",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "The degree to which a theorist subscribes to the literal-figurative distinction decreases as one moves from the ⌊>formal semantic>⌋, ⌊>semiotic>⌋, ⌊>pragmatic>⌋, to the ⌊>cognitive semantic>⌋ traditions."
+  },
+  {
+   "id": "ws212/1000007600610",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false,
+   "sentence": "For instance, the following statements use different syntaxes (languages), but result in the same semantic:"
+  },
+  {
+   "id": "ws212/1000007400920",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "Some of these features (e.g. a ⌊>debuccalized>⌋ or ⌊>lenited>⌋ ⌊λ/g/¦/g/¦IPAλ⌋ and palatalized final ⌊λ/tʲ/¦/tʲ/¦IPAλ⌋ in 3rd person forms of verbs) are also present in modern ⌊>Ukrainian>⌋, indicating either a linguistic continuum or strong influence one way or the other."
+  },
+  {
+   "id": "ws212/1000007400420",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "Similarly, in ⌊>Estonia>⌋, the Soviet-era immigrants and their Russian-speaking descendants constitute 25,6% of the country's current population and 58,6% of the native Estonian population is also able to speak Russian."
+  },
+  {
+   "id": "ecpa/2258809",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "Do you sell batteris or Toshiba satellites?"
+  },
+  {
+   "id": "ecpa/2216008",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false,
+   "sentence": "IBM Thinkpad needed."
+  },
+  {
+   "id": "ws212/1000007201570",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "The Normal distribution, being a symmetric distribution, takes positive as well as negative values, but duration by its very nature cannot be negative and therefore normality cannot be assumed when dealing with duration/survival data."
+  },
+  {
+   "id": "ws212/1000007401680",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false,
+   "sentence": "He was contradicted by the philologist Grot, who distinctly heard the s lengthened or doubled)."
+  },
+  {
+   "id": "ws212/1000007401940",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "Even modern readers of younger age may only experience slight difficulties understanding some words in Pushkin’s texts, since only few words used by Pushkin became archaic or changed meaning."
+  },
+  {
+   "id": "ws212/1000007400950",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "Also, the second palatalization of ⌊>velar>⌋s did not occur there, so the so-called ⌊∗ě²∗⌋ (from the Proto-Slavonic diphthong *ai) did not cause ⌊λ/k, g, x/¦/k, g, x/¦IPAλ⌋ to shift to ⌊λ/ʦ, ʣ, s/¦/ʦ, ʣ, s/¦IPAλ⌋; therefore where ⌊>Standard Russian>⌋ has ⌊∗ц∗⌋епь (\"chain\"), the form ⌊∗к∗⌋епь ⌊λ[kʲepʲ]¦[kʲepʲ]¦IPAλ⌋ is attested in earlier texts."
+  },
+  {
+   "id": "ws212/1000007401970",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "Political circumstances and Soviet accomplishments in military, scientific, and technological matters (especially cosmonautics), gave Russian a world-wide prestige, especially during the middle third of the twentieth century."
+  },
+  {
+   "id": "ws212/1000007201550",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false,
+   "sentence": "These techniques were primarily developed in the medical and biological sciences, but they are also widely used in the social sciences like economics, as well as in engineering (reliability and failure time analysis)."
+  },
+  {
+   "id": "ecpa/2239909",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false,
+   "sentence": "Fast."
+  },
+  {
+   "id": "ws212/1000007600100",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false,
+   "sentence": "The word ⌊/semantic/⌋ in its modern sense is considered to have first appeared in ⌊>French>⌋ as ⌊/sémantique/⌋ in ⌊>Michel Bréal>⌋'s 1897 book, ⌊/Essai de sémantique'./⌋"
+  },
+  {
+   "id": "ws212/1000007400710",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "It is also an official language of ⌊>Belarus>⌋, ⌊>Kazakhstan>⌋, ⌊>Kyrgyzstan>⌋, an unofficial but widely spoken language in ⌊>Ukraine>⌋ and the de facto official language of the ⌊>unrecognized>⌋ of ⌊>Transnistria>⌋, ⌊>South Ossetia>⌋ and ⌊>Abkhazia>⌋."
+  }
+ ]
+}
