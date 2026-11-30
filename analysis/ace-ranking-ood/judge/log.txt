@@ -1,0 +1,188 @@
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 300 of 300
+{
+ "candidates per domain": {
+  "news": 467,
+  "novels": 448,
+  "generated": 486
+ },
+ "items": 300,
+ "per domain": {
+  "generated": 100,
+  "novels": 100,
+  "news": 100
+ },
+ "seed": 90
+}
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+{
+ "by domain": {
+  "generated": {
+   "first": 63,
+   "second": 27,
+   "both": 6,
+   "neither": 4
+  },
+  "novels": {
+   "first": 55,
+   "neither": 12,
+   "second": 28,
+   "both": 5
+  },
+  "news": {
+   "both": 5,
+   "first": 52,
+   "second": 39,
+   "neither": 4
+  }
+ },
+ "by category": {
+  "word choice": {
+   "first": 45,
+   "second": 21,
+   "neither": 4,
+   "both": 4
+  },
+  "word sense": {
+   "first": 57,
+   "neither": 8,
+   "second": 31,
+   "both": 5
+  },
+  "modifier attachment": {
+   "first": 35,
+   "both": 6,
+   "second": 23,
+   "neither": 3
+  },
+  "argument structure": {
+   "second": 8,
+   "first": 12,
+   "neither": 2,
+   "both": 1
+  },
+  "structural predicate": {
+   "second": 11,
+   "first": 20,
+   "neither": 3
+  },
+  "scope or label only": {
+   "first": 1
+  }
+ },
+ "cost_usd": 5.1
+}

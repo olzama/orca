@@ -1,0 +1,14 @@
+{
+ "candidates per domain": {
+  "news": 467,
+  "novels": 448,
+  "generated": 486
+ },
+ "items": 300,
+ "per domain": {
+  "generated": 100,
+  "novels": 100,
+  "news": 100
+ },
+ "seed": 90
+}
