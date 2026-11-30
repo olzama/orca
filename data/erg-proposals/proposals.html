@@ -1,0 +1,175 @@
+<title>ERG Lexicon Proposals</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column; one block per proposal: sentence, entry, before/after, notes */
+:root{
+  --bg:#f7f8f6; --fg:#1d2420; --muted:#56615a; --line:#d9ded9; --card:#ffffff; --code:#eef1ee; --accent:#2c5d8f;
+  --sans:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141917; --fg:#e4e9e5; --muted:#9aa59e; --line:#2c3531; --card:#1b2220; --code:#222b28; --accent:#8db8e6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141917; --fg:#e4e9e5; --muted:#9aa59e; --line:#2c3531; --card:#1b2220; --code:#222b28; --accent:#8db8e6; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:15px;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding-block:32px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:32px}
+h1{font-size:1.75rem;margin:0;text-wrap:balance}
+h2{font-size:1.2rem;margin:0;text-wrap:balance}
+h3{font-size:1rem;margin:0;font-family:var(--mono);font-weight:500;color:var(--accent)}
+p,li{max-width:70ch}
+p{margin:0}
+ul{margin:0;padding-left:1.2em;display:grid;gap:4px}
+section{display:grid;gap:14px}
+.prop{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 18px;display:grid;gap:10px;min-width:0}
+.ex{font-style:italic}
+pre{margin:0;background:var(--code);border-radius:4px;padding:10px 12px;overflow-x:auto;font-family:var(--mono);font-size:.82rem;line-height:1.45}
+code{font-family:var(--mono);font-size:.86em}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:.92rem}
+.facts dt{color:var(--muted)} .facts dd{margin:0;min-width:0}
+.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--line)}
+th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td.n{text-align:right}
+.muted{color:var(--muted)}
+</style>
+<main>
+<header style="display:grid;gap:10px">
+  <h1>ERG Lexicon Proposals</h1>
+  <p>Six lexical entries and three changes of lexical type that we propose for the English Resource Grammar, each with the sentence that motivated it and how ACE parses that sentence with and without the change.</p>
+</header>
+
+<section>
+<h2>Where these come from</h2>
+<p>Orca is a parser that predicts an ERG derivation for a sentence with a neural tagger and then rebuilds that derivation in the grammar by unification. When the rebuilt derivation fails, the failure names the lexical entry, rule and feature path involved. We looked at sentences that ACE with the ERG 2025 either does not parse or parses without an analysis the treebank accepts, and diagnosed each failure: a tagging error, ungrammatical input, a missing construction, or a missing lexical entry. This page lists the missing lexical entries that held up.</p>
+<p>The sentences come from two sources: customer emails in the Redwoods ECPA profiles that have no gold analysis (ids such as <code>ecpa/2237908</code>), and sentences written to test the grammar on varied text (ids starting with <code>gen</code>).</p>
+<p>Testing: each entry is modeled on an existing ERG entry, added to a copy of the ERG 2025 (tag <code>2025</code>), compiled with ACE 0.9.34, and checked on its sentence and on the Redwoods dev and test profiles. New entries have no features in the parse-ranking model, which can change which reading ranks first.</p>
+</section>
+
+<section>
+<h2>New entries</h2>
+
+<div class="prop">
+  <h3>gig_n2</h3>
+  <p class="ex">I need a laptop with a couple gigs of storage and space for 512K of memory. <span class="muted">(ecpa/2237908)</span></p>
+  <p class="ex">… DVD drive, 17" monitor, and 20 gig or bigger disk drive. <span class="muted">(ecpa/2224708)</span></p>
+<pre>gig_n2 := n_pp_c-of_le &
+ [ ORTH &lt; "gig" &gt;,
+   SYNSEM [ LKEYS.KEYREL.PRED "_gig_n_of_rel",
+            PHON.ONSET con ] ].</pre>
+  <dl class="facts">
+    <dt>Modeled on</dt><dd><code>meg_n1</code> (<i>a 20 meg disk</i>, <i>a couple megs</i>)</dd>
+    <dt>Without it</dt><dd>Both sentences parse, but only with the existing <i>gig</i> entries: <code>gig_v1</code> in the first (<i>gigs</i> as a verb), <code>gig_n1</code> (a performance) in the second.</dd>
+    <dt>With it</dt><dd>The first-ranked reading uses <code>gig_n2</code> in both.</dd>
+    <dt>Question</dt><dd>Its own predicate, as for <i>meg</i>, or <code>_gigabyte_n_of_rel</code>?</dd>
+  </dl>
+</div>
+
+<div class="prop">
+  <h3>vegan_a1</h3>
+  <p class="ex">Is the sauce vegan or merely vegetarian? <span class="muted">(gen-round2/1501)</span></p>
+<pre>vegan_a1 := aj_-_i_le &
+ [ ORTH &lt; "vegan" &gt;,
+   SYNSEM [ LKEYS.KEYREL.PRED "_vegan_a_1_rel",
+            PHON.ONSET con ] ].</pre>
+  <dl class="facts">
+    <dt>Modeled on</dt><dd><code>vegetarian_a1</code></dd>
+    <dt>Without it</dt><dd>No parse.</dd>
+    <dt>With it</dt><dd>24 readings.</dd>
+  </dl>
+</div>
+
+<div class="prop">
+  <h3>reveler_n1</h3>
+  <p class="ex">The festival of Holi, celebrated across India and Nepal, marks the arrival of spring, and revelers douse one another with gulal and colored water while sharing sweets such as gujiya and thandai. <span class="muted">(gen-round2/189)</span></p>
+<pre>reveler_n1 := n_-_c_le &
+ [ ORTH &lt; "reveler" &gt;,
+   SYNSEM [ LKEYS.KEYREL.PRED "_reveler_n_1_rel",
+            PHON.ONSET con ] ].</pre>
+  <dl class="facts">
+    <dt>Modeled on</dt><dd>a plain count noun</dd>
+    <dt>Without it</dt><dd>Neither spelling is in the lexicon, and the POS tagger tags <i>revelers</i> VBZ before the verb <i>douse</i>, so no generic noun entry applies. The sentence has no parse.</dd>
+    <dt>With it</dt><dd>One reading.</dd>
+    <dt>Question</dt><dd>Add <i>reveller</i> as well?</dd>
+  </dl>
+</div>
+
+<div class="prop">
+  <h3>migrate_v2</h3>
+  <p class="ex">This quarter, our team will migrate the legacy monolith to microservices. <span class="muted">(gen-round2/289)</span></p>
+<pre>migrate_v2 := v_np_le &
+ [ ORTH &lt; "migrate" &gt;,
+   SYNSEM [ LKEYS.KEYREL.PRED "_migrate_v_1_rel",
+            PHON.ONSET con ] ].</pre>
+  <dl class="facts">
+    <dt>Beside</dt><dd><code>migrate_v1 := v_pp*_dir_le</code> (intransitive)</dd>
+    <dt>Without it</dt><dd>No parse.</dd>
+    <dt>With it</dt><dd>10 readings.</dd>
+    <dt>Question</dt><dd>A causative frame with its own predicate, or the same predicate as here? <code>v_np*-pp*-ppto_le</code>, as for <code>transfer_v1</code> and <code>move_v2</code>, may suit <i>migrate X to Y</i> better than the plain transitive.</dd>
+  </dl>
+</div>
+
+<div class="prop">
+  <h3>consider_v9</h3>
+  <p class="ex">Analysts now consider it likely that the two companies will merge. <span class="muted">(gen-round3/597)</span></p>
+<pre>consider_v9 := v_np-prd_sor_le &
+ [ ORTH &lt; "consider" &gt;,
+   SYNSEM [ LKEYS.KEYREL.PRED "_consider_v_1_rel",
+            PHON.ONSET con ] ].</pre>
+  <dl class="facts">
+    <dt>Beside</dt><dd><code>consider_v2 := v_np-prd_oeq_le</code> (object equi)</dd>
+    <dt>Without it</dt><dd>77 readings, none with the intended structure: in all of them <i>it</i> is a referential pronoun and <i>that the two companies will merge</i> a relative clause. The first-ranked reading is <code>consider_v2</code> with <code>_likely_a_1</code> predicated of <i>it</i>.</dd>
+    <dt>With it</dt><dd>124 readings; 26 new ones have expletive <i>it</i>, with <code>_consider_v_1</code> taking the proposition <i>likely that …</i> as its ARG2. One of these ranks first.</dd>
+  </dl>
+</div>
+
+<div class="prop">
+  <h3>unprepared_n1</h3>
+  <p class="ex">Anyone who has lived in Chicago in January knows that the wind off the lake is cruel to the unprepared. <span class="muted">(gen-pilot1/1837)</span></p>
+<pre>unprepared_n1 := n_-_c-pl-def_le &
+ [ ORTH &lt; "unprepared" &gt;,
+   SYNSEM [ LKEYS.KEYREL.PRED "_unprepared_n_1_rel",
+            PHON.ONSET voc ] ].</pre>
+  <dl class="facts">
+    <dt>Modeled on</dt><dd><code>poor_n1</code> (<i>the poor</i>)</dd>
+    <dt>Without it</dt><dd>No parse.</dd>
+    <dt>With it</dt><dd>500 readings or more (the limit we parsed with).</dd>
+    <dt>Question</dt><dd>One entry per adjective, or a lexical rule for <i>the</i> + adjective with human reference?</dd>
+  </dl>
+</div>
+</section>
+
+<section>
+<h2>Mass nouns that are also count nouns</h2>
+<p>Three nouns are listed as mass only (<code>n_-_m_le</code>), but occur with an indefinite article or in the plural. On a copy we changed each to <code>n_-_mc_le</code>.</p>
+<div class="wrap"><table>
+<tr><th>Entry</th><th>Sentence</th><th class="n">Readings before</th><th class="n">After</th></tr>
+<tr><td><code>muslin_n1</code></td><td class="ex">He swaddled the baby in a soft muslin. <span class="muted">(gen-pilot1/1523)</span></td><td class="n">0</td><td class="n">2</td></tr>
+<tr><td><code>ultrasound_n1</code></td><td class="ex">She ordered an ultrasound and a full bloodwork panel. <span class="muted">(gen-pilot1/1589)</span></td><td class="n">0</td><td class="n">10</td></tr>
+<tr><td><code>steel_n1</code></td><td class="ex">By 1960 the mill was producing specialty steels for bridges. <span class="muted">(gen-round2/1959)</span></td><td class="n">0</td><td class="n">181</td></tr>
+</table></div>
+<p>The count uses mean different things: a piece of the material (<i>a muslin</i>), an event (<i>an ultrasound</i>), and a kind (<i>steels</i>). Retyping one noun at a time would not scale. Would you rather have them as separate count entries with their own predicates, or handled by a general rule that coerces mass nouns to count?</p>
+</section>
+
+<section>
+<h2>Effect on the Redwoods profiles</h2>
+<p id="regression" class="muted">Being rerun on the full dev and test profiles.</p>
+</section>
+
+<section>
+<h2>Relation to the WordNet lexicon in the current ERG source</h2>
+<p>The current ERG source has a draft WordNet-based lexicon (<code>lex-wn.tdl</code>, <code>lex-new.tdl</code>). It includes <i>vegan</i> as an adjective and both spellings of <i>reveler</i>. It does not include the measure sense of <i>gig</i>, transitive <i>migrate</i>, raising <i>consider</i> with a predicative complement, or nominal <i>unprepared</i>; and it lists <i>muslin</i>, <i>steel</i> and <i>ultrasound</i> as mass only. Those are new frames for words the ERG already knows, which a sense inventory does not supply.</p>
+</section>
+
+<section>
+<h2>Diagnosed but not proposed</h2>
+<ul>
+  <li><i>in</i> as an abbreviation for inch (<i>a 17 in screen</i>) and <i>megapixel</i> as a measure noun (<i>5 megapixel</i>): each changed the first-ranked analysis of a dev sentence that ACE already analyzed correctly (<i>the Canon 131313 in stock</i>; <i>3.3 megapixels</i>).</li>
+  <li><i>heads-up</i>: still fails with an entry; the hyphen is tokenized apart.</li>
+  <li><i>loch</i>: the sentence still fails for another reason.</li>
+  <li><i>top of line</i> (without the article), <i>advertize</i>, and <i>got bust</i>: nonstandard or regional forms; we are looking at whether they belong in the robust lexicon (<i>advertize</i>, <i>top of line</i>) or as an irregular past participle (<i>bust</i>).</li>
+  <li>Gapping, noun ellipsis, double modals and nonstandard spellings such as <i>whatta</i>: constructions or preprocessing, not lexical entries.</li>
+</ul>
+</section>
+</main>

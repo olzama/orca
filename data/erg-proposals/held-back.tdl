@@ -1,0 +1,53 @@
+;;; Entries from the gap diagnosis that are not proposed: rejected (break a correctly parsed dev
+;;; sentence), not needed, still failing for another reason, or under revision (see README.md).
+;;; Not loaded by scripts/test_erg_proposals.py.
+
+;; "17 in screen" (ecpa/2214708); like foot_abb_n1
+inch_abb_n1 := n_-_c-meas-abb_le &
+ [ ORTH < "in" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_inch_n_1_rel",
+            LOCAL.AGR.PNG png-irreg,
+            PHON.ONSET voc ] ].
+
+;; "17" monitor" (ecpa/2260208, ecpa/2273108); ACE's preprocessing turns " into ”
+inch_abb_n2 := n_-_c-meas-abb_le &
+ [ ORTH < "”" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_inch_n_1_rel",
+            LOCAL.AGR.PNG png-irreg,
+            PHON.ONSET voc ] ].
+
+;; "5 megapixel" (ecpa/2301608); like megabyte_n1
+megapixel_n2 := n_-_c-meas_le &
+ [ ORTH < "megapixel" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_megapixel_n_of_rel",
+            PHON.ONSET con ] ].
+
+;; "a heads-up that ..." (gen-pilot1/1561, gen-round2/171); like accident_n2
+heads-up_n1 := n_cp_c-optc_le &
+ [ ORTH < "heads-up" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_heads-up_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; "by the loch" (gen-round2/409)
+loch_n1 := n_-_c_le &
+ [ ORTH < "loch" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_loch_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; "You advertize computers" (ecpa/2242408); spelling variant of advertise_v1
+advertize_v1 := v_np*_le &
+ [ ORTH < "advertize" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_advertise_v_1_rel",
+            PHON.ONSET voc ] ].
+
+;; "This got bust" (ecpa/2219409)
+bust_a1 := aj_-_i_le &
+ [ ORTH < "bust" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_bust_a_1_rel",
+            PHON.ONSET con ] ].
+
+;; "the top of line camera" (ecpa/2205908); like top_of_the_line_a2
+top_of_line_a1 := aj_-_i_le &
+ [ ORTH < "top", "of", "line" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_top-of-the-line_a_1_rel",
+            PHON.ONSET con ] ].
