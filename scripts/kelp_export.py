@@ -61,9 +61,11 @@ def udf(t, span=None):
     return walk(t, 0)[0]
 
 
-LABELS = {'attach': lambda k: f'{k[1]} attached at another height ({k[2]})', 'rule': lambda k: f'rule {k[1]} -> {k[2]}',
-          'lex': lambda k: f'lexical type {k[1]} -> {k[2]}', 'lexrule': lambda k: f'lexical/unary rules {k[1] or "none"} -> {k[2] or "none"}',
-          'tokens': lambda k: f'{k[1]} tokens -> {k[2]}'}
+LABELS = {'attach': lambda k: f'{k[1]} attached at another height ({k[2]}); same lexical types',
+          'rule': lambda k: f'rule: gold {k[1]}, Orca {k[2]}; same lexical types',
+          'lex': lambda k: f'lexical type: gold {k[1]}, Orca {k[2]}',
+          'lexrule': lambda k: f'lexical/unary rules: gold {k[1] or "none"}, Orca {k[2] or "none"}; same lexical types',
+          'tokens': lambda k: f'tokens: gold {k[1]}, Orca {k[2]}'}
 
 
 def main():

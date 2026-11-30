@@ -4,7 +4,7 @@
  "without labels": 0,
  "exact groups": 365,
  "exact groups of 2 or more": 13,
- "groups (by most frequent change)": 163,
+ "groups (by lexical type change first)": 229,
  "groups": [
   {
    "key": [
@@ -12,112 +12,20 @@
     "hd-cmp_u_c",
     "1->2"
    ],
-   "size": 36,
-   "example": "ws212/1000007600610",
+   "size": 11,
+   "example": "ws212/1000007401820",
    "items": [
-    "ecpa/2208611",
-    "ecpa/2209210",
-    "ecpa/2210608",
-    "ecpa/2214910",
     "ecpa/2215108",
     "ecpa/2218308",
-    "ecpa/2219108",
-    "ecpa/2224908",
-    "ecpa/2240608",
     "ecpa/2248908",
     "ecpa/2259409",
-    "ecpa/2263309",
     "ecpa/2266309",
-    "ecpa/2272508",
-    "ecpa/2276308",
-    "ecpa/2276408",
-    "ecpa/2280009",
-    "ecpa/2282508",
-    "ecpa/2285008",
     "ws212/1000007200220",
     "ws212/1000007200710",
-    "ws212/1000007200750",
-    "ws212/1000007200810",
     "ws212/1000007200870",
-    "ws212/1000007201150",
     "ws212/1000007201660",
-    "ws212/1000007202450",
-    "ws212/1000007400420",
-    "ws212/1000007400470",
-    "ws212/1000007400650",
-    "ws212/1000007400840",
     "ws212/1000007401820",
-    "ws212/1000007500080",
-    "ws212/1000007600140",
-    "ws212/1000007600610",
-    "ws212/1000007600660"
-   ]
-  },
-  {
-   "key": [
-    "attach",
-    "hd-cmp_u_c",
-    "2->1"
-   ],
-   "size": 30,
-   "example": "ws212/1000007500070",
-   "items": [
-    "ecpa/2238208",
-    "ecpa/2240308",
-    "ecpa/2242108",
-    "ecpa/2244508",
-    "ecpa/2262808",
-    "ecpa/2301108",
-    "ws212/1000007200140",
-    "ws212/1000007200210",
-    "ws212/1000007200260",
-    "ws212/1000007200380",
-    "ws212/1000007200610",
-    "ws212/1000007201010",
-    "ws212/1000007201070",
-    "ws212/1000007201100",
-    "ws212/1000007201640",
-    "ws212/1000007201760",
-    "ws212/1000007400340",
-    "ws212/1000007400550",
-    "ws212/1000007400760",
-    "ws212/1000007401090",
-    "ws212/1000007401260",
-    "ws212/1000007401650",
-    "ws212/1000007401940",
-    "ws212/1000007500070",
-    "ws212/1000007600040",
-    "ws212/1000007600050",
-    "ws212/1000007600210",
-    "ws212/1000007600230",
-    "ws212/1000007600770",
-    "ws212/1000007700380"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "hd-aj_int-unsl_c",
-    "hd-cmp_u_c"
-   ],
-   "size": 15,
-   "example": "ecpa/2223208",
-   "items": [
-    "ecpa/2211809",
-    "ecpa/2216508",
-    "ecpa/2222308",
-    "ecpa/2222608",
-    "ecpa/2223208",
-    "ecpa/2240008",
-    "ecpa/2245208",
-    "ecpa/2249908",
-    "ecpa/2250709",
-    "ecpa/2263608",
-    "ecpa/2282608",
-    "ecpa/2300808",
-    "ws212/1000007300080",
-    "ws212/1000007400300",
-    "ws212/1000007401730"
+    "ws212/1000007600610"
    ]
   },
   {
@@ -127,7 +35,7 @@
     "pt_-_hyphn-rgt_le"
    ],
    "size": 11,
-   "example": "ecpa/2249309",
+   "example": "ecpa/2282009",
    "items": [
     "ecpa/2249309",
     "ecpa/2249708",
@@ -144,81 +52,43 @@
   },
   {
    "key": [
-    "attach",
-    "sp-hd_n_c",
-    "2->1"
+    "lex",
+    "p_np_i_le",
+    "p_np_ptcl_le"
    ],
    "size": 10,
-   "example": "ecpa/2231008",
+   "example": "ecpa/2249908",
    "items": [
-    "ecpa/2226908",
-    "ecpa/2231008",
-    "ecpa/2268908",
-    "ecpa/2275408",
-    "ecpa/2280908",
-    "ecpa/2282208",
-    "ecpa/2293908",
-    "ws212/1000007200370",
-    "ws212/1000007400670",
-    "ws212/1000007401810"
+    "ecpa/2206008",
+    "ecpa/2209008",
+    "ecpa/2240008",
+    "ecpa/2245208",
+    "ecpa/2249908",
+    "ecpa/2263608",
+    "ecpa/2275808",
+    "ws212/1000007200410",
+    "ws212/1000007400840",
+    "ws212/1000007401730"
    ]
   },
   {
    "key": [
-    "rule",
-    "hdn-aj_redrel_c",
-    "hd-aj_int-unsl_c"
+    "lex",
+    "v_np-prd_oeq-ntr_le",
+    "v_np_poss_le"
    ],
    "size": 9,
-   "example": "ecpa/2249508",
+   "example": "ecpa/2227208",
    "items": [
     "ecpa/2227208",
-    "ecpa/2246709",
-    "ecpa/2249508",
-    "ecpa/2250608",
-    "ecpa/2264308",
-    "ecpa/2284209",
-    "ws212/1000007201620",
-    "ws212/1000007400330",
-    "ws212/1000007400800"
-   ]
-  },
-  {
-   "key": [
-    "lexrule",
-    "n_sg_ilr|hdn_bnp-pn_c",
-    "n_sg_ilr|"
-   ],
-   "size": 8,
-   "example": "ws212/1000007401860",
-   "items": [
-    "ecpa/2210909",
-    "ecpa/2216808",
-    "ecpa/2221608",
-    "ws212/1000007201510",
-    "ws212/1000007202320",
-    "ws212/1000007400050",
-    "ws212/1000007400230",
-    "ws212/1000007401860"
-   ]
-  },
-  {
-   "key": [
-    "attach",
-    "hd-cmp_u_c",
-    "2->3"
-   ],
-   "size": 8,
-   "example": "ws212/1000007400900",
-   "items": [
-    "ecpa/2216909",
-    "ecpa/2244208",
-    "ecpa/2249808",
-    "ecpa/2251308",
-    "ecpa/2285609",
-    "ecpa/2300208",
-    "ws212/1000007201050",
-    "ws212/1000007400900"
+    "ecpa/2228109",
+    "ecpa/2240608",
+    "ecpa/2242108",
+    "ecpa/2250109",
+    "ecpa/2267908",
+    "ecpa/2269708",
+    "ecpa/2279608",
+    "ecpa/2299308"
    ]
   },
   {
@@ -227,7 +97,7 @@
     "n_-_pn-gen_le",
     "aj_-_i_le"
    ],
-   "size": 7,
+   "size": 9,
    "example": "ws212/1000007201160",
    "items": [
     "ecpa/2230708",
@@ -235,43 +105,48 @@
     "ws212/1000007201570",
     "ws212/1000007201810",
     "ws212/1000007202440",
+    "ws212/1000007400300",
+    "ws212/1000007400420",
     "ws212/1000007400640",
     "ws212/1000007401780"
    ]
   },
   {
    "key": [
-    "rule",
-    "hd-cmp_u_c",
-    "hd-aj_int-unsl_c"
+    "lex",
+    "p_np_i-nm-poss_le",
+    "p_np_ptcl-of_le"
    ],
-   "size": 7,
-   "example": "ecpa/2299008",
+   "size": 8,
+   "example": "ecpa/2222008",
    "items": [
-    "ecpa/2242808",
-    "ecpa/2279608",
-    "ecpa/2299008",
-    "ecpa/2299308",
-    "ws212/1000007401660",
-    "ws212/1000007600410",
-    "ws212/1000007700030"
+    "ecpa/2205008",
+    "ecpa/2207108",
+    "ecpa/2222008",
+    "ecpa/2269308",
+    "ws212/1000007400160",
+    "ws212/1000007400480",
+    "ws212/1000007401940",
+    "ws212/1000007401950"
    ]
   },
   {
    "key": [
-    "rule",
-    "aj-hdn_norm_c",
-    "hdn_bnp_c aj-hdn_norm_c"
+    "lex",
+    "n_-_mc_le",
+    "n_-_pn-gen_le"
    ],
-   "size": 6,
-   "example": "ws212/1000007201420",
+   "size": 8,
+   "example": "ws212/1000007500080",
    "items": [
-    "ecpa/2206008",
-    "ws212/1000007200410",
-    "ws212/1000007201060",
-    "ws212/1000007201420",
-    "ws212/1000007401950",
-    "ws212/1000007700370"
+    "ecpa/2210909",
+    "ws212/1000007200800",
+    "ws212/1000007202520",
+    "ws212/1000007400330",
+    "ws212/1000007401040",
+    "ws212/1000007401810",
+    "ws212/1000007500030",
+    "ws212/1000007500080"
    ]
   },
   {
@@ -280,120 +155,107 @@
     "n_pp_c-pl-sg_le",
     "n_pp_c-ns-of_le"
    ],
-   "size": 5,
-   "example": "ecpa/2273308",
+   "size": 6,
+   "example": "ecpa/2262608",
    "items": [
     "ecpa/2203508",
     "ecpa/2252308",
     "ecpa/2261608",
     "ecpa/2262608",
+    "ecpa/2262808",
     "ecpa/2273308"
    ]
   },
   {
    "key": [
-    "rule",
-    "root_strict sb-hd_mc_c",
-    "root_informal sb-hd_mc_c"
+    "lex",
+    "pt_-_comma-informal_le",
+    "pt_-_comma_le"
    ],
-   "size": 5,
-   "example": "ws212/1000007202080",
+   "size": 6,
+   "example": "ecpa/2238208",
    "items": [
-    "ecpa/2209009",
-    "ecpa/2245908",
-    "ws212/1000007201700",
-    "ws212/1000007202080",
-    "ws212/1000007401460"
+    "ecpa/2221608",
+    "ecpa/2238208",
+    "ecpa/2280009",
+    "ws212/1000007200940",
+    "ws212/1000007400820",
+    "ws212/1000007401860"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "v_np_poss_le",
+    "v_np-prd_oeq-ntr_le"
+   ],
+   "size": 6,
+   "example": "ecpa/2223208",
+   "items": [
+    "ecpa/2222308",
+    "ecpa/2222608",
+    "ecpa/2223208",
+    "ecpa/2272309",
+    "ecpa/2282508",
+    "ecpa/2300808"
    ]
   },
   {
    "key": [
     "rule",
     "hdn-aj_redrel_c",
-    "hd-cmp_u_c"
+    "hd-aj_int-unsl_c"
    ],
    "size": 5,
-   "example": "ws212/1000007600830",
+   "example": "ecpa/2264308",
    "items": [
-    "ecpa/2222008",
-    "ecpa/2269308",
-    "ws212/1000007400160",
-    "ws212/1000007400480",
-    "ws212/1000007600830"
+    "ecpa/2246709",
+    "ecpa/2249508",
+    "ecpa/2250608",
+    "ecpa/2264308",
+    "ecpa/2284209"
    ]
   },
   {
    "key": [
     "attach",
     "hd-cmp_u_c",
-    "3->2"
+    "2->1"
    ],
    "size": 5,
-   "example": "ecpa/2230108",
+   "example": "ws212/1000007600050",
    "items": [
-    "ecpa/2230108",
-    "ecpa/2259208",
-    "ecpa/2268308",
-    "ws212/1000007202520",
-    "ws212/1000007400820"
+    "ws212/1000007200140",
+    "ws212/1000007200260",
+    "ws212/1000007200380",
+    "ws212/1000007201640",
+    "ws212/1000007600050"
    ]
   },
   {
    "key": [
-    "rule",
-    "hdn_bnp_c n-hdn_cpd_c",
-    "n-hdn_cpd_c"
+    "lex",
+    "p_np_ptcl-of_le",
+    "p_np_i-nm-poss_le"
    ],
    "size": 5,
-   "example": "ws212/1000007201670",
+   "example": "ws212/1000007401460",
    "items": [
-    "ecpa/2236708",
-    "ecpa/2243808",
-    "ws212/1000007201490",
-    "ws212/1000007201670",
-    "ws212/1000007400090"
+    "ws212/1000007202360",
+    "ws212/1000007400610",
+    "ws212/1000007400780",
+    "ws212/1000007401460",
+    "ws212/1000007600140"
    ]
   },
   {
    "key": [
-    "lexrule",
-    "n_sg_ilr|",
-    "n_sg_ilr|hdn_bnp-pn_c"
-   ],
-   "size": 5,
-   "example": "ecpa/2253508",
-   "items": [
-    "ecpa/2253508",
-    "ws212/1000007202370",
-    "ws212/1000007400240",
-    "ws212/1000007401040",
-    "ws212/1000007600640"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "hd-aj_int-unsl_c",
-    "hdn_bnp_c hdn-aj_redrel_c"
-   ],
-   "size": 5,
-   "example": "ws212/1000007201930",
-   "items": [
-    "ws212/1000007200160",
-    "ws212/1000007201520",
-    "ws212/1000007201930",
-    "ws212/1000007401360",
-    "ws212/1000007401910"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "hd_xcmp_c hd_optcmp_c hd-pct_c",
-    "hd_xcmp_c hd-pct_c"
+    "lex",
+    "v_np*-np_only_le",
+    "v_np_pr-n3s_le"
    ],
    "size": 4,
-   "example": "ecpa/2249709",
+   "example": "ecpa/2206609",
    "items": [
     "ecpa/2206609",
     "ecpa/2206709",
@@ -403,12 +265,27 @@
   },
   {
    "key": [
-    "rule",
-    "root_strict hd_imp_c hd-pct_c",
-    "root_inffrag vp_fin-frg_c hd_optcmp_c hd-cmp_u_c"
+    "lex",
+    "v_np-prd_oeq-ntr_le",
+    "v_np_ntr_le"
    ],
    "size": 4,
-   "example": "ecpa/2274410",
+   "example": "ecpa/2299008",
+   "items": [
+    "ecpa/2209111",
+    "ecpa/2259208",
+    "ecpa/2289509",
+    "ecpa/2299008"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "<cont>",
+    "n_-_pr-you_le"
+   ],
+   "size": 4,
+   "example": "ecpa/2211311",
    "items": [
     "ecpa/2211311",
     "ecpa/2211610",
@@ -418,17 +295,47 @@
   },
   {
    "key": [
-    "lex",
-    "v_np-prd_oeq-ntr_le",
-    "v_np_poss_le"
+    "lexrule",
+    "n_sg_ilr|hdn_bnp-pn_c",
+    "n_sg_ilr|"
    ],
    "size": 4,
-   "example": "ecpa/2228109",
+   "example": "ws212/1000007202320",
    "items": [
-    "ecpa/2228109",
-    "ecpa/2250109",
-    "ecpa/2267908",
-    "ecpa/2269708"
+    "ecpa/2216808",
+    "ws212/1000007201510",
+    "ws212/1000007202320",
+    "ws212/1000007400050"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "aj_-_i_le",
+    "n_-_pn-gen_le"
+   ],
+   "size": 4,
+   "example": "ws212/1000007401890",
+   "items": [
+    "ecpa/2231008",
+    "ws212/1000007401360",
+    "ws212/1000007401890",
+    "ws212/1000007600870"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_c_le",
+    "aj_-_i_le"
+   ],
+   "size": 4,
+   "example": "ws212/1000007400390",
+   "items": [
+    "ecpa/2231908",
+    "ecpa/2244508",
+    "ws212/1000007201210",
+    "ws212/1000007400390"
    ]
   },
   {
@@ -448,6 +355,49 @@
   },
   {
    "key": [
+    "lex",
+    "aj_-_i-cap_le",
+    "n_-_pn_le"
+   ],
+   "size": 4,
+   "example": "ws212/1000007400230",
+   "items": [
+    "ws212/1000007400230",
+    "ws212/1000007400270",
+    "ws212/1000007400370",
+    "ws212/1000007401290"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "<cont>",
+    "n_-_c_le"
+   ],
+   "size": 3,
+   "example": "ecpa/2201608",
+   "items": [
+    "ecpa/2200108",
+    "ecpa/2201608",
+    "ws212/1000007400760"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_c_le",
+    "n_-_pn-gen_le"
+   ],
+   "size": 3,
+   "example": "ecpa/2230308",
+   "items": [
+    "ecpa/2216508",
+    "ecpa/2230308",
+    "ws212/1000007202580"
+   ]
+  },
+  {
+   "key": [
     "lexrule",
     "n_sg_ilr|",
     "|"
@@ -455,93 +405,51 @@
    "size": 3,
    "example": "ecpa/2227408",
    "items": [
-    "ecpa/2200108",
     "ecpa/2227408",
-    "ws212/1000007401540"
+    "ecpa/2268908",
+    "ecpa/2275408"
    ]
   },
   {
    "key": [
     "rule",
-    "np-hdn_nme-cpd_c",
-    "hdn_bnp-pn_c np-hdn_nme-cpd_c"
+    "hdn_bnp_c n-hdn_cpd_c",
+    "n-hdn_cpd_c"
    ],
    "size": 3,
-   "example": "ecpa/2236208",
+   "example": "ws212/1000007400090",
    "items": [
-    "ecpa/2213508",
-    "ecpa/2236208",
-    "ws212/1000007500120"
+    "ecpa/2236708",
+    "ecpa/2243808",
+    "ws212/1000007400090"
    ]
   },
   {
    "key": [
-    "rule",
-    "n-hdn_cpd_c",
-    "aj-hdn_norm_c"
+    "lex",
+    "p_np_i_le",
+    "aj_-_i_le"
    ],
    "size": 3,
-   "example": "ecpa/2231908",
+   "example": "ws212/1000007600410",
    "items": [
-    "ecpa/2231908",
-    "ws212/1000007201940",
-    "ws212/1000007400390"
+    "ecpa/2240308",
+    "ecpa/2293508",
+    "ws212/1000007600410"
    ]
   },
   {
    "key": [
-    "rule",
-    "hd-aj_int-unsl_c",
-    "hdn-aj_redrel_c"
+    "lex",
+    "n_-_pn-gen_le",
+    "n_-_mc_le"
    ],
    "size": 3,
    "example": "ws212/1000007600330",
    "items": [
-    "ecpa/2245308",
-    "ecpa/2256608",
-    "ws212/1000007600330"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "np-np_crd-t_c",
-    "np-np_crd-m_c"
-   ],
-   "size": 3,
-   "example": "ws212/1000007400790",
-   "items": [
-    "ws212/1000007200240",
-    "ws212/1000007202110",
-    "ws212/1000007400790"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "root_informal sb-hd_mc_c",
-    "root_strict sb-hd_mc_c"
-   ],
-   "size": 3,
-   "example": "ws212/1000007202490",
-   "items": [
-    "ws212/1000007200470",
-    "ws212/1000007202490",
-    "ws212/1000007401340"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "hdn_bnp_c aj-hdn_norm_c",
-    "aj-hdn_norm_c"
-   ],
-   "size": 3,
-   "example": "ws212/1000007201180",
-   "items": [
-    "ws212/1000007201180",
-    "ws212/1000007401100",
-    "ws212/1000007401770"
+    "ws212/1000007200340",
+    "ws212/1000007600330",
+    "ws212/1000007600750"
    ]
   },
   {
@@ -551,7 +459,7 @@
     "cm_vp_to_le"
    ],
    "size": 3,
-   "example": "ws212/1000007600820",
+   "example": "ws212/1000007201960",
    "items": [
     "ws212/1000007201960",
     "ws212/1000007600820",
@@ -561,43 +469,15 @@
   {
    "key": [
     "lex",
-    "aj_-_i-cap_le",
-    "n_-_pn_le"
+    "n_-_pn_le",
+    "aj_-_i-cap_le"
    ],
    "size": 3,
-   "example": "ws212/1000007401290",
+   "example": "ws212/1000007401100",
    "items": [
-    "ws212/1000007400270",
-    "ws212/1000007400370",
-    "ws212/1000007401290"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "np-hdn_cpd_c",
-    "aj-hdn_norm_c"
-   ],
-   "size": 3,
-   "example": "ws212/1000007400520",
-   "items": [
-    "ws212/1000007400520",
-    "ws212/1000007401640",
-    "ws212/1000007600390"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "hdn_bnp_c aj-hdn_norm_c",
-    "hdn_bnp_c np-hdn_cpd_c"
-   ],
-   "size": 3,
-   "example": "ws212/1000007700160",
-   "items": [
-    "ws212/1000007401080",
-    "ws212/1000007401830",
-    "ws212/1000007700160"
+    "ws212/1000007401090",
+    "ws212/1000007401100",
+    "ws212/1000007401640"
    ]
   },
   {
@@ -607,7 +487,7 @@
     "n_pp_mc-of_le"
    ],
    "size": 3,
-   "example": "ws212/1000007600590",
+   "example": "ws212/1000007600680",
    "items": [
     "ws212/1000007600370",
     "ws212/1000007600590",
@@ -617,40 +497,27 @@
   {
    "key": [
     "lex",
-    "p_np_i-nm-poss_le",
-    "p_np_ptcl-of_le"
+    "cm_vp_to_le",
+    "p_vp_bse_le"
    ],
    "size": 2,
-   "example": "ecpa/2205008",
+   "example": "ecpa/2209009",
    "items": [
-    "ecpa/2205008",
-    "ecpa/2207108"
+    "ecpa/2209009",
+    "ecpa/2224908"
    ]
   },
   {
    "key": [
     "lex",
-    "p_np_i_le",
-    "p_np_ptcl_le"
+    "<cont>",
+    "c_xp_and_le"
    ],
    "size": 2,
-   "example": "ecpa/2275808",
+   "example": "ecpa/2253508",
    "items": [
-    "ecpa/2209008",
-    "ecpa/2275808"
-   ]
-  },
-  {
-   "key": [
-    "lex",
-    "v_np-prd_oeq-ntr_le",
-    "v_np_ntr_le"
-   ],
-   "size": 2,
-   "example": "ecpa/2289509",
-   "items": [
-    "ecpa/2209111",
-    "ecpa/2289509"
+    "ecpa/2210609",
+    "ecpa/2253508"
    ]
   },
   {
@@ -660,7 +527,7 @@
     "n_sg_ilr|"
    ],
    "size": 2,
-   "example": "ecpa/2210911",
+   "example": "ecpa/2210711",
    "items": [
     "ecpa/2210711",
     "ecpa/2210911"
@@ -668,67 +535,15 @@
   },
   {
    "key": [
-    "rule",
-    "np-hdn_cpd_c",
-    "n-hdn_cpd_c"
+    "lex",
+    "v_np_le",
+    "v_np-pp_prop_le"
    ],
    "size": 2,
-   "example": "ecpa/2239109",
+   "example": "ecpa/2285008",
    "items": [
-    "ecpa/2217709",
-    "ecpa/2239109"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "hd_xcmp_c hd-cmp_u_c",
-    "hd_xsb-fin_c hd-cmp_u_c"
-   ],
-   "size": 2,
-   "example": "ecpa/2218708",
-   "items": [
-    "ecpa/2218708",
-    "ecpa/2246909"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "root_strict aj-hd_scp_c",
-    "aj-hd_scp_c"
-   ],
-   "size": 2,
-   "example": "ecpa/2224910",
-   "items": [
-    "ecpa/2219209",
-    "ecpa/2224910"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "n-hdn_cpd-pl_c",
-    "n-hdn_cpd_c"
-   ],
-   "size": 2,
-   "example": "ecpa/2222108",
-   "items": [
-    "ecpa/2222108",
-    "ws212/1000007200770"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "hdn_bnp_c n-hdn_cpd_c",
-    "hdn_bnp_c aj-hdn_norm_c"
-   ],
-   "size": 2,
-   "example": "ws212/1000007202400",
-   "items": [
-    "ecpa/2222508",
-    "ws212/1000007202400"
+    "ecpa/2211809",
+    "ecpa/2285008"
    ]
   },
   {
@@ -738,17 +553,30 @@
     "1->-1"
    ],
    "size": 2,
-   "example": "ecpa/2227808",
+   "example": "ecpa/2276608",
    "items": [
     "ecpa/2227808",
-    "ws212/1000007202270"
+    "ecpa/2276608"
    ]
   },
   {
    "key": [
-    "rule",
-    "hd-pct_c",
-    "hd-cmp_u_c"
+    "lex",
+    "n_-_pn_le",
+    "n_-_c_le"
+   ],
+   "size": 2,
+   "example": "ecpa/2300208",
+   "items": [
+    "ecpa/2239109",
+    "ecpa/2300208"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "<cont>",
+    "n_-_c-brno_le"
    ],
    "size": 2,
    "example": "ecpa/2292008",
@@ -760,11 +588,50 @@
   {
    "key": [
     "lex",
+    "av_-_i-vp-x_le",
+    "av_-_dg-m_le"
+   ],
+   "size": 2,
+   "example": "ecpa/2242410",
+   "items": [
+    "ecpa/2242410",
+    "ecpa/2244408"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "av_-_i-vp-pr_le",
+    "aj_-_i-sup_le"
+   ],
+   "size": 2,
+   "example": "ws212/1000007401660",
+   "items": [
+    "ecpa/2244208",
+    "ws212/1000007401660"
+   ]
+  },
+  {
+   "key": [
+    "rule",
+    "hd-aj_int-unsl_c",
+    "hdn-aj_redrel_c"
+   ],
+   "size": 2,
+   "example": "ecpa/2245308",
+   "items": [
+    "ecpa/2245308",
+    "ecpa/2256608"
+   ]
+  },
+  {
+   "key": [
+    "lex",
     "v_np*-np_only_le",
     "v_np_ntr_le"
    ],
    "size": 2,
-   "example": "ecpa/2245509",
+   "example": "ecpa/2260508",
    "items": [
     "ecpa/2245509",
     "ecpa/2260508"
@@ -772,28 +639,28 @@
   },
   {
    "key": [
-    "rule",
-    "aj-hdn_norm_c",
-    "aj-hdn_adjn_c"
+    "lex",
+    "d_-_prt-plm_le",
+    "av_-_i-vp-x_le"
    ],
    "size": 2,
-   "example": "ecpa/2276608",
+   "example": "ecpa/2272508",
    "items": [
-    "ecpa/2276608",
-    "ws212/1000007201210"
+    "ecpa/2272508",
+    "ws212/1000007400470"
    ]
   },
   {
    "key": [
-    "attach",
-    "np-hdn_cpd_c",
-    "1->2"
+    "lexrule",
+    "n_sg_ilr|",
+    "n_sg_ilr|hdn_bnp-pn_c"
    ],
    "size": 2,
-   "example": "ws212/1000007300170",
+   "example": "ws212/1000007400240",
    "items": [
-    "ecpa/2276708",
-    "ws212/1000007300170"
+    "ecpa/2280908",
+    "ws212/1000007400240"
    ]
   },
   {
@@ -803,7 +670,7 @@
     "n_-_c_le"
    ],
    "size": 2,
-   "example": "ws212/1000007202150",
+   "example": "ecpa/2285208",
    "items": [
     "ecpa/2285208",
     "ws212/1000007202150"
@@ -811,130 +678,209 @@
   },
   {
    "key": [
-    "rule",
-    "hdn_bnp-qnt_c hdn-aj_redrel_c",
-    "hd-aj_int-unsl_c"
+    "lexrule",
+    "n_ms-cnt_ilr|hdn_bnp_c",
+    "n_ms-cnt_ilr|"
    ],
    "size": 2,
-   "example": "ws212/1000007600540",
+   "example": "ecpa/2301108",
    "items": [
-    "ecpa/2285910",
-    "ws212/1000007600540"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "mrk-nh_nom_c",
-    "mrk-nh_evnt_c"
-   ],
-   "size": 2,
-   "example": "ecpa/2299908",
-   "items": [
-    "ecpa/2299908",
-    "ws212/1000007200400"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "pct-hd_c",
-    "hdn_bnp-pn_c pct-hd_c"
-   ],
-   "size": 2,
-   "example": "ws212/1000007400730",
-   "items": [
-    "ws212/1000007200330",
-    "ws212/1000007400730"
+    "ecpa/2301108",
+    "ws212/1000007200610"
    ]
   },
   {
    "key": [
     "lex",
-    "n_-_pn-gen_le",
-    "n_-_mc_le"
+    "p_np_ptcl_le",
+    "p_np_i_le"
    ],
    "size": 2,
-   "example": "ws212/1000007600750",
+   "example": "ws212/1000007202080",
    "items": [
-    "ws212/1000007200340",
-    "ws212/1000007600750"
-   ]
-  },
-  {
-   "key": [
-    "lex",
-    "n_-_mc_le",
-    "n_-_pn-gen_le"
-   ],
-   "size": 2,
-   "example": "ws212/1000007500030",
-   "items": [
-    "ws212/1000007200800",
-    "ws212/1000007500030"
+    "ws212/1000007200050",
+    "ws212/1000007202080"
    ]
   },
   {
    "key": [
     "rule",
-    "hdn_bnp_c hdn-aj_redrel_c",
-    "hdn-aj_redrel_c"
+    "np-np_crd-t_c",
+    "np-np_crd-m_c"
    ],
    "size": 2,
-   "example": "ws212/1000007201850",
+   "example": "ws212/1000007202110",
    "items": [
-    "ws212/1000007201850",
-    "ws212/1000007400680"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "hd-cmp_u_c",
-    "hdn-aj_redrel_c"
-   ],
-   "size": 2,
-   "example": "ws212/1000007400610",
-   "items": [
-    "ws212/1000007202360",
-    "ws212/1000007400610"
+    "ws212/1000007200240",
+    "ws212/1000007202110"
    ]
   },
   {
    "key": [
     "lex",
     "aj_-_i_le",
-    "n_-_pn-gen_le"
+    "aj_-_i-unk_le"
    ],
    "size": 2,
-   "example": "ws212/1000007401890",
+   "example": "ws212/1000007600660",
    "items": [
-    "ws212/1000007401890",
-    "ws212/1000007600870"
+    "ws212/1000007200330",
+    "ws212/1000007600660"
    ]
   },
   {
    "key": [
-    "rule",
-    "np_adv_c sp-hd_n_c",
-    "sp-hd_n_c"
+    "lex",
+    "n_pp_c-gr-sg-of_le",
+    "n_pp_mc-of_le"
+   ],
+   "size": 2,
+   "example": "ws212/1000007200370",
+   "items": [
+    "ws212/1000007200370",
+    "ws212/1000007201930"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "n_pl_olr|",
+    "n_pl_olr|hdn_bnp_c"
+   ],
+   "size": 2,
+   "example": "ws212/1000007400680",
+   "items": [
+    "ws212/1000007200750",
+    "ws212/1000007400680"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_m-time_le",
+    "n_-_pn-gen_le"
+   ],
+   "size": 2,
+   "example": "ws212/1000007201360",
+   "items": [
+    "ws212/1000007200810",
+    "ws212/1000007201360"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "p_cp_s_le",
+    "n_-_pr-fr-wh_le"
+   ],
+   "size": 2,
+   "example": "ws212/1000007202220",
+   "items": [
+    "ws212/1000007201070",
+    "ws212/1000007202220"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "av_-_i-vp-x_le",
+    "av_-_dg-jomv_le"
+   ],
+   "size": 2,
+   "example": "ws212/1000007201150",
+   "items": [
+    "ws212/1000007201150",
+    "ws212/1000007400550"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_c_le",
+    "v_np*_le"
+   ],
+   "size": 2,
+   "example": "ws212/1000007202260",
+   "items": [
+    "ws212/1000007201770",
+    "ws212/1000007202260"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "v_prp_olr|",
+    "v_nger-tr_dlr v_prp_olr|hdn_optcmp_c"
+   ],
+   "size": 2,
+   "example": "ws212/1000007300200",
+   "items": [
+    "ws212/1000007300200",
+    "ws212/1000007600250"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "n_pl_olr|hdn_bnp_c",
+    "n_pl_olr|"
+   ],
+   "size": 2,
+   "example": "ws212/1000007700380",
+   "items": [
+    "ws212/1000007400670",
+    "ws212/1000007700380"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "aj_-_i-cap_le",
+    "n_-_pn-sg_le"
+   ],
+   "size": 2,
+   "example": "ws212/1000007700160",
+   "items": [
+    "ws212/1000007401080",
+    "ws212/1000007700160"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "aj_-_i-unk_le",
+    "n_-_pn-gen_le"
+   ],
+   "size": 2,
+   "example": "ws212/1000007401340",
+   "items": [
+    "ws212/1000007401340",
+    "ws212/1000007401830"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_mc-unk_le",
+    "n_-_gq_le"
+   ],
+   "size": 2,
+   "example": "ws212/1000007600110",
+   "items": [
+    "ws212/1000007600110",
+    "ws212/1000007600770"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "v_prd_is_le",
+    "v_np_is_le"
    ],
    "size": 1,
    "example": "ecpa/2200708",
    "items": [
     "ecpa/2200708"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "<none>",
-    "n-hdn_cpd_c"
-   ],
-   "size": 1,
-   "example": "ecpa/2201608",
-   "items": [
-    "ecpa/2201608"
    ]
   },
   {
@@ -951,9 +897,9 @@
   },
   {
    "key": [
-    "rule",
-    "hd-pct_c",
-    "hdn_bnp_c hd-pct_c"
+    "lex",
+    "p_nb_i_le",
+    "p_np_i-dgsp_le"
    ],
    "size": 1,
    "example": "ecpa/2205508",
@@ -999,6 +945,30 @@
   },
   {
    "key": [
+    "lex",
+    "aj_-_i-prd-ndpt_le",
+    "x_-_so-cp_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2208611",
+   "items": [
+    "ecpa/2208611"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "p_np_ptcl_le",
+    "pp_-_i_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2209210",
+   "items": [
+    "ecpa/2209210"
+   ]
+  },
+  {
+   "key": [
     "rule",
     "root_inffrag j_frg_c hd_optcmp_c hd-pct_c",
     "hd_optcmp_c hd-pct_c"
@@ -1011,9 +981,9 @@
   },
   {
    "key": [
-    "rule",
-    "sb-hd_mc_c",
-    "sb-hd_nmc_c"
+    "lex",
+    "av_-_s-cp-pr_le",
+    "p_cp_s-post_le"
    ],
    "size": 1,
    "example": "ecpa/2210409",
@@ -1024,20 +994,20 @@
   {
    "key": [
     "lex",
-    "<cont>",
-    "c_xp_and_le"
+    "v_np*_le",
+    "v_np-pp_le"
    ],
    "size": 1,
-   "example": "ecpa/2210609",
+   "example": "ecpa/2210608",
    "items": [
-    "ecpa/2210609"
+    "ecpa/2210608"
    ]
   },
   {
    "key": [
-    "rule",
-    "root_informal aj-hd_int_c",
-    "root_strict aj-hd_int_c"
+    "lex",
+    "v_np*_le",
+    "aj_-_i-att_le"
    ],
    "size": 1,
    "example": "ecpa/2210709",
@@ -1071,9 +1041,9 @@
   },
   {
    "key": [
-    "rule",
-    "root_inffrag np_nb-frg_c hd-pct_c",
-    "hd_optcmp_c hd-pct_c"
+    "lex",
+    "n_-_mc_le",
+    "v_np*_le"
    ],
    "size": 1,
    "example": "ecpa/2213409",
@@ -1083,9 +1053,33 @@
   },
   {
    "key": [
-    "rule",
-    "root_strict flr-hd_wh-mc-sb_c",
-    "flr-hd_rel-fin_c"
+    "lexrule",
+    "n_pl_olr|",
+    "n_sg_ilr|"
+   ],
+   "size": 1,
+   "example": "ecpa/2213508",
+   "items": [
+    "ecpa/2213508"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "det_prt-nocmp_dlr|",
+    "det_prt-nocmp_dlr|hdn_bnp-qnt_c"
+   ],
+   "size": 1,
+   "example": "ecpa/2214910",
+   "items": [
+    "ecpa/2214910"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "d_-_prt-unsp_le",
+    "n_-_pr-rel-what_le"
    ],
    "size": 1,
    "example": "ecpa/2215608",
@@ -1095,9 +1089,9 @@
   },
   {
    "key": [
-    "rule",
-    "hd-cmp_u_c",
-    "aj-hd_scp-xp_c"
+    "lex",
+    "av_-_dc-like-po_le",
+    "av_-_s-vp-only-x_le"
    ],
    "size": 1,
    "example": "ecpa/2215908",
@@ -1107,9 +1101,69 @@
   },
   {
    "key": [
-    "rule",
-    "np-hdn_cpd_c",
-    "hdn_bnp_c np-hdn_cpd_c"
+    "lex",
+    "av_-_dg-jomv_le",
+    "av_-_i-vp-x_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2216909",
+   "items": [
+    "ecpa/2216909"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_pn-gen_le",
+    "n_-_c-ed_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2217709",
+   "items": [
+    "ecpa/2217709"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "v_aux-sb-inv_dlr|",
+    "v_aux-cx-noinv_dlr|"
+   ],
+   "size": 1,
+   "example": "ecpa/2218708",
+   "items": [
+    "ecpa/2218708"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "pp_-_i-nm_le",
+    "pp_-_i-vm_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2219108",
+   "items": [
+    "ecpa/2219108"
+   ]
+  },
+  {
+   "key": [
+    "attach",
+    "hd-pct_c",
+    "2->3"
+   ],
+   "size": 1,
+   "example": "ecpa/2219209",
+   "items": [
+    "ecpa/2219209"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "d_-_prt-pl-both_le",
+    "c_xp_both-mrk_le"
    ],
    "size": 1,
    "example": "ecpa/2219508",
@@ -1131,9 +1185,45 @@
   },
   {
    "key": [
+    "lex",
+    "n_-_c_le",
+    "n_-_m_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2222108",
+   "items": [
+    "ecpa/2222108"
+   ]
+  },
+  {
+   "key": [
     "lexrule",
     "|",
-    "|hdn_bnp-num_c hdn_np-num_c"
+    "n_ms-cnt_ilr|hdn_bnp_c"
+   ],
+   "size": 1,
+   "example": "ecpa/2222508",
+   "items": [
+    "ecpa/2222508"
+   ]
+  },
+  {
+   "key": [
+    "attach",
+    "sb-hd_mc_c",
+    "2->1"
+   ],
+   "size": 1,
+   "example": "ecpa/2224910",
+   "items": [
+    "ecpa/2224910"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "aj_np_i-crd-nsp_le",
+    "aj_-_i-one-d_le"
    ],
    "size": 1,
    "example": "ecpa/2225308",
@@ -1143,9 +1233,9 @@
   },
   {
    "key": [
-    "rule",
-    "aj-hd_scp-xp_c",
-    "hdn_bnp-pn_c hdn-aj_redrel_c"
+    "lex",
+    "av_-_s-not-prdp_le",
+    "n_-_pn-gen_le"
    ],
    "size": 1,
    "example": "ecpa/2225409",
@@ -1167,9 +1257,21 @@
   },
   {
    "key": [
-    "rule",
-    "root_inffrag np_frg_c hdn_bnp_c hdn-aj_redrel_c",
-    "root_strict hd_imp_c hd-aj_int-unsl_c"
+    "lex",
+    "n_-_mc-nocnh_le",
+    "aj_-_i_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2226908",
+   "items": [
+    "ecpa/2226908"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_c-pl_le",
+    "v_-_imp_le"
    ],
    "size": 1,
    "example": "ecpa/2228809",
@@ -1191,14 +1293,14 @@
   },
   {
    "key": [
-    "rule",
-    "np-hdn_cpd_c",
-    "hdn_bnp-pn_c np-hdn_nme-cpd_c"
+    "attach",
+    "hd-cmp_u_c",
+    "3->2"
    ],
    "size": 1,
-   "example": "ecpa/2230308",
+   "example": "ecpa/2230108",
    "items": [
-    "ecpa/2230308"
+    "ecpa/2230108"
    ]
   },
   {
@@ -1215,9 +1317,9 @@
   },
   {
    "key": [
-    "rule",
-    "<none>",
-    "hd-cmp_u_c"
+    "lex",
+    "<cont>",
+    "p_np_ptcl-of_le"
    ],
    "size": 1,
    "example": "ecpa/2232209",
@@ -1228,8 +1330,20 @@
   {
    "key": [
     "lex",
-    "p_np_i-reg_le",
-    "p_np_i-tmp_le"
+    "n_-_pn_le",
+    "n_-_pn-unk_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2236208",
+   "items": [
+    "ecpa/2236208"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_m_le",
+    "n_-_c-min_le"
    ],
    "size": 1,
    "example": "ecpa/2242309",
@@ -1240,32 +1354,20 @@
   {
    "key": [
     "lex",
-    "av_-_i-vp-x_le",
-    "av_-_dg-m_le"
+    "v_p-pp_le",
+    "v_p_le"
    ],
    "size": 1,
-   "example": "ecpa/2242410",
+   "example": "ecpa/2242808",
    "items": [
-    "ecpa/2242410"
+    "ecpa/2242808"
    ]
   },
   {
    "key": [
-    "rule",
-    "aj-hd_int_c",
-    "sp-hd_hc_c"
-   ],
-   "size": 1,
-   "example": "ecpa/2244408",
-   "items": [
-    "ecpa/2244408"
-   ]
-  },
-  {
-   "key": [
-    "rule",
-    "hdn_bnp-qnt_c hdn_optcmp_c hd-pct_nobrk_c",
-    "hdn_optcmp_c hd-pct_nobrk_c"
+    "attach",
+    "hdn_bnp-qnt_c hdn-aj_rc_c",
+    "-5->-1"
    ],
    "size": 1,
    "example": "ecpa/2244409",
@@ -1275,9 +1377,21 @@
   },
   {
    "key": [
-    "rule",
-    "hd-cmp_u_c",
-    "hd_xsb-fin_c hd-cmp_u_c"
+    "lex",
+    "aj_-_i-er_le",
+    "n_-_mc_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2245908",
+   "items": [
+    "ecpa/2245908"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_pr-dei-sg_le",
+    "n_-_pr-rel-nwh_le"
    ],
    "size": 1,
    "example": "ecpa/2246810",
@@ -1287,9 +1401,21 @@
   },
   {
    "key": [
-    "rule",
-    "hdn_bnp_c n-hdn_cpd_c",
-    "<none>"
+    "lexrule",
+    "v_aux-sb-inv_dlr|",
+    "|"
+   ],
+   "size": 1,
+   "example": "ecpa/2246909",
+   "items": [
+    "ecpa/2246909"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "aj_-_i_le",
+    "n_-_c_le"
    ],
    "size": 1,
    "example": "ecpa/2249208",
@@ -1299,9 +1425,45 @@
   },
   {
    "key": [
-    "rule",
-    "hdn_bnp_c np-hdn_cpd_c",
-    "sp-hd_n_c"
+    "lexrule",
+    "n_ms-cnt_ilr|",
+    "n_ms-cnt_ilr|hdn_bnp_c"
+   ],
+   "size": 1,
+   "example": "ecpa/2249808",
+   "items": [
+    "ecpa/2249808"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "p_np_i-tmp_le",
+    "p_np_i-dgsp_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2250709",
+   "items": [
+    "ecpa/2250709"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "<cont>",
+    "pp_-_i_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2251308",
+   "items": [
+    "ecpa/2251308"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_pn-yoc-gen_le",
+    "aj_-_i-crd-gen_le"
    ],
    "size": 1,
    "example": "ecpa/2252408",
@@ -1311,9 +1473,9 @@
   },
   {
    "key": [
-    "rule",
-    "root_inffrag vp_nfin-frg_c hd-cmp_u_c",
-    "sp-hd_n_c"
+    "lex",
+    "v_np-np_only_le",
+    "v_np_ntr_le"
    ],
    "size": 1,
    "example": "ecpa/2260108",
@@ -1323,9 +1485,9 @@
   },
   {
    "key": [
-    "rule",
-    "hdn_bnp-qnt_c hd-cl_fr-rel_c",
-    "flr-hd_wh-nmc-fin_c"
+    "lex",
+    "n_-_pr-fr_le",
+    "n_-_pr-wh_le"
    ],
    "size": 1,
    "example": "ecpa/2260308",
@@ -1335,9 +1497,9 @@
   },
   {
    "key": [
-    "rule",
-    "root_inffrag vp_fin-frg_c hd-cmp_u_c",
-    "hd-cmp_u_c"
+    "lex",
+    "pp_-_i-cln_le",
+    "v_np_colon-nb_le"
    ],
    "size": 1,
    "example": "ecpa/2261810",
@@ -1347,26 +1509,38 @@
   },
   {
    "key": [
-    "rule",
-    "hd-aj_int-unsl_c",
-    "vp_rc-redrel_c hd-aj_int-unsl_c"
+    "lexrule",
+    "|num_prt-nc_c",
+    "|hdn_bnp-qnt_c num_prt-nc_c"
    ],
    "size": 1,
-   "example": "ecpa/2270608",
+   "example": "ecpa/2263309",
    "items": [
-    "ecpa/2270608"
+    "ecpa/2263309"
    ]
   },
   {
    "key": [
     "lex",
-    "v_np_poss_le",
-    "v_np-prd_oeq-ntr_le"
+    "v_np*_le",
+    "v_np-prd_oeq_le"
    ],
    "size": 1,
-   "example": "ecpa/2272309",
+   "example": "ecpa/2268308",
    "items": [
-    "ecpa/2272309"
+    "ecpa/2268308"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "v_prd_are_le",
+    "v_np_are_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2270608",
+   "items": [
+    "ecpa/2270608"
    ]
   },
   {
@@ -1407,9 +1581,9 @@
   },
   {
    "key": [
-    "rule",
-    "hdn_bnp-qnt_c hd-pct_c",
-    "hdn_bnp-pn_c hd-pct_c"
+    "lex",
+    "n_-_pr-you-nonvoc_le",
+    "n_-_pn-sg_le"
    ],
    "size": 1,
    "example": "ecpa/2274508",
@@ -1431,9 +1605,45 @@
   },
   {
    "key": [
-    "rule",
-    "root_inffrag np_frg_c hdn_bnp_c hdn-aj_redrel_c",
-    "root_inffrag aj-pp_frg_c"
+    "lex",
+    "<cont>",
+    "p_np_ptcl-ngap_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2276308",
+   "items": [
+    "ecpa/2276308"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "v_prd_are_le",
+    "v_np*_bse-unk_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2276408",
+   "items": [
+    "ecpa/2276408"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "|hdn_bnp-num_c hdn_np-num_c",
+    "|hdn_np-num_c"
+   ],
+   "size": 1,
+   "example": "ecpa/2276708",
+   "items": [
+    "ecpa/2276708"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_c-pl_le",
+    "av_-_s-cp-mc-pr_le"
    ],
    "size": 1,
    "example": "ecpa/2277410",
@@ -1443,9 +1653,9 @@
   },
   {
    "key": [
-    "rule",
-    "root_strict flr-hd_wh-mc-sb_c",
-    "root_strict flr-hd_wh-mc_c"
+    "lexrule",
+    "|",
+    "v_aux-sb-inv_dlr|"
    ],
    "size": 1,
    "example": "ecpa/2277808",
@@ -1455,9 +1665,9 @@
   },
   {
    "key": [
-    "rule",
-    "root_inffrag r_scp-frg_c hd-pct_c",
-    "root_inffrag np_frg_c hdn_bnp_c hd-pct_c"
+    "lex",
+    "av_-_s-cp-mc-pr_le",
+    "n_-_c-pl_le"
    ],
    "size": 1,
    "example": "ecpa/2278309",
@@ -1467,9 +1677,9 @@
   },
   {
    "key": [
-    "rule",
-    "np_adv_c sp-hd_hc_c",
-    "hd-cmp_u_c"
+    "lex",
+    "av_-_dg-jomv_le",
+    "p_np_i_le"
    ],
    "size": 1,
    "example": "ecpa/2278608",
@@ -1479,9 +1689,9 @@
   },
   {
    "key": [
-    "rule",
-    "root_strict sb-hd_mc_c",
-    "sb-hd_nmc_c"
+    "lex",
+    "<cont>",
+    "v_cp_prop_le"
    ],
    "size": 1,
    "example": "ecpa/2279209",
@@ -1491,9 +1701,9 @@
   },
   {
    "key": [
-    "rule",
-    "jpr-jpr_crd-t_c",
-    "pp-pp_crd-t_c"
+    "lex",
+    "aj_-_i_le",
+    "pp_-_i_le"
    ],
    "size": 1,
    "example": "ecpa/2281408",
@@ -1503,9 +1713,9 @@
   },
   {
    "key": [
-    "rule",
-    "root_inffrag np_nb-frg_c hd-pct_c",
-    "root_inffrag np_frg_c hdn_bnp_c hdn_optcmp_c hd-pct_c"
+    "lex",
+    "n_-_c-sg_le",
+    "n_pp_c-pl_le"
    ],
    "size": 1,
    "example": "ecpa/2281608",
@@ -1515,9 +1725,33 @@
   },
   {
    "key": [
-    "rule",
-    "vp_rc-redrel_c hd-aj_int-unsl_c",
-    "hd-aj_int-unsl_c"
+    "lex",
+    "n_-_pn_le",
+    "n_-_pn-gen_le"
+   ],
+   "size": 1,
+   "example": "ecpa/2282208",
+   "items": [
+    "ecpa/2282208"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "v_n3s-bse_ilr|hd_optcmp_c",
+    "v_n3s-bse_ilr|"
+   ],
+   "size": 1,
+   "example": "ecpa/2282608",
+   "items": [
+    "ecpa/2282608"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "v_pas_odlr|hd_optcmp_c",
+    "v_pst_olr|hd_optcmp_c"
    ],
    "size": 1,
    "example": "ecpa/2282808",
@@ -1539,9 +1773,9 @@
   },
   {
    "key": [
-    "rule",
-    "root_strict hd_yesno_c hd-cmp_u_c",
-    "hdn_bnp-qnt_c hd-cmp_u_c"
+    "lex",
+    "d_-_prt-plm_le",
+    "n_np_mc-a_le"
    ],
    "size": 1,
    "example": "ecpa/2284509",
@@ -1551,9 +1785,21 @@
   },
   {
    "key": [
-    "rule",
-    "np-hdn_ttl-cpd_c",
-    "np-hdn_nme-cpd_c"
+    "lexrule",
+    "|",
+    "v_aux-sb-inv_dlr v_aux-advadd_dlr|"
+   ],
+   "size": 1,
+   "example": "ecpa/2285609",
+   "items": [
+    "ecpa/2285609"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_mc-ed_le",
+    "n_-_pn-gen_le"
    ],
    "size": 1,
    "example": "ecpa/2285908",
@@ -1563,9 +1809,21 @@
   },
   {
    "key": [
-    "rule",
-    "hd-aj_int-unsl_c",
-    "hdn_bnp-qnt_c hdn-aj_redrel_c"
+    "lexrule",
+    "|",
+    "|hdn_bnp-qnt_c"
+   ],
+   "size": 1,
+   "example": "ecpa/2285910",
+   "items": [
+    "ecpa/2285910"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "|hdn_bnp-qnt_c num_prt-nc_c",
+    "|num_prt-nc_c"
    ],
    "size": 1,
    "example": "ecpa/2288909",
@@ -1575,14 +1833,14 @@
   },
   {
    "key": [
-    "lex",
-    "p_np_i_le",
-    "aj_-_i_le"
+    "attach",
+    "sp-hd_n_c",
+    "2->1"
    ],
    "size": 1,
-   "example": "ecpa/2293508",
+   "example": "ecpa/2293908",
    "items": [
-    "ecpa/2293508"
+    "ecpa/2293908"
    ]
   },
   {
@@ -1600,8 +1858,20 @@
   {
    "key": [
     "rule",
-    "hdn_bnp_c n-hdn_cpd_c",
-    "hdn_bnp_c np-hdn_cpd_c"
+    "mrk-nh_nom_c",
+    "mrk-nh_evnt_c"
+   ],
+   "size": 1,
+   "example": "ecpa/2299908",
+   "items": [
+    "ecpa/2299908"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "|",
+    "n_pl_olr|hdn_bnp_c"
    ],
    "size": 1,
    "example": "ecpa/2300308",
@@ -1623,26 +1893,62 @@
   },
   {
    "key": [
-    "lexrule",
-    "n_ms-cnt_ilr|",
-    "|"
+    "lex",
+    "av_-_dc-like-po_le",
+    "av_-_i-vp-po-nox_le"
    ],
    "size": 1,
-   "example": "ws212/1000007200050",
+   "example": "ws212/1000007200160",
    "items": [
-    "ws212/1000007200050"
+    "ws212/1000007200160"
    ]
   },
   {
    "key": [
     "lex",
-    "pt_-_comma-informal_le",
-    "pt_-_comma_le"
+    "aj_-_i_le",
+    "n_-_ad-pl_le"
    ],
    "size": 1,
-   "example": "ws212/1000007200940",
+   "example": "ws212/1000007200210",
    "items": [
-    "ws212/1000007200940"
+    "ws212/1000007200210"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "aj_-_i_le",
+    "p_np_i_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007200400",
+   "items": [
+    "ws212/1000007200400"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "p_np_i-nnm-nprd_le",
+    "p_np_i-nm-poss_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007200470",
+   "items": [
+    "ws212/1000007200470"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "n_ms-cnt_ilr|",
+    "|"
+   ],
+   "size": 1,
+   "example": "ws212/1000007200770",
+   "items": [
+    "ws212/1000007200770"
    ]
   },
   {
@@ -1659,9 +1965,21 @@
   },
   {
    "key": [
+    "lex",
+    "p_np_i-dgsp_le",
+    "p_np_ptcl-ref_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201010",
+   "items": [
+    "ws212/1000007201010"
+   ]
+  },
+  {
+   "key": [
     "rule",
-    "root_inffrag np_frg_c hdn_bnp_c n-hdn_cpd_c",
-    "n-hdn_cpd_c"
+    "aj-hdn_norm_c",
+    "root_inffrag np_frg_c hdn_bnp_c aj-hdn_adjn_c"
    ],
    "size": 1,
    "example": "ws212/1000007201020",
@@ -1671,14 +1989,62 @@
   },
   {
    "key": [
-    "rule",
-    "hdn_bnp_c hdn-n_prnth_c",
-    "hdn_bnp_c hdn-aj_redrel_c"
+    "lex",
+    "n_-_m-ncmp-nttl_le",
+    "pp_-_i_le"
    ],
    "size": 1,
    "example": "ws212/1000007201030",
    "items": [
     "ws212/1000007201030"
+   ]
+  },
+  {
+   "key": [
+    "attach",
+    "hd-cmp_u_c",
+    "2->3"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201050",
+   "items": [
+    "ws212/1000007201050"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "|",
+    "n_ms-cnt_ilr|"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201060",
+   "items": [
+    "ws212/1000007201060"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "pp_-_i_le",
+    "n_-_m-ncmp-nttl_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201100",
+   "items": [
+    "ws212/1000007201100"
+   ]
+  },
+  {
+   "key": [
+    "rule",
+    "hdn_bnp_c aj-hdn_norm_c",
+    "aj-hdn_norm_c"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201180",
+   "items": [
+    "ws212/1000007201180"
    ]
   },
   {
@@ -1695,26 +2061,38 @@
   },
   {
    "key": [
-    "rule",
-    "n-hdn_cpd_c",
-    "np-hdn_cpd_c"
+    "lexrule",
+    "v_nger-pp_dlr v_prp_olr|hdn_optcmp_c",
+    "v_j-nb-prp-tr_dlr v_prp_olr|"
    ],
    "size": 1,
-   "example": "ws212/1000007201360",
+   "example": "ws212/1000007201420",
    "items": [
-    "ws212/1000007201360"
+    "ws212/1000007201420"
    ]
   },
   {
    "key": [
-    "attach",
-    "hd-pct_nobrk_c",
-    "3->4"
+    "lex",
+    "aj_-_i_le",
+    "v_np*_le"
    ],
    "size": 1,
    "example": "ws212/1000007201460",
    "items": [
     "ws212/1000007201460"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "n_pl-irreg-noaff_olr|",
+    "n_sg_ilr|"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201490",
+   "items": [
+    "ws212/1000007201490"
    ]
   },
   {
@@ -1731,6 +2109,18 @@
   },
   {
    "key": [
+    "lex",
+    "aj_-_i-att_le",
+    "aj_-_i-att-nsp_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201520",
+   "items": [
+    "ws212/1000007201520"
+   ]
+  },
+  {
+   "key": [
     "rule",
     "root_inffrag np_frg_c hdn_bnp_c n-hdn_cpd-pl_c",
     "hdn_bnp_c n-hdn_cpd-pl_c"
@@ -1743,14 +2133,62 @@
   },
   {
    "key": [
-    "attach",
-    "sp-hd_n_c",
-    "2->3"
+    "lex",
+    "p_np_i-nm-no-tm-to_le",
+    "p_np_i-nnm_le"
    ],
    "size": 1,
-   "example": "ws212/1000007201770",
+   "example": "ws212/1000007201620",
    "items": [
-    "ws212/1000007201770"
+    "ws212/1000007201620"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "v_pp*_dir_le",
+    "v_pp_unacc_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201670",
+   "items": [
+    "ws212/1000007201670"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "av_-_i-vp-pr_le",
+    "av_-_i-vp_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201700",
+   "items": [
+    "ws212/1000007201700"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "v_np*_le",
+    "v_np-pp_prop_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201760",
+   "items": [
+    "ws212/1000007201760"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "pp_-_i-rel_le",
+    "n_-_pr-fr-wh_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201850",
+   "items": [
+    "ws212/1000007201850"
    ]
   },
   {
@@ -1763,6 +2201,18 @@
    "example": "ws212/1000007201920",
    "items": [
     "ws212/1000007201920"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "v_np_ntr_le",
+    "aj_-_i_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007201940",
+   "items": [
+    "ws212/1000007201940"
    ]
   },
   {
@@ -1791,18 +2241,6 @@
   },
   {
    "key": [
-    "lex",
-    "p_cp_s_le",
-    "n_-_pr-fr-wh_le"
-   ],
-   "size": 1,
-   "example": "ws212/1000007202220",
-   "items": [
-    "ws212/1000007202220"
-   ]
-  },
-  {
-   "key": [
     "rule",
     "root_inffrag np_frg_c hdn_bnp_c np-hdn_cpd_c",
     "hdn_bnp_c np-hdn_cpd_c"
@@ -1815,21 +2253,21 @@
   },
   {
    "key": [
-    "rule",
-    "hdn-aj_redrel_c",
-    "vp_rc-redrel_c hd-aj_int-unsl_c"
+    "lexrule",
+    "v_j-nb-prp-tr_dlr v_prp_olr|",
+    "v_nger-tr_dlr v_prp_olr|hdn_optcmp_c"
    ],
    "size": 1,
-   "example": "ws212/1000007202260",
+   "example": "ws212/1000007202270",
    "items": [
-    "ws212/1000007202260"
+    "ws212/1000007202270"
    ]
   },
   {
    "key": [
-    "rule",
-    "aj-hdn_norm_c",
-    "<none>"
+    "lex",
+    "aj_pp_i-sup_le",
+    "<cont>"
    ],
    "size": 1,
    "example": "ws212/1000007202290",
@@ -1839,9 +2277,33 @@
   },
   {
    "key": [
-    "rule",
-    "hdn_bnp-vger_c vp_np-ger_c hd_optcmp_c hd-pct_c",
-    "hdn_bnp_c hd-pct_c"
+    "lex",
+    "p_np_i-nm-slash_le",
+    "c_xp_and-or-slash_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007202370",
+   "items": [
+    "ws212/1000007202370"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "v_nger-tr_dlr v_v-self_dlr v_prp_olr|hdn_optcmp_c",
+    "v_j-nb-prp-tr_dlr v_v-self_dlr v_prp_olr|"
+   ],
+   "size": 1,
+   "example": "ws212/1000007202400",
+   "items": [
+    "ws212/1000007202400"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "v_pp*_dir_le",
+    "n_-_mc_le"
    ],
    "size": 1,
    "example": "ws212/1000007202420",
@@ -1864,32 +2326,56 @@
   {
    "key": [
     "lex",
-    "n_-_c_le",
-    "n_-_pn-gen_le"
+    "n_pp_c-mod-of_le",
+    "n_cp_c-inf_le"
    ],
    "size": 1,
-   "example": "ws212/1000007202580",
+   "example": "ws212/1000007202450",
    "items": [
-    "ws212/1000007202580"
+    "ws212/1000007202450"
    ]
   },
   {
    "key": [
-    "rule",
-    "hdn_bnp-vger_c vp_np-ger_c hd-cmp_u_c",
-    "n-hdn_cpd_c"
+    "lex",
+    "p_np_i-nnm_le",
+    "p_np_ptcl_le"
    ],
    "size": 1,
-   "example": "ws212/1000007300200",
+   "example": "ws212/1000007202490",
    "items": [
-    "ws212/1000007300200"
+    "ws212/1000007202490"
    ]
   },
   {
    "key": [
-    "lexrule",
-    "n_sg_ilr|",
-    "n_pl-irreg-noaff_olr|"
+    "lex",
+    "v_np*_le",
+    "v_pp_e_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007300080",
+   "items": [
+    "ws212/1000007300080"
+   ]
+  },
+  {
+   "key": [
+    "attach",
+    "np-hdn_cpd_c",
+    "1->2"
+   ],
+   "size": 1,
+   "example": "ws212/1000007300170",
+   "items": [
+    "ws212/1000007300170"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "aj_-_i_le",
+    "v_np_noger_le"
    ],
    "size": 1,
    "example": "ws212/1000007400070",
@@ -1900,13 +2386,25 @@
   {
    "key": [
     "attach",
-    "root_strict flr-hd_nwh_c",
-    "-6->-9"
+    "hdn-aj_redrel_c",
+    "-4->-1"
    ],
    "size": 1,
    "example": "ws212/1000007400100",
    "items": [
     "ws212/1000007400100"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "<cont>",
+    "n_-_pn-gen_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007400340",
+   "items": [
+    "ws212/1000007400340"
    ]
   },
   {
@@ -1919,6 +2417,18 @@
    "example": "ws212/1000007400450",
    "items": [
     "ws212/1000007400450"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_pn-sg_le",
+    "aj_-_i-cap_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007400520",
+   "items": [
+    "ws212/1000007400520"
    ]
   },
   {
@@ -1936,8 +2446,8 @@
   {
    "key": [
     "rule",
-    "num_det_c hd-pct_c",
-    "hdn_bnp-num_c hdn_np-num_c hd-pct_c"
+    "hdn_bnp-qnt_c np_prt-poss_c sp-hd_hc_c",
+    "sp-hd_hc_c"
    ],
    "size": 1,
    "example": "ws212/1000007400580",
@@ -1959,9 +2469,33 @@
   },
   {
    "key": [
+    "lex",
+    "pp_-_i-nm_le",
+    "d_-_prt-sg_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007400650",
+   "items": [
+    "ws212/1000007400650"
+   ]
+  },
+  {
+   "key": [
     "rule",
-    "num_prt-nc_c hd-cmp_u_c",
-    "hdn_bnp-qnt_c num_prt-nc_c hd-cmp_u_c"
+    "hdn-aj_redrel_c",
+    "hdn_bnp-pn_c hdn-aj_redrel_c"
+   ],
+   "size": 1,
+   "example": "ws212/1000007400730",
+   "items": [
+    "ws212/1000007400730"
+   ]
+  },
+  {
+   "key": [
+    "rule",
+    "hdn_bnp-qnt_c hdn-aj_redrel_c",
+    "hdn_bnp_c hdn-aj_redrel_c"
    ],
    "size": 1,
    "example": "ws212/1000007400750",
@@ -1972,20 +2506,44 @@
   {
    "key": [
     "lex",
-    "p_np_ptcl-of_le",
-    "p_np_i-nm-poss_le"
+    "p_np_ptcl_le",
+    "p_np_i-nm-no-tm-to_le"
    ],
    "size": 1,
-   "example": "ws212/1000007400780",
+   "example": "ws212/1000007400790",
    "items": [
-    "ws212/1000007400780"
+    "ws212/1000007400790"
    ]
   },
   {
    "key": [
-    "rule",
-    "aj-hd_scp-xp_c",
-    "<none>"
+    "lex",
+    "n_-_gq_le",
+    "<cont>"
+   ],
+   "size": 1,
+   "example": "ws212/1000007400800",
+   "items": [
+    "ws212/1000007400800"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "p_pp_i-coprd_le",
+    "p_pp_i_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007400900",
+   "items": [
+    "ws212/1000007400900"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "av_-_s-not-prdp_le",
+    "<cont>"
    ],
    "size": 1,
    "example": "ws212/1000007401000",
@@ -1995,9 +2553,21 @@
   },
   {
    "key": [
-    "rule",
-    "hdn_bnp-pn_c aj-hdn_norm_c",
-    "hdn_bnp-pn_c np-hdn_nme-cpd_c"
+    "lex",
+    "av_-_i-vp-x_le",
+    "av_-_dg-jo_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007401260",
+   "items": [
+    "ws212/1000007401260"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "aj_-_i-att-er_le",
+    "n_-_pn-gen_le"
    ],
    "size": 1,
    "example": "ws212/1000007401270",
@@ -2007,9 +2577,21 @@
   },
   {
    "key": [
-    "attach",
-    "aj-hdn_norm_c",
-    "3->2"
+    "lex",
+    "n_-_pn-gen_le",
+    "aj_-_i-cap_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007401540",
+   "items": [
+    "ws212/1000007401540"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "pp_-_i-nm_le",
+    "av_-_s-vp-x_le"
    ],
    "size": 1,
    "example": "ws212/1000007401620",
@@ -2019,14 +2601,38 @@
   },
   {
    "key": [
-    "attach",
-    "hd-aj_int-unsl_c",
-    "1->2"
+    "lex",
+    "v_-_unacc_le",
+    "v_np_noger_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007401650",
+   "items": [
+    "ws212/1000007401650"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "aj_-_i-ord-two_le",
+    "aj_-_i-ord-one_le"
    ],
    "size": 1,
    "example": "ws212/1000007401710",
    "items": [
     "ws212/1000007401710"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "aj_pp_i-x-to-y_le",
+    "pt_-_s-dash_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007401770",
+   "items": [
+    "ws212/1000007401770"
    ]
   },
   {
@@ -2043,9 +2649,9 @@
   },
   {
    "key": [
-    "rule",
-    "hd-aj_scp_c",
-    "hd-aj_int-unsl_c"
+    "lex",
+    "av_-_i-vp-pr_le",
+    "pp_-_i-vm_le"
    ],
    "size": 1,
    "example": "ws212/1000007401870",
@@ -2056,32 +2662,80 @@
   {
    "key": [
     "lex",
-    "n_-_mc-unk_le",
-    "n_-_gq_le"
+    "av_-_i-vp-po_le",
+    "av_-_dg-jo_le"
    ],
    "size": 1,
-   "example": "ws212/1000007600110",
+   "example": "ws212/1000007401910",
    "items": [
-    "ws212/1000007600110"
+    "ws212/1000007401910"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_cl-poss_le",
+    "n_-_cl-poss-pl_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007500070",
+   "items": [
+    "ws212/1000007500070"
    ]
   },
   {
    "key": [
     "rule",
-    "hdn_bnp_c hd-pct_c",
-    "hd-pct_c"
+    "np-hdn_nme-cpd_c",
+    "hdn_bnp-pn_c np-hdn_nme-cpd_c"
    ],
    "size": 1,
-   "example": "ws212/1000007600250",
+   "example": "ws212/1000007500120",
    "items": [
-    "ws212/1000007600250"
+    "ws212/1000007500120"
    ]
   },
   {
    "key": [
-    "rule",
-    "sp-hd_hc_c",
-    "sp-hd_n_c"
+    "lexrule",
+    "n_pl_olr|hdn_bnp_c hdn_optcmp_c",
+    "n_pl_olr|hdn_optcmp_c"
+   ],
+   "size": 1,
+   "example": "ws212/1000007600040",
+   "items": [
+    "ws212/1000007600040"
+   ]
+  },
+  {
+   "key": [
+    "lexrule",
+    "|hdn_optcmp_c",
+    "n_sg_ilr|hdn_optcmp_c"
+   ],
+   "size": 1,
+   "example": "ws212/1000007600210",
+   "items": [
+    "ws212/1000007600210"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "av_-_dc-like-pr_le",
+    "p_np_i_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007600230",
+   "items": [
+    "ws212/1000007600230"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "av_-_dg-jo_le",
+    "d_-_prt-sg_le"
    ],
    "size": 1,
    "example": "ws212/1000007600320",
@@ -2091,9 +2745,9 @@
   },
   {
    "key": [
-    "lexrule",
-    "n_ms-cnt_ilr|hdn_bnp_c",
-    "n_ms-cnt_ilr|"
+    "lex",
+    "d_-_last_le",
+    "n_-_gq_le"
    ],
    "size": 1,
    "example": "ws212/1000007600350",
@@ -2103,9 +2757,45 @@
   },
   {
    "key": [
-    "attach",
-    "aj-hdn_norm_c",
-    "2->3"
+    "lex",
+    "n_-_gq_le",
+    "aj_-_i_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007600390",
+   "items": [
+    "ws212/1000007600390"
+   ]
+  },
+  {
+   "key": [
+    "rule",
+    "hdn_bnp-qnt_c hdn-aj_redrel_c",
+    "hd-aj_int-unsl_c"
+   ],
+   "size": 1,
+   "example": "ws212/1000007600540",
+   "items": [
+    "ws212/1000007600540"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "aj_np_i_le",
+    "v_np_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007600640",
+   "items": [
+    "ws212/1000007600640"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_pp_mc-of_le",
+    "n_-_gq_le"
    ],
    "size": 1,
    "example": "ws212/1000007600720",
@@ -2127,9 +2817,21 @@
   },
   {
    "key": [
-    "rule",
-    "hd-pct_c",
-    "hdn_optcmp_c hd-pct_c"
+    "lex",
+    "p_np_i-nm-no-tm-to_le",
+    "p_np_ptcl_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007600830",
+   "items": [
+    "ws212/1000007600830"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "n_-_gq_le",
+    "n_-_c_le"
    ],
    "size": 1,
    "example": "ws212/1000007600850",
@@ -2139,9 +2841,21 @@
   },
   {
    "key": [
-    "lexrule",
-    "v_aux-advadd_dlr|",
-    "|"
+    "lex",
+    "av_-_dc-like-pr_le",
+    "p_cp_s-notop_le"
+   ],
+   "size": 1,
+   "example": "ws212/1000007700030",
+   "items": [
+    "ws212/1000007700030"
+   ]
+  },
+  {
+   "key": [
+    "lex",
+    "av_-_i-vp-x_le",
+    "av_-_i-vp-po_le"
    ],
    "size": 1,
    "example": "ws212/1000007700060",
@@ -2152,8 +2866,8 @@
   {
    "key": [
     "rule",
-    "mrk-nh_evnt_c",
-    "aj-hd_scp-xp_c"
+    "hd-aj_cmod-s_c",
+    "mrk-nh_evnt_c"
    ],
    "size": 1,
    "example": "ws212/1000007700120",
@@ -2176,13 +2890,25 @@
   {
    "key": [
     "rule",
-    "vp_sbrd-prd-pas_c hd-aj_int-unsl_c",
-    "hdn-aj_redrel_c"
+    "hd-cmp_u_c",
+    "vp_sbrd-prd-pas_c hd-cmp_u_c"
    ],
    "size": 1,
    "example": "ws212/1000007700230",
    "items": [
     "ws212/1000007700230"
+   ]
+  },
+  {
+   "key": [
+    "rule",
+    "aj-hdn_norm_c",
+    "hdn_bnp_c aj-hdn_norm_c"
+   ],
+   "size": 1,
+   "example": "ws212/1000007700370",
+   "items": [
+    "ws212/1000007700370"
    ]
   }
  ],

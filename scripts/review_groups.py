@@ -6,7 +6,9 @@ Each token carries a leaf label (lexical type | lexical rules | unary rules) and
   lex   gold lexical type -> Orca's
   rule  gold rules at a token -> Orca's
   attach  same rules, attached at another height
-Items with the same set of changes form a group; groups are also merged by their most frequent single change.
+Items with the same set of changes form a group; groups are also merged by one change each: a lexical type
+change if there is one (the rest follows from it), else a lexical rule change, else the most frequent rule or
+attachment change.
 
     review_groups.py RUN.json [--gold data/encoded-2025-bothall-surface/dev.jsonl] [--out analysis/review-groups/dev]
 """
@@ -70,16 +72,21 @@ def main():
         exact[tuple(sorted(set(map(tuple, x['changes']))))].append(x['id'])
     freq = collections.Counter(c for x in items for c in set(map(tuple, x['changes'])))
     coarse = collections.defaultdict(list)
+    # The key is the change that the others follow from. A lexical type decides which rules can combine the
+    # word (have as v_np_poss_le takes "in stock" as an adjunct, as v_np-prd_oeq-ntr_le as a complement), so a
+    # differing lexical type comes first, then differing lexical rules; only items whose words have the same
+    # types and lexical rules are keyed by a rule or attachment change. Within a kind, the most frequent change.
+    rank = {'lex': 0, 'lexrule': 1, 'tokens': 1, 'rule': 2, 'attach': 2}
     for x in items:
         cs = set(map(tuple, x['changes']))
-        key = max(cs, key=lambda c: (freq[c], c)) if cs else ('same labels', '', '')
+        key = min(cs, key=lambda c: (rank.get(c[0], 3), -freq[c], c)) if cs else ('same labels', '', '')
         coarse[key].append(x['id'])
     rng = random.Random(a.seed)
     groups = [{'key': list(k), 'size': len(v), 'example': rng.choice(v), 'items': v} for k, v in sorted(coarse.items(), key=lambda kv: -len(kv[1]))]
     os.makedirs(a.out, exist_ok=True)
     json.dump({'run': a.run, 'differing items with an analysis': len(items), 'without labels': nolabels,
                'exact groups': len(exact), 'exact groups of 2 or more': sum(len(v) > 1 for v in exact.values()),
-               'groups (by most frequent change)': len(groups), 'groups': groups, 'items': items},
+               'groups (by lexical type change first)': len(groups), 'groups': groups, 'items': items},
               open(os.path.join(a.out, 'groups.json'), 'w'), indent=1)
     print(len(items), 'items;', len(exact), 'exact groups,', sum(len(v) > 1 for v in exact.values()), 'of 2 or more;', len(groups), 'coarse groups')
     for g in groups[:15]:
