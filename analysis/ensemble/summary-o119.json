@@ -1,0 +1,103 @@
+{
+ "what": "Averaging taggers on Redwoods dev, local ERG 2025, current parser defaults (O119): repair on the cached tag files (repair_bench.py), chart mode with supertag_ace.py",
+ "repair (replay mode, cutoff 0.001)": {
+  "s1-top5": {
+   "search": {
+    "mode": "local",
+    "distinct": false,
+    "global_min_prob": 0.0,
+    "budget": 600,
+    "kbest": 30,
+    "min_prob": 0.001,
+    "fanout": 8
+   },
+   "gold among accepted": 1658,
+   "replays": 357298,
+   "sentences": 2062,
+   "repair seconds": 174.2174261501059,
+   "repair seconds per sentence": 0.0844895374151823,
+   "any analysis": 1935,
+   "lexical filter": true,
+   "generic entries filtered": 135,
+   "label filter": null,
+   "skipped by the label filter": null,
+   "patterns": null,
+   "pattern_weight": null,
+   "pattern_only_new": null,
+   "exact": 1549
+  },
+  "ens2": {
+   "search": {
+    "mode": "local",
+    "distinct": false,
+    "global_min_prob": 0.0,
+    "budget": 600,
+    "kbest": 30,
+    "min_prob": 0.001,
+    "fanout": 8
+   },
+   "gold among accepted": 1681,
+   "replays": 359164,
+   "sentences": 2062,
+   "repair seconds": 175.34295431151986,
+   "repair seconds per sentence": 0.08503538036446162,
+   "any analysis": 1956,
+   "lexical filter": true,
+   "generic entries filtered": 133,
+   "label filter": null,
+   "skipped by the label filter": null,
+   "patterns": null,
+   "pattern_weight": null,
+   "pattern_only_new": null,
+   "exact": 1560
+  },
+  "ens7": {
+   "search": {
+    "mode": "local",
+    "distinct": false,
+    "global_min_prob": 0.0,
+    "budget": 600,
+    "kbest": 30,
+    "min_prob": 0.001,
+    "fanout": 8
+   },
+   "gold among accepted": 1716,
+   "replays": 439447,
+   "sentences": 2062,
+   "repair seconds": 200.54119550157338,
+   "repair seconds per sentence": 0.09725567192122861,
+   "any analysis": 1971,
+   "lexical filter": true,
+   "generic entries filtered": 206,
+   "label filter": null,
+   "skipped by the label filter": null,
+   "patterns": null,
+   "pattern_weight": null,
+   "pattern_only_new": null,
+   "exact": 1576
+  }
+ },
+ "chart mode (restricted ACE, cutoff 0.001)": {
+  "s1-top5": {
+   "sentences": 2062,
+   "parsed": 1973,
+   "same MRS": 1635,
+   "ace seconds per sentence": 0.18183548767282243,
+   "prep seconds per sentence": 0.002430445470356687,
+   "k": 5,
+   "min_prob": 0.001,
+   "wall seconds": 150.03324675559998
+  },
+  "ens7": {
+   "sentences": 2062,
+   "parsed": 1989,
+   "same MRS": 1654,
+   "ace seconds per sentence": 0.20386399792653628,
+   "prep seconds per sentence": 0.0024216525422844576,
+   "k": 5,
+   "min_prob": 0.001,
+   "wall seconds": 165.0866997241974
+  }
+ },
+ "tagging accuracy": "file\twords\tleaf\ttree\tboth\tsentences all right\ns1.pkl\t25815\t95.32\t91.07\t89.20\t57.98 (1195/2061)\nseed2.pkl\t25815\t95.29\t90.89\t89.04\t58.52 (1206/2061)\ncv0.pkl\t25815\t94.87\t90.27\t88.14\t54.20 (1117/2061)\ncv1.pkl\t25815\t95.12\t90.73\t88.68\t56.23 (1159/2061)\ncv2.pkl\t25815\t94.92\t90.37\t88.20\t54.54 (1124/2061)\ncv3.pkl\t25815\t95.22\t90.44\t88.57\t56.14 (1157/2061)\ncv4.pkl\t25815\t95.10\t90.47\t88.50\t56.04 (1155/2061)\nens2.pkl\t25815\t95.41\t91.15\t89.34\t59.24 (1221/2061)\nens7.pkl\t25815\t95.45\t91.11\t89.32\t58.81 (1212/2061)\n"
+}

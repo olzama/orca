@@ -1,0 +1,120 @@
+{
+ "BERT-base replay": {
+  "first guess accepted": {
+   "attractor matches": [
+    147,
+    320
+   ],
+   "attractor mismatches": [
+    195,
+    320
+   ],
+   "difference (points)": 15.0,
+   "fisher p (two-sided)": 0.00019079915466952137,
+   "z": -3.8,
+   "z-test p": 0.00014253172882740375
+  },
+  "Orca finds an analysis": {
+   "attractor matches": [
+    286,
+    320
+   ],
+   "attractor mismatches": [
+    301,
+    320
+   ],
+   "difference (points)": 4.7,
+   "fisher p (two-sided)": 0.04377978854028209,
+   "z": -2.15,
+   "z-test p": 0.03144343158025525
+  },
+  "same MRS as ACE": {
+   "attractor matches": [
+    242,
+    320
+   ],
+   "attractor mismatches": [
+    252,
+    320
+   ],
+   "difference (points)": 3.1,
+   "fisher p (two-sided)": 0.3965989207849541,
+   "z": -0.94,
+   "z-test p": 0.34619354847038714
+  }
+ },
+ "DeBERTa replay": {
+  "first guess accepted": {
+   "attractor matches": [
+    230,
+    320
+   ],
+   "attractor mismatches": [
+    268,
+    320
+   ],
+   "difference (points)": 11.9,
+   "fisher p (two-sided)": 0.00040800129060459373,
+   "z": -3.62,
+   "z-test p": 0.00030028549550267585
+  },
+  "Orca finds an analysis": {
+   "attractor matches": [
+    296,
+    320
+   ],
+   "attractor mismatches": [
+    314,
+    320
+   ],
+   "difference (points)": 5.6,
+   "fisher p (two-sided)": 0.0011054657821367865,
+   "z": -3.37,
+   "z-test p": 0.0007621778735494778
+  },
+  "same MRS as ACE": {
+   "attractor matches": [
+    247,
+    320
+   ],
+   "attractor mismatches": [
+    280,
+    320
+   ],
+   "difference (points)": 10.3,
+   "fisher p (two-sided)": 0.000854119387425066,
+   "z": -3.42,
+   "z-test p": 0.0006237990623826886
+  }
+ },
+ "DeBERTa chart": {
+  "Orca finds an analysis": {
+   "attractor matches": [
+    318,
+    320
+   ],
+   "attractor mismatches": [
+    312,
+    320
+   ],
+   "difference (points)": -1.9,
+   "fisher p (two-sided)": 0.10662421537976682,
+   "z": 1.91,
+   "z-test p": 0.05582929463923956
+  },
+  "same MRS as ACE": {
+   "attractor matches": [
+    302,
+    320
+   ],
+   "attractor mismatches": [
+    306,
+    320
+   ],
+   "difference (points)": 1.3,
+   "fisher p (two-sided)": 0.5870302659403647,
+   "z": -0.73,
+   "z-test p": 0.4681599098544259
+  }
+ }
+}

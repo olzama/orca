@@ -14,7 +14,7 @@ N = T['ace']['all']['sentences']
 BANDS = [('under 10', 'Under 10'), ('10-19', '10 to 19'), ('20-29', '20 to 29'), ('30 and over', '30 and over')]
 
 # Timings, in seconds for the 2,062 dev sentences
-ACE_PASS, ACE_RETRY, ACE_MEDIAN = 1276.6, 437.8 + 301.5, 0.046   # dev-ace-1best, -retry16, -retry28
+ACE_PASS, ACE_RETRY, ACE_MEDIAN = 1245.3, 501.9 + 299.9, 0.046   # local ERG (O119): data/ace/o119/dev-ace-1best, -retry16, -retry28 (run.log)
 TAG, REPAIR1_K30, REPAIR6_K30, REPAIR6_K1, RANK = 17.46, 144.26, 28.87, 7.49, 2.0
 LLM_SECS, LLM_SENTS, STREAMS = 26136.2, 390, 4
 

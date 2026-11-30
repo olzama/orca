@@ -1,0 +1,32 @@
+{
+ "what": "Modes on Redwoods dev, local ERG (O119): accuracy from the quiet4 runs (30 Nov); sentences per second from the plain timing runs without --all-mrs (O114/O115, release grammar). Outputs on dev are identical under both grammars, and the --all-mrs replay speed is the same (5.44 sentences per second both times).",
+ "runs": {
+  "replay": {
+   "same MRS": 1549,
+   "with MRS": 1935,
+   "sentences per second": 8.08,
+   "wall seconds": 255.2,
+   "timed run": "dev-retime-o114-plain.json",
+   "file": "analysis/mrs/dev-modes-speed-quiet4-replay.json",
+   "sentences per second (with --all-mrs, quiet, 30 Nov)": 5.444175462445999
+  },
+  "fallback": {
+   "same MRS": 1613,
+   "with MRS": 2045,
+   "sentences per second": 5.9,
+   "wall seconds": 349.3,
+   "timed run": "dev-retime-o114-plain-fallback.json",
+   "file": "analysis/mrs/dev-modes-speed-quiet4-fallback.json",
+   "sentences per second (with --all-mrs, quiet, 30 Nov)": 4.330671340904242
+  },
+  "chart": {
+   "same MRS": 1645,
+   "with MRS": 1975,
+   "sentences per second": 4.4,
+   "wall seconds": 468.4,
+   "timed run": "dev-retime-o114-plain-chart.json",
+   "file": "analysis/mrs/dev-modes-speed-quiet4-chart.json",
+   "sentences per second (with --all-mrs, quiet, 30 Nov)": 4.311585437611028
+  }
+ }
+}

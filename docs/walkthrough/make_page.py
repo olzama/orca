@@ -17,34 +17,31 @@ sys.path.insert(0, HERE)
 from make_tables import (BANDS, LLM_SECS, LLM_SENTS, N, ORCA, RANK, REPAIR1_K30, STREAMS, SYSTEMS, T, TAG,  # noqa: E402
                          ACE_PASS, ACE_RETRY, REPAIR6_K1, REPAIR6_K30, p1, pct, sps, table, td)
 
-RAW = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothall-rawtext.json'))
+# Local ERG (2025 plus the accepted lexical entries), current parser defaults: the O119 reruns. Dev outputs of the
+# headline replay run and of ACE are identical to the release-grammar runs on all 2,062 items (checked), so the
+# judge verdicts on those runs still apply.
+RAW = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothall-rawtext-o119.json'))
 SPS = RAW['sentences per second']
 RAW_WITH = RAW['counts']['with MRS']
-ORACLE = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothsurf-rawtext.json'))     # best tagger from raw text (forms as typed)
+ORACLE = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothsurf-bert-rawtext-o119.json'))     # BERT-base, forms as typed, current parser
 BEST_KEY, BEST_NAME = 'debertav3large', 'DeBERTa-v3 large tagger, all data'
-BEST_RUN = 'quiet2-replay'   # current parser defaults (O111): repair cutoff 0.001, persistent tokenizer, lexical filtering, word fallback; timed with chart and fallback
-BEST = json.load(open(f'{ORCA}/analysis/mrs/dev-modes-speed-quiet2-replay.json'))
-ACE_RETRIES = json.load(open(f'{ORCA}/analysis/orca-ace/ace-retries-o106.json'))
+BEST_RUN = 'quiet2-replay'   # judge verdicts: same outputs as the quiet4 run below
+BEST = json.load(open(f'{ORCA}/analysis/mrs/dev-modes-speed-quiet4-replay.json'))
+ACE_RETRIES = json.load(open(f'{ORCA}/analysis/orca-ace/ace-retries-o119.json'))
 CORES = json.load(open(f'{ORCA}/analysis/mrs/dev-o76-cores.json'))
-_TIMED = json.load(open(f'{ORCA}/analysis/mrs/dev-retime-o114-plain.json'))   # same run settings without --all-mrs (evaluation only): the speed and step times
+_TIMED = json.load(open(f'{ORCA}/analysis/mrs/dev-retime-o114-plain.json'))   # same run settings without --all-mrs (evaluation only): the speed and step times; no plain retime on the local ERG (outputs identical; the --all-mrs speed is the same, 5.44 s/s both)
 BEST['sentences per second'], BEST['seconds by step'] = _TIMED['sentences per second'], _TIMED['seconds by step']
-BEST_PROPS = f'{ORCA}/analysis/mrs/dev-{BEST_RUN}-properties.json'
-BEST_ICONS = f'{ORCA}/analysis/mrs/dev-{BEST_RUN}-icons.json'
+BEST_PROPS = f'{ORCA}/analysis/mrs/dev-quiet4-replay-properties.json'
+BEST_ICONS = f'{ORCA}/analysis/mrs/dev-quiet4-replay-icons.json'
 BEST_JUDGE = f'{ORCA}/analysis/adjudicate/dev-{BEST_RUN}/score.json'
-MODES_SPEED = f'{ORCA}/analysis/mrs/dev-modes-speed-quiet3.json'   # quiet2 speeds, accuracy with the chart lexical filtering (O115)
-ROUTE = f'{ORCA}/analysis/ace-fallback/route-quiet2.json'
-EDM_CUR = f'{ORCA}/analysis/edm/dev-quiet2.json'
-BERT_CUR = f'{ORCA}/analysis/mrs/dev-2025bothsurf-bert-rawtext-minprob001.json'   # BERT-base with the current defaults
-BERT_NEW = BERT_CUR if os.path.exists(BERT_CUR) else f'{ORCA}/analysis/mrs/dev-2025bothsurf-rawtext-normlocate.json'
-BERT_PROPS = (f'{ORCA}/analysis/mrs/dev-2025bothsurf-bert-minprob001-properties.json' if BERT_NEW == BERT_CUR
-              else f'{ORCA}/analysis/mrs/dev-2025bothsurf-normlocate-rootcheck-properties.json')
-BERT_JUDGE = (f'{ORCA}/analysis/adjudicate/dev-bothsurf-bert-minprob001/score.json' if BERT_NEW == BERT_CUR
-              else f'{ORCA}/analysis/adjudicate/dev-bothsurf-normlocate/score.json')
+MODES_SPEED = f'{ORCA}/analysis/mrs/dev-modes-speed-o119.json'   # quiet4 accuracy (local ERG), plain-run speeds (O114)
+ROUTE = f'{ORCA}/analysis/ace-fallback/route-quiet4.json'
+EDM_CUR = f'{ORCA}/analysis/edm/dev-quiet4.json'
+BERT_CUR = f'{ORCA}/analysis/mrs/dev-2025bothsurf-bert-rawtext-o119.json'   # BERT-base with the current defaults
 # Hausa: Orca's MRS against ACE's on the 357 parses of rounds 1-2 (commit 03fc7ea): same without properties, with properties and ICONS
 HAUSA_MRS = (357, 343, 343)
 ACE_JUDGE = f'{ORCA}/analysis/adjudicate/dev-ace/score.json'
-RAW_HALF = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothhalfsurf-rawtext.json'))
-OLD_ORACLE = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothall-rawtext-oracle.json'))
+RAW_HALF = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothhalfsurf-rawtext-o119.json'))
 METRICS = json.load(open(f'{ORCA}/data/models/tagger-2025bothsurf-debertav3large/metrics.json'))   # the best tagger
 LABELS = json.load(open(f'{ORCA}/data/models/tagger-2025bothsurf-debertav3large/labels.json'))
 # From treebank tokens: rerank.py on data/models/tagger-2025bothall-bert/dev-strict-k30-b600.jsonl
@@ -173,10 +170,10 @@ def modes():
 def runs():
     """Run-to-run spread, and the parser versions behind the tables."""
     seeds = exp_seeds()
-    vers = [('Before the lookup fixes', 'dev-2025bothsurf-debertav3large-rawtext.json', 'Encoders; training on the judged sentences. BERT-base in From raw text, Training data, and Tense, number, information structure'),
-            ('With the lookup fixes', 'dev-2025bothsurf-debertav3large-rawtext-normlocate-rootcheck.json', 'Nothing on this page now; kept for reference'),
-            ('With the repair cutoff at 0.001', 'dev-2025bothsurf-debertav3large-rawtext-minprob001.json', 'Encoders (all data), averaging, training data (DeBERTa), the label filter, the tagger against ERG 2020, the other cutoffs of the chart table'),
-            ('<b>With the grammar\'s lexical filtering and the word fallback (current)</b>', None, 'The headline, the treebank table, the error breakdown, the seeds above, the modes, chart and fallback tables, EDM and fragments, several readings, Orca and ACE, replay rate, learning from rejections')]
+    vers = [('Before the lookup fixes', 'dev-2025bothsurf-debertav3large-rawtext.json', 'Only the history in How the headline got here'),
+            ('With the lookup fixes', 'dev-2025bothsurf-debertav3large-rawtext-normlocate-rootcheck.json', 'Only the history in How the headline got here'),
+            ('With the repair cutoff at 0.001', 'dev-2025bothsurf-debertav3large-rawtext-minprob001.json', 'The history; training with the added 2025 news; the modes on novels and news'),
+            ('<b>With the grammar\'s lexical filtering and the word fallback (current)</b>', None, 'Every other table, except those marked as the first pipeline')]
     rows = []
     for name, f, used in vers:
         x = BEST if f is None else load(f'{ORCA}/analysis/mrs/{f}')
@@ -184,15 +181,13 @@ def runs():
             rows.append(f'<tr><td>{name}</td>' + td(pct(x['counts']['same MRS'], N), True) + td(pct(x['counts']['with MRS'], N)) + f'<td>{used}</td></tr>')
     t = table([('Parser version (DeBERTa-v3 large, dev, raw text)', ''), ('Same meaning as gold', 'n hl'), ('Any analysis', 'n'), ('Tables measured with it', '')], rows)
     body = (seeds + t + cap('The same tagger under four versions of the parser. A table on an older version is comparable within itself, not with the headline.'))
-    return fold('How much two runs differ, and which parser version each table uses', 'About a point between seeds with the current parser; four parser versions behind the tables.', body, id_='runs')
+    return fold('How much two runs differ, and which parser version each table uses', 'About a point between seeds with the current parser; almost every table uses the current version.', body, id_='runs')
 
 
 def summary(part='dev'):
     """Orca against ACE: on the treebank (part='dev') or on the generated sentences (part='gen')."""
     oc = BEST['counts']
     jd, props, aj = load(BEST_JUDGE), load(BEST_PROPS), load(ACE_JUDGE)
-    bj = load(f'{ORCA}/analysis/adjudicate/dev-bothsurf/score.json')
-    bn, bp, bbj = load(BERT_NEW), load(BERT_PROPS), load(BERT_JUDGE)
     ace = T['ace']['all']
     row = lambda name, n, *cells: (f'<tr><td>{name}</td>' + td(f'{n:,}')
                                    + ''.join(td(c, i in (0, 2)) for i, c in enumerate(cells)) + '</tr>')
@@ -213,25 +208,31 @@ def summary(part='dev'):
                          '<b>Run-to-run spread:</b> about a point between training runs of the same tagger (' + link('runs', 'How much two runs differ') + ').')
     rows = []
     cnt, verdicts, _, labels = gen_counts()
-    if verdicts:
+    if labels:
         g = cnt['all']
-        gb = gen_counts('bert-current')[0].get('all')
-        gc = gen_counts(f'{BEST_KEY}-chart')[0].get('all')
-        lo = g['agree'] + g['reference'] + g['both']
-        hi = lo + g['none'] + g['scope']
-        GP = (load(f'{ORCA}/analysis/mrs/gen-properties-summary.json') or {}).get('by system', {})
+        cb, vb, _, _ = gen_counts('bert-o119')
+        cc, vc, _, _ = gen_counts(f'{BEST_KEY}-chart-o119')
+        gb, gc = cb.get('all'), cc.get('all')
+        GP = (load(f'{ORCA}/analysis/mrs/gen-properties-summary-o119.json') or {}).get('by system', {})
         GS = (load(f'{ORCA}/analysis/mrs/gen-modes-speed-loaded.json') or {}).get('runs', {})
         gprop = lambda k, n: pct(GP[k]['same with properties'], n) if k in GP else na('not measured')
         gspd = lambda m: na('see ' + link('generated', 'Generated sentences')) if m in GS else na('not measured')
-        rows += [row('Orca (DeBERTa-v3 large), from raw text', g['n'], pct(g['agree'], g['n']), gprop('debertav3large-current', g['n']), pct(g['agree'] + g['orca'] + g['both'], g['n']),
+        judged = lambda d, v: pct(d['agree'] + d['orca'] + d['both'], d['n']) if v else na('being judged on the current run')
+        if verdicts:
+            lo = g['agree'] + g['reference'] + g['both']
+            hi = lo + g['none'] + g['scope']
+            ace_j = f'{100 * lo / g["n"]:.1f}–{100 * hi / g["n"]:.1f}%'
+        else:
+            ace_j = na('being judged on the current run')
+        rows += [row('Orca (DeBERTa-v3 large), from raw text', g['n'], pct(g['agree'], g['n']), gprop('debertav3large-o119', g['n']), judged(g, verdicts),
                      pct(g['mrs'], g['n']), gspd('replay')),
-                 (row('Orca (BERT-base), from raw text', gb['n'], pct(gb['agree'], gb['n']), gprop('bert-current', gb['n']), pct(gb['agree'] + gb['orca'] + gb['both'], gb['n']),
+                 (row('Orca (BERT-base), from raw text', gb['n'], pct(gb['agree'], gb['n']), gprop('bert-o119', gb['n']), judged(gb, vb),
                       pct(gb['mrs'], gb['n']), na('not timed')) if gb else ''),
-                 (row('Orca chart mode (DeBERTa-v3 large; ACE restricted to the tagger\'s entries)', gc['n'], pct(gc['agree'], gc['n']), gprop('debertav3large-chart', gc['n']), pct(gc['agree'] + gc['orca'] + gc['both'], gc['n']),
+                 (row('Orca chart mode (DeBERTa-v3 large; ACE restricted to the tagger\'s entries)', gc['n'], pct(gc['agree'], gc['n']), gprop('debertav3large-chart-o119', gc['n']), judged(gc, vc),
                       pct(gc['mrs'], gc['n']), gspd('chart')) if gc else ''),
                  row('ACE, first-ranked parse', g['n'], na('the reference'), na('the reference'),
-                     f'{100 * lo / g["n"]:.1f}–{100 * hi / g["n"]:.1f}%', pct(g['n'], g['n']), na('not timed on these'))]
-    t = table([(f'Rounds 1 to {len(labels)}, against ACE\'s unchecked first parse' if verdicts else 'Generated sentences', ''), ('Sentences', 'n'), ('Same meaning as ACE', 'n hl'), ('… with tense, number and information structure too', 'n hl'),
+                     ace_j, pct(g['n'], g['n']), na('not timed on these'))]
+    t = table([(f'Rounds 1 to {len(labels)}, against ACE\'s unchecked first parse' if labels else 'Generated sentences', ''), ('Sentences', 'n'), ('Same meaning as ACE', 'n hl'), ('… with tense, number and information structure too', 'n hl'),
                ('Right according to the LLM judge', 'n hl'), ('Any analysis', 'n'), ('Sentences per second', 'n')], rows)
     c = notes('<b>Same meaning as ACE:</b> ACE\'s first parse is the reference here, and nobody checked it, so the judge column is the fairer comparison.',
               '<b>ACE:</b> a range; sentences the judge never saw count as wrong for the low end, right for the high end.',
@@ -445,15 +446,15 @@ def exp_training():
     for name, r in (('all silver (590,721 sentences)', ORACLE), ('half of the silver (338,269)', RAW_HALF)):
         rc = r['counts']
         rows.append(f'<tr><td>{name}</td>' + td(pct(rc['same MRS'], N), True) + td(pct(rc['with MRS'], N))
-                    + td(pct(rc['gold MRS among accepted'], N)) + '</tr>')
+                    + td(pct(rc['gold MRS among accepted'], N) if 'gold MRS among accepted' in rc else na('not recorded')) + '</tr>')
     t2 = table([('Forms as typed, from raw text; tagger trained on', ''), ('Right meaning chosen', 'n hl'), ('Any analysis', 'n'),
                 ('Right meaning among the analyses found', 'n')], rows)
-    t = t + cap('BERT-base, treebank tokens.') + t2 + cap('BERT-base. Half the silver data, chosen at random, costs little.')
+    t = t + cap('BERT-base, treebank tokens: the first pipeline.') + t2 + cap('BERT-base. Half the silver data, chosen at random, costs little.')
     nw = load(f'{ORCA}/analysis/mrs/dev-2025bothnews25surf-debertav3large-rawtext.json')
     if nw:
         drow = lambda name, r: (f'<tr><td>{name}</td>' + td(pct(r['counts']['same MRS'], N), True) + td(pct(r['counts']['with MRS'], N))
                                 + td(pct(r['counts']['gold MRS among accepted'], N)) + '</tr>')
-        t += (table([('DeBERTa-v3 large, current parser defaults; tagger trained on', ''), ('Same meaning as gold', 'n hl'), ('Any analysis', 'n'), ('Gold among the analyses found', 'n')],
+        t += (table([('DeBERTa-v3 large, parser with the repair cutoff at 0.001; tagger trained on', ''), ('Same meaning as gold', 'n hl'), ('Any analysis', 'n'), ('Gold among the analyses found', 'n')],
                     [drow('All data (590,721 sentences)', load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav3large-rawtext-minprob001.json')), drow('All data and more 2025 news (663,219 sentences)', nw)])
               + cap('Redwoods dev, from raw text. The added news (72,092 sentences of ACE\'s first parses, kept if they replay) is a different kind of text from Redwoods, so no gain is expected here; the test that matters is news the tagger has not seen, not measured yet.'))
     body = t + notes('Silver data: ACE\'s first parses of novels (1838 to 1921) and news (NYT 2023, 2025), with LLM-written counterparts, kept if they replay.',
@@ -469,18 +470,17 @@ def exp_rawtext():
     rows = [f'<tr><td>{n}</td>{td(format(ms(k), ".1f"))}</tr>' for n, k in steps]
     rows.append(f'<tr><td><b>End to end</b></td>{td(format(1000 / BEST["sentences per second"], ".1f"), True)}</tr>')
     t2 = table([('DeBERTa-v3 large, from raw text', ''), ('ms per sentence', 'n hl')], rows)
-    tb = T['bothall_best']['all']
-    rows = [f'<tr><td>Treebank tokens and word forms (idealized: the annotators\' tokenization)</td>' + td(pct(tb['same MRS'], N), True) + td(pct(tb['with MRS'], N)) + '</tr>',
+    rows = [f'<tr><td>Treebank tokens and word forms (idealized: the annotators\' tokenization)</td>' + td(na('not rerun on the current parser'), True) + td(na('not rerun on the current parser')) + '</tr>',
             f'<tr><td>Raw text, tagger trained on treebank word forms</td>' + td(pct(RAW['counts']['same MRS'], N), True) + td(pct(RAW['counts']['with MRS'], N)) + '</tr>',
             f'<tr><td>Raw text, tagger trained on forms as typed (used everywhere else)</td>' + td(pct(ORACLE['counts']['same MRS'], N), True) + td(pct(ORACLE['counts']['with MRS'], N)) + '</tr>']
     t0 = table([('BERT-base tagger, all data; input', ''), ('Same meaning as gold', 'n hl'), ('Any analysis', 'n')], rows)
-    body = (t0 + cap('Treebank tokens are not available for new text. The headline, the treebank table and every table not marked otherwise are from raw text; the tables that use treebank tokens say so (training data, Orca and ACE, LLM repair, Spanish). BERT-base here is the run before the lookup fixes (' + link('runs', 'parser versions') + ').') + t1 + t2 + notes('Tokens come from ACE\'s preprocessing, without parsing; replay picks the token the lexical entry accepts.',
+    body = (t0 + cap('Treebank tokens are not available for new text. The headline, the treebank table and every table not marked otherwise are from raw text; the tables that use treebank tokens say so (training data, Orca and ACE, LLM repair, Spanish). Raw-text rows: current parser defaults.') + t1 + t2 + notes('Tokens come from ACE\'s preprocessing, without parsing; replay picks the token the lexical entry accepts.',
                             'Treebank word forms leak the analysis through capitalization; training on forms as typed removes the leak.'))
     return fold('From raw text', 'The grammar\'s tokens work; the tagger loses a little on capitalization.', body, id_='raw-text')
 
 
 def exp_properties():
-    p = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothsurf-properties.json'))
+    p = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothsurf-bert-o119-properties.json'))
     n = p['sentences']
     pd = load(BEST_PROPS)
     ic = load(BEST_ICONS)
@@ -496,7 +496,6 @@ def exp_properties():
     rows = [f'<tr><td>{k}</td>{td(pct(v, lost))}</tr>' for k, v in sorted(p['differ by kind'].items(), key=lambda kv: -kv[1])]
     t2 = table([(f'Sentences that stop matching ({lost})', ''), ('Share', 'n')], rows)
     body = (t1 + notes('Properties: features on MRS variables (TENSE, SF, NUM …), mapped as ACE does.',
-                       'The BERT-base column and the breakdown below are from the run before the lookup fixes; the current BERT-base run is in the encoder table.',
                        'The first row is what most parsing work compares (SDP\'s DM, AMR\'s Smatch, CCG dependencies, EDM<sub>NA</sub>); the second is closer to full EDM and MRP\'s EDS score.',
                        f'ICONS: about one gold analysis in six has them ({ic["gold with ICONS"] if ic else "…"} of {n:,}). Requiring them loses no exact match: they follow from the derivation.' if ic else 'ICONS: being measured.')
             + t2 + cap('BERT-base. Each sentence counted once, under the first kind that differs. Sentence force: statement against question.'))
@@ -504,7 +503,7 @@ def exp_properties():
 
 
 def exp_ace_current():
-    d = load(f'{ORCA}/analysis/orca-ace/dev-quiet2.json')
+    d = load(f'{ORCA}/analysis/orca-ace/dev-quiet4.json')
     if not d:
         return ''
     S = d['systems']; sy = [('replay', 'Replay'), ('chart', 'Chart'), ('fallback', 'Fallback'), ('ace', 'ACE')]
@@ -593,16 +592,15 @@ ENCODERS = (('bertbase', 'BERT-base (cased)', '110M'), ('robertalarge', 'RoBERTa
 
 def exp_encoders(open_=False):
     rows = []
-    for data, model, run, title in (('surf', '2025surf-{}', 'dev-2025surf-{}-rawtext.json', 'Redwoods treebank only (86,278 sentences)'),
-                                    ('all', '2025bothsurf-{}', 'dev-2025bothsurf-{}-rawtext.json', 'All data (590,721 sentences)')):
+    for data, model, run, title in (('surf', '2025surf-{}', 'dev-2025surf-{}-rawtext-o119.json', 'Redwoods treebank only (86,278 sentences)'),
+                                    ('all', '2025bothsurf-{}', 'dev-2025bothsurf-{}-rawtext-o119.json', 'All data (590,721 sentences)')):
         rows.append(f'<tr><td colspan="8"><i>{title}</i></td></tr>')
         for key, name, size in ENCODERS:
             k = 'bert' if (data == 'all' and key == 'bertbase') else key
             mp = f'{ORCA}/data/models/tagger-{model.format(k)}/metrics.json'
-            rp = f'{ORCA}/analysis/mrs/' + ('dev-2025bothsurf-rawtext.json' if k == 'bert' else run.format(k))
-            if data == 'all':   # current parser defaults where re-run
-                cur = {'bert': BERT_CUR, 'debertav3large': f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav3large-rawtext-minprob001.json'}.get(k, f'{ORCA}/analysis/mrs/dev-2025bothsurf-{k}-rawtext-current.json')
-                rp = cur if os.path.exists(cur) else rp
+            rp = f'{ORCA}/analysis/mrs/' + run.format(k)
+            if data == 'all' and k == 'debertav3large':   # the headline run
+                rp = f'{ORCA}/analysis/mrs/dev-modes-speed-quiet4-replay.json'
             if os.path.exists(mp):
                 d = json.load(open(mp))['dev']
                 tag = td(p1(d['leaf_acc'])) + td(p1(d['tree_acc'])) + td(p1(d['exact_match']))
@@ -618,7 +616,7 @@ def exp_encoders(open_=False):
     t = table([('Encoder', ''), ('Parameters', 'n'), ('Leaf labels right (%)', 'n'), ('Tree labels right (%)', 'n'),
                ('Every label of the sentence right (%)', 'n'), ('Right meaning chosen', 'n hl'), ('Any analysis', 'n'), ('Right meaning among the analyses found', 'n')],
               rows, group=[('', 2), ('Tagging, dev', 3), ('Full pipeline from raw text, dev', 3)])
-    body = t + cap('Same recipe for all: forms as typed, 6 epochs, batch 32, learning rate 3e-5 (BERT-base) or 2e-5. One run each. All-data rows: current parser defaults. Treebank-only rows: measured before the lookup fixes (' + link('runs', 'parser versions') + '), so compare them only with each other.')
+    body = t + cap('Same recipe for all: forms as typed, 6 epochs, batch 32, learning rate 3e-5 (BERT-base) or 2e-5. One run each. All rows: current parser defaults.')
     body += exp_ensemble()
     return fold('Encoders', 'DeBERTa and XLM-R large lead, with the treebank alone and with all data.', body, open_=open_, id_='encoders')
 
@@ -626,12 +624,12 @@ def exp_encoders(open_=False):
 GEN_ROUNDS = (('pilot1', 'Round 1'), ('round2', 'Round 2'), ('round3', 'Round 3'))
 
 
-def gen_counts(key=f'{BEST_KEY}-current'):
+def gen_counts(key=f'{BEST_KEY}-o119'):
     """Per round, per phenomenon and overall: sentences, analyses, and how each sentence came out
     (agree with ACE; judge says orca / reference / both / neither; none = Orca no analysis; scope = differ only in scope)."""
     import collections
     cnt = collections.defaultdict(collections.Counter)
-    verdicts, info = {}, {}
+    verdicts, info, seen = {}, {}, []
     for rnd, label in GEN_ROUNDS:
         path = f'{ORCA}/analysis/mrs/gen-{rnd}-bothsurf{"-" + key if key else ""}-rawtext.json'
         if not os.path.exists(path):
@@ -643,29 +641,33 @@ def gen_counts(key=f'{BEST_KEY}-current'):
             for s in c['sentences'] or []:
                 tgt.setdefault(s.strip(), c['target'])
         sents = [l.rstrip('\n') for l in open(f'{gdir}/sentences.txt')]
-        vg = json.load(open(f'{ORCA}/analysis/adjudicate/gen-{rnd}{"-" + key if key else ""}/score.json'))
-        verdicts[label] = vg
+        vg = load(f'{ORCA}/analysis/adjudicate/gen-{rnd}{"-" + key if key else ""}/score.json')   # judged on this very run, or none
+        if vg:
+            verdicts[label] = vg
         recs = json.load(open(path))['records']
         info[label] = (len(sents), len(recs))
+        seen.append(label)
         for r in recs:
             t = tgt[sents[int(r['id'].split('/')[1]) - 1].strip()]
-            x = 'agree' if str(r['same MRS']) == 'True' else vg['by_id'].get(r['id'], 'none' if not int(r['accepted'] or 0) else 'scope')
+            nomrs = not int(r['accepted'] or 0)
+            x = 'agree' if str(r['same MRS']) == 'True' else (vg['by_id'].get(r['id'], 'none' if nomrs else 'scope') if vg else 'none' if nomrs else 'unjudged')
             for k in (t, label, 'all'):
                 cnt[k]['n'] += 1
                 cnt[k]['mrs'] += bool(int(r['accepted'] or 0))
                 cnt[k][x] += 1
-    return cnt, verdicts, info, [l for _, l in GEN_ROUNDS if l in verdicts]
+    # verdicts only when every round was judged on this run
+    return cnt, (verdicts if len(verdicts) == len(seen) else {}), info, seen
 
 
 def exp_generated():
     import collections
     cnt, verdicts, info, labels = gen_counts()
-    if not verdicts:
+    if not labels:
         return ''
-    right = lambda d: d['agree'] + d['orca'] + d['both']
+    right = lambda d: pct(d['agree'] + d['orca'] + d['both'], d['n']) if verdicts else na('being judged')
     order = sorted((k for k in cnt if k not in labels and k != 'all'), key=lambda k: cnt[k]['agree'] / cnt[k]['n'])
     row = lambda name, d: (f'<tr><td>{name}</td>' + td(f"{d['n']:,}") + td(pct(d['agree'], d['n']))
-                           + td(pct(right(d), d['n']), True) + td(pct(d['mrs'], d['n'])) + '</tr>')
+                           + td(right(d), True) + td(pct(d['mrs'], d['n'])) + '</tr>')
     rows = ([row(f'<b>{l}</b>', cnt[l]) for l in labels] + [row('<b>All rounds</b>', cnt['all'])]
             + ['<tr><td colspan="5"><i>All rounds, by phenomenon targeted</i></td></tr>']
             + [row('&nbsp;&nbsp;' + k.replace('-', ' ').capitalize().replace('Pp ', 'PP '), cnt[k]) for k in order])
@@ -676,27 +678,29 @@ def exp_generated():
         n = sum(v.values())
         return (f'<tr><td>{name}</td>' + td(f'{n:,}') + td(pct(v['orca'], n), True) + td(pct(v['reference'], n), True)
                 + td(pct(v.get('both', 0), n)) + td(pct(v.get('neither', 0), n)) + '</tr>')
-    rows = [jrow(f'{l}: generated; the reference is ACE\'s first-ranked parse', verdicts[l]['verdicts']) for l in labels]
+    rows = [jrow(f'{l}: generated; the reference is ACE\'s first-ranked parse', verdicts[l]['verdicts']) for l in labels if l in verdicts]
     rows.append(jrow('Dev sentences; the reference is the annotators\' gold', vd['verdicts']))
-    t2 = table([('Sentences where Orca and the reference mean different things', ''), ('Sentences', 'n'), ('Orca\'s reading is right', 'n hl'),
+    t2 = '' if not verdicts else table([('Sentences where Orca and the reference mean different things', ''), ('Sentences', 'n'), ('Orca\'s reading is right', 'n hl'),
                 ('The reference is right', 'n hl'), ('Both are acceptable', 'n'), ('Neither is right', 'n')], rows,
                group=[('', 2), ('The judge says', 4)])
     cost = sum(v['cost_usd'] for v in verdicts.values()) + vd['cost_usd']
     sizes = '; '.join(f'{l}: {a:,} written, {b:,} parsed by ACE and replayable' for l, (a, b) in info.items())
     body = (t + notes('Claude Sonnet wrote the sentences. Round 1: ten phenomena; round 2: the seven hardest; round 3: agreement, control against raising, four of the hardest.',
-                      f'Kept if ACE parses them and Orca can replay the parse. Orca: {BEST_NAME}, from raw text; reference: ACE\'s unchecked first parse.')
-            + t2 + notes(f'Claude Opus sees the two readings in random order, each by what the other lacks (${cost:.2f} in all).',
-                         'On generated text ACE\'s first parse is a weak reference, so training uses the judged reading.'))
-    m0, m1 = (load(f'{ORCA}/analysis/mrs/{x}') for x in ('dev-2025bothsurf-debertav3large-rawtext.json', 'dev-2025bothsurf-debertav3large-gen12-rawtext.json'))
-    if m0 and m1:
+                      f'Kept if ACE parses them and Orca can replay the parse. Orca: {BEST_NAME}, from raw text; reference: ACE\'s unchecked first parse.',
+                      *([] if verdicts else ['The judge is being rerun on the current parser\'s readings, which differ from the judged ones on a few percent of the sentences.']))
+            + (t2 + notes(f'Claude Opus sees the two readings in random order, each by what the other lacks (${cost:.2f} in all).',
+                          'On generated text ACE\'s first parse is a weak reference, so training uses the judged reading.') if verdicts else ''))
+    GEN12 = {'debertav3large': (BEST, load(BEST_PROPS)),
+             'debertav3large-gen12': (load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav3large-gen12-rawtext-o119.json'),
+                                      load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav3large-gen12-o119-properties.json'))}
+    if all(v[0] for v in GEN12.values()):
         def grow(name, key):
-            dv = load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-{key}-rawtext.json')['counts']
-            dp = load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-{key}-properties.json')
-            g3 = load(f'{ORCA}/analysis/mrs/gen-round3-bothsurf-{key}-rawtext.json')['counts']
-            j3 = load(f'{ORCA}/analysis/adjudicate/gen-round3-{key}/score.json')
+            dv, dp = GEN12[key][0]['counts'], GEN12[key][1]
+            g3 = load(f'{ORCA}/analysis/mrs/gen-round3-bothsurf-{key}-o119-rawtext.json')['counts']
+            j3 = load(f'{ORCA}/analysis/adjudicate/gen-round3-{key}-o119/score.json')   # judged on this run, or none yet
             n3 = g3['sentences']
             return (f'<tr><td>{name}</td>' + td(pct(dv['same MRS'], N), True) + td(pct(dp['same with properties'], N) if dp else na('not measured yet'))
-                    + td(pct(dv['with MRS'], N)) + td(pct(g3['same MRS'], n3)) + td(pct(g3['same MRS'] + j3['verdicts']['orca'] + j3['verdicts'].get('both', 0), n3) if j3 else na('not measured yet'), True)
+                    + td(pct(dv['with MRS'], N)) + td(pct(g3['same MRS'], n3)) + td(pct(g3['same MRS'] + j3['verdicts']['orca'] + j3['verdicts'].get('both', 0), n3) if j3 else na('being judged on the current run'), True)
                     + td(pct(g3['with MRS'], n3)) + '</tr>')
         t4 = table([('DeBERTa-v3 large, trained on', ''), ('Same meaning as gold', 'n hl'), ('… with tense, number and information structure too', 'n'), ('Any analysis', 'n'),
                     ('Same meaning as ACE', 'n'), ('Right according to the LLM judge', 'n hl'), ('Any analysis', 'n')],
@@ -704,7 +708,7 @@ def exp_generated():
                    group=[('', 1), (f'Redwoods dev ({N:,})', 3), ('Round 3, unseen in training', 3)])
         body += ('    <h3>Training on the judged sentences</h3>\n' + t4
                  + notes('Judged training data: ACE\'s reading unless the judge preferred Orca\'s; sentences judged wrong both ways dropped.',
-                         'One training run each, measured before the lookup fixes; ' + link('runs', 'How much two runs differ') + ' compares runs after them.'))
+                         'One training run each, current parser defaults; ' + link('runs', 'How much two runs differ') + ' gives the run-to-run spread.'))
     ap = f'{ORCA}/analysis/agreements/gen-r12/score.json'
     if os.path.exists(ap):
         a = json.load(open(ap))
@@ -781,7 +785,7 @@ def exp_edm():
     body = t + notes('Precision / recall / F1, in %, over elementary dependencies tied to character spans (Dridan and Oepen 2011), micro-averaged; mtool, the MRP scorer, gives the same numbers.',
                      'A sentence without an analysis counts as an empty graph, which lowers recall only. Current parser defaults for every Orca row.',
                      'Partial credit: a sentence with one wrong argument still scores on the rest, unlike exact match.') + t2
-    rx = load(f'{ORCA}/analysis/relaxed/dev-quiet2.json') or load(f'{ORCA}/analysis/relaxed/dev.json')
+    rx = load(f'{ORCA}/analysis/relaxed/dev-quiet4.json')
     if rx:
         def prf(x):
             return f"{100 * x['p']:.1f} / {100 * x['r']:.1f} / <b>{100 * x['f']:.1f}</b>"
@@ -849,7 +853,7 @@ def exp_beyond_ace():
 def exp_replay_rate():
     c = collections.Counter(r['outcome'] for r in BEST['records'])
     first, after = c['accepted at first try'], c['accepted after repair']
-    rr = load(f'{ORCA}/analysis/replay-rate/dev-quiet2.json')
+    rr = load(f'{ORCA}/analysis/replay-rate/dev-quiet4.json')
     if rr:
         first = rr['within k replays']['1']   # same run as the rows below (saved tagger output)
     rows = [f'<tr><td>Orca, ERG (Redwoods dev, raw text): first guess accepted</td>' + td(f'{N:,}') + td(pct(first, N), True) + '</tr>']
@@ -938,14 +942,16 @@ def exp_supertag_ace():
             + td(f"{SP['replay']['sentences per second']:.1f}" if SP else f"{BEST['sentences per second']:.1f}") + '</tr>']
     for cut in ('0.01', '0.001', '0.0001'):
         x = c[cut]
-        if cut == '0.001' and SP:     # the current parser (O111): the chart run timed with the other modes
+        run = load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav3large-rawtext-chart-{cut}-o119.json')
+        if cut == '0.001' and SP:     # the current parser: the chart run timed with the other modes
             x = dict(x, **{'same MRS': SP['chart']['same MRS'], 'parsed': SP['chart']['with MRS']})
-        run = load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav3large-rawtext-chart-{cut}.json')
+        elif run:                     # local ERG, current parser (O119)
+            x = dict(x, **{'same MRS': run['counts']['same MRS'], 'parsed': run['counts']['with MRS']})
         speed = (f"{SP['chart']['sentences per second']:.1f}" if SP and cut == '0.001' else na('not measured with the others') if SP
                  else f"{run['sentences per second']:.1f}" if run else f"{1 / (x['ace seconds per sentence'] + tag_s):.1f} (estimate)")
         rows.append(f'<tr><td>ACE restricted to the tagger\'s lexical entries (top 5, probability ≥ {cut})</td>' + td(pct(x['same MRS'], N), True) + td(pct(x['parsed'], N))
                     + td(speed) + '</tr>')
-    fb = load(f'{ORCA}/analysis/mrs/dev-modes-speed-quiet3-fallback.json')
+    fb = load(f'{ORCA}/analysis/mrs/dev-modes-speed-quiet4-fallback.json')
     if fb:
         rows.append(f'<tr><td>Orca, and restricted ACE (≥ 0.001) where Orca finds no analysis</td>' + td(pct(fb['counts']['same MRS'], N), True) + td(pct(fb['counts']['with MRS'], N))
                     + td(f"{SP['fallback']['sentences per second']:.1f}" if SP else f"{fb['sentences per second']:.1f}") + '</tr>')
@@ -959,7 +965,7 @@ def exp_supertag_ace():
 
 
 def exp_ensemble():
-    e = load(f'{ORCA}/analysis/ensemble/summary.json')
+    e = load(f'{ORCA}/analysis/ensemble/summary-o119.json')
     if not e:
         return ''
     rp = e['repair (replay mode, cutoff 0.001)']
@@ -971,7 +977,7 @@ def exp_ensemble():
         return (f'<tr><td>{name}</td>' + td(pct(r['exact'], N), True) + td(pct(r['any analysis'], N)) + td(pct(r['gold among accepted'], N))
                 + (td(pct(cx, N), True) if cx is not None else td(na('not run'))) + '</tr>')
     rows = [row('One tagger (seed 1)', 's1-top5'), row('Average of two (two seeds)', 'ens2'), row('Average of seven (two seeds, five folds)', 'ens7')]
-    xr, xc = (load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav2xlarge-rawtext-minprob001.json') or load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav2xlarge-rawtext.json')), load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav2xlarge-rawtext-chart-0.001.json')
+    xr, xc = load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav2xlarge-rawtext-o119.json'), load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav2xlarge-rawtext-chart-0.001-o119.json')
     if xr:
         rows.append('<tr><td>One larger tagger: DeBERTa-v2 xlarge (about 900M parameters)</td>' + td(pct(xr['counts']['same MRS'], N), True) + td(pct(xr['counts']['with MRS'], N))
                     + (td(pct(xr['counts']['gold MRS among accepted'], N)) if 'gold MRS among accepted' in xr['counts'] else td(na('not recorded'))) + (td(pct(xc['counts']['same MRS'], N), True) if xc else td(na('not measured yet'))) + '</tr>')
@@ -1045,7 +1051,7 @@ def exp_corpus_modes(open_=False):
 
 def exp_agreement():
     D = f'{ORCA}/analysis/agreement-attractors'
-    runs = [(n, load(f'{D}/{f}')) for n, f in (('BERT-base, replay', 'score.json'), ('DeBERTa-v3 large, replay', 'score-debertav3large-replay.json'), ('DeBERTa-v3 large, chart mode', 'score-debertav3large-chart.json'))]
+    runs = [(n, load(f'{D}{f}/score.json')) for n, f in (('BERT-base, replay', '-bert-o119'), ('DeBERTa-v3 large, replay', '-debertav3large-replay-o119'), ('DeBERTa-v3 large, chart mode', '-debertav3large-chart-o119'))]
     runs = [(n, x) for n, x in runs if x]
     if not runs:
         return ''
@@ -1076,7 +1082,7 @@ def exp_agreement():
         return table(head, rows)
     t1 = table_for(False)
     t2 = table_for(True)
-    sg = load(f'{D}/attractor-significance.json') or {}
+    sg = load(f'{D}/attractor-significance-o119.json') or {}
     srows = []
     for nm, key in (('BERT-base, replay', 'BERT-base replay'), ('DeBERTa-v3 large, replay', 'DeBERTa replay')):
         v = (sg.get(key) or {}).get('first guess accepted')
@@ -1085,7 +1091,7 @@ def exp_agreement():
             srows.append(f'<tr><td>{nm}</td>' + td(pct(*a)) + td(pct(*b)) + td(f"{v['fisher p (two-sided)']:.4f}") + '</tr>')
     t3 = table([('First guess accepted, verb agrees, clause before the subject', ''), ('Its noun has the subject\'s number', 'n'), ('Its noun has the other number', 'n'), ('p (Fisher\'s exact test)', 'n')], srows) if srows else ''
     body = ('    <h3>Verb does not agree: no analysis found</h3>\n' + t1
-            + notes('Chaves and Richter (2021) stimuli, each filled with the agreeing and the non-agreeing verb. Raw text; BERT-base with an earlier version of the parser, DeBERTa-v3 large with the current one.',
+            + notes('Chaves and Richter (2021) stimuli, each filled with the agreeing and the non-agreeing verb. Raw text, current parser defaults.',
                     'A share near 100% means the wrong agreement is turned down. The grammar does license readings where the verb agrees with something else (<i>A scientist … said I thought the boys is lost</i>, read as the scientist being lost); ACE and chart mode find them almost every time, and the better tagger finds them in replay too, especially behind several embedded clauses.')
             + '    <h3>Verb agrees: same meaning as ACE</h3>\n' + t2
             + ('    <h3>Does the distracting noun\'s number matter?</h3>\n' + t3
@@ -1148,17 +1154,19 @@ def exp_rawtext_agreement():
 
 
 def exp_label_filter():
-    d = load(f'{ORCA}/analysis/label-filter/summary.json')
+    d = load(f'{ORCA}/analysis/label-filter/summary-o119.json')
     if not d:
         return ''
     R = d['runs']
+    props = any(r.get('with properties and ICONS') is not None for r in R.values())
     def row(name, k):
         r = R[k]
-        return (f'<tr><td>{name}</td>' + td(pct(r['exact'], N), True) + td(pct(r['with properties and ICONS'], N)) + td(pct(r['any analysis'], N))
+        wp = r.get('with properties and ICONS')
+        return (f'<tr><td>{name}</td>' + td(pct(r['exact'], N), True) + (td(pct(wp, N) if wp is not None else na('not measured')) if props else '') + td(pct(r['any analysis'], N))
                 + td(pct(r['gold among accepted'], N)) + td(f"{r['replays'] / N:.0f}") + '</tr>')
-    t = table([('Repair, DeBERTa-v3 large tags', ''), ('Same meaning as gold', 'n hl'), ('… with tense, number and information structure too', 'n'), ('Any analysis', 'n'),
+    t = table([('Repair, DeBERTa-v3 large tags', ''), ('Same meaning as gold', 'n hl')] + ([('… with tense, number and information structure too', 'n')] if props else []) + [('Any analysis', 'n'),
                ('Gold among the analyses found', 'n'), ('Replays per sentence', 'n')],
-              [row('Earlier defaults (labels down to probability 0.001)', 'base-0.001'), row('&nbsp;&nbsp;… and the label filter', 'filter-0.001'),
+              [row('Current defaults (labels down to probability 0.001)', 'base-0.001'), row('&nbsp;&nbsp;… and the label filter', 'filter-0.001'),
                row('Labels down to probability 0.0001', 'base-0.0001'), row('&nbsp;&nbsp;… and the label filter', 'filter-0.0001')])
     body = t + notes('The filter skips, without a replay, label combinations the grammar can never accept: a leaf whose lexical type cannot take its rules, or a binary rule that cannot take the single-word daughters its tree label gives it. Checked with the most general sign of each label, so it never rules out anything the grammar would accept; on all Redwoods train and dev gold labels it rejects only sentences whose lexical type no longer has an entry in ERG 2025.',
                      'Redwoods dev from raw text; all four runs use the same saved tagger output, so differences come from the search alone. Repair time did not improve: checking every candidate costs about what the skipped replays saved.',
@@ -1167,38 +1175,38 @@ def exp_label_filter():
 
 
 def exp_grammar_drift():
-    d = load(f'{ORCA}/analysis/grammar-drift/compare-2025-2020.json')
-    if not d:
+    d = load(f'{ORCA}/analysis/grammar-drift/compare-2025-2020-o119.json')
+    m = load(f'{ORCA}/analysis/grammar-drift/summary-map-o119.json')
+    if not (d and m):
         return ''
-    c = d['counts']
-    rows = [f'<tr><td>ERG 2025 (the grammar the tagger was trained for)</td>' + td(pct(c['A: first guess accepted'], N)) + td(pct(c['A: any analysis'], N), True)
-            + td(f"{c['A: replays'] / N:.0f}") + td(na('the reference run')) + '</tr>',
-            f'<tr><td>ERG 2020, same tagger output</td>' + td(pct(c['B: first guess accepted'], N)) + td(pct(c['B: any analysis'], N), True)
-            + td(f"{c['B: replays'] / N:.0f}") + td(pct(c['both analyzed: same MRS'], c['both analyzed'])) + '</tr>']
-    m = load(f'{ORCA}/analysis/grammar-drift/summary-map.json')
-    if m:
-        R = m['runs']
-        mrow = lambda name, k: (f'<tr><td>{name}</td>' + td(pct(R[k]['first guess accepted'], N)) + td(pct(R[k]['any analysis'], N), True)
-                                + td(f"{R[k]['replays per sentence']:.0f}") + td(pct(R[k]['same MRS as the reference'], R[k]['both analyzed'])) + '</tr>')
-        rows = rows[:1] + [mrow('&nbsp;&nbsp;… with the word-level fallback', 'ERG 2025, word fallback after generic entries')] + rows[1:]
-        for name, k in (('&nbsp;&nbsp;… with labels mapped to ERG 2020', 'ERG 2020, type map'), ('&nbsp;&nbsp;… and the word-level fallback', 'ERG 2020, type map, word fallback after generic')):
-            if k in R:
-                rows.append(mrow(name, k))
+    R = m['runs']
+    ref = 'ERG 2025 (current defaults, word fallback on)'
+    def mrow(name, k):
+        same = td(na('the reference run')) if k == ref else td(pct(R[k]['same MRS as the reference'], R[k]['both analyzed']))
+        return (f'<tr><td>{name}</td>' + td(pct(R[k]['first guess accepted'], N)) + td(pct(R[k]['any analysis'], N), True)
+                + td(f"{R[k]['replays per sentence']:.0f}") + same + '</tr>')
+    rows = [mrow(name, k) for name, k in (
+        ('ERG 2025 (the grammar the tagger was trained for), current defaults', ref),
+        ('&nbsp;&nbsp;… without the word-level fallback', 'ERG 2025, no word fallback'),
+        ('ERG 2020, same tagger output, without the word-level fallback', 'ERG 2020, no word fallback'),
+        ('&nbsp;&nbsp;… with labels mapped to ERG 2020', 'ERG 2020, type map, no word fallback'),
+        ('&nbsp;&nbsp;… with the word-level fallback (current defaults)', 'ERG 2020'),
+        ('&nbsp;&nbsp;… with both', 'ERG 2020, type map')) if k in R]
     t = table([('Redwoods dev, DeBERTa-v3 large tags from raw text', ''), ('First guess accepted', 'n'), ('Any analysis', 'n hl'), ('Replays per sentence', 'n'),
                ('Same MRS as under ERG 2025, where both have one', 'n')], rows)
     w = d['A analyzed, B not: why']
     lost = sum(w.values())
     names = {'unification failure in B': 'A rule or type with the same name has a changed definition', 'chosen derivation uses a name B lacks': 'A lexical type or rule that ERG 2020 does not have',
              'missing name or entry in B': 'The word has no entry of that type in ERG 2020'}
-    t2 = table([(f'Sentences analyzed under ERG 2025 but not under ERG 2020 ({lost:,})', ''), ('Share', 'n')],
+    t2 = table([(f'Sentences analyzed under ERG 2025 but not under ERG 2020, current defaults ({lost:,})', ''), ('Share', 'n')],
                [f'<tr><td>{names.get(k, k)}</td>' + td(pct(v, lost)) + '</tr>' for k, v in sorted(w.items(), key=lambda kv: -kv[1])])
-    body = (t + notes('The tagger and the MaxEnt ranking model are each used with their own grammar version (redwoods.mem of 2020 for the 2020 run); tokens are ERG 2025 preprocessing in both runs. Exact match against gold is not shown for 2020: the gold analyses are made with ERG 2025.',
-                      'A label the grammar does not have counts as a rejected guess and repair moves on; no sentence fails with an error.')
+    body = (t + notes('The tagger and the MaxEnt ranking model are each used with their own grammar version (redwoods.mem of 2020 for the 2020 runs); tokens are ERG 2025 preprocessing in all runs. Exact match against gold is not shown for 2020: the gold analyses are made with ERG 2025.',
+                      'A label the grammar does not have counts as a rejected guess and repair moves on; no sentence fails with an error.',
+                      'Labels mapped to ERG 2020: a lexical type the grammar lacks is replaced by the type its lexical entries have there (40 of 108 missing types map this way; the rest are new words). Word-level fallback: where a word has no entry of the proposed type, its other entries of the same part of speech are tried after the grammar\'s generic entries, and replay decides. Neither needs retraining. The fallback is on by default; with it on, mapping labels adds nothing.')
             + t2 + notes('Each lost sentence counted once, by why the derivation chosen under ERG 2025 fails under ERG 2020. Most changed definitions are one constraint in one rule (flr-hd_rel-fin_c).',
-                         'Labels mapped to ERG 2020: a lexical type the grammar lacks is replaced by the type its lexical entries have there (40 of 108 missing types map this way; the rest are new words). Word-level fallback: where a word has no entry of the proposed type, its other entries of the same part of speech are tried after the grammar\'s generic entries, and replay decides. Neither needs retraining; both are options, off by default.',
                          'The missing rules are new constructions, not renames, so none map. Changed definitions need retraining on data replayed under the new grammar.')
-            + cap('The installed trunk and latest GitHub copies of the ERG are the same as ERG 2025, so 2020 is the only different version tested.'))
-    return fold('When the grammar changes: the tagger against ERG 2020', 'Trained for ERG 2025, the tagger finds an analysis for clearly fewer sentences under ERG 2020; mapping labels and trying other entries of the same word win back about half, without retraining.', body, id_='grammar-drift')
+            + cap('ERG 2025 here is Orca\'s local copy (the 2025 release plus a few added lexical entries); the installed trunk and latest GitHub copies of the ERG are the same as the 2025 release, so 2020 is the only different version tested.'))
+    return fold('When the grammar changes: the tagger against ERG 2020', 'Trained for ERG 2025, the tagger finds an analysis for clearly fewer sentences under ERG 2020; trying other entries of the same word wins back about half, without retraining.', body, id_='grammar-drift')
 
 
 def exp_judge_check():
@@ -1291,7 +1299,7 @@ def corrected_table():
                     ('Each parser\'s correction uses a person\'s verdicts on that parser\'s own disagreements with gold (60 for each, half where the judge sided with the parser, half where it sided with gold). Assumption: a parser that agrees with gold is right.' if g.get('orca own rates') else 'Assumptions: a parser that agrees with gold is right; and, until Orca\'s own disagreements are reviewed, the judge errs on Orca\'s disagreements as it does on ACE\'s.')))
 
 def exp_readings():
-    d = load(f'{ORCA}/analysis/readings/dev-summary-quiet2.json')
+    d = load(f'{ORCA}/analysis/readings/dev-summary-quiet4.json')
     if not d:
         return ''
     say = {'all': 'All', 'under 10': 'Under 10 words', '10 to 19': '10 to 19 words', '20 to 29': '20 to 29 words', '30 and over': '30 words or more'}

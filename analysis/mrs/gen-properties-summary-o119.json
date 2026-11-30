@@ -1,0 +1,23 @@
+{
+ "what": "generated rounds 1-3 on the local ERG, current parser (O119): agreement with ACE first parse, with properties (check_properties.py) and with ICONS (check_icons.py), separately",
+ "by system": {
+  "debertav3large-o119": {
+   "sentences": 6039,
+   "same without properties": 4074,
+   "same with properties": 4044,
+   "same with ICONS": 4074
+  },
+  "bert-o119": {
+   "sentences": 6039,
+   "same without properties": 3971,
+   "same with properties": 3949,
+   "same with ICONS": 3969
+  },
+  "debertav3large-chart-o119": {
+   "sentences": 6039,
+   "same without properties": 5253,
+   "same with properties": 5251,
+   "same with ICONS": 5253
+  }
+ }
+}

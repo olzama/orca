@@ -1,0 +1,23 @@
+{
+ "system": "ACE 0.9.34, local ERG 2025 (accepted lexical entries added), first-ranked, raw text, one core, quiet machine (30 Nov 2026)",
+ "without retries": {
+  "memory": "6 GB chart and unpacking, 60 s",
+  "with MRS": 2045,
+  "same MRS": 1765,
+  "seconds": 1245.3,
+  "sentences per second": 1.6557964672498315
+ },
+ "with retries": {
+  "memory": "then 16 GB / 120 s (17 sentences), 28 GB / 300 s (6)",
+  "with MRS": 2058,
+  "same MRS": 1767,
+  "seconds": 2047.1,
+  "sentences per second": 1.0072794158709486
+ },
+ "passes": {
+  "first": 1245.3,
+  "retry 16 GB": 501.9,
+  "retry 28 GB": 299.9
+ },
+ "source": "data/ace/o119/run.log; scored by scripts/ace_as_eval.py (analysis/mrs/dev-ace-o119-1best-as-eval.json, dev-ace-o119-as-eval.json)"
+}
