@@ -1,0 +1,66 @@
+
+;; O118 test (Orca, not ERG): "the + adjective" as a nominal, as in |the
+;; impoverished|, |the unfamiliar|, |the rescued|.  The ERG lists such nouns one
+;; by one (n_-_c-pl-def_le |the poor|, n_-_m-def_le |the inevitable|); this
+;; unary rule makes any intersective adjective phrase with no complements an
+;; N-bar whose specifier must be a definite determiner.  Semantics: a
+;; generic_entity_rel predicated over by the adjective, as in |the big one|.
+;; Number is left as 3rd person (|the poor are|, |the uncanny is|).
+adj_nominal_def_phrase := basic_unary_phrase & phrasal &
+ [ INFLECTD +,
+   SYNSEM [ LOCAL [ CAT [ HEAD noun & [ MOD < >,
+                                        POSS -,
+                                        MINORS [ MIN norm_nom_rel,
+                                                 ALTMIN #spmin,
+                                                 NORM norm_rel ] ],
+                          VAL [ SPR < expressed_synsem &
+                                      [ --MIN #spmin & def_q_rel,
+                                        LOCAL [ CAT [ HEAD det,
+                                                      VAL [ SUBJ < >,
+                                                            SPR *olist* ] ],
+                                                AGR [ PNG.PN 3,
+                                                      DIV + ] ],
+                                        LEX +,
+                                        OPT - ] >,
+                                SUBJ < >,
+                                COMPS < >,
+                                SPEC < anti_synsem_min >,
+                                SPCMPS < > ],
+                          --SLASHED.BOOL #slashed ],
+                    AGR #index,
+                    CONJ cnil,
+                    CONT nom-obj & [ HOOK #hook & [ LTOP #lbl,
+                                                    INDEX #index ] ] ],
+            NONLOC [ SLASH.LIST #slash ],
+            MODIFD notmod & [ LPERIPH - ],
+            PUNCT #punct ],
+   ARGS < [ INFLECTD +,
+            SYNSEM [ LOCAL [ CAT [ HEAD adj & [ MINORS.MIN norm_rel ],
+                                   VAL [ SPR *olist*,
+                                         COMPS < > ],
+                                   --SLASHED.BOOL #slashed ],
+                             CONT.HOOK [ LTOP #lbl,
+                                         XARG #index ],
+                             CONJ cnil ],
+                     NONLOC [ SLASH.LIST #slash ],
+                     PUNCT #punct ] ] >,
+   ORTH [ FROM #from, TO #to ],
+   C-CONT [ HOOK #hook,
+            RELS <! [ LBL #lbl,
+                      PRED generic_entity_rel,
+                      ARG0 #index & overt_non_expl-ind &
+                           [ PNG.PN 3, DIV +, PT notpro ],
+                      CFROM #from, CTO #to ] !>,
+            HCONS <! !>,
+            ICONS <! !> ] ].
+
+;; O118 test (Orca, not ERG): see adj_nominal_def_phrase in syntax.tdl
+n_aj-def_c := adj_nominal_def_phrase &
+"""
+Adjective phrase as definite nominal
+<ex>[The impoverished] need help.
+"""
+  [ RNAME najd ].
+
+;; and in ctype.tdl:
+;; najd := unary_ctype. ;; n_aj-def_c (O118 test)
