@@ -44,6 +44,11 @@ class FastGrammar:
             self.tid(t)
         self._instances, self._tokens = {}, {}
         self.leaf_memo = {}
+        # O121: a generic (unknown-word) entry whose POS tag requirement TnT's tag does not meet may use the
+        # token with the tag the entry requires (the supertagger's choice decides the tag); off by default
+        self.tag_from_supertagger = False
+        self.retag_exclude = frozenset()      # tags never given this way (e.g. NNP: a lower-case word as a name)
+        self._required_tags = None
         C.init(self._glb, self._constraint)
         self.null_name = grammar.NULL
         self.NULL, self.CONS = self.tid(grammar.NULL), self.tid(grammar.CONS)
@@ -137,8 +142,94 @@ class FastGrammar:
         """A token structure, built in the core once per sentence and copied."""
         master = self._tokens.get(text)
         if master is None:
-            master = self._tokens[text] = self._build_token(text)
+            self.build_masters((text,))
+            master = self._tokens[text]
         return C.copy(master)
+
+    def build_masters(self, texts):
+        """Build the master structures of these tokens (outside any undo mark: undo would unbuild them), and with
+        --tag-from-supertagger also of their retagged variants (orca.tokens.retag), so that those exist whenever
+        the original does."""
+        for t in texts:
+            if t not in self._tokens:
+                self._tokens[t] = self._build_token(t)
+                if self.tag_from_supertagger:
+                    for v in self._retagged(t).values():
+                        if v not in self._tokens:
+                            self._tokens[v] = self._build_token(v)
+
+    # -- O121: tags from the supertagger ---------------------------------------
+
+    def required_tag(self, entry):
+        """The POS tag a generic lexical entry requires of its token (TOKENS.+LIST.FIRST.+TNT.+TAGS.FIRST in its
+        definition, as in the ERG's gle.tdl), or None."""
+        if self._required_tags is None:
+            import re
+            from delphin import tdl
+            rx = re.compile(r'TOKENS\.\+LIST < \[ \+TNT\.\+TAGS\.FIRST "([^"]+)" \] >')
+            self._required_tags = {}
+            for n, st in self.g.status.items():
+                if st == 'generic-lex-entry' and n in self.g.instances:
+                    m = rx.search(tdl.format(self.g.instances[n]))
+                    if m:
+                        self._required_tags[n.lower()] = m.group(1)
+        return self._required_tags.get(entry.lower())
+
+    def _retagged(self, text):
+        """{tag: retagged token text} for every tag a generic entry requires (memoized per token text)."""
+        memo = self.__dict__.setdefault('_retag_memo', {})
+        out = memo.get(text)
+        if out is None:
+            from ..tokens import retag
+            out = {}
+            self.required_tag('')
+            for tag in sorted(set(self._required_tags.values())):
+                v = retag(text, tag)
+                if v is not None:
+                    out[tag] = v
+            if len(memo) > 100000:
+                memo.clear()
+            memo[text] = out
+        return out
+
+    RARE_TAGS = ('FW', 'CC')     # generic entries for foreign words and the CC-tagged noun: chosen only by TnT's own tag
+
+    def order_generic(self, cands, toks):
+        """O121: the entries of one leaf, those TnT's tag licenses first (as before), then those that need a
+        retagged token, with the entries for rare tags (RARE_TAGS) last: the ERG has three generic entries for
+        n_-_mc-unk_le (tags FW, NN, CC), and with a retagged token all three would unify."""
+        if not self.tag_from_supertagger or len(cands) < 2:
+            return cands
+        from ..tokens import _TAGS_FIRST
+        have = set()
+        for t in toks:
+            for a in (t if isinstance(t, tuple) else (t,)):
+                m = _TAGS_FIRST.search(a)
+                if m:
+                    have.add(m.group(2))
+
+        def key(c):
+            tag = self.required_tag(c)
+            if tag is None or tag in have:
+                return (0, 0)
+            return (1, tag in self.RARE_TAGS)
+        return sorted(cands, key=key)
+
+    def _with_tag(self, name, mine):
+        """Token alternatives for a leaf: as given, then (O121) the retagged variants for a generic entry with a
+        POS tag requirement. None if nothing is added."""
+        if not self.tag_from_supertagger or not name.startswith('entry:'):
+            return None
+        tag = self.required_tag(name[6:])
+        if tag is None or tag in self.retag_exclude:
+            return None
+        out, added = [], False
+        for t in mine:
+            alts = list(t) if isinstance(t, tuple) else [t]
+            extra = [v for v in (self._retagged(a).get(tag) for a in alts) if v is not None and v not in alts]
+            added = added or bool(extra)
+            out.append(tuple(alts + extra))
+        return out if added else None
 
     def _build_token(self, text):
         from .grammar import DAG_TOKEN, UNESCAPE
@@ -219,6 +310,9 @@ class FastGrammar:
                         raise KeyError(name)
                     fs = self._check(C.expand(C.new_node(self.tid(name))))
                 n = len(tree.forms)
+                retagged = self._with_tag(name, tokens[:n])
+                if retagged is not None:
+                    return self._leaf_alternatives(tree, retagged, where), tokens[n:]
                 if any(isinstance(t, tuple) for t in tokens[:n]):
                     return self._leaf_alternatives(tree, tokens[:n], where), tokens[n:]
                 mine, tokens = [self.token(t) for t in tokens[:n]], tokens[n:]
@@ -289,9 +383,7 @@ class FastGrammar:
         last = None
         choices = [t if isinstance(t, tuple) else (t,) for t in mine]
         for alts in choices:              # build masters outside any undo mark, or undo would unbuild them
-            for t in alts:
-                if t not in self._tokens:
-                    self._tokens[t] = self._build_token(t)
+            self.build_masters(alts)
         for combo in itertools.product(*choices):
             mark = C.mark()
             try:

@@ -119,9 +119,7 @@ class LexicalFilter:
     def _check(self, entry, rules, forms, toks):
         fg = self.fg
         for t in toks:                         # token masters are built outside any undo mark, or undo would unbuild them
-            for x in (t if isinstance(t, tuple) else (t,)):
-                if x not in fg._tokens:
-                    fg._tokens[x] = fg._build_token(x)
+            fg.build_masters(t if isinstance(t, tuple) else (t,))
         tree = Leaf('entry:' + entry, tuple(forms))
         for r in reversed(rules):              # rules are given top-down
             tree = Node(r, (tree,))
