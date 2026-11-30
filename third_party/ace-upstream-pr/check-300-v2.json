@@ -1,0 +1,79 @@
+{
+ "sentences": 300,
+ "stock": "/mnt/kesha/orca/third_party/build/ace-upstream/main-stock/ace",
+ "patched": "/mnt/kesha/orca/.claude/worktrees/agent-a1c481cd3c06206d1/third_party/build/ace-upstream/main-patched/ace",
+ "grammar image": "/mnt/kesha/orca/third_party/build/ace-upstream/erg-2025-main.dat",
+ "(a) without the flag": {
+  "first-best": {
+   "identical": true,
+   "bytes": 2861856,
+   "stock seconds": 1273.599167585373,
+   "patched seconds": 1126.4673545360565
+  },
+  "n-best (20)": {
+   "identical": false,
+   "bytes": 50547436,
+   "stock seconds": 556.4479892253876,
+   "patched seconds": 157.4740858078003
+  }
+ },
+ "(b) with the flag": {
+  "first-best": {
+   "items compared": 300,
+   "patched items": 300,
+   "acknowledgements ok": true,
+   "identical": 299,
+   "differ": [
+    "ecpa/2245509"
+   ],
+   "stock seconds (one run per sentence)": 53.35462760925293,
+   "patched seconds (one process)": 41.30924606323242,
+   "ms per sentence stock": 177.84875869750977,
+   "ms per sentence patched": 137.6974868774414
+  },
+  "n-best (20)": {
+   "items compared": 300,
+   "patched items": 300,
+   "acknowledgements ok": true,
+   "identical": 298,
+   "differ": [
+    "ecpa/2260508",
+    "ecpa/2245509"
+   ],
+   "stock seconds (one run per sentence)": 55.002617835998535,
+   "patched seconds (one process)": 42.24041032791138,
+   "ms per sentence stock": 183.34205945332846,
+   "ms per sentence patched": 140.8013677597046
+  }
+ },
+ "(c) restriction changes": {
+  "items": [
+   {
+    "disabled": "bark_v1",
+    "has _bark_v_1": false,
+    "expected": false,
+    "same as stock with -L": true
+   },
+   {
+    "disabled": "",
+    "has _bark_v_1": true,
+    "expected": true,
+    "same as stock with -L": true
+   },
+   {
+    "disabled": "bark_v1",
+    "has _bark_v_1": false,
+    "expected": false,
+    "same as stock with -L": true
+   }
+  ],
+  "acknowledgements ok": true,
+  "ok": true
+ },
+ "(d) review fixes": {
+  "\"#DISABLED ...\" parsed as input, same as stock": true,
+  "tabs trimmed": true,
+  "refused in generation mode": true,
+  "ok": true
+ }
+}

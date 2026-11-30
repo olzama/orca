@@ -1,0 +1,26 @@
+{
+ "(a) n-best (20), no timeout": {
+  "identical output": true,
+  "stock items": 300,
+  "patched items": 300,
+  "differ": []
+ },
+ "(b) with the flag, rerun without timeout": {
+  "ecpa/2245509": {
+   "first-best": {
+    "identical": true
+   },
+   "n-best (20)": {
+    "identical": true
+   }
+  },
+  "ecpa/2260508": {
+   "first-best": {
+    "identical": true
+   },
+   "n-best (20)": {
+    "identical": true
+   }
+  }
+ }
+}

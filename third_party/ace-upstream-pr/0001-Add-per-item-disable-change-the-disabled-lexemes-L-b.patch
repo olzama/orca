@@ -1,7 +1,7 @@
 From 20ddb9ef34b37ce6f038217c0cdf8da5e452c243 Mon Sep 17 00:00:00 2001
 From: olzama <olga.zamaraeva@gmail.com>
 Date: Tue, 24 Nov 2026 18:47:14 +0100
-Subject: [PATCH] Add --per-item-disable: change the disabled lexemes (-L)
+Subject: [PATCH 1/2] Add --per-item-disable: change the disabled lexemes (-L)
  between inputs
 
 In parsing mode, with --per-item-disable, an input line "#DISABLE <lexemes>"
