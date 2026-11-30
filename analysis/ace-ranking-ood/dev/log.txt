@@ -1,0 +1,86 @@
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 5 of 5
+paraphrased 3 of 3
+paraphrased 83 of 83
+{
+ "candidates per domain": {
+  "dev": 83
+ },
+ "items": 83,
+ "per domain": {
+  "dev": 83
+ },
+ "seed": 90
+}
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+5 of 5
+3 of 3
+{
+ "by domain": {
+  "dev": {
+   "first": 63,
+   "second": 18,
+   "both": 2
+  }
+ },
+ "by category": {
+  "word choice": {
+   "first": 22,
+   "second": 6
+  },
+  "word sense": {
+   "first": 19,
+   "second": 6
+  },
+  "modifier attachment": {
+   "first": 10,
+   "second": 4,
+   "both": 2
+  },
+  "structural predicate": {
+   "second": 2,
+   "first": 8
+  },
+  "argument structure": {
+   "first": 4
+  }
+ },
+ "cost_usd": 1.23,
+ "dev: gold vs judge": {
+  "gold = first | judge: both": 2,
+  "gold = first | judge: first": 56,
+  "gold = first | judge: second": 11,
+  "gold = neither of the two | judge: first": 6,
+  "gold = neither of the two | judge: second": 5,
+  "gold = second | judge: first": 1,
+  "gold = second | judge: second": 2
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "news": {
+  "sentences": 500,
+  "with readings": 468,
+  "readings = 30": 436,
+  "median meanings in n best": 26.0,
+  "mean meanings in n best": 23.9,
+  "readings sharing the first meaning (median)": 2.0,
+  ">= 2 meanings": 467,
+  "second meaning at rank": {
+   "2": 427,
+   "3": 32,
+   "4": 8
+  },
+  "category": {
+   "word sense": 128,
+   "modifier attachment": 123,
+   "word choice": 121,
+   "structural predicate": 52,
+   "argument structure": 42,
+   "scope or label only": 1
+  },
+  "tags (any)": {
+   "word choice": 145,
+   "word sense": 128,
+   "structural predicate": 126,
+   "modifier attachment": 123,
+   "argument structure": 42,
+   "scope or label only": 1
+  }
+ },
+ "novels": {
+  "sentences": 500,
+  "with readings": 451,
+  "readings = 30": 418,
+  "median meanings in n best": 23,
+  "mean meanings in n best": 21.8,
+  "readings sharing the first meaning (median)": 2,
+  ">= 2 meanings": 448,
+  "second meaning at rank": {
+   "2": 397,
+   "3": 45,
+   "4": 6
+  },
+  "category": {
+   "word sense": 142,
+   "word choice": 131,
+   "modifier attachment": 73,
+   "structural predicate": 61,
+   "argument structure": 39,
+   "scope or label only": 2
+  },
+  "tags (any)": {
+   "word choice": 174,
+   "structural predicate": 152,
+   "word sense": 142,
+   "modifier attachment": 73,
+   "argument structure": 39,
+   "scope or label only": 2
+  }
+ },
+ "generated": {
+  "sentences": 500,
+  "with readings": 490,
+  "readings = 30": 364,
+  "median meanings in n best": 23.0,
+  "mean meanings in n best": 20.7,
+  "readings sharing the first meaning (median)": 1.0,
+  ">= 2 meanings": 486,
+  "second meaning at rank": {
+   "2": 435,
+   "3": 47,
+   "4": 4
+  },
+  "category": {
+   "word sense": 172,
+   "word choice": 141,
+   "modifier attachment": 109,
+   "argument structure": 37,
+   "structural predicate": 27
+  },
+  "tags (any)": {
+   "word choice": 176,
+   "word sense": 172,
+   "modifier attachment": 109,
+   "structural predicate": 89,
+   "argument structure": 37
+  }
+ },
+ "dev": {
+  "sentences": 100,
+  "with readings": 92,
+  "readings = 30": 42,
+  "median meanings in n best": 16.0,
+  "mean meanings in n best": 14.9,
+  "readings sharing the first meaning (median)": 1.0,
+  ">= 2 meanings": 83,
+  "second meaning at rank": {
+   "2": 78,
+   "3": 3,
+   "4": 2
+  },
+  "category": {
+   "word choice": 28,
+   "word sense": 25,
+   "modifier attachment": 16,
+   "structural predicate": 10,
+   "argument structure": 4
+  },
+  "tags (any)": {
+   "word choice": 33,
+   "structural predicate": 26,
+   "word sense": 25,
+   "modifier attachment": 16,
+   "argument structure": 4
+  },
+  "gold meaning": {
+   "0": 9,
+   "1": 78,
+   "2": 3,
+   "3": 1,
+   "5": 1
+  }
+ }
+}
