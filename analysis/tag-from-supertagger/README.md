@@ -192,6 +192,108 @@ Results are unchanged. To get the effect in chart mode:
 In fallback mode, the replay step uses the option already (retry included), and the chart step after it is
 unchanged.
 
+## Retry on more taggers and the generated sets (30 November, local ERG)
+
+On mortimer in a separate copy with the current code and grammar (`logs/o121-part1.sh`). Every pair is the same
+tagger with and without `--tag-from-supertagger retry`. Dev and generated sets: same MRS as gold; news: same MRS as
+ACE's first parse. Tables from `compare2.py` (`summary2.json`).
+
+| tagger, set | same MRS without | same MRS retry | analysis without | analysis retry | same MRS lost |
+|---|---:|---:|---:|---:|---:|
+| headline, dev | 1548 | 1548 | 1935 | 1946 | 0 |
+| seed 2, dev | 1461 | 1461 | 1894 | 1913 | 0 |
+| seed 3, dev | 1560 | 1560 | 1945 | 1958 | 0 |
+| headline, generated pilot | 1289 | 1289 | 1796 | 1811 | 0 |
+| headline, generated round 2 | 1453 | 1453 | 2066 | 2114 | 0 |
+| headline, generated round 3 | 1328 | 1328 | 1697 | 1718 | 0 |
+| headline, news | 615 | 614 | 905 | 915 | 1 |
+| seed 2, news | 475 | 476 | 840 | 855 | 0 |
+
+**Verdict: better, on every tagger and set.** Retry gives more sentences an analysis on all eight runs and never
+loses a gold match. The one news sentence that changed is *mating*, read as *mate* in one run and *mat* in the
+other; both readings were accepted at first try with the same lexical type. That is a choice between two entries
+that differs from one process to the next, unrelated to retry. **Proposal: make retry the default** (decided
+already for the next planned rerun).
+
+## Step 2: POS tags from the supertagger
+
+### The tagger
+
+`orca/postag.py`. A table learned from the gold training trees (86,278 sentences;
+`data/pos-from-supertagger/table.json`) counts the tag TnT gives a REPP token under each gold lexical type with its
+inflectional rules. The tags are counted before token mapping, because token mapping rewrites some of them.
+`n_-_c_le` with `n_pl_olr` is NNS in nearly all cases; *i* (`n_-_pr-i_le`) is PRP. The supertagger's first-ranked
+lexical type then gives the tag:
+
+- **consistent**: TnT's tag stays when the predicted type takes it in at least 5% of training tokens; otherwise the
+  predicted type's most frequent tag replaces it.
+- **full**: always the predicted type's most frequent tag.
+
+An extra output trained on POS tags was not built. The treebank's only tags are TnT's, so such an output would learn
+to imitate TnT. Deriving the tag from the lexical type gives the tag the analysis implies, with no training.
+
+On dev, consistent changes 1,011 of 25,912 tags (in 698 sentences) and full changes 2,427. On the news sample the
+figures are 839 and 2,111 of 26,982. The changes, checked by eye on a sample, are mostly real corrections: *i*
+NN→PRP, brand names (*Sony*, *Kodak*, *Olympus*) JJ→NNP, *phones* VBZ→NNS, *need* NN→VB, *cordless* VB→JJ.
+
+### Used in Orca: `--pos-tags consistent|full`
+
+`orca_parse.py` and `corpus_modes.py run` take `--pos-tags`. The supertagger tags the usual chart (ACE, with TnT's
+tags), the tags are derived, and where any differs from TnT's, Orca's own token mapping (`orca/tokenmap.py`, O101)
+rebuilds the chart with them. Derivation repeats until the tags stop changing (at most three rounds), because the
+tagger's guess can change with the new chart.
+
+Orca reads token structures as text (`orca/tokens.py`), so the rebuilt chart must print features in ACE's order. That
+order is learned from ACE's charts of three sentences (`tokenmap.ace_feature_order`, `fg.feature_order`). **Check:**
+with TnT's own tags, the native chart is exactly ACE's text on all 2,062 dev and all 1,000 news sentences, and replay
+on it gives the same outcome and MRS (`native_identity.py`, `step2/identity-*.log`).
+
+| run (headline tagger) | dev: same MRS | dev: analysis | dev: first try | news: same as ACE | news: analysis | news: first try |
+|---|---:|---:|---:|---:|---:|---:|
+| TnT's tags | 1548 | 1935 | 1518 | 615 | 905 | 570 |
+| TnT's tags, retry | 1548 | 1946 | 1520 | 614 | 915 | 573 |
+| consistent | 1533 | 1939 | 1525 | 609 | 914 | 579 |
+| consistent, retry | 1534 | 1946 | 1525 | 609 | 918 | 579 |
+| full | 1533 | 1939 | 1525 | 607 | 914 | 579 |
+
+Against TnT's tags, consistent loses 15 dev gold matches and gains none; it gains 7 first-try acceptances and 4 net
+analyses. "First try" counts the search that produced the analysis, which for retry is the second one.
+
+### Given to ACE: YY input
+
+`scripts/pos_from_supertagger.py` writes each sentence as ACE's YY input (REPP tokens with tags; the derived tags come
+from one round on the TnT chart) and parses with `ace -y`, first reading, 6 GB and 60 s as in ACE's first pass.
+**Check:** with TnT's own tags, YY input gives exactly the MRS of ACE's own first pass on all 2,045 dev sentences it
+parses. Oracle: the tags derived from the gold lexical types instead of the predicted ones.
+
+| ACE, dev (2,062) | with MRS | same MRS as gold |
+|---|---:|---:|
+| TnT's tags | 2045 | 1765 |
+| consistent | 2045 | 1746 |
+| full | 2045 | 1745 |
+| oracle, consistent | 2045 | 1763 |
+| oracle, full | 2045 | 1761 |
+
+On news, ACE parses 951 sentences with consistent tags (950 with TnT's), and its first reading equals the one with
+TnT's tags in 928 of 1,000 (925 with full).
+
+### Verdict
+
+**Against Redwoods gold, worse; on raw text, a few more analyses.** ACE loses 19 dev gold matches with consistent
+tags and gains none; Orca loses 15. All are within the headline's seed spread of about 26, but every change goes the
+same way. Comparing unknown-word predicates without their tag recovers none of the losses. They are structural:
+the gold tree follows TnT's tag where that tag is wrong. In the 19 ACE losses, *ibm*, *sony* and *kodak* are
+adjectives in gold (TnT: JJ), and so are *predictor*, *logit*, *probit*, *heron* and *philologist*. The derived tag
+(NNP, NN) is the right word class in most of them. The treebank was built from ACE's parses with TnT's tags, so a
+gold comparison cannot reward a better tagger. The oracle, which uses the gold types, loses almost nothing (1763
+and 1761 against 1765), because it gives back the gold tree's own word classes.
+
+So whether the derived tags are better can only be measured without gold. That needs a judge or an eye check on the
+news sentences whose reading changed: 72 for ACE and 13 for Orca. **Recommendation:** keep `--pos-tags` as an
+option, off by default; keep retry as the default. Before turning the tags on anywhere, check the changed news
+readings by eye or with the judge. If they hold up, the same tags can go into chart mode and the ACE baseline
+through YY input, with no ACE patch; the YY path is verified above.
+
 ## Files
 
 - `m1_set.py`, `generic-status.tsv`, `m1.jsonl`: the M1 set.
@@ -199,3 +301,7 @@ unchanged.
 - `compare.py`: the tables above and `summary.json`; `m1-sample.jsonl`: the 20 sentences checked by eye.
 - The dev and corpus run outputs are on mortimer in `~/orca/runs-o121/` and
   `~/orca/analysis/corpus-modes-unseen/run-replay-o121-*.json`.
+- Step 2 and the retry check: `logs/o121-part1.sh`, `logs/o121-part2.sh` (mortimer, `~/orca-o121`);
+  `compare2.py` → `summary2.json`; `native_identity.py` → `step2/identity-*.log`; `pos_changes.py` (which tags change);
+  `scripts/pos_from_supertagger.py` (table, predict, yy, ace, score) → `step2/score-*.json`, `step2/yy-*.log`.
+  Run outputs stay on mortimer in `~/orca-o121/runs/` and `~/orca-o121/analysis/corpus-modes-unseen/`.

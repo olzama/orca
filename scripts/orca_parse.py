@@ -46,6 +46,14 @@ def dmrs_json(m):
             'links': [[idx[l.start], idx[l.end], l.role, l.post] for l in d.links if l.start in idx and l.end in idx],
             'top': idx.get(d.top)}
 
+# sentences whose token charts show every feature of the ERG's token structures (names, numbers, dates,
+# punctuation, brackets, quotes, hyphens, unknown words, e-mail and URL), for ACE's printing order (O121)
+POS_ORDER_SENTENCES = [
+    'Kim\'s "cordless" phones (the $1,200.50 ones) cost 30% more on 3/4/2025 -- e-mail kim@example.com or see http://www.example.com/x.',
+    'The automaker\'s shares tumbled 5.2 points at 10:30am, didn\'t they?',
+    'Dr. O\'Neill-Smith sold IBM 3 1/2 million twenty-two-year-old Zorblaxes in 1999!',
+]
+
 
 class Parser:
     def __init__(self, grammar=DEFAULTS['grammar'], tagger=DEFAULTS['tagger'], ace=DEFAULTS['ace'],
@@ -54,7 +62,7 @@ class Parser:
                  normalized_lookup=True, patterns=None, pattern_weight=1.0, pattern_only_new=False,
                  fragments=False, mode='replay', chart_k=5, chart_min_prob=0.001, chart_timeout=60, label_filter=None,
                  label_map=None, word_fallback=True, readings=1, margin=None, lexical_filter=True,
-                 tag_from_supertagger=False, retag_exclude=()):
+                 tag_from_supertagger=False, retag_exclude=(), pos_tags=None, pos_table=None):
         import torch
         from transformers import AutoTokenizer
         import repair
@@ -105,6 +113,24 @@ class Parser:
         self.retag_mode = tag_from_supertagger or None
         self.fg.retag_exclude = frozenset(retag_exclude)
         self._set_retag(self.retag_mode == 'always')
+        # O121 step 2: POS tags from the supertagger's first-ranked lexical types (orca/postag.py): 'consistent'
+        # (TnT's tag unless the predicted type never takes it) or 'full'. The token chart is then rebuilt by Orca's
+        # own preprocessing (orca/tokenmap.py) with those tags, where they differ from TnT's.
+        assert pos_tags in (None, 'consistent', 'full'), pos_tags
+        self.pos_tags = pos_tags
+        if pos_tags:
+            from orca.postag import FixedTagger, TagTable
+            from orca.preprocess import Preprocessor
+            from orca.tokenmap import TokenMapper
+            self.pos_table = TagTable(pos_table or os.path.join(ROOT, 'data/pos-from-supertagger/table.json'))
+            self.pos_fixed = FixedTagger()
+            self.pos_tnt = Preprocessor(os.path.join(gdir, 'ace/config.tdl'))
+            self.pos_pre = Preprocessor(os.path.join(gdir, 'ace/config.tdl'), tagger=self.pos_fixed)
+            self.pos_mapper = TokenMapper(self.fg)
+            # the rebuilt chart must print its structures as ACE does (orca.tokens reads them as text)
+            from orca.tokenmap import ace_feature_order
+            from orca.tokens import token_chart
+            self.fg.feature_order = ace_feature_order(t[4] for s in POS_ORDER_SENTENCES for t in token_chart(s, ace, dat))
         if lexical_filter:                          # O105: the grammar's lexical filtering of generic entries (orca/tfs/lexfilter.py)
             from orca.tfs.lexfilter import LexicalFilter
             self.lx.lexical_filter = LexicalFilter(self.fg, self.lx)
@@ -147,6 +173,33 @@ class Parser:
                            'mrs_view': mrs_view(m)})
         return {'result': pa['result'], 'robust root': pa.get('root'), 'pieces': pieces}
 
+    def retag_pos(self, text, path, forms, top, out):
+        """O121 step 2: tags from the supertagger's first leaves; where any differs from TnT's, the token chart is
+        rebuilt natively with them and the new path tagged again."""
+        from orca.postag import derive
+        from orca.tokenmap import native_token_chart
+        from orca.tokens import lattice_path
+        toks = self.pos_tnt.lattice(text)
+        repp = [(t.form, t.cfrom, t.cto, t.tags[0][0] if t.tags else None) for t in toks]
+        # the tagger's guess can change with the new chart (other tokens, other case), so the tags are derived
+        # again from it until they no longer change (at most three rounds)
+        current = [r[3] for r in repp]
+        for _ in range(3):
+            tags = [t for t, _ in derive(repp, [p[2] for p in path], [x[0][0] for x in top['leaf']],
+                                         self.pos_table, self.pos_tags)]
+            if tags == current:
+                break
+            current = tags
+            self.pos_fixed.tags = tags
+            path = lattice_path(native_token_chart(text, self.fg, self.pos_mapper, self.pos_pre), self.known)
+            self.fg.reset()
+            forms = [text[a:b] for _, _, (a, b) in path] if self.surface else [p[0] for p in path]
+            if not forms:
+                break
+            top = self.tag(forms)
+        out['pos changed'] = [(r[0], r[3], t) for r, t in zip(repp, current) if t != r[3]]
+        return path, forms, top
+
     def tag(self, forms):
         from train_tagger import UNK, collate
         torch, n = self.torch, len(forms)
@@ -188,6 +241,8 @@ class Parser:
             out['outcome'] = 'no tokens'
             return out
         top = self.tag(forms)
+        if self.pos_tags:
+            path, forms, top = self.retag_pos(text, path, forms, top, out)
         if self.patterns is not None:
             self.patterns.augment(top)
         lap('tag')
@@ -488,12 +543,12 @@ def evaluate(parser, split_dir, gold_path, out_path, limit=None, save_mrs=False,
             secs[k] += v
         recs.append({'id': s['id'], 'outcome': r.get('outcome'), 'same MRS': same, 'replays': r.get('replays'),
                      'replays to first accepted': r.get('replays to first accepted'),
-                     'accepted': r.get('accepted derivations', 0), 'retagged': r.get('retagged', False),
+                     'accepted': r.get('accepted derivations', 0), 'retagged': r.get('retagged', False), 'pos changed': len(r.get('pos changed') or []),
                      'gold among accepted': among if parser.all_mrs and m is not None else None,
                      **({'mrs': r.get('mrs'), 'labels': r.get('labels')} if save_mrs else {})})
     wall = time.perf_counter() - t0
     res = {'tagger': parser.tagger_name, 'mode': parser.mode, 'chart_k': parser.chart_k, 'chart_min_prob': parser.chart_min_prob, 'k': parser.k, 'kbest': parser.args.kbest, 'budget': parser.args.budget, 'label_filter': parser.args.label_filter,
-           'commit': parser.args.commit, 'commit_min': parser.args.commit_min, 'root_focus': parser.args.root_focus, 'locate_missing': parser.lx.locate_missing, 'normalized_lookup': parser.normalized_lookup, 'patterns': getattr(parser, 'patterns_name', None) if parser.patterns is not None else None, 'tag_from_supertagger': parser.retag_mode, 'retag_exclude': sorted(parser.fg.retag_exclude), 'min_tokens': min_tokens, 'shard': shard, 'counts': dict(c), 'seconds by step': dict(secs), 'wall seconds': wall,
+           'commit': parser.args.commit, 'commit_min': parser.args.commit_min, 'root_focus': parser.args.root_focus, 'locate_missing': parser.lx.locate_missing, 'normalized_lookup': parser.normalized_lookup, 'patterns': getattr(parser, 'patterns_name', None) if parser.patterns is not None else None, 'tag_from_supertagger': parser.retag_mode, 'retag_exclude': sorted(parser.fg.retag_exclude), 'pos_tags': parser.pos_tags, 'min_tokens': min_tokens, 'shard': shard, 'counts': dict(c), 'seconds by step': dict(secs), 'wall seconds': wall,
            'sentences per second': c['sentences'] / wall, 'records': recs}
     with open(out_path, 'w') as f:
         json.dump(res, f, indent=1)
@@ -535,6 +590,10 @@ def main():
     ap.add_argument('--tag-from-supertagger', nargs='?', const='retry', choices=('always', 'retry'), default=None,
                     help='O121: where the tagger chose a generic (unknown-word) entry that TnT\'s POS tag does not license, give its token the tag the entry requires (replay and fallback modes; ACE\'s chart keeps its own tags). retry (the default when given): only in a second search when TnT\'s tags give no analysis; always: in every search. Off by default')
     ap.add_argument('--retag-exclude', default='', help='with --tag-from-supertagger: comma-separated POS tags never given this way (e.g. NNP,NNPS)')
+    ap.add_argument('--pos-tags', choices=('consistent', 'full'), default=None,
+                    help="O121 step 2: POS tags from the supertagger's lexical types (orca/postag.py) instead of TnT's; "
+                         "'consistent' keeps TnT's tag where the predicted type takes it")
+    ap.add_argument('--pos-table', help='with --pos-tags: the tag table (scripts/pos_from_supertagger.py table)')
     ap.add_argument('--readings', type=int, default=1, help='return up to this many distinct readings (O97), best first, with MaxEnt score and probability; default 1')
     ap.add_argument('--margin', type=float, help='with or without --readings: only readings whose MaxEnt score is within this of the best (log space); off by default')
     ap.add_argument('--no-fragments', dest='fragments', action='store_false', help='parsing sentences: give no fragments when there is no full analysis (never used in --eval)')
@@ -547,7 +606,8 @@ def main():
                chart_min_prob=args.chart_min_prob, label_filter=args.label_filter,
                label_map=args.label_map, word_fallback=args.word_fallback, readings=args.readings, margin=args.margin,
                lexical_filter=not args.no_lexical_filter, tag_from_supertagger=args.tag_from_supertagger,
-               retag_exclude=[t for t in args.retag_exclude.split(',') if t])
+               retag_exclude=[t for t in args.retag_exclude.split(',') if t], pos_tags=args.pos_tags,
+               pos_table=args.pos_table)
     if args.eval:
         evaluate(p, args.eval, args.gold, args.out, args.limit, args.save_mrs, args.min_tokens, args.shard)
         return
