@@ -23,6 +23,7 @@ import urllib.request
 SYSTEM = """You explain semantic analyses from the English Resource Grammar to a linguist in plain English. For one sentence you get several readings, numbered, each shown only by what distinguishes it from the other readings: predicates (node ...), links (head -ROLE-> dependent; ARG1, ARG2 ... are argument roles; /EQ means the two share a scope label, /H that the link goes through a scope constraint; names are lemma_partofspeech_sense; udef_q, compound, appos, implicit_conj and similar are grammar-internal predicates), and the lexical entries chosen for some words, with the grammar's own note on the entry's type.
 For each reading, write one or two short sentences saying what the sentence means under that reading, focusing on exactly where the readings differ (which word attaches to what, what modifies what, which sense of a word, what is the scope). Be concrete and use the sentence's own words. Do not say which reading is better, more natural or more likely, and do not hint at it.
 Some readings also come with the parts of their syntax tree that the others lack (tree: rule names over the words they cover); use these only to understand the difference, and do not recite rule names.
+Some predicates come with their definition in the grammar (grammar: ...). A predicate that the grammar defines as a subtype of the word's own predicate, such as _under_p_state_rel := _under_p_rel & state_loc_rel, is not another sense of the word: the lexical entry is the same, and the grammar assigns the subtype from how the phrase is used (here, a stative location modifying an event). Never name a sense or a meaning that is not given to you; describe what attaches to what.
 Also say, in one plain sentence, what the readings disagree about.
 Answer with JSON only: {"difference": "...", "<reading number>": "...", ...}."""
 
@@ -47,9 +48,17 @@ def distinguishing(graphs):
     return out
 
 
-def prompt(sentence, readings):
-    """readings: [(number, [distinguishing facts], [notes on words])]"""
+def predicates(fs):
+    """The predicate names in a list of facts ('node _under_p_state', links between nodes)."""
+    return sorted({w for f in fs for w in re.findall(r'(?<![\w"])(_?[a-z][\w+-]*_(?:[a-z]+_)*[a-z0-9]+)(?=[\s(/]|$)', f)})
+
+
+def prompt(sentence, readings, grammar=()):
+    """readings: [(number, [distinguishing facts], [notes on words])]; grammar: definitions of predicates in them"""
     parts = [f'Sentence: {sentence}']
+    if grammar:
+        parts.append('Grammar definitions of predicates that differ between the readings:')
+        parts += [f'    grammar: {g}' for g in grammar]
     for number, fs, notes in readings:
         parts.append(f'Reading {number}: ' + ('; '.join(fs) if fs else '(no predicate or link that the others lack)'))
         for note in notes:

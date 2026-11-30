@@ -100,10 +100,12 @@ class Lookup:
                  'ex': self.info.get(e, {}).get('ex', [])}
                 for sp in spellings for e in self.spelled[sp]]
         out = {'query': query, 'definitions': [], 'predicate': pred, 'same_spelling': same}
-        for fname, line, text in self.defs.get(q, []):
+        # a predicate the grammar defines as a type (_under_p_state_rel := _under_p_rel & state_loc_rel) is named with _rel
+        found = [(n, d) for n in (q, q + '_rel') for d in self.defs.get(n, [])]
+        for name, (fname, line, text) in found:
             shown = text if len(text) <= 6000 else text[:6000] + '\n...'
             code = re.sub(r'""".*?"""|"[^"\n]*"|;[^\n]*', ' ', shown, flags=re.S)    # no documentation, strings, comments
-            names = sorted({w.lower() for w in _WORD.findall(code)
-                            if w.lower() in self.defs and w.lower() != q})
-            out['definitions'].append({'name': q, 'file': fname, 'line': line, 'text': shown, 'names': names})
+            words = {w.lower().rstrip('.') for w in _WORD.findall(code)}      # the definition's final period is not part of a name
+            names = sorted(w for w in words if w in self.defs and w != name)
+            out['definitions'].append({'name': name, 'file': fname, 'line': line, 'text': shown, 'names': names})
         return out

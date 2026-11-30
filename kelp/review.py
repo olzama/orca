@@ -285,7 +285,13 @@ class Review:
             if not all(s['tree'] or s['dmrs'] for s in sides):
                 raise ValueError('there is nothing to compare')
             facts = X.distinguishing([s['dmrs'] for s in sides]) if all(s['dmrs'] for s in sides) else [[], []]
-            text = X.prompt(it['sentence'], [(k + 1, facts[k], _tree_notes(s, sides[1 - k])) for k, s in enumerate(sides)])
+            grammar = []
+            lookup = getattr(self, 'lookup', None)
+            if lookup is not None:          # predicates the grammar defines as types, e.g. _under_p_state_rel := _under_p_rel & state_loc_rel
+                for p in X.predicates(facts[0] + facts[1]):
+                    for _, _, body in lookup.defs.get(p.lower() + '_rel', [])[:1]:
+                        grammar.append(' '.join(body.split())[:300])
+            text = X.prompt(it['sentence'], [(k + 1, facts[k], _tree_notes(s, sides[1 - k])) for k, s in enumerate(sides)], grammar)
             answer = self.explain(text)                 # outside the lock: this takes seconds
             with self.lock:
                 self.explained[ident] = {'difference': answer.get('difference', ''), 'a': answer.get('1', ''), 'b': answer.get('2', '')}
@@ -394,6 +400,7 @@ def main():
                 if it[s]['tree']:
                     note(it[s]['tree'])
         docs = {name: d for name, d in lookup.info.items() if name in used}
+        review.lookup = lookup
     if args.explain_ahead and explain:
         threading.Thread(target=review.explain_ahead, daemon=True).start()
     bad = sum(bool(it[s]['error']) for it in review.items for s in ('a', 'b'))
