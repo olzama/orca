@@ -1,0 +1,34 @@
+{
+ "items": 2267,
+ "ace": "/home/olga/delphin/tools/ACE/ace-0.9.34/ace",
+ "grammar": "/mnt/kesha/orca/data/ace/erg-2025.dat",
+ "config": "/mnt/kesha/orca/data/erg/2025/ace/config.tdl",
+ "seconds": {
+  "ace_all_items": 25.6,
+  "orca_load": 0.19,
+  "orca_all_items": 29.3
+ },
+ "counts": {
+  "ACE, items with a gold tree: sentences": 2062,
+  "ACE, items with a gold tree: token tags identical": 25912,
+  "ACE, items with a gold tree: tokens and tags identical": 2062,
+  "ACE, items with a gold tree: tokens compared for tags": 25912,
+  "ACE, items with a gold tree: tokens identical": 2062,
+  "ACE: sentences": 2267,
+  "ACE: token tags identical": 29516,
+  "ACE: tokens and tags identical": 2267,
+  "ACE: tokens compared for tags": 29516,
+  "ACE: tokens identical": 2267,
+  "profile p-input vs ACE: sentences": 2267,
+  "profile p-input vs ACE: token tags identical": 29516,
+  "profile p-input vs ACE: tokens and tags identical": 2267,
+  "profile p-input vs ACE: tokens compared for tags": 29516,
+  "profile p-input vs ACE: tokens identical": 2267,
+  "profile p-input: sentences": 2267,
+  "profile p-input: token tags identical": 29516,
+  "profile p-input: tokens and tags identical": 2267,
+  "profile p-input: tokens compared for tags": 29516,
+  "profile p-input: tokens identical": 2267
+ },
+ "differences": {}
+}
