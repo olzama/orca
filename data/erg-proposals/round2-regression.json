@@ -1,0 +1,103 @@
+{
+ "variant": "all",
+ "items": 2267,
+ "same readings and first MRS": 2262,
+ "changed": [
+  {
+   "id": "ecpa/2217108",
+   "sentence": "I want a the IBM Thinkpad at the SALE price, as advertized.",
+   "readings": [
+    1,
+    0
+   ],
+   "first MRS same": false,
+   "first MRS = gold": [
+    null,
+    null
+   ],
+   "drafts in new first derivation": [],
+   "errors": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "ecpa/2205908",
+   "sentence": "What is the top of line digital camera that you sell?",
+   "readings": [
+    0,
+    1
+   ],
+   "first MRS same": false,
+   "first MRS = gold": [
+    null,
+    null
+   ],
+   "drafts in new first derivation": [
+    "top_of_line_a1_rbst"
+   ],
+   "errors": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "ws212/1000007600290",
+   "sentence": "In the ⌊>Chomskian>⌋ tradition in linguistics there was no mechanism for the learning of semantic relations, and the ⌊>nativist>⌋ view considered all semantic notions as inborn.",
+   "readings": [
+    1,
+    1
+   ],
+   "first MRS same": false,
+   "first MRS = gold": [
+    false,
+    true
+   ],
+   "drafts in new first derivation": [],
+   "errors": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "ecpa/2219409",
+   "sentence": "This got bust, so I got a Panasonic model instead, but it was no good.",
+   "readings": [
+    0,
+    1
+   ],
+   "first MRS same": false,
+   "first MRS = gold": [
+    null,
+    null
+   ],
+   "drafts in new first derivation": [
+    "v_pas_odlr_rbst"
+   ],
+   "errors": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "ecpa/2242408",
+   "sentence": "You advertize computers on your website.",
+   "readings": [
+    1,
+    1
+   ],
+   "first MRS same": false,
+   "first MRS = gold": [
+    null,
+    null
+   ],
+   "drafts in new first derivation": [
+    "advertize_v1_rbst"
+   ],
+   "errors": [
+    null,
+    null
+   ]
+  }
+ ]
+}

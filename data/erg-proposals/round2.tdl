@@ -1,0 +1,121 @@
+;;; -*- Mode: tdl; Coding: utf-8; -*-
+;;;
+;;;  round2.tdl: second-round drafts of local lexical additions for Orca (roadmap task O20).
+;;;  Drafts only: none of this is in data/erg/2025. See round2.md for the tests and results.
+;;;
+;;;  The file has three sections, because they belong in three different places of english.tdl.
+;;;  scripts/test_erg_round2.py splits it at the ";;; == section:" lines:
+;;;    types    -> a new file included in the :type section, after letypes
+;;;    lexicon  -> appended to lexicon-orca.tdl (lex-entry instances); the consider_v9 entry
+;;;                there replaces the one currently in lexicon-orca.tdl
+;;;    lexrules -> a new file included in the lex-rule instance section, after lexrinst-tok
+;;;    spelling -> (alternative to draft 3a, variant 'tmr' only) appended to tmr/spelling.tdl
+;;;  plus irregs-round2.tab, added to irregular-forms in ace/config.tdl.
+
+;;; == section: types
+
+;; Draft 1. 'consider it likely that S', 'make it clear that S'
+;; Subject-to-object raising with a predicative complement (v_np-prd_sor_le), with the object
+;; restricted to expletive "it". The release had a type with this name and purpose
+;; (commented out in lextypes.tdl/letypes.tdl since 2022-12-08, when its three verbs went back to
+;; v_np-prd_sor_le); this definition builds on the live v_np-prd_sor_lexent, so the semantics
+;; are exactly those of v_np-prd_sor_le. --+ARGIND it-ind lets ACE drop the entry from the chart
+;; unless an expletive "it" is present (chart-dependencies in ace/config.tdl), as for the other
+;; expletive-object types (expl_obj_lt).
+v_it-prd_lexent := v_np-prd_sor_lexent &
+  [ SYNSEM [ LOCAL.CAT.VAL.COMPS.FIRST.--SIND it-ind,
+             LKEYS.--+ARGIND it-ind ] ].
+
+v_it-prd_le := v_it-prd_lexent
+"""
+Cmps Expl-it,Pred-phr, s-o-raising
+<ex>B considered it likely that C won.
+<nex>B considered the idea likely.
+"""
+.
+
+;;; == section: lexicon
+
+;; Draft 1. "Analysts now consider it likely that the two companies will merge." (gen-round3/597)
+;; Replaces consider_v9 := v_np-prd_sor_le in lexicon-orca.tdl, which also licensed a raising
+;; analysis of "consider NP PRD" with a referential object and displaced the gold consider_v2
+;; (object equi) on ws212/1000007600290.
+consider_v9 := v_it-prd_le &
+ [ ORTH < "consider" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_consider_v_1_rel",
+            PHON.ONSET con ] ].
+
+;; Draft 3a. "You advertize computers on your website." (ecpa/2242408)
+;; Nonstandard spelling of advertise_v1 (v_np*_le), same predicate. GENRE robust, as for
+;; can_can_aux_pos_rbst in lexicon-rbst.tdl: analyses with it reach only root_robust, and it is
+;; not generated.
+advertize_v1_rbst := v_np*_le &
+ [ ORTH < "advertize" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_advertise_v_1_rel",
+            PHON.ONSET voc ],
+   GENRE robust ].
+
+;; Draft 3b. "What is the top of line digital camera that you sell?" (ecpa/2205908)
+;; "top of the line" without the article, beside top_of_the_line_a2 (spaced) and
+;; top_of_the_line_a1 (hyphenated); same type and predicate as those two. GENRE robust.
+top_of_line_a1_rbst := aj_-_i_le &
+ [ ORTH < "top", "of", "line" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_top-of-the-line_a_1_rel",
+            PHON.ONSET con ],
+   GENRE robust ].
+
+top_of_line_a2_rbst := aj_-_i_le &
+ [ ORTH < "top", "-", "of", "-", "line" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_top-of-the-line_a_1_rel",
+            PHON.ONSET con ],
+   GENRE robust ].
+
+;;; == section: lexrules
+
+;; Draft 2. "This got bust, so I got a Panasonic model instead, but it was no good." (ecpa/2219409)
+;; Robust copies of the standard past-participle and passive rules (inflr.tdl), applying only
+;; to the forms listed in irregs-round2.tab (%suffix (* nevermatch), as in educ/lexrinst-mal.tdl,
+;; where the 'mal' configuration defines rules of the same names). GENRE robust: analyses with
+;; them reach only root_robust, and they are not generated.
+v_psp_olr_rbst :=
+%suffix (* nevermatch)
+"""
+Nonstandard past participle of a verb, listed in an irregs file
+<ex>The cup has bust.
+"""
+v_psp_inflrule &
+[ GENRE robust,
+  ND-AFF +,
+  SYNSEM.LOCAL psp_verb,
+  RNAME lvppr ].
+
+v_pas_odlr_rbst :=
+%suffix (* nevermatch)
+"""
+Nonstandard passive participle of a verb, listed in an irregs file
+<ex>The cup got bust.
+"""
+v_pas-norm_lexrule &
+  [ GENRE robust,
+    ND-AFF +,
+    DTR.SYNSEM trans_subst &
+               [ LOCAL [ CAT.VAL.COMPS [ FIRST [ LOCAL.CONT #objcont,
+                                                 --SIND #objind ],
+                                         REST #comps ] ],
+                 LKEYS.KEYREL #keyrel ],
+    SYNSEM [ LOCAL [ CAT [ VAL [ SUBJ < [ LOCAL.CONT #objcont,
+					  --SIND #objind ] >,
+				 COMPS.REST #comps ] ],
+                     CONT [ HOOK.XARG #objind ] ],
+             LKEYS.KEYREL #keyrel ],
+  RNAME lvpar ].
+
+;;; == section: spelling
+
+;; Alternative to draft 3a (not in the 'all' variant): map the spelling to the standard one before
+;; lexical lookup, as tmr/spelling.tdl already does for "recieve" and "lable". Appended to
+;; tmr/spelling.tdl. Every advertise entry and derived form is then available, the analysis uses
+;; advertise_v1 itself, and the sentence is not marked robust.
+sc_advertize_tmr := one_one_form_tmt &
+[ +INPUT < [ +FORM ^([aA])dvertiz(e|ed|es|ing|ement|ements|er|ers)$] >,
+  +OUTPUT < [ +FORM "${I1:+FORM:1}dvertis${I1:+FORM:2}" ] > ].
