@@ -1,0 +1,22 @@
+{
+ "profiles": "analysis/native-preprocessing/stress.txt",
+ "items": 27,
+ "ace": "/home/olga/delphin/tools/ACE/ace-0.9.34/ace",
+ "grammar": "/mnt/kesha/orca/data/ace/erg-2025.dat",
+ "config": "/mnt/kesha/orca/data/erg/2025/ace/config.tdl",
+ "seconds": {
+  "ace_all_items": 0.2,
+  "orca_load": 0.17,
+  "orca_all_items": 0.5
+ },
+ "counts": {
+  "ACE: sentences": 27,
+  "ACE: token tags identical": 310,
+  "ACE: tokens and tags identical": 27,
+  "ACE: tokens compared for tags": 310,
+  "ACE: tokens identical": 27,
+  "profile p-input vs ACE: no reference lattice": 27,
+  "profile p-input: no reference lattice": 27
+ },
+ "differences": {}
+}
