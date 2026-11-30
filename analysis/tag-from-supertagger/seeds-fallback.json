@@ -1,0 +1,59 @@
+{
+ "what": "Redwoods dev (2,062), replay, headline tagger seeds 1-3 (kesha copies), local ERG, current code with ordered spellings; mortimer; word fallback on (default) and off",
+ "runs": {
+  "seed 1, fallback on": {
+   "sentences": 2062,
+   "same MRS": 1548,
+   "any analysis": 1935,
+   "gold among accepted": 1657
+  },
+  "seed 1, fallback off": {
+   "sentences": 2062,
+   "same MRS": 1530,
+   "any analysis": 1907,
+   "gold among accepted": 1633
+  },
+  "seed 2, fallback on": {
+   "sentences": 2062,
+   "same MRS": 1526,
+   "any analysis": 1922,
+   "gold among accepted": 1635
+  },
+  "seed 2, fallback off": {
+   "sentences": 2062,
+   "same MRS": 1514,
+   "any analysis": 1899,
+   "gold among accepted": 1618
+  },
+  "seed 3, fallback on": {
+   "sentences": 2062,
+   "same MRS": 1552,
+   "any analysis": 1943,
+   "gold among accepted": 1663
+  },
+  "seed 3, fallback off": {
+   "sentences": 2062,
+   "same MRS": 1527,
+   "any analysis": 1907,
+   "gold among accepted": 1635
+  }
+ },
+ "fallback gain": {
+  "seed 1": {
+   "same MRS": 18,
+   "any analysis": 28,
+   "gold among accepted": 24
+  },
+  "seed 2": {
+   "same MRS": 12,
+   "any analysis": 23,
+   "gold among accepted": 17
+  },
+  "seed 3": {
+   "same MRS": 25,
+   "any analysis": 36,
+   "gold among accepted": 28
+  }
+ },
+ "seed spread (same MRS, fallback on)": 26
+}

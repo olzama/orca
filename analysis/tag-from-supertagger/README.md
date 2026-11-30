@@ -325,6 +325,40 @@ it agreed with a person in about two thirds of dev cases (roadmap O120). So this
 and the ACE baseline through YY input (verified above, no ACE patch). Keep TnT's tags for comparisons with Redwoods
 gold, which follows TnT. `--pos-tags` stays off by default until that split is decided.
 
+## Entry order and string hashing (1 December)
+
+The choice between *mate* and *mat* for "mating" changed from one process to the next. `Lexicon._spellings` and
+`stems` (`orca/tfs/lexicon.py`) kept the spellings in sets of strings, and `lookup` listed the entries in that order.
+So the entry tried first followed Python's per-process string hashing, and when both entries replay, the first one
+stays. The spellings and stems now keep a fixed order: irregular forms as the irregular-forms files list them, then
+the rule's spelling patterns in grammar order.
+
+**Check** (`logs/o121-hashorder.sh`, `hashorder_compare.py` → `hashorder.json`): with the fix, dev and news under
+three `PYTHONHASHSEED` values give the same output on every item. Against the O119 runs on kesha, 2 dev items differ
+(1549 → 1548 same MRS) and 4 news items (615 → 614 same as ACE). These six do not depend on the hash order. With
+the old code they come out the same under five hash seeds (`hashorder_probe.py` → `hashorder-probe/`), and with
+`--all-mrs` too. On kesha the same code gives O119's results (`ecpa/2288608` accepted at first try). So the
+difference comes from the machine: the tagger's floating-point scores on the two GPUs differ slightly, which changes
+the repair search in a few sentences. **Verdict: no change** beyond that.
+
+The fixed order gives *mat* for "mating", as O119 happened to do; ACE's first reading has *mate*. Which of two
+entries of the same type to try first is now stable but not chosen on evidence. Ordering by treebank frequency, or
+letting the ranking model choose among entries that both replay, would be principled.
+
+## Seeds and the word fallback on the local ERG
+
+`logs/o121-seeds-fallback.sh` → `seeds-fallback.json`: the three headline seeds (kesha's model copies) on dev,
+replay, with the word fallback on (the default) and off, on mortimer with the fixed entry order.
+
+| seed | same MRS, fallback on | same MRS, off | any analysis, on | off | gold among accepted, on | off |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 1548 | 1530 | 1935 | 1907 | 1657 | 1633 |
+| 2 | 1526 | 1514 | 1922 | 1899 | 1635 | 1618 |
+| 3 | 1552 | 1527 | 1943 | 1907 | 1663 | 1635 |
+
+The seed spread (same MRS, fallback on) is 26. The word fallback gains 18, 12 and 25 same-MRS sentences on the three
+seeds. **Verdict: better on every seed**, with a gain about as large as the seed spread.
+
 ## Files
 
 - `m1_set.py`, `generic-status.tsv`, `m1.jsonl`: the M1 set.
@@ -338,3 +372,5 @@ gold, which follows TnT. `--pos-tags` stays off by default until that split is d
   `judge_prep.py` → `step2/judge-{ace,orca}-news/` (items, calls, score); `seed_reruns.py` → `seed-reruns.json`
   (`logs/o121-seed-rerun.sh`).
   Run outputs stay on mortimer in `~/orca-o121/runs/` and `~/orca-o121/analysis/corpus-modes-unseen/`.
+- Entry order and seeds: `hashorder_compare.py` → `hashorder.json`, `hashorder_probe.py` → `hashorder-probe/`
+  (`logs/o121-hashorder.sh`); `seeds_fallback.py` → `seeds-fallback.json` (`logs/o121-seeds-fallback.sh`).
