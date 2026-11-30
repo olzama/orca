@@ -878,12 +878,16 @@ def exp_replay_rate():
 
 
 def exp_seeds():
-    wf = load(f'{ORCA}/analysis/word-fallback/summary.json')   # the three seeds with the current defaults (repair on each seed's saved tagger output)
-    if not wf:
+    """Three training seeds of the headline tagger on the local ERG: seed 1 is the headline run; seeds 2 and 3 were
+    rerun with the same code (analysis/tag-from-supertagger/seed-reruns.json, retry mode off as in the headline)."""
+    sr = load(f'{ORCA}/analysis/tag-from-supertagger/seed-reruns.json')
+    if not sr:
         return ''
-    row = lambda name, x: (f'<tr><td>{name}</td>' + td(pct(x['exact'], N), True) + td(pct(x['any analysis'], N))
-                           + td(pct(x['gold among accepted'], N)) + '</tr>')
-    rows = [row(f'DeBERTa-v3 large, all data, seed {k}' + (' (the headline)' if k == 1 else ''), wf['runs'][f'seed{k}']['on']) for k in (1, 2, 3)]
+    runs = [(1, BEST['counts']['same MRS'], BEST['counts']['with MRS'], BEST['counts'].get('gold MRS among accepted'))]
+    runs += [(k, sr[f'dev seed{k} off']['same MRS'], sr[f'dev seed{k} off']['any analysis'], sr[f'dev seed{k} off'].get('gold among accepted')) for k in (2, 3)]
+    cell = lambda x: td(pct(x, N)) if x is not None else td(na('not rerun'))
+    rows = [f'<tr><td>DeBERTa-v3 large, all data, seed {k}' + (' (the headline)' if k == 1 else '') + '</td>' + td(pct(ex, N), True) + td(pct(an, N)) + cell(ga) + '</tr>'
+            for k, ex, an, ga in runs]
     t = table([('Tagger', ''), ('Same meaning as gold', 'n hl'), ('Any analysis', 'n'), ('Gold among the analyses found', 'n')], rows)
     return (t + notes('Redwoods dev, raw text, current parser defaults. The runs differ only in the random seed of training; everything else, data and recipe included, is the same.'))
 
