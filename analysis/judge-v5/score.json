@@ -1,0 +1,1008 @@
+{
+ "note": "a = gold side; b = ACE (old cases) or Orca (Kelp items). Exact: same verdict; lenient: BOTH counts as agreeing with A or B and the reverse (as judge_variants.py).",
+ "old full": {
+  "items": 60,
+  "run 1": {
+   "answered": 60,
+   "exact": 37,
+   "lenient": 50
+  },
+  "run 2": {
+   "answered": 60,
+   "exact": 39,
+   "lenient": 49
+  },
+  "run 3": {
+   "answered": 60,
+   "exact": 39,
+   "lenient": 49
+  },
+  "majority": {
+   "answered": 60,
+   "exact": 39,
+   "lenient": 49
+  },
+  "run-to-run": {
+   "pairs": 180,
+   "pairs agreeing": 160,
+   "items with all runs": 60,
+   "all runs agree": 50
+  },
+  "confusion (rows: person, columns: judge majority)": {
+   "a": {
+    "a": 23,
+    "b": 6,
+    "both": 1,
+    "neither": 1,
+    "none": 0
+   },
+   "b": {
+    "a": 3,
+    "b": 13,
+    "both": 2,
+    "neither": 1,
+    "none": 0
+   },
+   "both": {
+    "a": 2,
+    "b": 5,
+    "both": 3,
+    "neither": 0,
+    "none": 0
+   },
+   "neither": {
+    "a": 0,
+    "b": 0,
+    "both": 0,
+    "neither": 0,
+    "none": 0
+   }
+  },
+  "cost_usd": 4.081,
+  "calls": 180,
+  "set 1 (v1 judge had preferred ACE)": {
+   "answered": 30,
+   "exact": 14,
+   "lenient": 22
+  },
+  "set 2 (v1 judge had preferred gold)": {
+   "answered": 30,
+   "exact": 25,
+   "lenient": 27
+  },
+  "without the 3 decided by Claude": {
+   "answered": 57,
+   "exact": 36,
+   "lenient": 46
+  }
+ },
+ "old plain": {
+  "items": 60,
+  "run 1": {
+   "answered": 60,
+   "exact": 36,
+   "lenient": 49
+  },
+  "run 2": {
+   "answered": 60,
+   "exact": 37,
+   "lenient": 50
+  },
+  "run 3": {
+   "answered": 60,
+   "exact": 35,
+   "lenient": 51
+  },
+  "majority": {
+   "answered": 60,
+   "exact": 34,
+   "lenient": 49
+  },
+  "run-to-run": {
+   "pairs": 180,
+   "pairs agreeing": 160,
+   "items with all runs": 60,
+   "all runs agree": 50
+  },
+  "confusion (rows: person, columns: judge majority)": {
+   "a": {
+    "a": 21,
+    "b": 6,
+    "both": 3,
+    "neither": 1,
+    "none": 0
+   },
+   "b": {
+    "a": 3,
+    "b": 11,
+    "both": 4,
+    "neither": 1,
+    "none": 0
+   },
+   "both": {
+    "a": 3,
+    "b": 5,
+    "both": 2,
+    "neither": 0,
+    "none": 0
+   },
+   "neither": {
+    "a": 0,
+    "b": 0,
+    "both": 0,
+    "neither": 0,
+    "none": 0
+   }
+  },
+  "cost_usd": 3.73,
+  "calls": 180,
+  "set 1 (v1 judge had preferred ACE)": {
+   "answered": 30,
+   "exact": 11,
+   "lenient": 22
+  },
+  "set 2 (v1 judge had preferred gold)": {
+   "answered": 30,
+   "exact": 23,
+   "lenient": 27
+  },
+  "without the 3 decided by Claude": {
+   "answered": 57,
+   "exact": 32,
+   "lenient": 46
+  }
+ },
+ "kelp full": {
+  "items": 20,
+  "run 1": {
+   "answered": 20,
+   "exact": 14,
+   "lenient": 16
+  },
+  "run 2": {
+   "answered": 20,
+   "exact": 13,
+   "lenient": 15
+  },
+  "run 3": {
+   "answered": 20,
+   "exact": 13,
+   "lenient": 16
+  },
+  "majority": {
+   "answered": 20,
+   "exact": 14,
+   "lenient": 17
+  },
+  "run-to-run": {
+   "pairs": 60,
+   "pairs agreeing": 53,
+   "items with all runs": 20,
+   "all runs agree": 17
+  },
+  "confusion (rows: person, columns: judge majority)": {
+   "a": {
+    "a": 8,
+    "b": 2,
+    "both": 1,
+    "neither": 1,
+    "none": 0
+   },
+   "b": {
+    "a": 0,
+    "b": 5,
+    "both": 1,
+    "neither": 0,
+    "none": 0
+   },
+   "both": {
+    "a": 0,
+    "b": 1,
+    "both": 1,
+    "neither": 0,
+    "none": 0
+   },
+   "neither": {
+    "a": 0,
+    "b": 0,
+    "both": 0,
+    "neither": 0,
+    "none": 0
+   }
+  },
+  "cost_usd": 1.648,
+  "calls": 60
+ },
+ "kelp plain": {
+  "items": 20,
+  "run 1": {
+   "answered": 20,
+   "exact": 11,
+   "lenient": 15
+  },
+  "run 2": {
+   "answered": 20,
+   "exact": 11,
+   "lenient": 14
+  },
+  "run 3": {
+   "answered": 20,
+   "exact": 10,
+   "lenient": 13
+  },
+  "majority": {
+   "answered": 20,
+   "exact": 10,
+   "lenient": 14
+  },
+  "run-to-run": {
+   "pairs": 60,
+   "pairs agreeing": 52,
+   "items with all runs": 20,
+   "all runs agree": 16
+  },
+  "confusion (rows: person, columns: judge majority)": {
+   "a": {
+    "a": 6,
+    "b": 3,
+    "both": 2,
+    "neither": 1,
+    "none": 0
+   },
+   "b": {
+    "a": 1,
+    "b": 3,
+    "both": 1,
+    "neither": 1,
+    "none": 0
+   },
+   "both": {
+    "a": 0,
+    "b": 1,
+    "both": 1,
+    "neither": 0,
+    "none": 0
+   },
+   "neither": {
+    "a": 0,
+    "b": 0,
+    "both": 0,
+    "neither": 0,
+    "none": 0
+   }
+  },
+  "cost_usd": 1.45,
+  "calls": 60
+ },
+ "old: full vs plain (majority, exact agreement with the person)": {
+  "full differs, plain differs": 21,
+  "same majority answer": 54,
+  "items": 60,
+  "full agrees, plain agrees": 34,
+  "full agrees, plain differs": 5
+ },
+ "kelp: full vs plain (majority, exact agreement with the person)": {
+  "full agrees, plain agrees": 10,
+  "same majority answer": 15,
+  "items": 20,
+  "full agrees, plain differs": 4,
+  "full differs, plain differs": 6
+ },
+ "old: O96 v1 vs v5 majority, item by item (exact)": {
+  "v1 differs, v5 differs": 17,
+  "v1 agrees, v5 agrees": 36,
+  "v1 agrees, v5 differs": 4,
+  "v1 differs, v5 agrees": 3
+ },
+ "cost_usd": {
+  "old explanations": 1.777,
+  "old full": 4.081,
+  "old plain": 3.73,
+  "kelp full": 1.648,
+  "kelp plain": 1.45,
+  "total": 12.686
+ },
+ "disagreements (majority vs person)": {
+  "old full": [
+   {
+    "id": "set1/c01",
+    "sentence": "Ghent University, Belgium: Master of Marketing Analysis, an 8-month advanced master degree taught in English with strong emphasis on applications of predictive analytics in Analytical CRM.",
+    "person": "b",
+    "runs": [
+     "neither",
+     "neither",
+     "b"
+    ],
+    "majority": "neither"
+   },
+   {
+    "id": "set1/c02",
+    "sentence": "do you sell the sportstuff h20 playstation?",
+    "person": "both",
+    "runs": [
+     "both",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c03",
+    "sentence": "Are Compaq Presarios readily available, or are they on backorder?",
+    "person": "a",
+    "runs": [
+     "both",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c06",
+    "sentence": "The subject is typically a noun phrase, though other kinds of phrases (such as gerund phrases) work as well, and some languages allow subjects to be omitted.",
+    "person": "a",
+    "runs": [
+     "both",
+     "both",
+     "b"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "set1/c10",
+    "sentence": "My laptop is just too heavy to schlep around anymore!",
+    "person": "b",
+    "runs": [
+     "a",
+     "a",
+     "a"
+    ],
+    "majority": "a"
+   },
+   {
+    "id": "set1/c16",
+    "sentence": "Afterwards the influx from the countries of the former Soviet Union changed the statistics somewhat.",
+    "person": "both",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c17",
+    "sentence": "In certain applications it is sufficient to directly predict the dependent variable without focusing on the underlying relationships between variables.",
+    "person": "both",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c18",
+    "sentence": "Do you have any laptops for sale?",
+    "person": "b",
+    "runs": [
+     "both",
+     "both",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "set1/c20",
+    "sentence": "SYSTRAN has done extensive work for the United States Department of Defense and the European Commission.",
+    "person": "b",
+    "runs": [
+     "a",
+     "a",
+     "a"
+    ],
+    "majority": "a"
+   },
+   {
+    "id": "set1/c22",
+    "sentence": "Do you have any left?",
+    "person": "b",
+    "runs": [
+     "both",
+     "both",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "set1/c24",
+    "sentence": "Most models try to model the hazard rate by choosing the underlying distribution depending on the shape of the hazard function.",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c26",
+    "sentence": "It's unbelievable.",
+    "person": "both",
+    "runs": [
+     "b",
+     "b",
+     "both"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c27",
+    "sentence": "The most popular choice for the non-linearity is the Gaussian.",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c28",
+    "sentence": "i need a new PalmPilot.",
+    "person": "both",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c29",
+    "sentence": "I would like to order 399063",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c30",
+    "sentence": "It's important that I get 30 pdas for my staff by Tuesday.",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set2/d05",
+    "sentence": "Others provide predictive analytics services in support of a wide range of business problems across industry verticals (Fifth C).",
+    "person": "both",
+    "runs": [
+     "a",
+     "a",
+     "a"
+    ],
+    "majority": "a"
+   },
+   {
+    "id": "set2/d14",
+    "sentence": "Thank you.",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set2/d26",
+    "sentence": "In a network created by people analyzing their understanding of the word (such as Wordnet) the links and decomposition structures of the network are few in number and kind; and include \"part of\", \"kind of\", and similar links.",
+    "person": "a",
+    "runs": [
+     "neither",
+     "neither",
+     "neither"
+    ],
+    "majority": "neither"
+   },
+   {
+    "id": "set2/d29",
+    "sentence": "In linguistics, ∗semantics∗ is the subfield that is devoted to the study of meaning, as inherent at the levels of words, phrases, sentences, and even larger units of discourse (referred to as /texts/).",
+    "person": "b",
+    "runs": [
+     "a",
+     "a",
+     "a"
+    ],
+    "majority": "a"
+   },
+   {
+    "id": "set2/d30",
+    "sentence": "Efficient marketing is a process of understanding the amount of variability and tailoring the marketing strategy for greater profitability.",
+    "person": "both",
+    "runs": [
+     "a",
+     "a",
+     "a"
+    ],
+    "majority": "a"
+   }
+  ],
+  "old plain": [
+   {
+    "id": "set1/c01",
+    "sentence": "Ghent University, Belgium: Master of Marketing Analysis, an 8-month advanced master degree taught in English with strong emphasis on applications of predictive analytics in Analytical CRM.",
+    "person": "b",
+    "runs": [
+     "neither",
+     "b",
+     "neither"
+    ],
+    "majority": "neither"
+   },
+   {
+    "id": "set1/c02",
+    "sentence": "do you sell the sportstuff h20 playstation?",
+    "person": "both",
+    "runs": [
+     "b",
+     "both",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c03",
+    "sentence": "Are Compaq Presarios readily available, or are they on backorder?",
+    "person": "a",
+    "runs": [
+     "a",
+     "both",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "set1/c05",
+    "sentence": "What do you have available just now?",
+    "person": "b",
+    "runs": [
+     "b",
+     "both",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "set1/c06",
+    "sentence": "The subject is typically a noun phrase, though other kinds of phrases (such as gerund phrases) work as well, and some languages allow subjects to be omitted.",
+    "person": "a",
+    "runs": [
+     "both",
+     "both",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "set1/c10",
+    "sentence": "My laptop is just too heavy to schlep around anymore!",
+    "person": "b",
+    "runs": [
+     "a",
+     "a",
+     "a"
+    ],
+    "majority": "a"
+   },
+   {
+    "id": "set1/c12",
+    "sentence": "According to the Institute of Russian Language of the Russian Academy of Sciences, an optional acute accent (/λзнак ударения¦ru¦знак ударения¦Langλ/) may, and sometimes should, be used to mark stress.",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c13",
+    "sentence": "Another issue not addressed by the nativist model was how perceptual cues are combined in thought, e.g. in mental rotation.",
+    "person": "b",
+    "runs": [
+     "both",
+     "both",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "set1/c16",
+    "sentence": "Afterwards the influx from the countries of the former Soviet Union changed the statistics somewhat.",
+    "person": "both",
+    "runs": [
+     "b",
+     "both",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c17",
+    "sentence": "In certain applications it is sufficient to directly predict the dependent variable without focusing on the underlying relationships between variables.",
+    "person": "both",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c18",
+    "sentence": "Do you have any laptops for sale?",
+    "person": "b",
+    "runs": [
+     "both",
+     "both",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "set1/c20",
+    "sentence": "SYSTRAN has done extensive work for the United States Department of Defense and the European Commission.",
+    "person": "b",
+    "runs": [
+     "a",
+     "a",
+     "b"
+    ],
+    "majority": "a"
+   },
+   {
+    "id": "set1/c22",
+    "sentence": "Do you have any left?",
+    "person": "b",
+    "runs": [
+     "both",
+     "both",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "set1/c24",
+    "sentence": "Most models try to model the hazard rate by choosing the underlying distribution depending on the shape of the hazard function.",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c26",
+    "sentence": "It's unbelievable.",
+    "person": "both",
+    "runs": [
+     "both",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c27",
+    "sentence": "The most popular choice for the non-linearity is the Gaussian.",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c28",
+    "sentence": "i need a new PalmPilot.",
+    "person": "both",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c29",
+    "sentence": "I would like to order 399063",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set1/c30",
+    "sentence": "It's important that I get 30 pdas for my staff by Tuesday.",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set2/d05",
+    "sentence": "Others provide predictive analytics services in support of a wide range of business problems across industry verticals (Fifth C).",
+    "person": "both",
+    "runs": [
+     "a",
+     "a",
+     "a"
+    ],
+    "majority": "a"
+   },
+   {
+    "id": "set2/d10",
+    "sentence": "Do you have it and how much does it cost?",
+    "person": "a",
+    "runs": [
+     "both",
+     "both",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "set2/d12",
+    "sentence": "Do you have the calendars organized monthly?",
+    "person": "both",
+    "runs": [
+     "a",
+     "a",
+     "a"
+    ],
+    "majority": "a"
+   },
+   {
+    "id": "set2/d14",
+    "sentence": "Thank you.",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "a"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "set2/d26",
+    "sentence": "In a network created by people analyzing their understanding of the word (such as Wordnet) the links and decomposition structures of the network are few in number and kind; and include \"part of\", \"kind of\", and similar links.",
+    "person": "a",
+    "runs": [
+     "neither",
+     "neither",
+     "neither"
+    ],
+    "majority": "neither"
+   },
+   {
+    "id": "set2/d29",
+    "sentence": "In linguistics, ∗semantics∗ is the subfield that is devoted to the study of meaning, as inherent at the levels of words, phrases, sentences, and even larger units of discourse (referred to as /texts/).",
+    "person": "b",
+    "runs": [
+     "a",
+     "a",
+     "a"
+    ],
+    "majority": "a"
+   },
+   {
+    "id": "set2/d30",
+    "sentence": "Efficient marketing is a process of understanding the amount of variability and tailoring the marketing strategy for greater profitability.",
+    "person": "both",
+    "runs": [
+     "a",
+     "a",
+     "a"
+    ],
+    "majority": "a"
+   }
+  ],
+  "kelp full": [
+   {
+    "id": "kelp/ws212/1000007201160",
+    "sentence": "Some authors have extended multinomial regression to include feature selection/importance methods such as ⌊>Random multinomial logit>⌋.",
+    "person": "a",
+    "runs": [
+     "neither",
+     "neither",
+     "neither"
+    ],
+    "majority": "neither"
+   },
+   {
+    "id": "kelp/ecpa/2222008",
+    "sentence": "What do you have in the way of digital cameras with video capability?",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "kelp/ws212/1000007200800",
+    "sentence": "Or the Federal Reserve Board might be interested in predicting the unemployment rate for the next year.",
+    "person": "both",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "kelp/ws212/1000007500030",
+    "sentence": "SYSTRAN has done extensive work for the ⌊>United States Department of Defense>⌋ and the ⌊>European Commission>⌋.",
+    "person": "b",
+    "runs": [
+     "a",
+     "both",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "kelp/ecpa/2262608",
+    "sentence": "what kind of cell phones do you have in stock?",
+    "person": "a",
+    "runs": [
+     "both",
+     "b",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "kelp/ecpa/2223208",
+    "sentence": "What brands of cordless phone do you have in stock?",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   }
+  ],
+  "kelp plain": [
+   {
+    "id": "kelp/ecpa/2282009",
+    "sentence": "i really hate Motorola but need a tri-band GSM phone.",
+    "person": "a",
+    "runs": [
+     "a",
+     "both",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "kelp/ecpa/2249908",
+    "sentence": "Tell me something I don't know about Diamond PDAs.",
+    "person": "b",
+    "runs": [
+     "both",
+     "b",
+     "both"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "kelp/ws212/1000007201160",
+    "sentence": "Some authors have extended multinomial regression to include feature selection/importance methods such as ⌊>Random multinomial logit>⌋.",
+    "person": "a",
+    "runs": [
+     "neither",
+     "neither",
+     "neither"
+    ],
+    "majority": "neither"
+   },
+   {
+    "id": "kelp/ecpa/2222008",
+    "sentence": "What do you have in the way of digital cameras with video capability?",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "kelp/ws212/1000007200800",
+    "sentence": "Or the Federal Reserve Board might be interested in predicting the unemployment rate for the next year.",
+    "person": "both",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "kelp/ws212/1000007401040",
+    "sentence": "⌊#⌊>Nadsat>⌋, the fictional language spoken in '⌊>A Clockwork Orange>⌋' uses a lot of Russian words and Russian slang.#⌋",
+    "person": "b",
+    "runs": [
+     "neither",
+     "neither",
+     "neither"
+    ],
+    "majority": "neither"
+   },
+   {
+    "id": "kelp/ws212/1000007500030",
+    "sentence": "SYSTRAN has done extensive work for the ⌊>United States Department of Defense>⌋ and the ⌊>European Commission>⌋.",
+    "person": "b",
+    "runs": [
+     "both",
+     "a",
+     "a"
+    ],
+    "majority": "a"
+   },
+   {
+    "id": "kelp/ecpa/2262608",
+    "sentence": "what kind of cell phones do you have in stock?",
+    "person": "a",
+    "runs": [
+     "both",
+     "both",
+     "b"
+    ],
+    "majority": "both"
+   },
+   {
+    "id": "kelp/ecpa/2223208",
+    "sentence": "What brands of cordless phone do you have in stock?",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   },
+   {
+    "id": "kelp/ws212/1000007500070",
+    "sentence": "With its origin in the ⌊>Georgetown>⌋ machine translation effort, SYSTRAN was one of the few machine translation systems to survive the major decrease of funding after the ⌊>ALPAC Report>⌋ of the mid-1960's.",
+    "person": "a",
+    "runs": [
+     "b",
+     "b",
+     "b"
+    ],
+    "majority": "b"
+   }
+  ]
+ }
+}

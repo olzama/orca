@@ -1,0 +1,362 @@
+{
+ "set1/c01": {
+  "difference": "The readings disagree on whether the colon is a 'namely' modifier in a fragment or an 'is' between two noun phrases, on whether 'Master' is a common noun or a name, on whether 'advanced' modifies 'degree' or 'master', and on whether 'with strong emphasis …' attaches to 'degree' or to 'taught'.",
+  "a": "The whole text is a noun-phrase fragment, not a sentence. The colon after 'Belgium' attaches to 'Belgium' as a 'namely'-type modifier. 'Belgium' is then in apposition with 'master of Marketing Analysis', where 'master' is an ordinary noun. In 'an 8-month advanced master degree', 'advanced' modifies 'degree', and 'with strong emphasis on applications …' also describes the degree rather than the teaching.",
+  "b": "The whole text is a sentence in which the colon works like 'is': 'Ghent University, Belgium' is identified with 'Master of Marketing Analysis'. Here 'Master' is a name, and the degree phrase stands in apposition to it. 'Advanced' and '8-month' modify 'master', giving an '8-month advanced master' kind of degree. 'With strong emphasis on applications …' modifies 'taught', so the degree is taught in English with that emphasis.",
+  "cost_usd": 0.05876
+ },
+ "set1/c02": {
+  "difference": "The readings differ in whether \"playstation\" is a common noun or a proper name, and in what \"sportstuff\" modifies: only \"h20\", or the whole \"h20 playstation\".",
+  "a": "\"playstation\" is a common noun, and the question asks whether you sell a particular playstation. \"sportstuff\" modifies only the name \"h20\", and \"sportstuff h20\" as a unit forms a compound with \"playstation\", naming the kind of playstation.",
+  "b": "\"Playstation\" is a proper name, and \"h20 Playstation\" is a name compound whose head is \"Playstation\". \"sportstuff\" modifies that whole name, so the question asks whether you sell the sportstuff \"h20 Playstation\".",
+  "cost_usd": 0.030455999999999997
+ },
+ "set1/c03": {
+  "difference": "The readings disagree about how the word \"Presarios\" is analysed: as a proper name or as an ordinary common noun.",
+  "a": "\"Presarios\" is a proper name, \"Presarios\", that has been pluralised. \"Compaq\" is compounded with it as a name-name compound. So the question asks whether things bearing the name \"Presarios\" (of the Compaq kind) are readily available.",
+  "b": "\"Presarios\" is the plural of the common noun \"presario\", and \"Compaq\" modifies it as an ordinary noun-noun compound. So the question asks whether presarios of the Compaq kind are readily available.",
+  "cost_usd": 0.020854
+ },
+ "set1/c04": {
+  "difference": "The readings disagree about what \"also\" modifies: the whole coordination of \"consists of a subject verb\" and \"demonstrates a complete thought\", or only the second conjunct \"demonstrates a complete thought\".",
+  "a": "\"Also\" first combines with \"and\" to form \"and also\", and in this combination it takes scope over the entire coordination. What is marked as 'also' is the whole conjoined statement that an independent clause consists of a subject verb and demonstrates a complete thought.",
+  "b": "\"Also\" attaches only to \"demonstrates a complete thought\", and \"and\" then joins \"consists of a subject verb\" with \"also demonstrates a complete thought\". Only the demonstrating of a complete thought is marked as 'also', as something added to consisting of a subject verb.",
+  "cost_usd": 0.023658
+ },
+ "set1/c05": {
+  "difference": "The readings disagree about how \"just\" combines with \"now\": either as an adverb modifying the finished time modifier \"now\", or as a degree word inside the phrase \"just now\" before it becomes the time modifier.",
+  "a": "\"Now\" first becomes the time modifier of \"have available\" on its own. \"Just\" is then an adverb modifying that whole time-location modifier, so \"just\" restricts the location in time expressed by \"now\".",
+  "b": "\"Just\" is a degree specifier attached directly to \"now\", forming the unit \"just now\" with \"just\" grading \"now\". That unit as a whole then serves as the time modifier of \"have available\".",
+  "cost_usd": 0.023969999999999998
+ },
+ "set1/c06": {
+  "difference": "The readings disagree only about how \"typically\" combines with \"is\" and which lexical entry (and predicate) it uses. In both, \"typically\" applies to the identity statement \"the subject is a noun phrase\".",
+  "a": "\"Is\" takes \"typically\" as a complement, as an auxiliary-like verb can take a following adverb. Here \"typically\" comes from the entry that contributes the predicate _typical_a_of-for, and it applies to \"the subject is a noun phrase\": it is typically the case that the subject is a noun phrase.",
+  "b": "\"Typically\" is an ordinary modifier attached after \"is\", using a second entry for \"typically\" that is restricted to post-verbal position and contributes the predicate _typical_a_1. It again applies to \"the subject is a noun phrase\", so the meaning is that it is typically the case that the subject is a noun phrase.",
+  "cost_usd": 0.027965999999999998
+ },
+ "set1/c07": {
+  "difference": "The readings disagree about how the \"C\" in \"C-Technologies\" is analysed: as a common noun with the hyphen attached, or as a proper name with the hyphen as a separate token.",
+  "a": "\"C-\" is treated as a common noun (lemma \"c-\"), with the hyphen part of the word. That noun forms a compound with \"Technologies\", so the company name is a common-noun modifier \"C-\" plus \"Technologies\", and \"C-\" gets an implicit quantifier.",
+  "b": "\"C\" is treated as a proper name, and the hyphen is a separate token. The name \"C\" forms a name compound with \"Technologies\", so \"C - Technologies\" is built as a name-plus-name proper noun phrase.",
+  "cost_usd": 0.026114
+ },
+ "set1/c08": {
+  "difference": "The readings disagree about whether 'from you' is an argument of 'bought' or a modifier added to the buying event.",
+  "a": "'Bought' takes only a buyer ('I') and a thing bought ('a samsonite suitcase'). 'From you' is a separate modifier phrase attached to the buying event, with 'from' as its own predicate relating that event to 'you'.",
+  "b": "'Bought' is the buy-from verb, with three arguments: the buyer ('I'), the thing bought ('a samsonite suitcase') and the source ('you'). 'From' is a particle the verb selects and contributes no predicate of its own, so 'you' fills the verb's third argument directly.",
+  "cost_usd": 0.025678
+ },
+ "set1/c09": {
+  "difference": "The readings disagree about how \"Palm\" in \"Palm Pilit\" is analysed: as the common noun \"palm\" modifying \"Pilit\" in a noun-noun compound, or as a proper name \"Palm\" forming a name compound with \"Pilit\".",
+  "a": "\"Palm\" is the ordinary common noun \"palm\" (lexical entry palm_n1), and it combines with \"Pilit\" as a noun-noun compound: the upgrade is of my \"Pilit\" of the palm kind.",
+  "b": "\"Palm\" is treated as a proper name (a generic proper-name entry), and \"Palm Pilit\" is a compound of names: the upgrade is of my \"Pilit\" named or identified by the name \"Palm\".",
+  "cost_usd": 0.021998
+ },
+ "set1/c10": {
+  "difference": "The readings disagree about what \"just\" modifies: the whole phrase built on \"heavy\", or only the degree word \"too\".",
+  "a": "\"Just\" is an adverb that modifies the whole phrase \"too heavy to schlep around anymore\", and its argument is \"heavy\": the laptop is, simply put, too heavy to schlep around anymore.",
+  "b": "\"Just\" is a degree word that combines with \"too\" alone to make \"just too\", and its argument is the \"too\" comparison: the laptop's heaviness exceeds, by just that degree, what allows schlepping it around anymore.",
+  "cost_usd": 0.01985
+ },
+ "set1/c11": {
+  "difference": "The readings disagree about what \"to drive the course of psychotherapeutic interventions\" attaches to: whether it is the content of what was reported, with \"semantics\" as the one doing the driving, or a purpose clause (\"in order to\") modifying the reporting event.",
+  "a": "\"Semantics\" is what has been reported, and \"to drive the course of psychotherapeutic interventions\" is a purpose clause attached to the reporting: semantics has been reported in order to drive the course of psychotherapeutic interventions.",
+  "b": "\"To drive the course of psychotherapeutic interventions\" is the content of the report, with \"semantics\" as the subject of \"drive\": what has been reported is that semantics drives the course of psychotherapeutic interventions.",
+  "cost_usd": 0.021013999999999998
+ },
+ "set1/c12": {
+  "difference": "The readings disagree on whether \"Institute\" and \"Language\" are proper names linked by a naming \"of\" or common nouns with \"of Russian Language\" as the complement of \"institute\". They also differ on how the Russian gloss in parentheses attaches to the accent phrase, and on whether \"sometimes\" modifies \"should\" itself or attaches to \"and\".",
+  "a": "\"Institute\" and \"Language\" are treated as proper names. \"of Russian Language\" is a name-forming modifier of \"Institute\", and the parenthesized Russian phrase stands in apposition to the whole noun phrase \"an optional acute accent\"; \"sometimes\" attaches to \"and\" in \"and sometimes\" and is tied to the scope of \"may\" rather than directly to \"should\".",
+  "b": "\"Institute\" is a common noun that takes \"of Russian Language\" as its complement (the institute of the Russian language), and \"Language\" is a common noun compounded with \"Russian\". The parenthesized Russian phrase is a parenthetical on \"optional acute accent\" inside the determiner \"an\", and \"sometimes\" directly modifies \"should\" (\"sometimes should be used\").",
+  "cost_usd": 0.045006000000000004
+ },
+ "set1/c13": {
+  "difference": "The readings disagree about what \"was\" links \"another issue\" to: in reading 1 the how-clause is first turned into a noun phrase, and \"was\" equates the issue with it, while in reading 2 \"was\" takes the how-clause directly as a clausal complement.",
+  "a": "Another issue not addressed by the nativist model was the question of how perceptual cues are combined in thought. Here \"how perceptual cues are combined in thought, e.g. in mental rotation\" is made into a noun phrase (a nominalization of the combining), and \"was\" identifies \"another issue\" with that noun phrase, as it would with any other noun phrase.",
+  "b": "Another issue not addressed by the nativist model was how perceptual cues are combined in thought. Here \"was\" is the entry that takes a clause as its complement, and \"another issue\" is linked directly to the clause about perceptual cues being combined in thought, with no intervening noun phrase.",
+  "cost_usd": 0.02359
+ },
+ "set1/c14": {
+  "difference": "The readings disagree about whether \"fast\" is a predicative complement of \"get\" describing the thing obtained, or an adverb modifying the event of getting.",
+  "a": "Here \"get\" takes \"one\" plus a predicative complement \"fast\", so \"fast\" is predicated of \"one\": the question asks to what degree I can get one into a fast state, i.e. make the thing fast.",
+  "b": "Here \"fast\" is an adverb modifying the verb phrase \"get one\", so it describes the getting: the question asks how quickly I can obtain one.",
+  "cost_usd": 0.020758
+ },
+ "set1/c15": {
+  "difference": "The readings disagree on whether 'Following the break-up of 1991' scopes over the 'though' clause, and on whether 'post-' attaches to 'Soviet' or to the whole phrase 'Soviet national intercourse'.",
+  "a": "'Though its role ... has continued' attaches to 'have encouraged their native languages, which has partly reversed the privileged status of Russian', and 'Following the break-up of 1991' frames that whole contrast, including the continuation of Russian's role. Inside the last clause, 'post-' modifies 'Soviet', and 'post-Soviet' combines with 'national' as a compound modifier of 'intercourse'.",
+  "b": "'Following the break-up of 1991' frames only the clause 'several of the newly independent states have encouraged their native languages, which has partly reversed the privileged status of Russian'. 'Though its role ... has continued' attaches to that entire sentence, including the 'Following' phrase. Inside the last clause, 'Soviet' is a proper name forming a compound with 'national intercourse', and 'post-' modifies the whole 'Soviet national intercourse'.",
+  "cost_usd": 0.03709
+ },
+ "set1/c16": {
+  "difference": "The readings disagree about which lexical entry \"statistics\" is: an uninflected mass noun \"statistics\" or the plural of the count noun \"statistic\".",
+  "a": "\"Statistics\" is taken as a mass noun with no singular form, so what the influx changed somewhat is \"the statistics\" as one body of figures, with \"the\" taking that mass noun as its restriction.",
+  "b": "\"Statistics\" is the plural of the count noun \"statistic\", so what the influx changed somewhat is \"the statistics\" as a set of individual statistics, with \"the\" taking that plural count noun as its restriction.",
+  "cost_usd": 0.01953
+ },
+ "set1/c17": {
+  "difference": "The readings disagree about what \"underlying\" is in \"the underlying relationships between variables\": a noun formed from the verb \"underlie\" that combines with \"relationships\" as a noun-noun compound, or an adjective that modifies \"relationships\".",
+  "a": "\"Underlying\" is the verb \"underlie\" used as a gerund, a noun for the act of underlying, with no object expressed. It forms a noun-noun compound with \"relationships\", so the phrase names relationships that stand in an unspecified compound relation to underlying, much as in \"testing procedures\".",
+  "b": "\"Underlying\" is the adjective \"underlying\" and directly modifies \"relationships\". The phrase names relationships between variables that are underlying ones.",
+  "cost_usd": 0.026962
+ },
+ "set1/c18": {
+  "difference": "The readings disagree about whether \"for sale\" is built in the syntax as the preposition \"for\" taking the noun \"sale\" as its object, or is treated as a single fixed adjective \"for sale\".",
+  "a": "\"for\" is a preposition that takes the bare noun \"sale\" as its complement (with no article, as an idiom-internal noun phrase), and this \"for sale\" phrase is predicated of \"laptops\" as the secondary predicate of \"have\": do you have laptops that are for sale.",
+  "b": "\"for sale\" is a single multiword adjective whose argument is \"laptops\", and it is predicated of \"laptops\" as the secondary predicate of \"have\": do you have laptops that are for-sale.",
+  "cost_usd": 0.021238
+ },
+ "set1/c19": {
+  "difference": "The readings disagree about whether \"in stock\" modifies the having event, with \"have\" as plain possession, or is a predicative complement of \"have\" that says the brands are in stock.",
+  "a": "\"Have\" is ordinary possession: you have which brands of PCs. \"In stock\" is a modifier of that having, saying where or in what state the having holds.",
+  "b": "\"Have\" takes \"in stock\" as a predicative complement: you have which brands of PCs such that those brands are in stock. Here \"in\" relates the brands to the stock, and that relation is an argument of \"have\".",
+  "cost_usd": 0.020777999999999998
+ },
+ "set1/c20": {
+  "difference": "The readings disagree about whether the capitalized words in \"United States Department of Defense\" and \"European Commission\" are ordinary common nouns and an adjective or a chain of unanalyzed proper-name parts.",
+  "a": "\"United States\" is a single name that modifies \"Department\" as a compound, and \"Department\" is the common noun department, whose of-phrase \"of Defense\" names its domain, with \"Defense\" the common noun defense. \"European\" is the ordinary adjective modifying the common noun \"Commission\", so the work was for a department (of defense, United States) and a commission that is European.",
+  "b": "Every capitalized word is treated as a bare proper name: \"United\" and \"States\" are two names joined into a name compound, and that compound in turn forms a name compound with the name \"Department\". \"European\" is a name compounded with the name \"Commission\". \"of Defense\" attaches to the name \"Department\" with \"Defense\" itself a name, so nothing here is analyzed as the common nouns department, defense and commission or the adjective European.",
+  "cost_usd": 0.033645999999999995
+ },
+ "set1/c21": {
+  "difference": "The readings disagree about whether \"in a wide variety of fields ...\" modifies the verb phrase \"finds application\" or the noun \"application\" alone, and whether \"advanced\" is the passive participle of the verb \"advance\" or the adjective \"advanced\".",
+  "a": "\"In a wide variety of fields including medical diagnostics, ...\" modifies the whole verb phrase, so it says where the finding of application takes place: it finds application, and it does so in those fields. \"Advanced\" is the passive participle of the verb \"advance\", so the statistical methods are ones that have been advanced.",
+  "b": "\"In a wide variety of fields including medical diagnostics, ...\" modifies the noun \"application\", so what it finds is application-in-those-fields. \"Advanced\" is the adjective \"advanced\", so it describes the statistical methods directly.",
+  "cost_usd": 0.030146
+ },
+ "set1/c22": {
+  "difference": "The readings disagree about whether \"left\" is a reduced relative clause modifying \"any\" inside the object of possessive \"have\", or a separate predicative complement of \"have\" alongside the object \"any\".",
+  "a": "\"Have\" is the possessive verb with the single object \"any left\": \"left\" is a reduced relative clause modifying \"any\" (any that are left), so the question asks whether you possess any of the things that remain.",
+  "b": "\"Have\" takes two complements, the object \"any\" and the predicate \"left\" said of it, so the question asks whether you have any in the state of being left, with \"left\" sitting under \"have\" rather than inside the noun phrase.",
+  "cost_usd": 0.021634
+ },
+ "set1/c23": {
+  "difference": "The readings disagree about what \"Product\" is in front of the name-like \"Number:390502,104856,200513\": a proper name or the ordinary common noun \"product\".",
+  "a": "\"Product\" is treated as a proper name, so \"Product\" is a named thing compounded with the name-like \"Number:390502,104856,200513\", as in a title made of two names.",
+  "b": "\"Product\" is the ordinary common noun \"product\" (bare, with no determiner), modifying the name-like \"Number:390502,104856,200513\" in a title-style compound, i.e. the number of the kind that belongs to a product.",
+  "cost_usd": 0.021134
+ },
+ "set1/c24": {
+  "difference": "The readings disagree about whether the \"by choosing ...\" phrase modifies \"try\" or \"model\".",
+  "a": "The \"by choosing the underlying distribution depending on the shape of the hazard function\" phrase modifies \"try\": the means by which most models try (to model the hazard rate) is choosing the underlying distribution.",
+  "b": "The \"by choosing the underlying distribution depending on the shape of the hazard function\" phrase modifies \"model\": what most models try to do is model the hazard rate by means of choosing the underlying distribution.",
+  "cost_usd": 0.019662
+ },
+ "set1/c25": {
+  "difference": "The readings disagree about whether \"from your site\" is a separate modifier of the buying event or the source argument selected by \"buy\" itself.",
+  "a": "\"Bought\" is ordinary two-place buy (I bought a cordless phone), and \"from your site\" is a separate prepositional modifier attached to the buying event, saying where the buying took place or came from.",
+  "b": "\"Bought\" is the variant of buy that takes a \"from\" phrase as its own third argument, so \"your site\" is the source of the purchase directly within the verb's meaning (I bought a cordless phone from your site), with \"from\" contributing no predicate of its own.",
+  "cost_usd": 0.0267878
+ },
+ "set1/c26": {
+  "difference": "The readings disagree about whether \"unbelievable\" is built from \"believable\" by the prefix \"un-\" or is listed as a single word of its own.",
+  "a": "\"unbelievable\" is analysed as \"believable\" plus a productive negating prefix \"un-\": \"it\" is what is (not) believable, and \"un-\" negates \"believable\" within the same scope, so the sentence says it is not believable.",
+  "b": "\"unbelievable\" is taken as one lexical word with its own entry, not split into a prefix and a stem, and \"it\" is the thing said to be unbelievable.",
+  "cost_usd": 0.021471999999999998
+ },
+ "set1/c27": {
+  "difference": "The readings disagree about whether \"Gaussian\" in \"the Gaussian\" is a proper name or a common noun.",
+  "a": "\"Gaussian\" is a proper name: the most popular choice for the non-linearity is identified with an entity named \"Gaussian\", with \"the\" in front of the name.",
+  "b": "\"Gaussian\" is a common noun (gaussian_n1): the most popular choice for the non-linearity is identified with the gaussian, a thing of the kind the noun denotes, picked out by \"the\" like any common noun.",
+  "cost_usd": 0.019237999999999998
+ },
+ "set1/c28": {
+  "difference": "The readings disagree about how the word \"PalmPilot\" is analysed: as a proper name or as a common noun.",
+  "a": "\"PalmPilot\" is treated as a proper name (generic name entry), so the speaker needs a new item named \"PalmPilot\"; \"a\" quantifies over the name and \"new\" modifies it.",
+  "b": "\"PalmPilot\" is treated as a common noun with its own lexical entry (palm+pilot), so the speaker needs a new one of the kind PalmPilot; \"a\" quantifies over that noun and \"new\" modifies it.",
+  "cost_usd": 0.019950000000000002
+ },
+ "set1/c29": {
+  "difference": "The readings disagree about whether \"399063\" is a number modifying an unexpressed noun (an implicit thing counted by the number) or is itself the noun phrase that names what is ordered.",
+  "a": "\"399063\" is a cardinal that modifies an unexpressed, generic entity, so what I would like to order is some unspecified thing (or things) numbering 399063, as in ordering 399063 of something.",
+  "b": "\"399063\" stands on its own as the noun phrase, quantified as a number, so what I would like to order is the number 399063 itself, e.g. an item identified by that number.",
+  "cost_usd": 0.020418
+ },
+ "set1/c30": {
+  "difference": "The readings disagree about whether \"for my staff\" is a separate predicative complement of \"get\" (with \"staff\" taken as plural) or a modifier inside the noun phrase \"30 pdas for my staff\" (with \"staff\" taken as singular).",
+  "a": "\"Get\" takes three arguments: the speaker as subject, \"30 pdas\" as object, and \"for my staff\" as a predicative complement saying of the pdas that they are for the staff, roughly \"get 30 pdas to be for my staff\". Here \"staff\" is analysed as a plural form, and \"by Tuesday\" sets the time limit for the getting.",
+  "b": "\"Get\" is an ordinary two-argument verb whose object is the whole phrase \"30 pdas for my staff\", where \"for my staff\" modifies \"pdas\" to say which pdas are meant. Here \"staff\" is analysed as a singular noun, and \"by Tuesday\" again sets the time limit for the getting.",
+  "cost_usd": 0.02969
+ },
+ "set2/d01": {
+  "difference": "The readings disagree about whether \"proportional\" modifies only \"hazard\" or the whole compound \"hazard model\".",
+  "a": "\"Proportional\" modifies just \"hazard\": the model is a model of proportional hazard (a \"proportional hazard\" model), and the parenthetical \"(non parametric)\" attaches to \"model\" before that compound is formed.",
+  "b": "\"Hazard\" first combines with \"model\" to form \"hazard model\", and \"proportional\" modifies that whole unit, so it is the hazard model that is described as proportional; the parenthetical \"(non parametric)\" attaches to the whole phrase \"proportional hazard model\".",
+  "cost_usd": 0.019606
+ },
+ "set2/d02": {
+  "difference": "The readings disagree about whether \"2002\" names a year modifying \"calendars\" or is a cardinal number counting the calendars.",
+  "a": "\"2002\" is the year 2002, a proper name forming a compound with \"calendars\": the question is about getting information on calendars for the year 2002.",
+  "b": "\"2002\" is a cardinal number that quantifies \"calendars\": the question is about getting information on two thousand and two calendars.",
+  "cost_usd": 0.018966
+ },
+ "set2/d03": {
+  "difference": "The readings disagree about whether \"a customer's\" covers the whole list or only \"credit history\", whether \"by their likelihood ...\" attaches to the verb \"rank-order\" or to the noun \"individuals\", and whether \"on time\" modifies \"making future credit payments\" or \"rank-order\".",
+  "a": "\"A customer's\" applies to the whole list, so the models process the customer's credit history, loan application, customer data, etc. \"By their likelihood ...\" modifies \"rank-order\", giving the basis on which individuals are ranked, and \"on time\" modifies \"making\": the likelihood is of making future credit payments on time.",
+  "b": "\"A customer's\" applies only to \"credit history\", which is one item in a list alongside \"loan application\", \"customer data\", etc. \"By their likelihood of making future credit payments\" modifies the noun \"individuals\" (individuals by their likelihood), and \"on time\" modifies \"rank-order\", so it is the rank-ordering that happens on time.",
+  "cost_usd": 0.034442
+ },
+ "set2/d04": {
+  "difference": "The readings disagree about what \"on the Canon 647384\" attaches to: the whole state \"out of stock\" or just the noun \"stock\".",
+  "a": "\"On the Canon 647384\" modifies the whole phrase \"out of stock\": you were in the state of being out of stock, and that state holds with respect to the Canon 647384.",
+  "b": "\"On the Canon 647384\" modifies the noun \"stock\" inside \"out of stock\": the stock in question is stock on the Canon 647384, and you were out of that stock.",
+  "cost_usd": 0.020326
+ },
+ "set2/d05": {
+  "difference": "The readings disagree about what \"in support of\", \"predictive\" and \"across industry verticals\" attach to, and about how \"(Fifth C)\" is joined to \"industry verticals\".",
+  "a": "\"In support of ...\" modifies the providing: others provide the services, and that providing is in support of the business problems. \"Predictive\" modifies \"analytics\", giving \"predictive analytics\" as the kind of services. \"Across industry verticals\" modifies \"range\", meaning a wide range across industry verticals, and \"(Fifth C)\" is an appositive naming \"industry verticals\".",
+  "b": "\"In support of ...\" modifies \"services\": the services themselves are services in support of the business problems. \"Predictive\" modifies \"services\", meaning analytics services that are predictive. \"Across industry verticals\" modifies \"support\", meaning support across industry verticals, and \"(Fifth C)\" is a parenthetical attached to \"industry verticals\".",
+  "cost_usd": 0.039846
+ },
+ "set2/d06": {
+  "difference": "The readings disagree about what the question word \"when\" modifies: the becoming available or the expecting.",
+  "a": "\"When\" attaches inside the embedded clause and modifies \"become available\": the question asks at what time you expect the new Kyocera camera to become available (e.g. you expect it to become available next spring).",
+  "b": "\"When\" attaches to the main verb and modifies \"expect\": the question asks at what time you hold the expectation that the new Kyocera camera will become available (e.g. when, at what point, do you expect that).",
+  "cost_usd": 0.01849
+ },
+ "set2/d07": {
+  "difference": "The readings disagree about whether \"/last week/\" is the last item of the example list in the parentheses or an apposition to the whole phrase headed by \"factors\", and about whether \"this\" combines with \"x\" or stands alone.",
+  "a": "The parenthetical example list after \"indexical or anaphora\" has three items, \"/this x/\", \"/him/\" and \"/last week/\". \"this\" is the determiner of the name \"X\", giving \"this X\" as the first example.",
+  "b": "The parenthetical list ends after \"/him/\", and \"/last week/\" is a separate apposition to the whole phrase \"factors internal to language, such as ...\". Within the list, \"this\" stands alone as \"this (one)\" with an unspecified entity, and \"x\" is a separate name coordinated with \"/him/\".",
+  "cost_usd": 0.03813
+ },
+ "set2/d08": {
+  "difference": "The readings disagree about whether \"Sony Vaio\" modifies \"laptop\" or the whole \"laptop models\".",
+  "a": "\"Sony Vaio\" combines with \"laptop\" first, giving \"Sony Vaio laptop\", and that phrase then modifies \"models\". The question is whether you carry models of the Sony Vaio laptop.",
+  "b": "\"laptop\" combines with \"models\" first, giving \"laptop models\", and \"Sony Vaio\" then modifies that whole phrase. The question is whether you carry laptop models that are Sony Vaio ones.",
+  "cost_usd": 0.023034
+ },
+ "set2/d09": {
+  "difference": "The readings disagree about how the infinitival clause \"to enable computers to learn\" relates to \"techniques\": whether the techniques are the subject that does the enabling, or the means with which some unspecified agent enables computers to learn.",
+  "a": "\"To enable computers to learn\" is a relative clause with a missing subject, so the techniques themselves are the ones that enable computers to learn: techniques that would enable computers to learn.",
+  "b": "\"To enable computers to learn\" is a relative clause of the instrumental kind, so the techniques are what the enabling is done with: techniques with which someone, left unspecified, could enable computers to learn. Here \"techniques\" is not the subject of \"enable\".",
+  "cost_usd": 0.022634
+ },
+ "set2/d10": {
+  "difference": "The readings disagree only about which lexical entry for \"cost\" is used, and so which numbered predicate it contributes; in both, \"it\" is what costs and \"how much\" is the amount.",
+  "a": "\"Cost\" is the general verb entry (_cost_v_1), which allows an extra noun-phrase complement before the amount, as in \"cost someone something\". Here that optional complement is left unexpressed, so \"it\" costs \"how much\" with no one named.",
+  "b": "\"Cost\" is a separate entry used only for the plain present form after \"does\" (_cost_v_3). It takes just one complement, \"how much\", so there is no unexpressed extra complement; \"it\" costs \"how much\".",
+  "cost_usd": 0.027942
+ },
+ "set2/d11": {
+  "difference": "The readings disagree about whether \"left\" is a passive participle in a reduced relative clause modifying \"S100\", with the whole utterance a noun-phrase fragment, or a past-tense verb with \"any S100\" as its subject, making the utterance a clause.",
+  "a": "The utterance is a bare noun phrase: \"any S100 [that is] left in the inventory?\" Here \"left\" is a passive participle in a reduced relative clause modifying \"S100\", so S100 is the thing left (ARG2 of leave), and \"in the inventory\" modifies \"left\".",
+  "b": "The utterance is a full clause with \"any S100\" as subject and \"left\" as a past-tense verb: \"any S100 left in the inventory?\" Here S100 is the one doing the leaving (ARG1 of leave), and \"in the inventory\" modifies that leaving.",
+  "cost_usd": 0.02153
+ },
+ "set2/d12": {
+  "difference": "The readings disagree about whether \"organized monthly\" is a separate predicate of \"have\" saying what state the calendars are in, or a reduced relative clause inside the noun phrase picking out which calendars are meant.",
+  "a": "\"Have\" takes three arguments: \"you\", \"the calendars\", and \"organized monthly\", which is a predicate about the calendars. The question asks whether you have the calendars in the state of being organized monthly.",
+  "b": "\"Have\" is the possessive entry with just \"you\" and \"the calendars organized monthly\" as its arguments, where \"organized monthly\" is a reduced relative clause modifying \"calendars\". The question asks whether you possess the calendars that are organized monthly.",
+  "cost_usd": 0.021306
+ },
+ "set2/d13": {
+  "difference": "The readings disagree about what \"to buy another one for half the price\" attaches to: in reading 1 it is a relative clause on \"coupon\", and in reading 2 it is a purpose clause on \"came with a coupon\".",
+  "a": "\"to buy another one for half the price\" modifies \"coupon\" as an infinitival relative clause, with \"with\" linking the buying to the coupon. The coupon is one with which to buy another one for half the price: it was red and came with that coupon.",
+  "b": "\"to buy another one for half the price\" is a purpose clause ('in order to') on the whole phrase \"came with a coupon\", which sits inside its scope. It came with a coupon in order that another one could be bought for half the price, and the second conjunct of \"and\" is this purpose relation.",
+  "cost_usd": 0.031378
+ },
+ "set2/d14": {
+  "difference": "The readings disagree on whether \"Thank you\" is one fixed verb or the verb \"thank\" with \"you\" as its separate object, and on whether the sentence is an imperative clause or a bare verb-phrase fragment.",
+  "a": "\"Thank you\" is a single multiword verb, used as an imperative clause. Its only argument (ARG1) is an unexpressed pronoun subject, so \"you\" is part of the verb rather than an argument of it.",
+  "b": "\"Thank\" is the verb thank (whose entry also allows an optional \"for\" phrase, not used here), and \"you\" is a separate pronoun that is its object (ARG2), the one being thanked. The whole is a bare verb-phrase fragment with no subject, not an imperative clause.",
+  "cost_usd": 0.024602
+ },
+ "set2/d15": {
+  "difference": "The readings disagree about what \"390613\" denotes in the second clause and whether \"to Japan\" attaches to \"send\" or to the thing being sent.",
+  "a": "\"390613\" is itself the noun phrase naming what is sent, like an item or code number. \"Send\" takes two complements, the object \"390613\" and the destination \"to Japan\", so the question is what it will cost to send 390613 to Japan.",
+  "b": "\"390613\" is a number counting some unspecified things, roughly \"390613 (ones/items)\". \"To Japan\" modifies that phrase, giving \"390613 [items] to Japan\" as the single object of \"send\", so the question is what it will cost to send 390613 things bound for Japan.",
+  "cost_usd": 0.033802
+ },
+ "set2/d16": {
+  "difference": "The readings disagree about whether \"because of ...\" modifies \"difficult\" or \"reckon\", whether \"agglutinate\" has its own object, where the parenthetical \"(see Word Formation under Russian grammar)\" attaches, and whether \"under Russian grammar\" modifies \"see\" or \"Word Formation\".",
+  "a": "The total number is difficult because of the ability, with \"because of\" modifying \"difficult\". \"Agglutinate\" takes no object; only \"create\" takes \"manifold compounds, diminutives, etc.\" The parenthetical comments on \"the ability to agglutinate and create ...\", and \"under Russian grammar\" says where to see: see Word Formation, under Russian grammar.",
+  "b": "Reckoning the number is what happens because of the ability, with \"because of\" modifying \"reckon\". \"Agglutinate\" (the _v_cause entry) and \"create\" share one object, \"manifold compounds, diminutives, etc.\", so the ability is to agglutinate those things and to create them. The parenthetical comments on \"compounds, diminutives, etc.\", and \"under Russian grammar\" modifies \"Word Formation\": the Word Formation that is under Russian grammar.",
+  "cost_usd": 0.045782
+ },
+ "set2/d17": {
+  "difference": "The readings disagree about whether \"by DHL\" is a modifier of the sending event or a complement of \"send\" that says where \"it\" ends up.",
+  "a": "Here \"by DHL\" is an optional modifier of the second \"send\" (lexical entry send_v1, taking just a direct object). It locates the sending event itself: the sending of \"it\" is done by DHL.",
+  "b": "Here \"send\" (lexical entry send_v7, taking a noun phrase plus a prepositional phrase complement) selects \"by DHL\" as its third argument. \"by DHL\" is predicated of \"it\" rather than of the event: the sending results in \"it\" being by DHL.",
+  "cost_usd": 0.020409999999999998
+ },
+ "set2/d18": {
+  "difference": "The readings disagree about what \"two\" in \"splits a node into two\" is: a bare number standing for an amount, or the name of the hour two o'clock.",
+  "a": "\"Two\" is a plain cardinal number heading a noun phrase on its own, so the rule splits a node into two (i.e. two parts or pieces).",
+  "b": "\"Two\" is the hour name, as in two o'clock, treated like a definite proper noun, so the rule splits a node into the time two o'clock.",
+  "cost_usd": 0.0220868
+ },
+ "set2/d19": {
+  "difference": "The readings disagree about how \"business to business\" is built and what the conjunction gets as its member: an interval expression \"business to business\" modifying \"suppliers\" as a compound, versus \"business\" as the conjunct, modified by the preposition phrase \"to business suppliers\".",
+  "a": "\"Business to business\" is a single from-X-to-Y interval expression (from business, to business), and this whole expression is the first part of a compound with \"suppliers\". The item in the list of victims is \"business to business suppliers\", that is, suppliers characterized by this business-to-business span.",
+  "b": "The item in the list is \"business\", modified by the prepositional phrase \"to business suppliers\". Within that phrase, \"business suppliers\" is a compound (suppliers of or for business), so the victim is business that goes to business suppliers.",
+  "cost_usd": 0.025958000000000002
+ },
+ "set2/d20": {
+  "difference": "The readings disagree about how the sentence is put together: whether it joins two full clauses with 'more than half of the population of the Baltic states' and 'almost all' as their subjects, or whether 'states' alone is the subject of one verb phrase that coordinates 'hold a conversation in Russian' and 'have ... familiarity'. Along with this, they differ on what 'in Russian', 'almost all' and 'with the most basic spoken and written phrases' attach to.",
+  "a": "Two clauses are joined by 'and'. In the first, the subject is 'more than half of the population of the Baltic states', with 'Baltic' a name compounded with 'states' and 'more than half' a comparison of amount ('more than half' of the population). This group is able to hold a conversation, and 'in Russian' modifies the holding. 'Nevertheless' attaches to the first clause. In the second clause, 'almost all' is a quantifier phrase meaning almost all of them, and it is the subject of 'have'. 'with the most basic spoken and written phrases' modifies 'familiarity'.",
+  "b": "'more than half of the population of the Baltic' is a fronted prepositional phrase, with 'more than' as a preposition. In it, 'the Baltic' is a name and 'half' quantifies the part of the population. This phrase modifies 'able'. The subject is the bare plural 'states'. 'Nevertheless' attaches to the whole sentence. The states are able to do two coordinated things: 'hold a conversation in Russian', where 'in Russian' modifies 'conversation', and 'have at least some familiarity'. In this second conjunct, 'almost all' is an adjective modifying the 'have' event, not its subject. 'have' takes 'familiarity' together with 'with the most basic spoken and written phrases' as a further predicative argument.",
+  "cost_usd": 0.063362
+ },
+ "set2/d21": {
+  "difference": "The readings disagree about whether \"in stock\" is a modifier of the having event or a predicative complement of \"have\" that says where the brands are.",
+  "a": "\"Have\" is the plain possessive verb taking \"you\" and \"what brands of cordless phone\" as its two arguments, and \"in stock\" is a separate modifier of that having: you have the brands, and that having holds in stock.",
+  "b": "\"Have\" is the predicative verb that takes \"in stock\" as a third, small-clause-like argument, and \"in\" predicates of the brands themselves: you have the brands such that the brands are in stock.",
+  "cost_usd": 0.020906
+ },
+ "set2/d22": {
+  "difference": "The readings disagree about whether \"just\" is an adverb modifying \"crashed\" or a noun that heads the subject noun phrase, with \"Toshiba 797986\" as a compound modifier in front of it.",
+  "a": "\"Just\" is an adverb modifying \"crashed\", and the subject is \"my Toshiba 797986\" (the number 797986 named together with \"Toshiba\"): that thing of mine just crashed.",
+  "b": "\"Just\" is a noun heading the subject \"my Toshiba 797986 just\", where \"Toshiba 797986\" is a compound modifier of \"just\": my \"just\" of the kind \"Toshiba 797986\" crashed, and \"crashed\" has no adverb.",
+  "cost_usd": 0.022566000000000003
+ },
+ "set2/d23": {
+  "difference": "The readings disagree on whether 'Box' in 'Box-Jenkins' is a name or the common noun 'box', whether '1976' is a year or a plain number, how '(autoregressive moving average)' is built, and whether 'stationary' modifies 'time' or 'time series analysis'.",
+  "a": "'Box-Jenkins' is a compound of two names, Box and Jenkins, and it modifies 'methodology'. '(1976)' is a year added in parentheses to 'Box-Jenkins methodology'. '(autoregressive moving average)' is a parenthetical noun phrase on 'ARMA', headed by the noun 'average', which 'moving' and 'autoregressive' both modify. 'Stationary' modifies the whole compound 'time series analysis'.",
+  "b": "'Box' is the common noun 'box', and it modifies the name 'Jenkins' ('box Jenkins'). That compound modifies 'methodology'. '(1976)' is a plain number in parentheses, not a year. Inside the parentheses, 'autoregressive' is predicated of 'ARMA' directly, and 'moving average' is not a noun: 'moving' is a verb with the adjective 'average', forming a subordinate participial clause that modifies 'ARMA'. 'Stationary' modifies only 'time', and 'stationary time' then compounds with 'series analysis'.",
+  "cost_usd": 0.058166
+ },
+ "set2/d24": {
+  "difference": "The readings disagree about how the infinitive \"to represent the interactions between the different variables in consideration\" relates to \"a model\": whether \"a model\" is the understood subject of \"represent\" or the instrument with which the representing is done.",
+  "a": "The infinitive is a relative clause on \"model\" in which \"a model\" itself is the one doing the representing: the equation is established as a model that represents the interactions between the different variables in consideration.",
+  "b": "The infinitive is a relative clause on \"model\" in which \"a model\" is the instrument of the representing (roughly 'a model with which to represent'): the equation is established as a model with which one represents the interactions between the different variables in consideration, the representer being left unspecified.",
+  "cost_usd": 0.020154
+ },
+ "set2/d25": {
+  "difference": "The readings disagree about four things: what \"e.g. in and around Tula\" attaches to, how \"as in the Moscow and northern dialects\" relates to \"is pronounced\", whether \"the\" covers \"Moscow and northern dialects\" together or only \"Moscow\", and what \"unless\" scopes over.",
+  "a": "\"In certain areas south of Moscow\" modifies the pronouncing of λ. Within that phrase, \"e.g. in and around Tula\" modifies \"south of Moscow\": the place south of Moscow is exemplified by \"in and around Tula\". \"As\" is a preposition that takes \"in the Moscow and northern dialects\" as its complement, and the whole phrase modifies \"pronounced\". \"The\" covers the coordination as a whole (\"the [Moscow and northern] dialects\"), \"unless it precedes ...\" restricts the pronouncing event, and λ is the thing pronounced.",
+  "b": "\"In certain areas south of Moscow\" is a phrase of its own, and \"e.g. in and around Tula\" modifies that \"in\" phrase rather than \"south of Moscow\". \"As\" relates two parts: \"is pronounced\" and a directional \"in the Moscow and northern dialects\". \"Pronounced\" links to the coordination as its second argument and to λ as its third. The coordination is \"[the Moscow] and [northern dialects]\", with \"the\" applying only to \"Moscow\", and \"unless it precedes ...\" scopes over the whole \"pronounced as in ...\" comparison.",
+  "cost_usd": 0.08791
+ },
+ "set2/d26": {
+  "difference": "The readings differ on whether the part after the semicolon is a separate subjectless fragment or a second verb phrase of the same subject, on whether \"(such as Wordnet)\" attaches to \"network\" or to \"word\", on what \"few\" is coordinated with and what \"in\" takes as its object, and on how the quoted items are grouped in the list.",
+  "a": "Two clauses are run together. In the first, \"(such as Wordnet)\" modifies \"network\". The links and decomposition structures are identified with \"few and kind\", where \"few\" and \"kind\" are joined by \"and\" and \"in number\" alone holds of that being-clause. After the semicolon, \"and include ...\" is a separate subjectless fragment that is implicitly conjoined with the first clause. What is included is \"part of\" implicitly conjoined with [\"kind of\" and similar links].",
+  "b": "There is one clause whose subject, \"the links and decomposition structures of the network\", has two coordinated verb phrases: \"are few in number and kind\" and \"include ...\". Here \"(such as Wordnet)\" modifies \"word\" inside \"their understanding of the word\". The links are \"few\", and \"in\" takes the coordination \"number and kind\" as its object. The links and decomposition structures are what include the list, in which the quoted words \"part\", \"of\", \"kind\", \"of\" form one sequence of quoted words that is coordinated by \"and\" with \"similar links\".",
+  "cost_usd": 0.065066
+ },
+ "set2/d27": {
+  "difference": "The readings disagree about how the name-like word \"Russophones\" is treated: as a plural noun phrase without a determiner, or as a single proper name.",
+  "a": "\"Russophones\" is a name-like word taken as plural and used as a bare plural noun phrase (\"Russophones in North America\", quantified like \"Jews\" or \"people\" with no determiner). The sentence says the overwhelming majority of the members of that group who are in North America were Russian-speaking Jews.",
+  "b": "\"Russophones\" is taken as a single proper name, like the name of one entity, and \"Russophones in North America\" is that name modified by \"in North America\". The sentence says the overwhelming majority of what goes by the name \"Russophones\", restricted to North America, were Russian-speaking Jews.",
+  "cost_usd": 0.024922
+ },
+ "set2/d28": {
+  "difference": "The readings disagree about what \"i.e. ...\" attaches to, which noun the relative clause \"that is “explained”\" modifies, and where \"(accounted for) by variation in the independent variables\" attaches.",
+  "a": "\"i.e. the proportion ...\" restates the whole phrase \"measures predictive power of the model\". Here \"that is “explained” (accounted for) by variation in the independent variables\" modifies \"proportion\": the proportion is what is explained, \"(accounted for)\" is a parenthetical on \"explained\", \"by variation\" attaches to \"explained\", and \"in the independent variables\" modifies \"variation\".",
+  "b": "\"i.e. the proportion ...\" attaches to the noun \"model\". The short relative clause \"that is “explained”\" modifies \"the dependent variable\", so the dependent variable is what is explained. \"(accounted for) by variation\" is a separate modifier of \"model\": the model is what is accounted for by the variation, and \"in the independent variables\" modifies \"accounted for\" rather than \"variation\".",
+  "cost_usd": 0.05501400000000001
+ },
+ "set2/d29": {
+  "difference": "The readings disagree on what 'as' introduces: a predicative 'as inherent at the levels …' attached to the gerund 'meaning' plus a separate 'referred to as /texts/', or an equative 'as inherent … as /texts/' describing 'study'. Along with that they differ on what 'referred to' and 'even' attach to and on how 'meaning' and 'of words, …' are analysed.",
+  "a": "'Meaning' is the verbal gerund of 'mean', and 'as inherent at the levels of words, phrases, sentences, and even larger units of discourse' is a subordinate predicative phrase attached to it: the study of meaning, as meaning is inherent at those levels. 'Referred to as /texts/' modifies 'units', so the larger units of discourse are referred to as texts. 'Even' attaches to the noun phrase 'larger units of discourse', and 'words, phrases, sentences, and … units' fill the argument slot of 'levels'.",
+  "b": "'Meaning' is the noun 'meaning'. 'As inherent at the levels … ( referred to as /texts/ )' is an equative comparison ('as inherent … as /texts/') that modifies 'study': the study is as inherent at those levels as texts are. 'Referred to' modifies 'discourse', so the discourse is what is referred to. 'Even' modifies the comparative 'larger', and 'of words, phrases, sentences, …' is a prepositional modifier of 'levels' rather than its argument.",
+  "cost_usd": 0.051182000000000005
+ },
+ "set2/d30": {
+  "difference": "The readings disagree about what \"for greater profitability\" attaches to: the verb \"tailoring\" or the noun \"strategy\".",
+  "a": "\"For greater profitability\" modifies the tailoring event: the process includes tailoring the marketing strategy, and that tailoring is done for greater profitability.",
+  "b": "\"For greater profitability\" modifies \"strategy\": what gets tailored is the marketing strategy for greater profitability, i.e. a strategy aimed at greater profitability.",
+  "cost_usd": 0.018786
+ }
+}
