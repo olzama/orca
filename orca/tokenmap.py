@@ -69,41 +69,39 @@ def canonical(fg, node):
     in alphabetical order, `#n= v` at the first occurrence of a shared node
     and `#n` after it, strings with their quotes (inner quotes and
     backslashes escaped)."""
-    seen, order = {}, []
-    stack = [node]
-    while stack:                                   # expand everything, count references
-        n = C.expand(stack.pop())
-        if not isinstance(n, int):
-            raise UnificationFailure([], 'expand', str(n))
-        if n in seen:
-            seen[n] += 1
-            continue
-        seen[n] = 1
-        order.append(n)
-        stack.extend(v for _, v in reversed(C.arcs(n)))
     names, feats = fg.type_names, fg.feat_names
-    tags, out = {}, []
+    expand, arcs_of, type_of = C.expand, C.arcs, C.type
+    first, refs, out = {}, [], []
 
     def walk(n):
-        n = C.deref(n)
-        if n in tags:
-            out.append(f'#{tags[n]}')
+        n = expand(n)
+        if not isinstance(n, int):
+            raise UnificationFailure([], 'expand', str(n))
+        if n in first:
+            refs.append((len(out), n))
+            out.append(None)                       # a reference, numbered below
             return
-        if seen.get(n, 1) > 1:
-            tags[n] = len(tags) + 1
-            out.append(f'#{tags[n]}=')
-        t = names[C.type(n)]
-        out.append(f'"{_esc(t[1:-1])}"' if t.startswith('"') else t)
-        arcs = sorted((feats[f], v) for f, v in C.arcs(n))
+        first[n] = len(out)
+        out.append(None)                           # the place of a tag, if the node is shared
+        t = names[type_of(n)]
+        out.append(f'"{_esc(t[1:-1])}"' if t[0] == '"' else t)
+        arcs = arcs_of(n)
         if arcs:
             out.append('[')
-            for f, v in arcs:
-                out.append(f)
+            for f, v in sorted(arcs, key=lambda a: feats[a[0]]):
+                out.append(feats[f])
                 walk(v)
             out.append(']')
 
     walk(node)
-    return ' '.join(out)
+    if refs:
+        tag = {}
+        for n in sorted({n for _, n in refs}, key=first.get):
+            tag[n] = len(tag) + 1
+            out[first[n]] = f'#{tag[n]}='
+        for i, n in refs:
+            out[i] = f'#{tag[n]}'
+    return ' '.join([x for x in out if x])
 
 
 def build(fg, text):
@@ -442,11 +440,13 @@ class TokenMapper:
     def bump(self):
         C.undo(self.gm)
 
-    def _edge(self, frm, to, text):
-        """A new lattice edge; call only when no temporary unification is in
-        force (its structure is made permanent)."""
+    def _edge(self, frm, to, text, node=None):
+        """A new lattice edge (its structure built from text if not given);
+        call only when no temporary unification is in force (the structure
+        is made permanent)."""
         fg = self.fg
-        node = build(fg, text)
+        if node is None:
+            node = build(fg, text)
         strings = {label: _string_at(fg, node, ids) for label, ids in self.string_paths.items()}
         for f in ('+FORM', '+FROM', '+TO'):
             strings.setdefault(f, _string_at(fg, node, [fg.fid(f)]))
@@ -576,9 +576,10 @@ class TokenMapper:
         if have == r.nslots:
             spots = self.spots[r.name]
             copies = [C.copy(spots[r.nslots + i]) for i in range(r.noutput)]
-            outs = [canonical(self.fg, c) for c in copies]
             self.bump()
-            return self._output(lat, r, possible, slots, caps, outs)
+            outs = [canonical(self.fg, c) for c in copies]      # expanded for good: no unification in force
+            self.gm = C.mark()
+            return self._output(lat, r, possible, slots, caps, outs, copies)
         if have:
             self.bump()
         for e in list(lat.edges):
@@ -618,8 +619,11 @@ class TokenMapper:
             return '"' + BACKREF.sub(sub, body) + '"' if '${' in body else q.group(0)
         return re.sub(r'"((?:\\.|[^"\\])*)"', string, text)
 
-    def _output(self, lat, r, possible, slots, caps, outs):
-        """ACE's lattice_mapping_rule_output (called right after a bump)."""
+    def _output(self, lat, r, possible, slots, caps, outs, nodes):
+        """ACE's lattice_mapping_rule_output (called right after a bump).
+        `nodes` are the copied outputs; one with a ${...} string is rebuilt
+        from its filled-in text."""
+        nodes = [None if '${' in t else n for t, n in zip(outs, nodes)]
         outs = [self._fill(r, caps, t) if '${' in t else t for t in outs]
         frm, to = [None] * r.noutput, [None] * r.noutput
         for c in r.position:
@@ -661,7 +665,7 @@ class TokenMapper:
                 saved[i] = same
                 continue
             self.bump()
-            e = self._edge(frm[i], to[i], t)
+            e = self._edge(frm[i], to[i], t, nodes[i])
             if possible is not None:
                 ps, pc = [None] * r.nslots, [None] * r.nslots
                 flags = []
@@ -685,3 +689,17 @@ class TokenMapper:
             if self.trace is not None:
                 self.trace.append((r.name, [e.form for e in inputs], new_texts))
         return added + removed
+
+
+def native_token_chart(sentence, fg, mapper=None, preprocessor=None, config=None):
+    """The final token chart of one sentence without ACE, in the form
+    `orca.tokens.token_chart` returns: REPP and tagger (orca.preprocess),
+    then token mapping. Pass a TokenMapper and a Preprocessor to reuse them
+    (a Preprocessor may carry another tagger); otherwise they are made from
+    `config` (the grammar's ace/config.tdl). Clears the FastGrammar's arena
+    (see TokenMapper)."""
+    from .preprocess import Preprocessor
+    mapper = mapper or TokenMapper(fg)
+    preprocessor = preprocessor or Preprocessor(config)
+    toks = preprocessor.lattice(sentence)
+    return mapper.map([(t.form, t.cfrom, t.cto, t.tdl(i)) for i, t in enumerate(toks)])

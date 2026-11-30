@@ -511,9 +511,16 @@ class Preprocessor:
     """REPP and tagger set up from an ACE config file, e.g.
     data/erg/2025/ace/config.tdl: `preprocessor`, `preprocessor-modules`,
     `post-model-path` (paths relative to the config's directory) and
-    `english-pos-tagger`."""
+    `english-pos-tagger`.
 
-    def __init__(self, config):
+    The tagger can be replaced: `tagger` is any object whose `tag(forms)`
+    returns, for each token form, either one tag (probability "1.0", as
+    ACE's tagger gives) or a list of (tag, probability) pairs, best first;
+    these become the token's +TNT +TAGS and +PRBS lists. Probabilities are
+    written as given (strings are kept, numbers are printed with %f, as
+    ACE's TnT interface does). `tagger=False` gives tokens without tags."""
+
+    def __init__(self, config, tagger=None):
         conf = _read_config(config)
         d = os.path.dirname(config)
 
@@ -521,9 +528,20 @@ class Preprocessor:
             return os.path.normpath(os.path.join(d, v.strip('"')))
         mods = [path(m) for m in conf.get('preprocessor-modules', '').split()]
         self.repp = Repp(path(conf['preprocessor']), mods)
-        self.tagger = None
-        if conf.get('english-pos-tagger', 'disabled') == 'enabled':
+        if tagger is not None:
+            self.tagger = tagger or None
+        elif conf.get('english-pos-tagger', 'disabled') == 'enabled':
             self.tagger = PosTagger(path(conf.get('post-model-path', 'english-postagger.hmm')))
+        else:
+            self.tagger = None
+
+    @staticmethod
+    def _tags(t):
+        if not t:
+            return ()
+        if isinstance(t, str):
+            return ((t, '1.0'),)
+        return tuple((tag, p if isinstance(p, str) else '%f' % p) for tag, p in t)
 
     def lattice(self, sentence):
         """[InitialToken] for one sentence: what ACE has before token mapping.
@@ -534,5 +552,5 @@ class Preprocessor:
             return []
         toks = self.repp.tokenize(sentence)
         tags = self.tagger.tag([f for f, _, _ in toks]) if self.tagger else [None] * len(toks)
-        return [InitialToken(i + 1, i, i + 1, cf, ct, f, ((t, '1.0'),) if t else ())
+        return [InitialToken(i + 1, i, i + 1, cf, ct, f, self._tags(t))
                 for i, ((f, cf, ct), t) in enumerate(zip(toks, tags))]
