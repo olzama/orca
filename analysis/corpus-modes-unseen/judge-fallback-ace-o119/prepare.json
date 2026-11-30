@@ -1,0 +1,9 @@
+{
+ "pair": "fallback-ace",
+ "runs": "run-<mode>-o119.json",
+ "only ids": null,
+ "orca side": "fallback",
+ "reference side": "ace",
+ "disagreements": 292,
+ "judged": 150
+}

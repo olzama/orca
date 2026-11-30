@@ -1,0 +1,9 @@
+{
+ "pair": "chart-ace",
+ "runs": "run-<mode>-o119.json",
+ "only ids": null,
+ "orca side": "chart",
+ "reference side": "ace",
+ "disagreements": 99,
+ "judged": 99
+}

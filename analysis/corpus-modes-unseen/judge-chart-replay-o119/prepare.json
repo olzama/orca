@@ -1,0 +1,9 @@
+{
+ "pair": "chart-replay",
+ "runs": "run-<mode>-o119.json",
+ "only ids": null,
+ "orca side": "chart",
+ "reference side": "replay",
+ "disagreements": 286,
+ "judged": 150
+}

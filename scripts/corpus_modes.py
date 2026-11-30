@@ -234,7 +234,7 @@ def cmd_judgeitems(a):
     from llm_rank import facts
     s, texts = load_sample(a.out)
     first, second = a.pair.split('-')
-    runs = {m: {r['id']: r for r in json.load(open(os.path.join(a.out, f'run-{m}.json')))['records']} for m in {first, second} - {'ace'}}
+    runs = {m: {r['id']: r for r in json.load(open(os.path.join(a.out, f'run-{m}{a.run_suffix}.json')))['records']} for m in {first, second} - {'ace'}}
     def mrs_of(sys_, sid):
         if sys_ == 'ace':
             return texts[sid][1]
@@ -264,7 +264,7 @@ def cmd_judgeitems(a):
             first_a = rng.random() < 0.5
             f.write(json.dumps({'id': sid, 'sentence': texts[sid][0], 'A': o if first_a else b, 'B': b if first_a else o,
                                 'orca': 'A' if first_a else 'B'}, ensure_ascii=False) + '\n')
-    json.dump({'pair': a.pair, 'only ids': a.ids, 'orca side': first, 'reference side': second, 'disagreements': len(cand), 'judged': min(a.max, len(cand))},
+    json.dump({'pair': a.pair, 'runs': f'run-<mode>{a.run_suffix}.json', 'only ids': a.ids, 'orca side': first, 'reference side': second, 'disagreements': len(cand), 'judged': min(a.max, len(cand))},
               open(os.path.join(d, 'prepare.json'), 'w'), indent=1)
     print(a.pair, 'disagreements', len(cand), 'to judge', min(a.max, len(cand)))
 
@@ -286,6 +286,7 @@ def main():
                     help='O121: where the tagger chose a generic (unknown-word) entry that TnT\'s POS tag does not license, give its token the tag the entry requires (replay and fallback modes; ACE\'s chart keeps its own tags). retry (the default when given): only in a second search when TnT\'s tags give no analysis; always: in every search. Off by default')
     ap.add_argument('--retag-exclude', default='', help='run: with --tag-from-supertagger, tags never given (orca_parse.py)')
     ap.add_argument('--suffix', default='', help='run/score: suffix of run-<mode><suffix>.json (another tagger)')
+    ap.add_argument('--run-suffix', default='', help='judgeitems: read run-<mode><run-suffix>.json (e.g. -o119); the output directory takes --suffix')
     a = ap.parse_args()
     {'sample': cmd_sample, 'replay': cmd_replay, 'run': cmd_run, 'score': cmd_score, 'judgeeval': cmd_judgeeval, 'judgeitems': cmd_judgeitems}[a.cmd](a)
 
