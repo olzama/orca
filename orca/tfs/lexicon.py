@@ -358,6 +358,8 @@ def _leaf_candidates(grammar, lexicon, tree, tokens, strict=True):
                         pass
                     del grammar.u.trail[mark:]
                 cands = keep or cands
+                if getattr(grammar, 'tag_from_supertagger', False):   # O121: entries TnT's tag licenses first
+                    cands = grammar.order_generic(cands, toks)
             if memo is not None:
                 memo[key] = cands
         if not cands and strict and not leaf.entry.startswith('entry:'):

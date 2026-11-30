@@ -1,0 +1,196 @@
+{
+ "m1 generated": {
+  "sentences": 35,
+  "off": 1,
+  "on": 25,
+  "nonnp": 25,
+  "retry": 25
+ },
+ "m1 news": {
+  "sentences": 230,
+  "off": 0,
+  "on": 154,
+  "nonnp": 145,
+  "retry": 154
+ },
+ "dev off": {
+  "sentences": 2062,
+  "same MRS": 1548,
+  "with MRS": 1935
+ },
+ "dev on": {
+  "sentences": 2062,
+  "same MRS": 1539,
+  "with MRS": 1946
+ },
+ "dev nonnp": {
+  "sentences": 2062,
+  "same MRS": 1541,
+  "with MRS": 1946
+ },
+ "dev retry": {
+  "sentences": 2062,
+  "same MRS": 1548,
+  "with MRS": 1946
+ },
+ "dev on same MRS gained": [],
+ "dev on same MRS lost": [
+  "ecpa/2202808",
+  "ecpa/2236108",
+  "ecpa/2271908",
+  "ws212/1000007200970",
+  "ws212/1000007201130",
+  "ws212/1000007202090",
+  "ws212/1000007202100",
+  "ws212/1000007401680",
+  "ws212/1000007600310"
+ ],
+ "dev on analysis gained": [
+  "ecpa/2210509",
+  "ecpa/2210710",
+  "ecpa/2210910",
+  "ecpa/2234708",
+  "ecpa/2283808",
+  "ecpa/2283908",
+  "ecpa/2284408",
+  "ws212/1000007200910",
+  "ws212/1000007201380",
+  "ws212/1000007400940",
+  "ws212/1000007600200"
+ ],
+ "dev on analysis lost": [],
+ "dev nonnp same MRS gained": [],
+ "dev nonnp same MRS lost": [
+  "ecpa/2202808",
+  "ecpa/2236108",
+  "ecpa/2271908",
+  "ws212/1000007200970",
+  "ws212/1000007201130",
+  "ws212/1000007202100",
+  "ws212/1000007600310"
+ ],
+ "dev nonnp analysis gained": [
+  "ecpa/2210509",
+  "ecpa/2210710",
+  "ecpa/2210910",
+  "ecpa/2234708",
+  "ecpa/2283808",
+  "ecpa/2283908",
+  "ecpa/2284408",
+  "ws212/1000007200910",
+  "ws212/1000007201380",
+  "ws212/1000007400940",
+  "ws212/1000007600200"
+ ],
+ "dev nonnp analysis lost": [],
+ "dev retry same MRS gained": [],
+ "dev retry same MRS lost": [],
+ "dev retry analysis gained": [
+  "ecpa/2210509",
+  "ecpa/2210710",
+  "ecpa/2210910",
+  "ecpa/2234708",
+  "ecpa/2283808",
+  "ecpa/2283908",
+  "ecpa/2284408",
+  "ws212/1000007200910",
+  "ws212/1000007201380",
+  "ws212/1000007400940",
+  "ws212/1000007600200"
+ ],
+ "dev retry analysis lost": [],
+ "corpus off": {
+  "sentences": 1000,
+  "ACE parsed": 967,
+  "analysis": 905,
+  "same as ACE": 615
+ },
+ "corpus on": {
+  "sentences": 1000,
+  "ACE parsed": 967,
+  "analysis": 915,
+  "same as ACE": 603
+ },
+ "corpus nonnp": {
+  "sentences": 1000,
+  "ACE parsed": 967,
+  "analysis": 915,
+  "same as ACE": 604
+ },
+ "corpus retry": {
+  "sentences": 1000,
+  "ACE parsed": 967,
+  "analysis": 915,
+  "same as ACE": 615
+ },
+ "corpus on analysis gained": [
+  "news-GPT4o-2025-llm__GPT4o-2025-llm-095/47896",
+  "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36685",
+  "news-NYT-2025-human__NYT-2025-human-041/21820",
+  "news-NYT-2025-human__NYT-2025-human-043/22495",
+  "news-NYT-2025-human__NYT-2025-human-044/23419",
+  "news-NYT-2025-human__NYT-2025-human-045/23530",
+  "news-NYT-2025-human__NYT-2025-human-045/23682",
+  "news-NYT-2025-human__NYT-2025-human-046/24045",
+  "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32774",
+  "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32894"
+ ],
+ "corpus on analysis lost": [],
+ "corpus on same as ACE gained": [],
+ "corpus on same as ACE lost": [
+  "news-GPT4o-2025-llm__GPT4o-2025-llm-091/45698",
+  "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36977",
+  "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37585",
+  "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37764",
+  "news-NYT-2025-human__NYT-2025-human-041/21743",
+  "news-NYT-2025-human__NYT-2025-human-042/22055",
+  "news-NYT-2025-human__NYT-2025-human-042/22108",
+  "news-NYT-2025-human__NYT-2025-human-044/22969",
+  "news-NYT-2025-human__NYT-2025-human-045/23446",
+  "news-NYT-2025-human__NYT-2025-human-045/23545",
+  "news-NYT-2025-human__NYT-2025-human-045/23550",
+  "news-NYT-2025-human__NYT-2025-human-045/23726"
+ ],
+ "corpus nonnp analysis gained": [
+  "news-GPT4o-2025-llm__GPT4o-2025-llm-095/47896",
+  "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36685",
+  "news-NYT-2025-human__NYT-2025-human-041/21820",
+  "news-NYT-2025-human__NYT-2025-human-043/22495",
+  "news-NYT-2025-human__NYT-2025-human-044/23419",
+  "news-NYT-2025-human__NYT-2025-human-045/23530",
+  "news-NYT-2025-human__NYT-2025-human-045/23682",
+  "news-NYT-2025-human__NYT-2025-human-046/24045",
+  "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32774",
+  "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32894"
+ ],
+ "corpus nonnp analysis lost": [],
+ "corpus nonnp same as ACE gained": [],
+ "corpus nonnp same as ACE lost": [
+  "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37585",
+  "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37764",
+  "news-NYT-2025-human__NYT-2025-human-041/21743",
+  "news-NYT-2025-human__NYT-2025-human-042/22055",
+  "news-NYT-2025-human__NYT-2025-human-042/22108",
+  "news-NYT-2025-human__NYT-2025-human-044/22969",
+  "news-NYT-2025-human__NYT-2025-human-045/23446",
+  "news-NYT-2025-human__NYT-2025-human-045/23545",
+  "news-NYT-2025-human__NYT-2025-human-045/23550",
+  "news-NYT-2025-human__NYT-2025-human-045/23726",
+  "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34597"
+ ],
+ "corpus retry analysis gained": [
+  "news-GPT4o-2025-llm__GPT4o-2025-llm-095/47896",
+  "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36685",
+  "news-NYT-2025-human__NYT-2025-human-041/21820",
+  "news-NYT-2025-human__NYT-2025-human-043/22495",
+  "news-NYT-2025-human__NYT-2025-human-044/23419",
+  "news-NYT-2025-human__NYT-2025-human-045/23530",
+  "news-NYT-2025-human__NYT-2025-human-045/23682",
+  "news-NYT-2025-human__NYT-2025-human-046/24045",
+  "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32774",
+  "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32894"
+ ],
+ "corpus retry analysis lost": [],
+ "corpus retry same as ACE gained": [],
+ "corpus retry same as ACE lost": []
+}

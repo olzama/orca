@@ -227,6 +227,33 @@ def token_chart(sentence, ace, grammar_dat, timeout=10, retry_timeout=60, per_ca
     return out
 
 
+_TAGS_FIRST = re.compile(r'(\+TAGS \*cons\* \[ FIRST (?:#\d+= )?)"([^"]*)"')
+_MAIN_TAG = re.compile(r'(\+MAIN tnt_main \[ \+TAG )"([^"]*)"')
+_UNKNOWN_PRED = re.compile(r'(\+PRED (?:#\d+= )?"_(?:\\.|[^"\\])*/)([^"/_]*)(_u_unknown_rel")')
+
+
+def retag(tdl, tag):
+    """O121 (--tag-from-supertagger): the same token with POS tag `tag` in place of TnT's, or None if the token
+    is not one ACE's token mapping prepared for a generic (unknown-word) entry or already has that tag.
+
+    Such a token has +UW +, a POS tag list (+TNT +TAGS, whose first element the ERG's generic entries check),
+    and the predicate the token mapping built from the word and the tag (+PRED "_word/JJ_u_unknown_rel").
+    The first tag, +MAIN +TAG (when it is not shared with it) and the tag in +PRED are replaced, so that the
+    MRS reads as ACE's would if TnT had chosen `tag`. +PRBS is left as it is (the ERG does not use it after
+    token mapping)."""
+    if _uw(tdl) != '+':
+        return None
+    m = _TAGS_FIRST.search(tdl)
+    p = _UNKNOWN_PRED.search(tdl)
+    if m is None or p is None or p.group(2) != m.group(2) or m.group(2) == tag:
+        return None
+    old = m.group(2)
+    out = tdl[:m.start(2) - 1] + f'"{tag}"' + tdl[m.end(2) + 1:]
+    out = _UNKNOWN_PRED.sub(lambda x: x.group(1) + tag + x.group(3), out, count=1)
+    out = _MAIN_TAG.sub(lambda x: x.group(1) + f'"{tag}"' if x.group(2) == old else x.group(0), out, count=1)
+    return out
+
+
 def known_words(lexicon):
     """Lower-cased words in the orthographies of the lexicon's entries."""
     return {w.lower() for _, orth in lexicon.by_type_orth for w in orth.split()}

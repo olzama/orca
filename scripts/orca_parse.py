@@ -53,7 +53,8 @@ class Parser:
                  all_mrs=False, commit=False, commit_min=0, root_focus=False, locate_missing=True,
                  normalized_lookup=True, patterns=None, pattern_weight=1.0, pattern_only_new=False,
                  fragments=False, mode='replay', chart_k=5, chart_min_prob=0.001, chart_timeout=60, label_filter=None,
-                 label_map=None, word_fallback=True, readings=1, margin=None, lexical_filter=True):
+                 label_map=None, word_fallback=True, readings=1, margin=None, lexical_filter=True,
+                 tag_from_supertagger=False, retag_exclude=()):
         import torch
         from transformers import AutoTokenizer
         import repair
@@ -95,6 +96,15 @@ class Parser:
         self.me = MaxEnt(os.path.join(gdir, 'redwoods.mem'))
         self.generic = lambda e: g.status.get(e) == 'generic-lex-entry'
         self.fg = FastGrammar(g)
+        # O121: a generic entry the tagger chose gets its token with the POS tag the entry requires, where TnT's tag
+        # does not license it (orca/tfs/fast.py, orca.tokens.retag); replay and fallback modes, not ACE's chart.
+        # 'always': in every search; 'retry': only in a second search when the first (TnT's tags) found nothing
+        if tag_from_supertagger is True:
+            tag_from_supertagger = 'always'
+        assert tag_from_supertagger in (False, None, 'always', 'retry'), tag_from_supertagger
+        self.retag_mode = tag_from_supertagger or None
+        self.fg.retag_exclude = frozenset(retag_exclude)
+        self._set_retag(self.retag_mode == 'always')
         if lexical_filter:                          # O105: the grammar's lexical filtering of generic entries (orca/tfs/lexfilter.py)
             from orca.tfs.lexfilter import LexicalFilter
             self.lx.lexical_filter = LexicalFilter(self.fg, self.lx)
@@ -113,6 +123,15 @@ class Parser:
         if mode != 'replay':
             from supertag_ace import chart_index
             self.chart_orth, self.chart_generic = chart_index(self.lx)
+
+    def _set_retag(self, on):
+        """Switch retagged tokens (O121) on or off; the lexical filter's memo depends on it, so it is cleared."""
+        if self.fg.tag_from_supertagger != on:
+            self.fg.tag_from_supertagger = on
+            self.fg.reset()
+            lf = getattr(self.lx, 'lexical_filter', None)
+            if lf is not None:
+                lf.memo.clear()
 
     def fragment_output(self, rforms, forms, path, first):
         """Partial analysis from the tagger's first guess (scripts/fragments.py), as output:
@@ -181,7 +200,18 @@ class Parser:
         s = {'id': sid, 'forms': rforms, 'leaf': [None] * len(forms), 'tree': [None] * len(forms)}
         r._WORK = (self.fg, [s], [top], {sid: [p[1] for p in path]}, self.args, self.lx)
         r.GOLD_MRS.clear()
+        self._set_retag(self.retag_mode == 'always')
         outcome, leaf, tree, n_replays, _, _, kbest = r.search(0)
+        if not kbest and self.retag_mode == 'retry':
+            # O121: nothing with TnT's tags; search again with generic entries' tokens retagged (the flag stays on
+            # for the rest of this sentence, as the chosen derivation is replayed again below)
+            self._set_retag(True)
+            r.GOLD_MRS.clear()
+            outcome2, leaf2, tree2, n2, _, _, kbest2 = r.search(0)
+            n_replays += n2
+            if kbest2:
+                outcome, leaf, tree, kbest = outcome2, leaf2, tree2, kbest2
+                out['retagged'] = True
         lap('repair')
         out['outcome'] = outcome.replace(', wrong', '').replace(', right', '')
         out['replays'] = n_replays
@@ -458,12 +488,12 @@ def evaluate(parser, split_dir, gold_path, out_path, limit=None, save_mrs=False,
             secs[k] += v
         recs.append({'id': s['id'], 'outcome': r.get('outcome'), 'same MRS': same, 'replays': r.get('replays'),
                      'replays to first accepted': r.get('replays to first accepted'),
-                     'accepted': r.get('accepted derivations', 0),
+                     'accepted': r.get('accepted derivations', 0), 'retagged': r.get('retagged', False),
                      'gold among accepted': among if parser.all_mrs and m is not None else None,
                      **({'mrs': r.get('mrs'), 'labels': r.get('labels')} if save_mrs else {})})
     wall = time.perf_counter() - t0
     res = {'tagger': parser.tagger_name, 'mode': parser.mode, 'chart_k': parser.chart_k, 'chart_min_prob': parser.chart_min_prob, 'k': parser.k, 'kbest': parser.args.kbest, 'budget': parser.args.budget, 'label_filter': parser.args.label_filter,
-           'commit': parser.args.commit, 'commit_min': parser.args.commit_min, 'root_focus': parser.args.root_focus, 'locate_missing': parser.lx.locate_missing, 'normalized_lookup': parser.normalized_lookup, 'patterns': getattr(parser, 'patterns_name', None) if parser.patterns is not None else None, 'min_tokens': min_tokens, 'shard': shard, 'counts': dict(c), 'seconds by step': dict(secs), 'wall seconds': wall,
+           'commit': parser.args.commit, 'commit_min': parser.args.commit_min, 'root_focus': parser.args.root_focus, 'locate_missing': parser.lx.locate_missing, 'normalized_lookup': parser.normalized_lookup, 'patterns': getattr(parser, 'patterns_name', None) if parser.patterns is not None else None, 'tag_from_supertagger': parser.retag_mode, 'retag_exclude': sorted(parser.fg.retag_exclude), 'min_tokens': min_tokens, 'shard': shard, 'counts': dict(c), 'seconds by step': dict(secs), 'wall seconds': wall,
            'sentences per second': c['sentences'] / wall, 'records': recs}
     with open(out_path, 'w') as f:
         json.dump(res, f, indent=1)
@@ -502,6 +532,9 @@ def main():
     ap.add_argument('--word-fallback', dest='word_fallback', action='store_true', default=True, help='a word without an entry of the proposed lexical type: try its entries of the same part of speech (O91); on by default since 24 Nov (gains on three tagger seeds)')
     ap.add_argument('--no-word-fallback', dest='word_fallback', action='store_false', help='do not try a word\'s entries of other lexical types')
     ap.add_argument('--no-lexical-filter', action='store_true', help='do not apply the grammar\'s lexical filtering to generic (unknown-word) entries (O105); on by default')
+    ap.add_argument('--tag-from-supertagger', nargs='?', const='retry', choices=('always', 'retry'), default=None,
+                    help='O121: where the tagger chose a generic (unknown-word) entry that TnT\'s POS tag does not license, give its token the tag the entry requires (replay and fallback modes; ACE\'s chart keeps its own tags). retry (the default when given): only in a second search when TnT\'s tags give no analysis; always: in every search. Off by default')
+    ap.add_argument('--retag-exclude', default='', help='with --tag-from-supertagger: comma-separated POS tags never given this way (e.g. NNP,NNPS)')
     ap.add_argument('--readings', type=int, default=1, help='return up to this many distinct readings (O97), best first, with MaxEnt score and probability; default 1')
     ap.add_argument('--margin', type=float, help='with or without --readings: only readings whose MaxEnt score is within this of the best (log space); off by default')
     ap.add_argument('--no-fragments', dest='fragments', action='store_false', help='parsing sentences: give no fragments when there is no full analysis (never used in --eval)')
@@ -513,7 +546,8 @@ def main():
                fragments=args.fragments and not args.eval, mode=args.mode or ('replay' if args.eval else 'fallback'), chart_k=args.chart_k,
                chart_min_prob=args.chart_min_prob, label_filter=args.label_filter,
                label_map=args.label_map, word_fallback=args.word_fallback, readings=args.readings, margin=args.margin,
-               lexical_filter=not args.no_lexical_filter)
+               lexical_filter=not args.no_lexical_filter, tag_from_supertagger=args.tag_from_supertagger,
+               retag_exclude=[t for t in args.retag_exclude.split(',') if t])
     if args.eval:
         evaluate(p, args.eval, args.gold, args.out, args.limit, args.save_mrs, args.min_tokens, args.shard)
         return
