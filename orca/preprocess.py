@@ -367,6 +367,7 @@ class PosTagger:
         # trans[t, j, k] = pprob[t*ntags + j, k]: from state (k, t) to (t, j)
         self.trans = self.pprob.reshape(ntags, ntags, ntags)
         self.stop = self.tag_index['.']
+        self._tr = None
 
     def _lookup(self, word):
         for i in self.buckets.get(_hash(word), ()):
@@ -424,7 +425,67 @@ class PosTagger:
         return out
 
     def tag(self, forms):
-        """One tag per token form (hmm.c viterbi_decode)."""
+        """One tag per token form (hmm.c viterbi_decode).
+
+        Only states with a finite score are followed: a known word has a
+        few possible tags, so a step costs tens of additions instead of
+        46 x 46 x 46. This gives the same result as the full computation
+        (`_tag_dense`, which hmm.c does) because a state with score -inf
+        can only matter when every state has it; then the full computation
+        is run. Ties are broken as in hmm.c: the last predecessor state
+        (by number) reaching the maximum, and the first final state."""
+        n, T = len(forms), self.ntags
+        if not n:
+            return []
+        if self._tr is None:
+            self._tr = self.trans.tolist()            # _tr[t][j][s]
+        tr, inf, low = self._tr, float('inf'), -99999999.0
+        rows = [(e - self.tagprob).tolist() for e, _ in self.emissions(forms)]
+        row, cur = rows[0], {}
+        for j in range(T):                            # from the state (".", ".")
+            v = row[j] + tr[0][j][0]
+            if v > -inf:
+                cur[j] = v                            # state index t*T + j, here t = 0
+        backs = []
+        for i in range(1, n):
+            preds = {}
+            for k in sorted(cur):
+                if cur[k] >= low:                     # hmm.c skips predecessors below -99999999
+                    preds.setdefault(k % T, []).append((k // T, cur[k]))
+            row = rows[i]
+            js = [j for j in range(T) if row[j] > -inf]
+            new, bk = {}, {}
+            for t, plist in preds.items():
+                trt = tr[t]
+                for j in js:
+                    trow, pj = trt[j], row[j]
+                    best, bs = -inf, None
+                    for s, sc in plist:
+                        p = (pj + trow[s]) + sc
+                        if p >= best:
+                            best, bs = p, s
+                    if best > -inf:
+                        new[t * T + j] = best
+                        bk[t * T + j] = bs * T + t
+            if not new:
+                return self._tag_dense(forms)
+            cur = new
+            backs.append(bk)
+        best, k = -inf, None
+        for x in sorted(cur):
+            if cur[x] > best:
+                best, k = cur[x], x
+        if k is None:
+            return self._tag_dense(forms)
+        out = [0] * n
+        for i in range(n - 1, -1, -1):
+            out[i] = k % T
+            if i:
+                k = backs[i - 1][k]
+        return [self.tags[t] for t in out]
+
+    def _tag_dense(self, forms):
+        """hmm.c viterbi_decode over all states (numpy)."""
         n, T = len(forms), self.ntags
         if not n:
             return []
@@ -511,9 +572,16 @@ class Preprocessor:
     """REPP and tagger set up from an ACE config file, e.g.
     data/erg/2025/ace/config.tdl: `preprocessor`, `preprocessor-modules`,
     `post-model-path` (paths relative to the config's directory) and
-    `english-pos-tagger`."""
+    `english-pos-tagger`.
 
-    def __init__(self, config):
+    The tagger can be replaced: `tagger` is any object whose `tag(forms)`
+    returns, for each token form, either one tag (probability "1.0", as
+    ACE's tagger gives) or a list of (tag, probability) pairs, best first;
+    these become the token's +TNT +TAGS and +PRBS lists. Probabilities are
+    written as given (strings are kept, numbers are printed with %f, as
+    ACE's TnT interface does). `tagger=False` gives tokens without tags."""
+
+    def __init__(self, config, tagger=None):
         conf = _read_config(config)
         d = os.path.dirname(config)
 
@@ -521,9 +589,20 @@ class Preprocessor:
             return os.path.normpath(os.path.join(d, v.strip('"')))
         mods = [path(m) for m in conf.get('preprocessor-modules', '').split()]
         self.repp = Repp(path(conf['preprocessor']), mods)
-        self.tagger = None
-        if conf.get('english-pos-tagger', 'disabled') == 'enabled':
+        if tagger is not None:
+            self.tagger = tagger or None
+        elif conf.get('english-pos-tagger', 'disabled') == 'enabled':
             self.tagger = PosTagger(path(conf.get('post-model-path', 'english-postagger.hmm')))
+        else:
+            self.tagger = None
+
+    @staticmethod
+    def _tags(t):
+        if not t:
+            return ()
+        if isinstance(t, str):
+            return ((t, '1.0'),)
+        return tuple((tag, p if isinstance(p, str) else '%f' % p) for tag, p in t)
 
     def lattice(self, sentence):
         """[InitialToken] for one sentence: what ACE has before token mapping.
@@ -534,5 +613,5 @@ class Preprocessor:
             return []
         toks = self.repp.tokenize(sentence)
         tags = self.tagger.tag([f for f, _, _ in toks]) if self.tagger else [None] * len(toks)
-        return [InitialToken(i + 1, i, i + 1, cf, ct, f, ((t, '1.0'),) if t else ())
+        return [InitialToken(i + 1, i, i + 1, cf, ct, f, self._tags(t))
                 for i, ((f, cf, ct), t) in enumerate(zip(toks, tags))]

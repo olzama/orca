@@ -248,6 +248,84 @@ static int32_t copy_live(int32_t n) {
     return m;
 }
 
+/* ---- canonical encoding (token mapping: equality of two structures) ----
+ * The structure is first expanded everywhere, then written depth first as int32s:
+ * a node seen before is -1 - (its number in order of first visit); a new node is
+ * its type, its number of arcs, and for each arc (in the order of feature_rank)
+ * the feature and the encoding of the value. Two structures have the same
+ * encoding exactly when they are isomorphic (same types, same reentrancies). */
+static PyObject *failure_or_error(void);
+static int start_path(PyObject *prefix);
+static int32_t *feature_rank; static int32_t nranks;
+static int32_t *enc; static int64_t nenc, enccap;
+
+static int expand_all(int32_t n) {
+    n = expand(n);
+    if (n < 0) return -1;
+    if (nodes[n].copy_gen == copy_gen) return 0;
+    nodes[n].copy_gen = copy_gen;
+    for (int32_t i = 0; i < nodes[n].narcs; i++)
+        if (expand_all(pool[nodes[n].off + i].val) < 0) return -1;
+    return 0;
+}
+
+static inline int32_t rank_of(int32_t f) { return f < nranks ? feature_rank[f] : 1000000 + f; }
+
+static int encode_node(int32_t n, int32_t *counter) {
+    n = deref(n);
+    if (grow((void **)&enc, &enccap, nenc + 2, sizeof(int32_t)) < 0) return -1;
+    if (nodes[n].copy_gen == copy_gen) { enc[nenc++] = -1 - nodes[n].copy_to; return 0; }
+    nodes[n].copy_gen = copy_gen; nodes[n].copy_to = (*counter)++;
+    int32_t k = nodes[n].narcs;
+    enc[nenc++] = nodes[n].type; enc[nenc++] = k;
+    if (!k) return 0;
+    Arc local[64], *arcs = k <= 64 ? local : malloc(k * sizeof(Arc));
+    memcpy(arcs, pool + nodes[n].off, k * sizeof(Arc));
+    for (int32_t i = 1; i < k; i++) {                  /* insertion sort by feature rank */
+        Arc a = arcs[i]; int32_t j = i - 1;
+        while (j >= 0 && rank_of(arcs[j].feat) > rank_of(a.feat)) { arcs[j + 1] = arcs[j]; j--; }
+        arcs[j + 1] = a;
+    }
+    int rc = 0;
+    for (int32_t i = 0; i < k && rc == 0; i++) {
+        if (grow((void **)&enc, &enccap, nenc + 1, sizeof(int32_t)) < 0) { rc = -1; break; }
+        enc[nenc++] = arcs[i].feat;
+        rc = encode_node(arcs[i].val, counter);
+    }
+    if (arcs != local) free(arcs);
+    return rc;
+}
+
+static PyObject *py_set_feature_ranks(PyObject *self, PyObject *args) {
+    PyObject *lst; if (!PyArg_ParseTuple(args, "O", &lst)) return NULL;
+    Py_ssize_t k = PySequence_Size(lst);
+    free(feature_rank); feature_rank = malloc((k ? k : 1) * sizeof(int32_t)); nranks = (int32_t)k;
+    for (Py_ssize_t i = 0; i < k; i++) {
+        PyObject *x = PySequence_GetItem(lst, i); feature_rank[i] = (int32_t)PyLong_AsLong(x); Py_DECREF(x);
+    }
+    if (PyErr_Occurred()) return NULL;
+    Py_RETURN_NONE;
+}
+
+/* encode(node) -> bytes, or a failure tuple if expanding fails */
+static PyObject *py_encode(PyObject *self, PyObject *args) {
+    int n; if (!PyArg_ParseTuple(args, "i", &n)) return NULL;
+    start_path(NULL);
+    copy_gen++;
+    if (expand_all(n) < 0) return failure_or_error();
+    copy_gen++;
+    nenc = 0; int32_t counter = 0;
+    if (encode_node(n, &counter) < 0) return NULL;
+    return PyBytes_FromStringAndSize((const char *)enc, nenc * sizeof(int32_t));
+}
+
+/* set_type(node, type): change a node's type without trailing (for fresh copies only) */
+static PyObject *py_set_type(PyObject *self, PyObject *args) {
+    int n, t; if (!PyArg_ParseTuple(args, "ii", &n, &t)) return NULL;
+    nodes[deref(n)].type = t;
+    Py_RETURN_NONE;
+}
+
 /* ---- Python interface ---- */
 static PyObject *failure_or_error(void) {
     if (fail_kind == 3 || PyErr_Occurred()) return NULL;
@@ -425,6 +503,9 @@ static PyMethodDef methods[] = {
     {"forget", py_forget, METH_VARARGS, NULL},
     {"reset", py_reset, METH_NOARGS, NULL},
     {"stats", py_stats, METH_NOARGS, NULL},
+    {"set_feature_ranks", py_set_feature_ranks, METH_VARARGS, NULL},
+    {"encode", py_encode, METH_VARARGS, NULL},
+    {"set_type", py_set_type, METH_VARARGS, NULL},
     {NULL, NULL, 0, NULL}
 };
 
