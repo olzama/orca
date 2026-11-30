@@ -1,0 +1,50 @@
+{
+ "dev seed2 off": {
+  "sentences": 2062,
+  "same MRS": 1526,
+  "any analysis": 1922,
+  "accepted at first try": 1540
+ },
+ "news seed2 off": {
+  "sentences": 1000,
+  "same MRS": 606,
+  "any analysis": 907,
+  "accepted at first try": 588
+ },
+ "dev seed2 retry": {
+  "sentences": 2062,
+  "same MRS": 1526,
+  "any analysis": 1935,
+  "accepted at first try": 1545
+ },
+ "news seed2 retry": {
+  "sentences": 1000,
+  "same MRS": 605,
+  "any analysis": 915,
+  "accepted at first try": 591
+ },
+ "dev seed3 off": {
+  "sentences": 2062,
+  "same MRS": 1552,
+  "any analysis": 1943,
+  "accepted at first try": 1525
+ },
+ "news seed3 off": {
+  "sentences": 1000,
+  "same MRS": 620,
+  "any analysis": 905,
+  "accepted at first try": 589
+ },
+ "dev seed3 retry": {
+  "sentences": 2062,
+  "same MRS": 1552,
+  "any analysis": 1956,
+  "accepted at first try": 1529
+ },
+ "news seed3 retry": {
+  "sentences": 1000,
+  "same MRS": 620,
+  "any analysis": 913,
+  "accepted at first try": 591
+ }
+}

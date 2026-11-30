@@ -196,23 +196,37 @@ unchanged.
 
 On mortimer in a separate copy with the current code and grammar (`logs/o121-part1.sh`). Every pair is the same
 tagger with and without `--tag-from-supertagger retry`. Dev and generated sets: same MRS as gold; news: same MRS as
-ACE's first parse. Tables from `compare2.py` (`summary2.json`).
+ACE's first parse. Tables from `compare2.py` (`summary2.json`); seeds 2 and 3 from the reruns below
+(`logs/o121-seed-rerun.sh`).
 
 | tagger, set | same MRS without | same MRS retry | analysis without | analysis retry | same MRS lost |
 |---|---:|---:|---:|---:|---:|
 | headline, dev | 1548 | 1548 | 1935 | 1946 | 0 |
-| seed 2, dev | 1461 | 1461 | 1894 | 1913 | 0 |
-| seed 3, dev | 1560 | 1560 | 1945 | 1958 | 0 |
+| seed 2, dev | 1526 | 1526 | 1922 | 1935 | 0 |
+| seed 3, dev | 1552 | 1552 | 1943 | 1956 | 0 |
 | headline, generated pilot | 1289 | 1289 | 1796 | 1811 | 0 |
 | headline, generated round 2 | 1453 | 1453 | 2066 | 2114 | 0 |
 | headline, generated round 3 | 1328 | 1328 | 1697 | 1718 | 0 |
 | headline, news | 615 | 614 | 905 | 915 | 1 |
-| seed 2, news | 475 | 476 | 840 | 855 | 0 |
+| seed 2, news | 606 | 605 | 907 | 915 | 1 |
+| seed 3, news | 620 | 620 | 905 | 913 | 0 |
 
-**Verdict: better, on every tagger and set.** Retry gives more sentences an analysis on all eight runs and never
-loses a gold match. The one news sentence that changed is *mating*, read as *mate* in one run and *mat* in the
-other; both readings were accepted at first try with the same lexical type. That is a choice between two entries
-that differs from one process to the next, unrelated to retry. **Proposal: make retry the default** (decided
+The first runs of seeds 2 and 3 on mortimer used wrong model copies. Mortimer's seed 2 lacked the `"forms":
+"surface"` flag in `labels.json` that kesha's copy has, so Orca gave the tagger normalized forms; it reached only
+1461 on dev. Mortimer's seed 3 was the unfinished training run, stopped in epoch 6 (the model is epoch 5's); kesha
+has the finished model, which the roadmap's seed figures use. Six more mortimer copies lacked the flag
+(`tagger-2025bothgen12surf-debertav3large`, `-bothsurf-xlmrlarge`, `-surf-bertbase`, `-surf-debertav3large`,
+`-surf-robertalarge`, `-surf-xlmrlarge`). The flag is now added to all seven (the old files are kept as
+`labels.json.no-forms-flag`), mortimer's seed 3 is kesha's (the unfinished one is kept as
+`model.pt.unfinished-epoch5`), and both seeds were rerun. With the local ERG the three seeds give 1548, 1526 and
+1552 on dev: the spread of about 26 holds.
+
+**Verdict: better, on every tagger and set.** Retry gives more sentences an analysis on all nine runs and never
+loses a gold match. The news sentence that changed (twice) is *mating*, read as *mate* in one run and *mat* in the
+other; both readings were accepted at first try with the same lexical type. Without retry, two fresh processes
+already give *mate* once and *mat* once, and with a fixed `PYTHONHASHSEED` the choice is always the same. So the
+choice between the two entries follows Python's per-process string hashing (a set's order somewhere in entry
+lookup), unrelated to retry. **Proposal: make retry the default** (decided
 already for the next planned rerun).
 
 ## Step 2: POS tags from the supertagger
@@ -274,8 +288,8 @@ parses. Oracle: the tags derived from the gold lexical types instead of the pred
 | oracle, consistent | 2045 | 1763 |
 | oracle, full | 2045 | 1761 |
 
-On news, ACE parses 951 sentences with consistent tags (950 with TnT's), and its first reading equals the one with
-TnT's tags in 928 of 1,000 (925 with full).
+On news, ACE parses 951 sentences with consistent tags (950 with TnT's). Its first reading changes in 21 sentences;
+2 more get an analysis and 1 loses its analysis.
 
 ### Verdict
 
@@ -288,11 +302,28 @@ adjectives in gold (TnT: JJ), and so are *predictor*, *logit*, *probit*, *heron*
 gold comparison cannot reward a better tagger. The oracle, which uses the gold types, loses almost nothing (1763
 and 1761 against 1765), because it gives back the gold tree's own word classes.
 
-So whether the derived tags are better can only be measured without gold. That needs a judge or an eye check on the
-news sentences whose reading changed: 72 for ACE and 13 for Orca. **Recommendation:** keep `--pos-tags` as an
-option, off by default; keep retry as the default. Before turning the tags on anywhere, check the changed news
-readings by eye or with the judge. If they hold up, the same tags can go into chart mode and the ACE baseline
-through YY input, with no ACE patch; the YY path is verified above.
+So whether the derived tags are better can only be measured without gold.
+
+### The judge on news
+
+The news sentences whose first reading changes with consistent tags, as pairs: the reading with the derived tags
+against the reading with TnT's tags, judged by `scripts/adjudicate.py` with its defaults (facts each reading has
+and the other lacks, random A/B order, the same model). The items come from `judge_prep.py`; items, calls and
+scores are in `step2/judge-ace-news/` and `step2/judge-orca-news/`.
+
+| parser | pairs | derived tags right | TnT's tags right | both | neither | not judged: analysis only with derived / only with TnT's |
+|---|---:|---:|---:|---:|---:|---|
+| ACE (YY input) | 21 | 12 | 4 | 3 | 2 | 2 / 1 |
+| Orca (replay) | 10 | 4 | 1 | 4 | 1 | 9 / 0 |
+
+**Verdict: better on raw text.** Where exactly one side is right, the judge picks the reading with the derived tags
+16 times and the one with TnT's tags 5 times, over both parsers. Orca also gives 9 more sentences an analysis. The
+counts are small. The judge repeats its own verdict on an identical pair about 87% of the time (O119's reruns), and
+it agreed with a person in about two thirds of dev cases (roadmap O120). So this is evidence, not proof.
+
+**Recommendation:** keep retry as the default. Use the derived tags for raw text: news, silver data, and chart mode
+and the ACE baseline through YY input (verified above, no ACE patch). Keep TnT's tags for comparisons with Redwoods
+gold, which follows TnT. `--pos-tags` stays off by default until that split is decided.
 
 ## Files
 
@@ -304,4 +335,6 @@ through YY input, with no ACE patch; the YY path is verified above.
 - Step 2 and the retry check: `logs/o121-part1.sh`, `logs/o121-part2.sh` (mortimer, `~/orca-o121`);
   `compare2.py` → `summary2.json`; `native_identity.py` → `step2/identity-*.log`; `pos_changes.py` (which tags change);
   `scripts/pos_from_supertagger.py` (table, predict, yy, ace, score) → `step2/score-*.json`, `step2/yy-*.log`.
+  `judge_prep.py` → `step2/judge-{ace,orca}-news/` (items, calls, score); `seed_reruns.py` → `seed-reruns.json`
+  (`logs/o121-seed-rerun.sh`).
   Run outputs stay on mortimer in `~/orca-o121/runs/` and `~/orca-o121/analysis/corpus-modes-unseen/`.
