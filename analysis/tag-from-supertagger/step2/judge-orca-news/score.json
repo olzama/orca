@@ -1,0 +1,22 @@
+{
+ "verdicts": {
+  "orca": 4,
+  "both": 4,
+  "reference": 1,
+  "neither": 1
+ },
+ "calls": 2,
+ "cost_usd": 0.07,
+ "by_id": {
+  "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49434": "orca",
+  "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37585": "orca",
+  "news-NYT-2025-human__NYT-2025-human-042/22055": "orca",
+  "news-NYT-2025-human__NYT-2025-human-042/22108": "both",
+  "news-NYT-2025-human__NYT-2025-human-042/22241": "both",
+  "news-NYT-2025-human__NYT-2025-human-044/22969": "reference",
+  "news-NYT-2025-human__NYT-2025-human-044/22971": "both",
+  "news-NYT-2025-human__NYT-2025-human-044/23214": "neither",
+  "news-NYT-2025-human__NYT-2025-human-046/24033": "orca",
+  "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33468": "both"
+ }
+}

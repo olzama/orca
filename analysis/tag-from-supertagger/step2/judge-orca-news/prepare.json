@@ -1,0 +1,6 @@
+{
+ "analysis only with derived tags": 9,
+ "to judge": 10,
+ "orca side": "reading with POS tags derived from the supertagger (consistent)",
+ "reference side": "reading with TnT's tags"
+}
