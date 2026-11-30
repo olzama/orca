@@ -1,0 +1,33 @@
+# O118 dependent-licensed mass nouns: suite. "+" = should parse with a count use of the noun, "-" = should not
+# (as count; a mass analysis of the same string may exist), "=" = control (mass use, should keep parsing).
++	The discussions highlighted a renewed vigor.
++	The holiday season has brought an unusual calm.
++	It marks a significant evolution in tactics.
++	It may spark a nostalgia for the traditional lexicon.
++	This reflects a broader economic optimism.
++	The migrants are left in a precarious legal limbo.
++	He showed a deep distrust of experts.
++	They felt a vigor that surprised everyone.
++	The film has a dreamlike quiet.
++	She spoke with a quiet resolve.
++	The salad runs on a smoky allure.
++	There was a sudden darkness.
++	He has a natural gravity.
++	The town has a rich heritage.
++	The city has a distinctive ambiance.
++	Europe fears an abandonment of NATO.
++	The book shows a remarkable interplay of voices.
++	We saw a brief convergence of interests.
+-	The discussions highlighted a vigor.
+-	This reflects an optimism.
+-	He showed a distrust.
+-	She spoke with a resolve.
+-	The town has a heritage.
+-	Optimisms grew.
+-	The renewed vigors surprised us.
+-	Every renewed vigor surprised us.
+=	The discussions highlighted renewed vigor.
+=	Optimism grew.
+=	The renewed vigor surprised us.
+=	His optimism faded.
+=	They showed great resolve.

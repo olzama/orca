@@ -1,0 +1,346 @@
+{
+ "base": [
+  {
+   "mark": "+",
+   "sentence": "As the night wore on, discussions about the implications of this decision on university policies continued to echo through the halls, highlighting a renewed vigor in the defense of open discourse.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "There is no shortage of controversy on cable news networks, but on Fox News, the holiday season has brought an unusual calm.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "This quote underscores how drones have become integral to both offensive and defensive strategies, marking a significant evolution in modern warfare tactics.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "When I asked him to fix it, he made it even worse, turning my hair a deep mahogany instead of the golden copper I requested.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "Asparagus runs on a smoky allure in this unique salad that captures the vegetable's sultry side.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "For the second time, the killing of George Floyd by a police officer has brought about a breakage between President Trump and the American military's most senior leader.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "For others, it may spark a nostalgia for the traditional lexicon while simultaneously embracing the inevitable change.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "What many have deemed an architectural impossibility has been achieved by Ricardo Scofidio, a visionary designer who has spent his career pushing the boundaries of urban planning and design.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "This hiring binge reflects a broader economic optimism and the need for diverse talent pools across various industries.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "Critics argue that the current approach fails to meet international legal standards, potentially leaving thousands of vulnerable migrants in a precarious legal limbo.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The Trump administration's recent decisions on trade and alliances have left many Europeans feeling betrayed, with officials in Paris and Berlin expressing deep disappointment over what they perceive as a shift towards unilateralism and a disregard for transatlantic cooperation.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The move is seen as a dramatic reversal of U.S. policy and has sparked widespread criticism across Europe, where leaders are grappling with how to respond to what they perceive as an abandonment by a longtime ally.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  }
+ ],
+ "counts": [
+  {
+   "mark": "+",
+   "sentence": "As the night wore on, discussions about the implications of this decision on university policies continued to echo through the halls, highlighting a renewed vigor in the defense of open discourse.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "There is no shortage of controversy on cable news networks, but on Fox News, the holiday season has brought an unusual calm.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "This quote underscores how drones have become integral to both offensive and defensive strategies, marking a significant evolution in modern warfare tactics.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "When I asked him to fix it, he made it even worse, turning my hair a deep mahogany instead of the golden copper I requested.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "Asparagus runs on a smoky allure in this unique salad that captures the vegetable's sultry side.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "For the second time, the killing of George Floyd by a police officer has brought about a breakage between President Trump and the American military's most senior leader.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "For others, it may spark a nostalgia for the traditional lexicon while simultaneously embracing the inevitable change.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "What many have deemed an architectural impossibility has been achieved by Ricardo Scofidio, a visionary designer who has spent his career pushing the boundaries of urban planning and design.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "This hiring binge reflects a broader economic optimism and the need for diverse talent pools across various industries.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "Critics argue that the current approach fails to meet international legal standards, potentially leaving thousands of vulnerable migrants in a precarious legal limbo.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The Trump administration's recent decisions on trade and alliances have left many Europeans feeling betrayed, with officials in Paris and Berlin expressing deep disappointment over what they perceive as a shift towards unilateralism and a disregard for transatlantic cooperation.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The move is seen as a dramatic reversal of U.S. policy and has sparked widespread criticism across Europe, where leaders are grappling with how to respond to what they perceive as an abandonment by a longtime ally.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  }
+ ],
+ "V1": [
+  {
+   "mark": "+",
+   "sentence": "As the night wore on, discussions about the implications of this decision on university policies continued to echo through the halls, highlighting a renewed vigor in the defense of open discourse.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "There is no shortage of controversy on cable news networks, but on Fox News, the holiday season has brought an unusual calm.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "This quote underscores how drones have become integral to both offensive and defensive strategies, marking a significant evolution in modern warfare tactics.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "When I asked him to fix it, he made it even worse, turning my hair a deep mahogany instead of the golden copper I requested.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "Asparagus runs on a smoky allure in this unique salad that captures the vegetable's sultry side.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "For the second time, the killing of George Floyd by a police officer has brought about a breakage between President Trump and the American military's most senior leader.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "For others, it may spark a nostalgia for the traditional lexicon while simultaneously embracing the inevitable change.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "What many have deemed an architectural impossibility has been achieved by Ricardo Scofidio, a visionary designer who has spent his career pushing the boundaries of urban planning and design.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "This hiring binge reflects a broader economic optimism and the need for diverse talent pools across various industries.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "Critics argue that the current approach fails to meet international legal standards, potentially leaving thousands of vulnerable migrants in a precarious legal limbo.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The Trump administration's recent decisions on trade and alliances have left many Europeans feeling betrayed, with officials in Paris and Berlin expressing deep disappointment over what they perceive as a shift towards unilateralism and a disregard for transatlantic cooperation.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The move is seen as a dramatic reversal of U.S. policy and has sparked widespread criticism across Europe, where leaders are grappling with how to respond to what they perceive as an abandonment by a longtime ally.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  }
+ ],
+ "V2": [
+  {
+   "mark": "+",
+   "sentence": "As the night wore on, discussions about the implications of this decision on university policies continued to echo through the halls, highlighting a renewed vigor in the defense of open discourse.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "There is no shortage of controversy on cable news networks, but on Fox News, the holiday season has brought an unusual calm.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "This quote underscores how drones have become integral to both offensive and defensive strategies, marking a significant evolution in modern warfare tactics.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "When I asked him to fix it, he made it even worse, turning my hair a deep mahogany instead of the golden copper I requested.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "Asparagus runs on a smoky allure in this unique salad that captures the vegetable's sultry side.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "For the second time, the killing of George Floyd by a police officer has brought about a breakage between President Trump and the American military's most senior leader.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "For others, it may spark a nostalgia for the traditional lexicon while simultaneously embracing the inevitable change.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "What many have deemed an architectural impossibility has been achieved by Ricardo Scofidio, a visionary designer who has spent his career pushing the boundaries of urban planning and design.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "This hiring binge reflects a broader economic optimism and the need for diverse talent pools across various industries.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "Critics argue that the current approach fails to meet international legal standards, potentially leaving thousands of vulnerable migrants in a precarious legal limbo.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The Trump administration's recent decisions on trade and alliances have left many Europeans feeling betrayed, with officials in Paris and Berlin expressing deep disappointment over what they perceive as a shift towards unilateralism and a disregard for transatlantic cooperation.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The move is seen as a dramatic reversal of U.S. policy and has sparked widespread criticism across Europe, where leaders are grappling with how to respond to what they perceive as an abandonment by a longtime ally.",
+   "readings": 100,
+   "any new entry": true,
+   "first uses new entry": true
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "base": [
+  {
+   "mark": "+",
+   "sentence": "The discussions highlighted a renewed vigor.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The holiday season has brought an unusual calm.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "It marks a significant evolution in tactics.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "It may spark a nostalgia for the traditional lexicon.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "This reflects a broader economic optimism.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The migrants are left in a precarious legal limbo.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "He showed a deep distrust of experts.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "They felt a vigor that surprised everyone.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The film has a dreamlike quiet.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "She spoke with a quiet resolve.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The salad runs on a smoky allure.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "There was a sudden darkness.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "He has a natural gravity.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The town has a rich heritage.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The city has a distinctive ambiance.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "Europe fears an abandonment of NATO.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "The book shows a remarkable interplay of voices.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "+",
+   "sentence": "We saw a brief convergence of interests.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "The discussions highlighted a vigor.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "This reflects an optimism.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "He showed a distrust.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "She spoke with a resolve.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "The town has a heritage.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "Optimisms grew.",
+   "readings": 2,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "The renewed vigors surprised us.",
+   "readings": 2,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "Every renewed vigor surprised us.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "The discussions highlighted renewed vigor.",
+   "readings": 9,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "Optimism grew.",
+   "readings": 2,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "The renewed vigor surprised us.",
+   "readings": 2,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "His optimism faded.",
+   "readings": 2,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "They showed great resolve.",
+   "readings": 16,
+   "any new entry": false,
+   "first uses new entry": false
+  }
+ ],
+ "V1": [
+  {
+   "mark": "+",
+   "sentence": "The discussions highlighted a renewed vigor.",
+   "readings": 10,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The holiday season has brought an unusual calm.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "It marks a significant evolution in tactics.",
+   "readings": 6,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "It may spark a nostalgia for the traditional lexicon.",
+   "readings": 4,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "This reflects a broader economic optimism.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The migrants are left in a precarious legal limbo.",
+   "readings": 11,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "He showed a deep distrust of experts.",
+   "readings": 4,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "They felt a vigor that surprised everyone.",
+   "readings": 22,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The film has a dreamlike quiet.",
+   "readings": 1,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "She spoke with a quiet resolve.",
+   "readings": 8,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The salad runs on a smoky allure.",
+   "readings": 5,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "There was a sudden darkness.",
+   "readings": 3,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "He has a natural gravity.",
+   "readings": 1,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The town has a rich heritage.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The city has a distinctive ambiance.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "Europe fears an abandonment of NATO.",
+   "readings": 11,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The book shows a remarkable interplay of voices.",
+   "readings": 7,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "We saw a brief convergence of interests.",
+   "readings": 20,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "-",
+   "sentence": "The discussions highlighted a vigor.",
+   "readings": 5,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "-",
+   "sentence": "This reflects an optimism.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "-",
+   "sentence": "He showed a distrust.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "-",
+   "sentence": "She spoke with a resolve.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "-",
+   "sentence": "The town has a heritage.",
+   "readings": 1,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "-",
+   "sentence": "Optimisms grew.",
+   "readings": 3,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "-",
+   "sentence": "The renewed vigors surprised us.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "-",
+   "sentence": "Every renewed vigor surprised us.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "=",
+   "sentence": "The discussions highlighted renewed vigor.",
+   "readings": 11,
+   "any new entry": true,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "Optimism grew.",
+   "readings": 2,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "The renewed vigor surprised us.",
+   "readings": 4,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "=",
+   "sentence": "His optimism faded.",
+   "readings": 4,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "=",
+   "sentence": "They showed great resolve.",
+   "readings": 16,
+   "any new entry": false,
+   "first uses new entry": false
+  }
+ ],
+ "V2": [
+  {
+   "mark": "+",
+   "sentence": "The discussions highlighted a renewed vigor.",
+   "readings": 10,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The holiday season has brought an unusual calm.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "It marks a significant evolution in tactics.",
+   "readings": 6,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "It may spark a nostalgia for the traditional lexicon.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "This reflects a broader economic optimism.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The migrants are left in a precarious legal limbo.",
+   "readings": 11,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "He showed a deep distrust of experts.",
+   "readings": 4,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "They felt a vigor that surprised everyone.",
+   "readings": 8,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The film has a dreamlike quiet.",
+   "readings": 1,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "She spoke with a quiet resolve.",
+   "readings": 6,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The salad runs on a smoky allure.",
+   "readings": 5,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "There was a sudden darkness.",
+   "readings": 3,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "He has a natural gravity.",
+   "readings": 1,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The town has a rich heritage.",
+   "readings": 1,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The city has a distinctive ambiance.",
+   "readings": 2,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "Europe fears an abandonment of NATO.",
+   "readings": 8,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "The book shows a remarkable interplay of voices.",
+   "readings": 7,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "+",
+   "sentence": "We saw a brief convergence of interests.",
+   "readings": 20,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "-",
+   "sentence": "The discussions highlighted a vigor.",
+   "readings": 1,
+   "any new entry": true,
+   "first uses new entry": true
+  },
+  {
+   "mark": "-",
+   "sentence": "This reflects an optimism.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "He showed a distrust.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "She spoke with a resolve.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "The town has a heritage.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "Optimisms grew.",
+   "readings": 2,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "The renewed vigors surprised us.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "-",
+   "sentence": "Every renewed vigor surprised us.",
+   "readings": 0,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "The discussions highlighted renewed vigor.",
+   "readings": 9,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "Optimism grew.",
+   "readings": 2,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "The renewed vigor surprised us.",
+   "readings": 2,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "His optimism faded.",
+   "readings": 2,
+   "any new entry": false,
+   "first uses new entry": false
+  },
+  {
+   "mark": "=",
+   "sentence": "They showed great resolve.",
+   "readings": 16,
+   "any new entry": false,
+   "first uses new entry": false
+  }
+ ]
+}

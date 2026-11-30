@@ -1,0 +1,15 @@
+{
+ "items": 1,
+ "with gold": 0,
+ "base = gold": 0,
+ "new = gold": 0,
+ "rows": [
+  {
+   "id": "wsj23/22386008",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "Some evinced an optimism that had been rewarded when they didn't flee the market in 1987."
+  }
+ ]
+}

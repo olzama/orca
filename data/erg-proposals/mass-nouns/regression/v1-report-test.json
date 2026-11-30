@@ -1,0 +1,312 @@
+{
+ "summary": {
+  "items": 9881,
+  "parsed base": 9390,
+  "parsed new": 9391,
+  "lost (parsed by base only)": [],
+  "gained (parsed by new only)": [
+   "wsj23/22386008"
+  ],
+  "first MRS changed (both parsed)": [
+   "cb/2290",
+   "cb/5730",
+   "cb/6430",
+   "cb/6870",
+   "rondane/3300234",
+   "rondane/3300635",
+   "ws213/1000007802130",
+   "ws213/1000008300500",
+   "wsj23/22308033",
+   "wsj23/22348015"
+  ],
+  "time base s": 13013.9,
+  "time new s": 13037.6,
+  "resource failures base": 340,
+  "resource failures new": 340,
+  "new rule in best reading": []
+ },
+ "motivating": [
+  {
+   "id": "ecpa/2214708",
+   "sentence": "i'd love a laptop with a 17 in screen.",
+   "readings before": 0,
+   "readings after": 0,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2260208",
+   "sentence": "I want to get a 17\" monitor, probably a ViewSonic.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2273108",
+   "sentence": "Have any notebooks with a 12 \" screen for under $700.00?",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2224708",
+   "sentence": "I'm looking for a Toshiba 12345 laptop with DVD drive, 17\" monitor, and 20 gig or bigger disk drive.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "ecpa/2237908",
+   "sentence": "I need a laptop with a couple gigs of storage and space for 512K of memory.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "ecpa/2301608",
+   "sentence": "I would appreciate if you could inform me as soon as the new Nikon digital camera with 5 megapixel is available.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-pilot1/1561",
+   "sentence": "Hi team, just a quick heads-up that the Salesforce migration has been postponed until Monday.",
+   "readings before": 0,
+   "readings after": 0,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/1501",
+   "sentence": "Is the sauce vegan or merely vegetarian?",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-round2/409",
+   "sentence": "He sat by the loch, sipping a dram of Laphroaig and watching the gloaming settle.",
+   "readings before": 0,
+   "readings after": 0,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/189",
+   "sentence": "Revelers douse one another with colored powder.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "ecpa/2242408",
+   "sentence": "You advertize computers on your website.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/289",
+   "sentence": "This quarter, our team will migrate the legacy monolith to microservices.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-round3/597",
+   "sentence": "Analysts now consider it likely that the two companies will merge.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-pilot1/1837",
+   "sentence": "Anyone who has lived in Chicago in January knows that the wind off the lake is cruel to the unprepared.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "ecpa/2219409",
+   "sentence": "This got bust, so I got a Panasonic model instead.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "ecpa/2205908",
+   "sentence": "What is the top of line digital camera that you sell?",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": true
+  },
+  {
+   "id": "gen-pilot1/1523",
+   "sentence": "He swaddled the baby in a soft muslin.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-pilot1/1589",
+   "sentence": "She ordered an ultrasound and a full bloodwork panel.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  },
+  {
+   "id": "gen-round2/1959",
+   "sentence": "By 1960 the mill was producing specialty steels for bridges.",
+   "readings before": 1,
+   "readings after": 1,
+   "uses a proposal": false
+  }
+ ],
+ "dev regression": {
+  "n": 9881,
+  "same readings and first MRS": 9870,
+  "changed": [
+   {
+    "id": "ws213/1000008300500",
+    "sentence": "For example, the ⌊>statistical significance>⌋ of a trend in the data, which measures the extent to which the trend could be caused by random variation in the sample, may not agree with one's intuitive sense of its significance.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300234",
+    "sentence": "The country works to protect its heritage.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "ws213/1000007802130",
+    "sentence": "An amusing example of the significance of intonation in Spanish is the phrase ⌊/⌊λ¿Cómo \"cómo como\"?¦es¦¿Cómo \"cómo como\"?¦Langλ⌋",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22348015",
+    "sentence": "For example, the delay in selling People's Heritage Savings, Salina, Kan., with $1.7 billion in assets, has forced the RTC to consider selling off the thrift branch-by-branch, instead of as a whole institution.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/6870",
+    "sentence": "And it's not so much the open-source side of the balance (the longevity of Emacs, or Linus Torvalds's ability to mobilize hordes of developers with talk of ``world domination'') that makes it tough.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/6430",
+    "sentence": "No closed-source editor has ever matched this longevity record.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/2290",
+    "sentence": "In contrast to the cathedral-building style of the Emacs C core and most other GNU tools, the evolution of the Lisp code pool was fluid and very user-driven.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "cb/5730",
+    "sentence": "The interesting point, the point that the histories of Linux and fetchmail seem to demand we focus on, is the next stage—the evolution of software in the presence of a large and active community of users and co-developers.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22386008",
+    "sentence": "Some evinced an optimism that had been rewarded when they didn't flee the market in 1987.",
+    "readings": [
+     0,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "wsj23/22308033",
+    "sentence": "He added that the company miscalculated the union's resolve and the workers' disgust with being forced to work many hours overtime.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   },
+   {
+    "id": "rondane/3300635",
+    "sentence": "Enjoy the ambiance of one of Fjord Norway's most renowned hotels, your base for two nights.",
+    "readings": [
+     1,
+     1
+    ],
+    "first MRS same": false,
+    "errors": [
+     null,
+     null
+    ]
+   }
+  ]
+ }
+}
