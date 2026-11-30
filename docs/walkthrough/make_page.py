@@ -25,7 +25,6 @@ SPS = RAW['sentences per second']
 RAW_WITH = RAW['counts']['with MRS']
 ORACLE = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothsurf-bert-rawtext-o119.json'))     # BERT-base, forms as typed, current parser
 BEST_KEY, BEST_NAME = 'debertav3large', 'DeBERTa-v3 large tagger, all data'
-BEST_RUN = 'quiet2-replay'   # judge verdicts: same outputs as the quiet4 run below
 BEST = json.load(open(f'{ORCA}/analysis/mrs/dev-modes-speed-quiet4-replay.json'))
 ACE_RETRIES = json.load(open(f'{ORCA}/analysis/orca-ace/ace-retries-o119.json'))
 CORES = json.load(open(f'{ORCA}/analysis/mrs/dev-o76-cores.json'))
@@ -33,14 +32,16 @@ _TIMED = json.load(open(f'{ORCA}/analysis/mrs/dev-retime-o114-plain.json'))   # 
 BEST['sentences per second'], BEST['seconds by step'] = _TIMED['sentences per second'], _TIMED['seconds by step']
 BEST_PROPS = f'{ORCA}/analysis/mrs/dev-quiet4-replay-properties.json'
 BEST_ICONS = f'{ORCA}/analysis/mrs/dev-quiet4-replay-icons.json'
-BEST_JUDGE = f'{ORCA}/analysis/adjudicate/dev-{BEST_RUN}/score.json'
+BEST_JUDGE = f'{ORCA}/analysis/adjudicate/dev-quiet4-replay-o119/score.json'   # judged afresh on the local-ERG run
+# The person's check of the judge (judge-check*) sampled from the first judging of these same readings; its table keeps those denominators.
+CHECKED_JUDGE = {'orca': f'{ORCA}/analysis/adjudicate/dev-quiet2-replay/score.json', 'ace': f'{ORCA}/analysis/adjudicate/dev-ace/score.json'}
 MODES_SPEED = f'{ORCA}/analysis/mrs/dev-modes-speed-o119.json'   # quiet4 accuracy (local ERG), plain-run speeds (O114)
 ROUTE = f'{ORCA}/analysis/ace-fallback/route-quiet4.json'
 EDM_CUR = f'{ORCA}/analysis/edm/dev-quiet4.json'
 BERT_CUR = f'{ORCA}/analysis/mrs/dev-2025bothsurf-bert-rawtext-o119.json'   # BERT-base with the current defaults
 # Hausa: Orca's MRS against ACE's on the 357 parses of rounds 1-2 (commit 03fc7ea): same without properties, with properties and ICONS
 HAUSA_MRS = (357, 343, 343)
-ACE_JUDGE = f'{ORCA}/analysis/adjudicate/dev-ace/score.json'
+ACE_JUDGE = f'{ORCA}/analysis/adjudicate/dev-ace-o119/score.json'
 RAW_HALF = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothhalfsurf-rawtext-o119.json'))
 METRICS = json.load(open(f'{ORCA}/data/models/tagger-2025bothsurf-debertav3large/metrics.json'))   # the best tagger
 LABELS = json.load(open(f'{ORCA}/data/models/tagger-2025bothsurf-debertav3large/labels.json'))
@@ -673,7 +674,7 @@ def exp_generated():
             + [row('&nbsp;&nbsp;' + k.replace('-', ' ').capitalize().replace('Pp ', 'PP '), cnt[k]) for k in order])
     t = table([('Generated sentences', ''), ('Sentences', 'n'), ('Same meaning as ACE\'s parse', 'n'), ('Right according to the LLM judge', 'n hl'),
                ('Any analysis', 'n')], rows)
-    vd = load(BEST_JUDGE) or load(f'{ORCA}/analysis/adjudicate/dev-bothsurf-{BEST_KEY}-normlocate/score.json')   # the previous run's verdicts while the current one is judged
+    vd = load(BEST_JUDGE)
     def jrow(name, v):
         n = sum(v.values())
         return (f'<tr><td>{name}</td>' + td(f'{n:,}') + td(pct(v['orca'], n), True) + td(pct(v['reference'], n), True)
@@ -683,12 +684,16 @@ def exp_generated():
     t2 = '' if not verdicts else table([('Sentences where Orca and the reference mean different things', ''), ('Sentences', 'n'), ('Orca\'s reading is right', 'n hl'),
                 ('The reference is right', 'n hl'), ('Both are acceptable', 'n'), ('Neither is right', 'n')], rows,
                group=[('', 2), ('The judge says', 4)])
-    cost = sum(v['cost_usd'] for v in verdicts.values()) + vd['cost_usd']
+    # the o119 generated-sentence runs reused verdicts for unchanged readings, so their cost_usd counts new calls only:
+    # report the cost of the full first judging of the same sets
+    cost = sum((load(f'{ORCA}/analysis/adjudicate/gen-{r}-{BEST_KEY}-current/score.json') or {}).get('cost_usd', 0) for r, _ in GEN_ROUNDS) \
+        + (load(CHECKED_JUDGE['orca']) or {}).get('cost_usd', 0)
     sizes = '; '.join(f'{l}: {a:,} written, {b:,} parsed by ACE and replayable' for l, (a, b) in info.items())
     body = (t + notes('Claude Sonnet wrote the sentences. Round 1: ten phenomena; round 2: the seven hardest; round 3: agreement, control against raising, four of the hardest.',
                       f'Kept if ACE parses them and Orca can replay the parse. Orca: {BEST_NAME}, from raw text; reference: ACE\'s unchecked first parse.',
                       *([] if verdicts else ['The judge is being rerun on the current parser\'s readings, which differ from the judged ones on a few percent of the sentences.']))
-            + (t2 + notes(f'Claude Opus sees the two readings in random order, each by what the other lacks (${cost:.2f} in all).',
+            + (t2 + notes(f'Claude Opus sees the two readings in random order, each by what the other lacks (about ${cost:.2f} for a full judging).',
+                          'Verdicts for readings that did not change since the first judging were reused; the cost is that of the first full judging.',
                           'On generated text ACE\'s first parse is a weak reference, so training uses the judged reading.') if verdicts else ''))
     GEN12 = {'debertav3large': (BEST, load(BEST_PROPS)),
              'debertav3large-gen12': (load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav3large-gen12-rawtext-o119.json'),
@@ -1222,10 +1227,10 @@ def exp_judge_check():
     if d2:
         rows.append(row('The judge preferred gold', d2['counts'], 154))
     d3 = load(f'{ORCA}/analysis/judge-check3/olga-verdicts.json')
-    oj = load(BEST_JUDGE)
+    oj = load(CHECKED_JUDGE['orca'])   # the judging the person's samples were drawn from
     if d3 and oj:
         cj = d3['counts by judge verdict']
-        rows = ([f'<tr><td colspan="6"><i>ACE: sentences where its first parse differs from gold ({sum(load(ACE_JUDGE)["verdicts"].values())})</i></td></tr>'] + rows
+        rows = ([f'<tr><td colspan="6"><i>ACE: sentences where its first parse differs from gold ({sum(load(CHECKED_JUDGE["ace"])["verdicts"].values())})</i></td></tr>'] + rows
                 + [f'<tr><td colspan="6"><i>Orca: sentences where its reading differs from gold ({sum(oj["verdicts"].values())})</i></td></tr>',
                    row('The judge preferred Orca\'s reading', cj['parser'], oj['verdicts'].get('orca', 0), 'Orca'),
                    row('The judge preferred gold', cj['gold'], oj['verdicts'].get('reference', 0), 'Orca')])
@@ -1294,7 +1299,7 @@ def corrected_table():
     t = table([(f'Redwoods dev ({N:,} sentences)', ''), ('Right, or both readings acceptable', 'n hl'), ('Strictly right', 'n'), ('Same meaning as gold (uncorrected)', 'n')], rows,
               group=[('', 1), ('Corrected for errors in gold', 2), ('', 1)])
     return ('    <h3>Accuracy corrected for errors in gold</h3>\n' + t
-            + notes('Sentences with the same meaning as gold count as right. For the others, the share where the parser\'s reading is actually right comes from a person\'s verdicts on random cases where the LLM judge sided with the parser and where it sided with gold (' + link('judge-check', 'Checking the judge against a person') + '), scaled to all such sentences.',
+            + notes('Sentences with the same meaning as gold count as right. For the others, the share where the parser\'s reading is actually right comes from a person\'s verdicts on random cases where the LLM judge sided with the parser and where it sided with gold (' + link('judge-check', 'Checking the judge against a person') + '), scaled to all such sentences. The samples come from an earlier judging of the same readings; the counts they are scaled to come from the current one.',
                     'In brackets: the range from the uncertainty of the 30-case samples (95%) and from counting the judge\'s unreviewed "both" and "neither" verdicts as all right or all wrong.',
                     ('Each parser\'s correction uses a person\'s verdicts on that parser\'s own disagreements with gold (60 for each, half where the judge sided with the parser, half where it sided with gold). Assumption: a parser that agrees with gold is right.' if g.get('orca own rates') else 'Assumptions: a parser that agrees with gold is right; and, until Orca\'s own disagreements are reviewed, the judge errs on Orca\'s disagreements as it does on ACE\'s.')))
 
