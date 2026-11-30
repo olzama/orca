@@ -118,14 +118,71 @@ def attach_rejections(sents, path, leaf_stoi, tree_stoi):
     return n
 
 
-def unlikelihood(batch, kept, leaf_logits, tree_logits):
+def read_raw_rejections(path, leaf_stoi, tree_stoi):
+    """Raw-text sentences with labels the grammar rejected (scripts/rawtext_rejections.py negatives).
+    They have no gold: s['nogold'] keeps them out of the cross-entropy; s['rawrej'] holds
+    (kind, position, rejected label id) and s['rawfix'] (kind, position, rejected id, replacing id),
+    the label of the accepted derivation there, for --raw-loss pairwise."""
+    stoi, out = {'leaf': leaf_stoi, 'tree': tree_stoi}, []
+    for line in open(path, encoding='utf-8'):
+        r = json.loads(line)
+        n = len(r['forms'])
+        rej, fix = [], []
+        for (kind, j, label), (_, _, good) in zip(r['rejected'], r['replace']):
+            i, g = stoi[kind].get(label), stoi[kind].get(good)
+            if i and j < n:
+                rej.append((kind, j, i))
+                if g:
+                    fix.append((kind, j, i, g))
+        if rej:
+            out.append({'id': r['id'], 'forms': r['forms'], 'leaf': [UNK] * n, 'tree': [UNK] * n,
+                        'nogold': True, 'rawrej': rej, 'rawfix': fix})
+    return out
+
+
+def pairwise(batch, kept, leaf_logits, tree_logits, key='rawfix'):
+    """Sum over rejected labels of -log(p(fix) / (p(fix) + p(rejected))) = softplus(z_rejected - z_fix),
+    where fix is the accepted derivation's label at that word; divided by the words in the batch."""
+    idx = {'leaf': ([], [], []), 'tree': ([], [], [])}
+    off = 0
+    for s, k in zip(batch, kept):
+        for kind, j, i, g in s.get(key, ()):
+            if j < k:
+                idx[kind][0].append(off + j)
+                idx[kind][1].append(i)
+                idx[kind][2].append(g)
+        off += k
+    total = leaf_logits.new_zeros((), dtype=torch.float32)
+    for kind, logits in (('leaf', leaf_logits), ('tree', tree_logits)):
+        rows, bad, good = idx[kind]
+        if rows:
+            z = logits.float()[torch.tensor(rows, device=logits.device)]
+            a = torch.arange(len(rows), device=logits.device)
+            zb = z[a, torch.tensor(bad, device=logits.device)]
+            zg = z[a, torch.tensor(good, device=logits.device)]
+            total = total + nn.functional.softplus(zb - zg).sum()
+    return total / max(off, 1)
+
+
+def gold_ce(batch, kept, leaf_logits, tree_logits, leaf, tree):
+    """Per-word cross-entropy over the words of sentences that have gold (not s['nogold']);
+    zero when the batch has none."""
+    has = torch.tensor([not s.get('nogold') for s, k in zip(batch, kept) for _ in range(k)],
+                       dtype=torch.bool, device=leaf.device)
+    if not has.any():
+        return leaf_logits.new_zeros((), dtype=torch.float32)
+    ce = nn.functional.cross_entropy
+    return ce(leaf_logits.float()[has], leaf[has]) + ce(tree_logits.float()[has], tree[has])
+
+
+def unlikelihood(batch, kept, leaf_logits, tree_logits, key='rej'):
     """Sum over rejected labels of -log(1 - p(label)), divided by the words in the batch
     (so it is on the scale of the per-word cross-entropy). Words are flattened in batch
     order, as collate returns them; words lost to truncation are skipped."""
     idx = {'leaf': ([], []), 'tree': ([], [])}
     off = 0
     for s, k in zip(batch, kept):
-        for kind, j, i in s.get('rej', ()):
+        for kind, j, i in s.get(key, ()):
             if j < k:
                 idx[kind][0].append(off + j)
                 idx[kind][1].append(i)
@@ -313,6 +370,14 @@ def main():
     ap.add_argument('--rejections', help='labels the grammar rejected (scripts/rejections.py merge: data/rejections/train-folds.jsonl); '
                     'adds an unlikelihood term -W log(1 - p(rejected label)) at those words')
     ap.add_argument('--rej-weight', type=float, default=1.0, help='W for --rejections, relative to the per-word cross-entropy')
+    ap.add_argument('--init', help='continue from this tagger (MODEL_DIR): its label vocabulary, encoder and weights')
+    ap.add_argument('--raw-rejections', help='raw-text sentences with labels the grammar rejected (O113 option b; '
+                    'scripts/rawtext_rejections.py negatives): added to training without gold (no cross-entropy), '
+                    'only the --raw-loss term at the rejected labels')
+    ap.add_argument('--raw-loss', choices=('unlikelihood', 'pairwise'), default='unlikelihood',
+                    help='unlikelihood: -log(1 - p(rejected)); pairwise: softplus(z_rejected - z_accepted), '
+                    'toward the label of the accepted derivation')
+    ap.add_argument('--raw-weight', type=float, default=1.0, help='weight of the --raw-loss term')
     args = ap.parse_args()
     random.seed(args.seed)
     torch.manual_seed(args.seed)
@@ -324,6 +389,12 @@ def main():
     test = read(os.path.join(args.data, 'test.jsonl'))
     leaf_itos, leaf_stoi, leaf_counts = vocab(train, 'leaf')
     tree_itos, tree_stoi, _ = vocab(train, 'tree')
+    if args.init:                      # keep the vocabulary the weights were trained with
+        init_meta = json.load(open(os.path.join(args.init, 'labels.json')))
+        leaf_itos, tree_itos = init_meta['leaf'], init_meta['tree']
+        leaf_stoi = {l: i for i, l in enumerate(leaf_itos)}
+        tree_stoi = {l: i for i, l in enumerate(tree_itos)}
+        args.encoder = init_meta['encoder']
     lextype_counts = collections.Counter()
     for l, c in leaf_counts.items():
         lextype_counts[l.split('|')[0]] += c
@@ -339,6 +410,9 @@ def main():
     tok = AutoTokenizer.from_pretrained(args.encoder)
     tok.orca_last_subword = args.last_subword
     model = Tagger(args.encoder, len(leaf_itos), len(tree_itos), lora=args.lora, bilstm=args.bilstm).to(device)
+    if args.init:
+        model.load_state_dict(torch.load(os.path.join(args.init, 'model.pt'), map_location=device), strict=False)
+        print(f'continuing from {args.init}', flush=True)
     if args.grad_checkpointing:
         model.encoder.gradient_checkpointing_enable()
     heads = list(model.leaf.parameters()) + list(model.tree.parameters())
@@ -350,6 +424,11 @@ def main():
     body = [p for p in model.encoder.parameters() if p.requires_grad]
     opt = torch.optim.AdamW([{'params': body, 'lr': args.lr},
                              {'params': heads, 'lr': args.head_lr}], weight_decay=0.01)
+    if args.raw_rejections:
+        raw = read_raw_rejections(args.raw_rejections, leaf_stoi, tree_stoi)
+        print(f'raw-text rejections: {sum(len(s["rawrej"]) for s in raw)} rejected labels on {len(raw)} sentences '
+              f'(no gold), {args.raw_loss}, weight {args.raw_weight}', flush=True)
+        train = train + raw         # mixed into the shuffled batches; the schedule counts them
     steps = args.epochs * math.ceil(len(train) / args.batch)
     warm = int(0.05 * steps)
     sched = torch.optim.lr_scheduler.LambdaLR(
@@ -413,7 +492,13 @@ def main():
             try:
                 with torch.autocast('cuda', dtype=torch.float16, enabled=device.type == 'cuda'):
                     leaf_logits, tree_logits = model(ids, mask, first)
-                    loss = loss_fn(leaf_logits.float(), leaf) + loss_fn(tree_logits.float(), tree)
+                    if args.raw_rejections:
+                        loss = gold_ce(batch, kept, leaf_logits, tree_logits, leaf, tree)
+                        loss = loss + args.raw_weight * (
+                            pairwise(batch, kept, leaf_logits, tree_logits) if args.raw_loss == 'pairwise'
+                            else unlikelihood(batch, kept, leaf_logits, tree_logits, key='rawrej'))
+                    else:
+                        loss = loss_fn(leaf_logits.float(), leaf) + loss_fn(tree_logits.float(), tree)
                     if args.rejections:
                         loss = loss + args.rej_weight * unlikelihood(batch, kept, leaf_logits, tree_logits)
                 opt.zero_grad(set_to_none=True)

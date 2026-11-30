@@ -1,0 +1,43 @@
+{
+ "sentences": {
+  "done": 99,
+  "smallest fix of F: both differing labels (two)": 23,
+  "done: two or more culprits": 51,
+  "done: confirmed (rejected in A, fixes F alone)": 48,
+  "smallest fix of F: the one differing label": 47,
+  "done: exactly one culprit": 48,
+  "smallest fix of F: three or more labels": 28,
+  "smallest fix of F: one of several differing labels": 1,
+  "first accepted": 1
+ },
+ "labels differing between F and A, per sentence": {
+  "2": 24,
+  "1": 47,
+  "4+": 11,
+  "3": 17
+ },
+ "labels (kind, in A, in F)": {
+  "leaf single fixes": 13,
+  "leaf single no": 52,
+  "tree licensed no": 1,
+  "tree single fixes": 35,
+  "tree single no": 94
+ },
+ "culprit kinds": {
+  "tree: node": 64,
+  "tree: attachment+node": 31,
+  "tree: attachment": 29,
+  "leaf: lextype": 28,
+  "leaf: lextype+lexrules": 13,
+  "leaf: unaries": 7,
+  "leaf: lextype+lexrules+unaries": 7,
+  "leaf: lextype+unaries": 5,
+  "tree: <none>": 5,
+  "leaf: lexrules": 3,
+  "leaf: lexrules+unaries": 2
+ },
+ "mean seconds": {
+  "tokens+tag": 6.964,
+  "grammar": 0.542
+ }
+}
