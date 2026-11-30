@@ -1,0 +1,29 @@
+{
+ "items": 3,
+ "with gold": 3,
+ "base = gold": 2,
+ "new = gold": 2,
+ "rows": [
+  {
+   "id": "ws212/1000007201140",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true,
+   "sentence": "In such cases collapsing the data into two categories might not make good sense or may lead to loss in the richness of the data."
+  },
+  {
+   "id": "ws212/1000007600770",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "In ⌊>psychology>⌋, ⌊/⌊>semantic memory>⌋/⌋ is memory for meaning, in other words, the aspect of memory that preserves only the ⌊/gist/⌋, the general significance, of remembered experience, while ⌊>episodic memory>⌋ is memory for the ephemeral details, the individual features, or the unique particulars of experience."
+  },
+  {
+   "id": "ws212/1000007600250",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true,
+   "sentence": "Despite its elegance, ⌊>Montague grammar>⌋ was limited by the context-dependent variability in word sense, and led to several attempts at incorporating context, such as :"
+  }
+ ]
+}

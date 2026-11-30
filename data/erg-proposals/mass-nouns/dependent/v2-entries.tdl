@@ -1,0 +1,191 @@
+;; O118 dependent-licensed mass nouns, variant V2: count entries of n_-_c-indiv_le (a/an + modified N-bar only).
+
+darkness_n2 := n_-_c-indiv_le &
+ [ ORTH < "darkness" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_darkness_n_1_rel",
+            PHON.ONSET con ] ].
+
+significance_n2 := n_-_c-indiv_le &
+ [ ORTH < "significance" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_significance_n_1_rel",
+            PHON.ONSET con ] ].
+
+evolution_n2 := n_-_c-indiv_le &
+ [ ORTH < "evolution" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_evolution_n_1_rel",
+            PHON.ONSET voc ] ].
+
+quiet_n2 := n_-_c-indiv_le &
+ [ ORTH < "quiet" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_quiet_n_1_rel",
+            PHON.ONSET con ] ].
+
+contempt_n2 := n_-_c-indiv_le &
+ [ ORTH < "contempt" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_contempt_n_1_rel",
+            PHON.ONSET con ] ].
+
+heritage_n2 := n_-_c-indiv_le &
+ [ ORTH < "heritage" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_heritage_n_1_rel",
+            PHON.ONSET con ] ].
+
+calm_n2 := n_-_c-indiv_le &
+ [ ORTH < "calm" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_calm_n_1_rel",
+            PHON.ONSET con ] ].
+
+gravity_n2 := n_-_c-indiv_le &
+ [ ORTH < "gravity" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_gravity_n_1_rel",
+            PHON.ONSET con ] ].
+
+zeal_n2 := n_-_c-indiv_le &
+ [ ORTH < "zeal" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_zeal_n_1_rel",
+            PHON.ONSET con ] ].
+
+superiority_n2 := n_-_c-indiv_le &
+ [ ORTH < "superiority" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_superiority_n_1_rel",
+            PHON.ONSET con ] ].
+
+purity_n2 := n_-_c-indiv_le &
+ [ ORTH < "purity" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_purity_n_1_rel",
+            PHON.ONSET con ] ].
+
+brightness_n2 := n_-_c-indiv_le &
+ [ ORTH < "brightness" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_brightness_n_1_rel",
+            PHON.ONSET con ] ].
+
+discontent_n2 := n_-_c-indiv_le &
+ [ ORTH < "discontent" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_discontent_n_1_rel",
+            PHON.ONSET con ] ].
+
+resolve_n2 := n_-_c-indiv_le &
+ [ ORTH < "resolve" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_resolve_n_1_rel",
+            PHON.ONSET con ] ].
+
+endurance_n2 := n_-_c-indiv_le &
+ [ ORTH < "endurance" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_endurance_n_1_rel",
+            PHON.ONSET voc ] ].
+
+stature_n2 := n_-_c-indiv_le &
+ [ ORTH < "stature" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_stature_n_1_rel",
+            PHON.ONSET con ] ].
+
+realism_n2 := n_-_c-indiv_le &
+ [ ORTH < "realism" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_realism_n_1_rel",
+            PHON.ONSET con ] ].
+
+distrust_n2 := n_-_c-indiv_le &
+ [ ORTH < "distrust" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_distrust_n_1_rel",
+            PHON.ONSET con ] ].
+
+abandonment_n2 := n_-_c-indiv_le &
+ [ ORTH < "abandonment" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_abandonment_n_1_rel",
+            PHON.ONSET voc ] ].
+
+richness_n2 := n_-_c-indiv_le &
+ [ ORTH < "richness" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_richness_n_1_rel",
+            PHON.ONSET con ] ].
+
+persistence_n2 := n_-_c-indiv_le &
+ [ ORTH < "persistence" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_persistence_n_1_rel",
+            PHON.ONSET con ] ].
+
+demeanor_n2 := n_-_c-indiv_le &
+ [ ORTH < "demeanor" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_demeanor_n_1_rel",
+            PHON.ONSET con ] ].
+
+paralysis_n2 := n_-_c-indiv_le &
+ [ ORTH < "paralysis" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_paralysis_n_1_rel",
+            PHON.ONSET con ] ].
+
+hardness_n2 := n_-_c-indiv_le &
+ [ ORTH < "hardness" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_hardness_n_1_rel",
+            PHON.ONSET con ] ].
+
+allure_n2 := n_-_c-indiv_le &
+ [ ORTH < "allure" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_allure_n_1_rel",
+            PHON.ONSET voc ] ].
+
+longevity_n2 := n_-_c-indiv_le &
+ [ ORTH < "longevity" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_longevity_n_1_rel",
+            PHON.ONSET con ] ].
+
+variability_n2 := n_-_c-indiv_le &
+ [ ORTH < "variability" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_variability_n_1_rel",
+            PHON.ONSET con ] ].
+
+interplay_n2 := n_-_c-indiv_le &
+ [ ORTH < "interplay" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_interplay_n_1_rel",
+            PHON.ONSET voc ] ].
+
+convergence_n2 := n_-_c-indiv_le &
+ [ ORTH < "convergence" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_convergence_n_1_rel",
+            PHON.ONSET con ] ].
+
+emptiness_n2 := n_-_c-indiv_le &
+ [ ORTH < "emptiness" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_emptiness_n_1_rel",
+            PHON.ONSET voc ] ].
+
+limbo_n2 := n_-_c-indiv_le &
+ [ ORTH < "limbo" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_limbo_n_1_rel",
+            PHON.ONSET con ] ].
+
+ambiance_n2 := n_-_c-indiv_le &
+ [ ORTH < "ambiance" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_ambiance_n_1_rel",
+            PHON.ONSET voc ] ].
+
+dynamism_n2 := n_-_c-indiv_le &
+ [ ORTH < "dynamism" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_dynamism_n_1_rel",
+            PHON.ONSET con ] ].
+
+optimism_n3 := n_-_c-indiv_le &
+ [ ORTH < "optimism" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_optimism_n_1_rel",
+            PHON.ONSET voc ] ].
+
+vigor_n2 := n_-_c-indiv_le &
+ [ ORTH < "vigor" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_vigor_n_1_rel",
+            PHON.ONSET con ] ].
+
+momentum_n2 := n_-_c-indiv_le &
+ [ ORTH < "momentum" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_momentum_n_1_rel",
+            PHON.ONSET con ] ].
+
+nostalgia_n2 := n_-_c-indiv_le &
+ [ ORTH < "nostalgia" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_nostalgia_n_1_rel",
+            PHON.ONSET con ] ].
+
+interference_n2 := n_-_c-indiv_le &
+ [ ORTH < "interference" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_interference_n_1_rel",
+            PHON.ONSET voc ] ].

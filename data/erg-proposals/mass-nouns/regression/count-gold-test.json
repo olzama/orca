@@ -1,0 +1,22 @@
+{
+ "items": 2,
+ "with gold": 1,
+ "base = gold": 0,
+ "new = gold": 0,
+ "rows": [
+  {
+   "id": "rondane/3300690",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "You can return to the trailhead via the Sverrestig (\"sword path\"), a lovely trail meandering through quiet woodlands."
+  },
+  {
+   "id": "wsj23/22369010",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "As a practitioner of ethnic humor from the old days on the Borscht Belt, live television and the nightclub circuit, Mr. Mason instinctively reached for the vernacular."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+;; O118: a count noun whose indefinite use needs a modified N-bar ("a renewed vigor", "a vigor that surprised
+;; everyone", but not "a vigor"). For abstract nouns the ERG lists as mass (n_-_m_le) that modern text uses with
+;; a/an only together with a modifier. The entry sits beside the mass entry, with the same predicate.
+;; The specifier must be a/an (--MIN _a_q_rel), and the specifier-head rule identifies the determiner's
+;; SPEC..MODIFD with the head daughter's MODIFD (basic_head_spec_phrase), so the noun can require through its
+;; own SPR that the N-bar it heads is modified (hasmod: lmod or rmod). No plural: the bare-NP rule's
+;; determiner is not _a_q_rel.
+n_-_c-indiv_le := n_intr_lex_entry &
+"""
+Count noun, only with a/an and a modifier
+<ex>The discussions showed a renewed vigor.
+<nex>The discussions showed a vigor.
+<nex>Vigors returned.
+"""
+  [ SYNSEM.LOCAL.CAT.VAL.SPR < [ --MIN _a_q_rel,
+                                 LOCAL.CAT.VAL.SPEC < [ MODIFD hasmod ] > ] > ].

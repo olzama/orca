@@ -1,0 +1,85 @@
+{
+ "items": 11,
+ "with gold": 10,
+ "base = gold": 2,
+ "new = gold": 2,
+ "rows": [
+  {
+   "id": "ws213/1000008300500",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "For example, the ⌊>statistical significance>⌋ of a trend in the data, which measures the extent to which the trend could be caused by random variation in the sample, may not agree with one's intuitive sense of its significance."
+  },
+  {
+   "id": "rondane/3300234",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true,
+   "sentence": "The country works to protect its heritage."
+  },
+  {
+   "id": "ws213/1000007802130",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "An amusing example of the significance of intonation in Spanish is the phrase ⌊/⌊λ¿Cómo \"cómo como\"?¦es¦¿Cómo \"cómo como\"?¦Langλ⌋"
+  },
+  {
+   "id": "wsj23/22348015",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "For example, the delay in selling People's Heritage Savings, Salina, Kan., with $1.7 billion in assets, has forced the RTC to consider selling off the thrift branch-by-branch, instead of as a whole institution."
+  },
+  {
+   "id": "cb/6870",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "And it's not so much the open-source side of the balance (the longevity of Emacs, or Linus Torvalds's ability to mobilize hordes of developers with talk of ``world domination'') that makes it tough."
+  },
+  {
+   "id": "cb/6430",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true,
+   "sentence": "No closed-source editor has ever matched this longevity record."
+  },
+  {
+   "id": "cb/2290",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "In contrast to the cathedral-building style of the Emacs C core and most other GNU tools, the evolution of the Lisp code pool was fluid and very user-driven."
+  },
+  {
+   "id": "cb/5730",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "The interesting point, the point that the histories of Linux and fetchmail seem to demand we focus on, is the next stage—the evolution of software in the presence of a large and active community of users and co-developers."
+  },
+  {
+   "id": "wsj23/22386008",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "Some evinced an optimism that had been rewarded when they didn't flee the market in 1987."
+  },
+  {
+   "id": "wsj23/22308033",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "He added that the company miscalculated the union's resolve and the workers' disgust with being forced to work many hours overtime."
+  },
+  {
+   "id": "rondane/3300635",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false,
+   "sentence": "Enjoy the ambiance of one of Fjord Norway's most renowned hotels, your base for two nights."
+  }
+ ]
+}

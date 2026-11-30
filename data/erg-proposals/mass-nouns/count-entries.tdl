@@ -1,0 +1,195 @@
+;; O118 (mass nouns): count entries beside mass-only entries (n_-_m_le) for nouns that modern text uses
+;; freely as count nouns in the same sense (a/an with no modifier, or plurals). Same predicate as the mass entry.
+;; Selection and examples: Orca analysis/unify-failures/mass-nouns/count-entries.md.
+
+;; count use beside jealousy_n1 (mass), same predicate
+jealousy_n2 := n_-_c_le &
+ [ ORTH < "jealousy" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_jealousy_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside agony_n1 (mass), same predicate
+agony_n2 := n_-_c_le &
+ [ ORTH < "agony" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_agony_n_1_rel",
+            PHON.ONSET voc ] ].
+
+;; count use beside woodland_n1 (mass), same predicate
+woodland_n2 := n_-_c_le &
+ [ ORTH < "woodland" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_woodland_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside frost_n1 (mass), same predicate
+frost_n3 := n_-_c_le &
+ [ ORTH < "frost" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_frost_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside impossibility_n1 (mass), same predicate
+impossibility_n2 := n_-_c_le &
+ [ ORTH < "impossibility" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_impossibility_n_1_rel",
+            PHON.ONSET voc ] ].
+
+;; count use beside censure_n1 (mass), same predicate
+censure_n2 := n_-_c_le &
+ [ ORTH < "censure" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_censure_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside dissension_n1 (mass), same predicate
+dissension_n2 := n_-_c_le &
+ [ ORTH < "dissension" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_dissension_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside bait_n1 (mass), same predicate
+bait_n2 := n_-_c_le &
+ [ ORTH < "bait" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_bait_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside merge_n1 (mass), same predicate
+merge_n2 := n_-_c_le &
+ [ ORTH < "merge" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_merge_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside overflow_n1 (mass), same predicate
+overflow_n2 := n_-_c_le &
+ [ ORTH < "overflow" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_overflow_n_1_rel",
+            PHON.ONSET voc ] ].
+
+;; count use beside overload_n1 (mass), same predicate
+overload_n2 := n_-_c_le &
+ [ ORTH < "overload" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_overload_n_1_rel",
+            PHON.ONSET voc ] ].
+
+;; count use beside dysfunction_n1 (mass), same predicate
+dysfunction_n2 := n_-_c_le &
+ [ ORTH < "dysfunction" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_dysfunction_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside encirclement_n1 (mass), same predicate
+encirclement_n2 := n_-_c_le &
+ [ ORTH < "encirclement" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_encirclement_n_1_rel",
+            PHON.ONSET voc ] ].
+
+;; count use beside breakage_n1 (mass), same predicate
+breakage_n2 := n_-_c_le &
+ [ ORTH < "breakage" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_breakage_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside inefficiency_n1 (mass), same predicate
+inefficiency_n2 := n_-_c_le &
+ [ ORTH < "inefficiency" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_inefficiency_n_1_rel",
+            PHON.ONSET voc ] ].
+
+;; count use beside cognition_n1 (mass), same predicate
+cognition_n2 := n_-_c_le &
+ [ ORTH < "cognition" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_cognition_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside dystrophy_n1 (mass), same predicate
+dystrophy_n2 := n_-_c_le &
+ [ ORTH < "dystrophy" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_dystrophy_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside orogeny_n1 (mass), same predicate
+orogeny_n2 := n_-_c_le &
+ [ ORTH < "orogeny" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_orogeny_n_1_rel",
+            PHON.ONSET voc ] ].
+
+;; count use beside glaciation_n1 (mass), same predicate
+glaciation_n2 := n_-_c_le &
+ [ ORTH < "glaciation" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_glaciation_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside expectancy_n1 (mass), same predicate
+expectancy_n2 := n_-_c_le &
+ [ ORTH < "expectancy" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_expectancy_n_1_rel",
+            PHON.ONSET voc ] ].
+
+;; count use beside vernacular_n1 (mass), same predicate
+vernacular_n2 := n_-_c_le &
+ [ ORTH < "vernacular" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_vernacular_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside muster_n1 (mass), same predicate
+muster_n2 := n_-_c_le &
+ [ ORTH < "muster" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_muster_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside transponder_n1 (mass), same predicate
+transponder_n2 := n_-_c_le &
+ [ ORTH < "transponder" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_transponder_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside luminosity_n1 (mass), same predicate
+luminosity_n2 := n_-_c_le &
+ [ ORTH < "luminosity" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_luminosity_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside periodicity_n1 (mass), same predicate
+periodicity_n2 := n_-_c_le &
+ [ ORTH < "periodicity" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_periodicity_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside tonnage_n1 (mass), same predicate
+tonnage_n2 := n_-_c_le &
+ [ ORTH < "tonnage" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_tonnage_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside elasticity_n1 (mass), same predicate
+elasticity_n2 := n_-_c_le &
+ [ ORTH < "elasticity" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_elasticity_n_1_rel",
+            PHON.ONSET voc ] ].
+
+;; count use beside headway_n1 (mass), same predicate
+headway_n2 := n_-_c_le &
+ [ ORTH < "headway" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_headway_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside reflectance_n1 (mass), same predicate
+reflectance_n2 := n_-_c_le &
+ [ ORTH < "reflectance" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_reflectance_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside first_prize_n1 (mass), same predicate
+first_prize_n3 := n_-_c_le &
+ [ ORTH < "first", "prize" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_first+prize_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside third_place_n1 (mass), same predicate
+third_place_n3 := n_-_c_le &
+ [ ORTH < "third", "place" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_third+place_n_1_rel",
+            PHON.ONSET con ] ].
+
+;; count use beside dry_dock_n1 (mass), same predicate
+dry_dock_n2 := n_-_c_le &
+ [ ORTH < "dry", "dock" >,
+   SYNSEM [ LKEYS.KEYREL.PRED "_dry+dock_n_1_rel",
+            PHON.ONSET con ] ].

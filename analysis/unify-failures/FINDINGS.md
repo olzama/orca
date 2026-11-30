@@ -150,8 +150,10 @@ vigor*, *an unusual calm*, *a deep mahogany*); substance nouns do not (\**a cook
 1. Retype the abstract nouns to `n_-_mc_le`, as the ERG already does for *dignity*. This also admits *a vigor*, and
    gold trees that use `n_ms_ilr` on a retyped entry would need `n_ms-cnt_ilr` instead.
 2. A subtype of `n_-_m_le` whose count use requires modification. Precedent for a `DIV` exception: `n_-_m-time_le`
-   (*a long time*). The determiner cannot see `MODIFD`, so this needs a head feature that the count shift sets and the
-   adjunct rules clear; it touches several rules. Not tested.
+   (*a long time*). Tested in O118 (`theory-log/0018-count-uses-of-abstract-mass-nouns.md`): no rule change is
+   needed, because the specifier-head rule identifies the determiner's `SPEC..MODIFD` with the N-bar's `MODIFD`,
+   so a count entry can require a modified N-bar through its own `SPR` (`n_-_c-indiv_le`). An earlier version of
+   this note said the determiner cannot see `MODIFD`; that was wrong.
 
 **Sentences** (news):
 - GPT4o-2025-llm/38739: As the night wore on, discussions about the implications of this decision on university policies continued to echo through the halls, highlighting a renewed vigor in the defense of open discourse.
