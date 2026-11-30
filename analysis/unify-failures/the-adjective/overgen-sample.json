@@ -1,0 +1,14 @@
+{
+ "dev:HA:N_is_finite_verb": 24,
+ "dev:HA:n": 51,
+ "dev:HA:then_vp_start": 12,
+ "dev:all:N_is_finite_verb": 37,
+ "dev:all:n": 100,
+ "dev:all:then_vp_start": 18,
+ "news:HA:N_is_finite_verb": 10,
+ "news:HA:n": 48,
+ "news:HA:then_vp_start": 5,
+ "news:all:N_is_finite_verb": 28,
+ "news:all:n": 100,
+ "news:all:then_vp_start": 19
+}
