@@ -22,6 +22,8 @@ ul{margin:0;padding-left:1.2em;display:grid;gap:4px}
 section{display:grid;gap:14px}
 .prop{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 18px;display:grid;gap:10px;min-width:0}
 .ex{font-style:italic}
+.sent{display:grid;gap:4px}
+.id{font-family:var(--mono);font-size:.8rem;color:var(--muted);font-style:normal}
 pre{margin:0;background:var(--code);border-radius:4px;padding:10px 12px;overflow-x:auto;font-family:var(--mono);font-size:.82rem;line-height:1.45}
 code{font-family:var(--mono);font-size:.86em}
 .facts{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:.92rem}
@@ -37,14 +39,18 @@ td.n{text-align:right}
 <main>
 <header style="display:grid;gap:10px">
   <h1>ERG Lexicon Proposals</h1>
-  <p>Six lexical entries and three changes of lexical type that we propose for the English Resource Grammar, each with the sentence that motivated it and how ACE parses that sentence with and without the change.</p>
+  <p>Six new lexical entries and three changes of lexical type for the English Resource Grammar. For each: the sentence that motivated it, the TDL, and how ACE parses the sentence with and without the change.</p>
 </header>
 
 <section>
 <h2>Where these come from</h2>
-<p>Orca is a parser that predicts an ERG derivation for a sentence with a neural tagger and then rebuilds that derivation in the grammar by unification. When the rebuilt derivation fails, the failure names the lexical entry, rule and feature path involved. We looked at sentences that ACE with the ERG 2025 either does not parse or parses without an analysis the treebank accepts, and diagnosed each failure: a tagging error, ungrammatical input, a missing construction, or a missing lexical entry. This page lists the missing lexical entries that held up.</p>
-<p>The sentences come from two sources: customer emails in the Redwoods ECPA profiles that have no gold analysis (ids such as <code>ecpa/2237908</code>), and sentences written to test the grammar on varied text (ids starting with <code>gen</code>).</p>
-<p>Testing: each entry is modeled on an existing ERG entry, added to a copy of the ERG 2025 (tag <code>2025</code>), compiled with ACE 0.9.34, and checked on its sentence and on the Redwoods dev and test profiles. New entries have no features in the parse-ranking model, which can change which reading ranks first.</p>
+<p>The gaps were found with <a href="https://github.com/olzama/orca">Orca</a>, a new parser for DELPH-IN grammars. Its errors on sentences that ACE with the ERG 2025 does not parse pointed to the missing entries below.</p>
+<p>The sentences come from two sources:</p>
+<ul>
+  <li><b>Redwoods.</b> Items of the <code>ecpa</code> and <code>ws212</code> profiles, cited as <span class="id">profile/i-id</span>. Each one cited as motivating an entry has no accepted tree in the Redwoods treebank.</li>
+  <li><b>Test sentences we wrote</b> to try the grammar on varied text. They are not from any corpus, and are marked <span class="id">(test sentence)</span>.</li>
+</ul>
+<p>Each entry is modeled on an existing ERG entry, added to a copy of the ERG 2025 (git tag <code>2025</code>), and compiled with ACE 0.9.34. Reading counts below are ACE's, up to 500 readings. New entries have no features in the parse-ranking model, so they can change which reading ranks first.</p>
 </section>
 
 <section>
@@ -52,23 +58,25 @@ td.n{text-align:right}
 
 <div class="prop">
   <h3>gig_n2</h3>
-  <p class="ex">I need a laptop with a couple gigs of storage and space for 512K of memory. <span class="muted">(ecpa/2237908)</span></p>
-  <p class="ex">… DVD drive, 17" monitor, and 20 gig or bigger disk drive. <span class="muted">(ecpa/2224708)</span></p>
+  <div class="sent">
+    <p class="ex">I need a laptop with a couple gigs of storage and space for 512K of memory. <span class="id">ecpa/2237908</span></p>
+    <p class="ex">I'm looking for a Toshiba 12345 laptop with DVD drive, 17" monitor, and 20 gig or bigger disk drive. <span class="id">ecpa/2224708</span></p>
+  </div>
 <pre>gig_n2 := n_pp_c-of_le &
  [ ORTH &lt; "gig" &gt;,
    SYNSEM [ LKEYS.KEYREL.PRED "_gig_n_of_rel",
             PHON.ONSET con ] ].</pre>
   <dl class="facts">
-    <dt>Modeled on</dt><dd><code>meg_n1</code> (<i>a 20 meg disk</i>, <i>a couple megs</i>)</dd>
-    <dt>Without it</dt><dd>Both sentences parse, but only with the existing <i>gig</i> entries: <code>gig_v1</code> in the first (<i>gigs</i> as a verb), <code>gig_n1</code> (a performance) in the second.</dd>
-    <dt>With it</dt><dd>The first-ranked reading uses <code>gig_n2</code> in both.</dd>
+    <dt>Modeled on</dt><dd><code>meg_n1</code>, which parses <i>a 20 meg disk drive</i> and <i>a couple megs of storage</i></dd>
+    <dt>Without it</dt><dd>Both sentences parse, but only with the existing entries: in every reading of the first, <i>gigs</i> is the verb <code>gig_v1</code>; in the first-ranked reading of the second, <i>gig</i> is <code>gig_n1</code> (a performance).</dd>
+    <dt>With it</dt><dd>The first-ranked reading of both uses <code>gig_n2</code>.</dd>
     <dt>Question</dt><dd>Its own predicate, as for <i>meg</i>, or <code>_gigabyte_n_of_rel</code>?</dd>
   </dl>
 </div>
 
 <div class="prop">
   <h3>vegan_a1</h3>
-  <p class="ex">Is the sauce vegan or merely vegetarian? <span class="muted">(gen-round2/1501)</span></p>
+  <div class="sent"><p class="ex">Is the sauce vegan or merely vegetarian? <span class="id">(test sentence)</span></p></div>
 <pre>vegan_a1 := aj_-_i_le &
  [ ORTH &lt; "vegan" &gt;,
    SYNSEM [ LKEYS.KEYREL.PRED "_vegan_a_1_rel",
@@ -82,14 +90,14 @@ td.n{text-align:right}
 
 <div class="prop">
   <h3>reveler_n1</h3>
-  <p class="ex">The festival of Holi, celebrated across India and Nepal, marks the arrival of spring, and revelers douse one another with gulal and colored water while sharing sweets such as gujiya and thandai. <span class="muted">(gen-round2/189)</span></p>
+  <div class="sent"><p class="ex">The festival of Holi, celebrated across India and Nepal, marks the arrival of spring, and revelers douse one another with gulal and colored water while sharing sweets such as gujiya and thandai. <span class="id">(test sentence)</span></p></div>
 <pre>reveler_n1 := n_-_c_le &
  [ ORTH &lt; "reveler" &gt;,
    SYNSEM [ LKEYS.KEYREL.PRED "_reveler_n_1_rel",
             PHON.ONSET con ] ].</pre>
   <dl class="facts">
     <dt>Modeled on</dt><dd>a plain count noun</dd>
-    <dt>Without it</dt><dd>Neither spelling is in the lexicon, and the POS tagger tags <i>revelers</i> VBZ before the verb <i>douse</i>, so no generic noun entry applies. The sentence has no parse.</dd>
+    <dt>Without it</dt><dd>No parse. Neither <i>reveler</i> nor <i>reveller</i> is in the lexicon, and the POS tagger tags <i>revelers</i> VBZ (it precedes the verb <i>douse</i>), so no generic noun entry applies.</dd>
     <dt>With it</dt><dd>One reading.</dd>
     <dt>Question</dt><dd>Add <i>reveller</i> as well?</dd>
   </dl>
@@ -97,7 +105,7 @@ td.n{text-align:right}
 
 <div class="prop">
   <h3>migrate_v2</h3>
-  <p class="ex">This quarter, our team will migrate the legacy monolith to microservices. <span class="muted">(gen-round2/289)</span></p>
+  <div class="sent"><p class="ex">This quarter, our team will migrate the legacy monolith to microservices. <span class="id">(test sentence)</span></p></div>
 <pre>migrate_v2 := v_np_le &
  [ ORTH &lt; "migrate" &gt;,
    SYNSEM [ LKEYS.KEYREL.PRED "_migrate_v_1_rel",
@@ -106,27 +114,28 @@ td.n{text-align:right}
     <dt>Beside</dt><dd><code>migrate_v1 := v_pp*_dir_le</code> (intransitive)</dd>
     <dt>Without it</dt><dd>No parse.</dd>
     <dt>With it</dt><dd>10 readings.</dd>
-    <dt>Question</dt><dd>A causative frame with its own predicate, or the same predicate as here? <code>v_np*-pp*-ppto_le</code>, as for <code>transfer_v1</code> and <code>move_v2</code>, may suit <i>migrate X to Y</i> better than the plain transitive.</dd>
+    <dt>Question</dt><dd><code>v_np*-pp*-ppto_le</code>, the type of <code>transfer_v1</code> and <code>move_v2</code>, may suit <i>migrate X to Y</i> better than a plain transitive. Should the causative use share the intransitive's predicate?</dd>
   </dl>
 </div>
 
 <div class="prop">
   <h3>consider_v9</h3>
-  <p class="ex">Analysts now consider it likely that the two companies will merge. <span class="muted">(gen-round3/597)</span></p>
+  <div class="sent"><p class="ex">Analysts now consider it likely that the two companies will merge. <span class="id">(test sentence)</span></p></div>
 <pre>consider_v9 := v_np-prd_sor_le &
  [ ORTH &lt; "consider" &gt;,
    SYNSEM [ LKEYS.KEYREL.PRED "_consider_v_1_rel",
             PHON.ONSET con ] ].</pre>
   <dl class="facts">
     <dt>Beside</dt><dd><code>consider_v2 := v_np-prd_oeq_le</code> (object equi)</dd>
-    <dt>Without it</dt><dd>77 readings, none with the intended structure: in all of them <i>it</i> is a referential pronoun and <i>that the two companies will merge</i> a relative clause. The first-ranked reading is <code>consider_v2</code> with <code>_likely_a_1</code> predicated of <i>it</i>.</dd>
-    <dt>With it</dt><dd>124 readings; 26 new ones have expletive <i>it</i>, with <code>_consider_v_1</code> taking the proposition <i>likely that …</i> as its ARG2. One of these ranks first.</dd>
+    <dt>Without it</dt><dd>77 readings, none with the intended structure. In all of them <i>it</i> is a referential pronoun and <i>that the two companies will merge</i> is a relative clause. The first-ranked reading uses <code>consider_v2</code>, with <code>_likely_a_1</code> predicated of <i>it</i>.</dd>
+    <dt>With it</dt><dd>124 readings. Among them, 26 new ones have expletive <i>it</i>, with <code>_consider_v_1</code> taking the proposition <i>likely that …</i> as its ARG2; one of these ranks first.</dd>
+    <dt>Problem</dt><dd>On one Redwoods sentence it displaces the gold analysis; see the regression below.</dd>
   </dl>
 </div>
 
 <div class="prop">
   <h3>unprepared_n1</h3>
-  <p class="ex">Anyone who has lived in Chicago in January knows that the wind off the lake is cruel to the unprepared. <span class="muted">(gen-pilot1/1837)</span></p>
+  <div class="sent"><p class="ex">Anyone who has lived in Chicago in January knows that the wind off the lake is cruel to the unprepared. <span class="id">(test sentence)</span></p></div>
 <pre>unprepared_n1 := n_-_c-pl-def_le &
  [ ORTH &lt; "unprepared" &gt;,
    SYNSEM [ LKEYS.KEYREL.PRED "_unprepared_n_1_rel",
@@ -134,7 +143,7 @@ td.n{text-align:right}
   <dl class="facts">
     <dt>Modeled on</dt><dd><code>poor_n1</code> (<i>the poor</i>)</dd>
     <dt>Without it</dt><dd>No parse.</dd>
-    <dt>With it</dt><dd>500 readings or more (the limit we parsed with).</dd>
+    <dt>With it</dt><dd>500 readings (our limit).</dd>
     <dt>Question</dt><dd>One entry per adjective, or a lexical rule for <i>the</i> + adjective with human reference?</dd>
   </dl>
 </div>
@@ -142,34 +151,52 @@ td.n{text-align:right}
 
 <section>
 <h2>Mass nouns that are also count nouns</h2>
-<p>Three nouns are listed as mass only (<code>n_-_m_le</code>), but occur with an indefinite article or in the plural. On a copy we changed each to <code>n_-_mc_le</code>.</p>
+<p>These three nouns are listed as mass only (<code>n_-_m_le</code>), but the sentences use them with an indefinite article or in the plural. On the copy of the ERG we changed each to <code>n_-_mc_le</code>.</p>
 <div class="wrap"><table>
 <tr><th>Entry</th><th>Sentence</th><th class="n">Readings before</th><th class="n">After</th></tr>
-<tr><td><code>muslin_n1</code></td><td class="ex">He swaddled the baby in a soft muslin. <span class="muted">(gen-pilot1/1523)</span></td><td class="n">0</td><td class="n">2</td></tr>
-<tr><td><code>ultrasound_n1</code></td><td class="ex">She ordered an ultrasound and a full bloodwork panel. <span class="muted">(gen-pilot1/1589)</span></td><td class="n">0</td><td class="n">10</td></tr>
-<tr><td><code>steel_n1</code></td><td class="ex">By 1960 the mill was producing specialty steels for bridges. <span class="muted">(gen-round2/1959)</span></td><td class="n">0</td><td class="n">181</td></tr>
+<tr><td><code>muslin_n1</code></td><td class="ex">He swaddled the baby in a soft muslin. <span class="id">(test sentence)</span></td><td class="n">0</td><td class="n">2</td></tr>
+<tr><td><code>ultrasound_n1</code></td><td class="ex">She ordered an ultrasound and a full bloodwork panel. <span class="id">(test sentence)</span></td><td class="n">0</td><td class="n">10</td></tr>
+<tr><td><code>steel_n1</code></td><td class="ex">By 1960 the mill was producing specialty steels for bridges. <span class="id">(test sentence)</span></td><td class="n">0</td><td class="n">181</td></tr>
 </table></div>
-<p>The count uses mean different things: a piece of the material (<i>a muslin</i>), an event (<i>an ultrasound</i>), and a kind (<i>steels</i>). Retyping one noun at a time would not scale. Would you rather have them as separate count entries with their own predicates, or handled by a general rule that coerces mass nouns to count?</p>
+<p>The count uses mean different things: a piece of the material (<i>a muslin</i>), an event (<i>an ultrasound</i>), and a kind (<i>specialty steels</i>). Would you rather add separate count entries with their own predicates, or handle these with a general rule that coerces mass nouns to count?</p>
 </section>
 
 <section>
 <h2>Effect on the Redwoods profiles</h2>
-<p id="regression" class="muted">Being rerun on the full dev and test profiles.</p>
+<p>All six entries and the three type changes were loaded together. Every item of the Redwoods <code>ecpa</code> and <code>ws212</code> profiles was parsed with ACE, keeping the first-ranked reading, once with the original grammar and once with the changes. A sentence counts as changed if its first-ranked MRS changed, or if it parsed with one grammar and not the other.</p>
+<div class="wrap"><table>
+<tr><th>Profiles</th><th class="n">Items</th><th class="n">Unchanged</th><th class="n">Changed</th></tr>
+<tr><td><code>ecpa</code>, <code>ws212</code></td><td class="n">2,267</td><td class="n">2,264</td><td class="n">3</td></tr>
+<tr><td><code>cb</code>, <code>ecpr</code>, <code>jhk</code>, <code>jhu</code>, <code>petet</code>, <code>psk</code>, <code>psu</code>, <code>rondane</code>, <code>tgk</code>, <code>tgu</code>, <code>vm32</code>, <code>ws213</code>, <code>ws214</code>, <code>wsj23</code></td><td colspan="3" class="muted">running</td></tr>
+</table></div>
+<p>The three changed items:</p>
+<ul>
+  <li><span class="ex">I need a laptop with a couple gigs of storage and space for 512K of memory.</span> <span class="id">ecpa/2237908</span>: now uses <code>gig_n2</code>, as intended. No accepted Redwoods tree.</li>
+  <li><span class="ex">I'm looking for a Toshiba 12345 laptop with DVD drive, 17" monitor, and 20 gig or bigger disk drive.</span> <span class="id">ecpa/2224708</span>: likewise.</li>
+  <li><span class="ex">In the Chomskian tradition in linguistics there was no mechanism for the learning of semantic relations, and the nativist view considered all semantic notions as inborn.</span> <span class="id">ws212/1000007600290</span>: the first-ranked reading switches from <code>consider_v2</code>, which is what the Redwoods gold tree uses, to <code>consider_v9</code>. The two entries compete wherever <i>consider</i> takes an object and a predicative complement. A raising entry restricted to expletive <i>it</i> may be the better proposal; we would welcome your view.</li>
+</ul>
 </section>
 
 <section>
 <h2>Relation to the WordNet lexicon in the current ERG source</h2>
-<p>The current ERG source has a draft WordNet-based lexicon (<code>lex-wn.tdl</code>, <code>lex-new.tdl</code>). It includes <i>vegan</i> as an adjective and both spellings of <i>reveler</i>. It does not include the measure sense of <i>gig</i>, transitive <i>migrate</i>, raising <i>consider</i> with a predicative complement, or nominal <i>unprepared</i>; and it lists <i>muslin</i>, <i>steel</i> and <i>ultrasound</i> as mass only. Those are new frames for words the ERG already knows, which a sense inventory does not supply.</p>
+<p>The current ERG source has a draft WordNet-based lexicon (<code>lex-wn.tdl</code>, <code>lex-new.tdl</code>) that no configuration loads yet. It already has <i>vegan</i> as an adjective and both spellings of <i>reveler</i>. It does not have the measure sense of <i>gig</i>, transitive <i>migrate</i>, raising <i>consider</i> with a predicative complement, or nominal <i>unprepared</i>; and it lists <i>muslin</i>, <i>steel</i> and <i>ultrasound</i> as mass only.</p>
 </section>
 
 <section>
-<h2>Diagnosed but not proposed</h2>
-<ul>
-  <li><i>in</i> as an abbreviation for inch (<i>a 17 in screen</i>) and <i>megapixel</i> as a measure noun (<i>5 megapixel</i>): each changed the first-ranked analysis of a dev sentence that ACE already analyzed correctly (<i>the Canon 131313 in stock</i>; <i>3.3 megapixels</i>).</li>
-  <li><i>heads-up</i>: still fails with an entry; the hyphen is tokenized apart.</li>
-  <li><i>loch</i>: the sentence still fails for another reason.</li>
-  <li><i>top of line</i> (without the article), <i>advertize</i>, and <i>got bust</i>: nonstandard or regional forms; we are looking at whether they belong in the robust lexicon (<i>advertize</i>, <i>top of line</i>) or as an irregular past participle (<i>bust</i>).</li>
-  <li>Gapping, noun ellipsis, double modals and nonstandard spellings such as <i>whatta</i>: constructions or preprocessing, not lexical entries.</li>
-</ul>
+<h2>Gaps we found but are not proposing</h2>
+<div class="wrap"><table>
+<tr><th>Sentence</th><th>What it seemed to need</th><th>Why not proposed</th></tr>
+<tr><td class="ex">i'd love a laptop with a 17 in screen. <span class="id">ecpa/2214708</span></td><td><i>in</i> as an abbreviation of <i>inch</i></td><td>Changes the first-ranked analysis of <span class="ex">Tell me you have the Canon 131313 in stock.</span> <span class="id">ecpa/2274608</span>, which ACE already analyzed correctly.</td></tr>
+<tr><td class="ex">I would appreciate if you could inform me as soon as the new Nikon digital camera with 5 megapixel is available. <span class="id">ecpa/2301608</span></td><td><i>megapixel</i> as a measure noun</td><td>Changes the first-ranked analysis of <span class="ex">it is the one with 3.3 megapixels in a case the size of a credit card.</span> <span class="id">ecpa/2283510</span>, which ACE already analyzed correctly.</td></tr>
+<tr><td class="ex">Hi team, just a quick heads-up that the Salesforce migration has been postponed until Monday, so please keep logging your leads in the old spreadsheet and don't touch the sandbox environment until I confirm. <span class="id">(test sentence)</span></td><td><i>heads-up</i> as a noun taking a <i>that</i>-clause</td><td>Still no parse with such an entry: preprocessing splits <i>heads-up</i> at the hyphen.</td></tr>
+<tr><td class="ex">He sat by the loch, sipping a dram of Laphroaig and watching the gloaming settle. <span class="id">(test sentence)</span></td><td><i>loch</i></td><td>Still no parse with the entry; something else fails.</td></tr>
+<tr><td class="ex">What is the top of line digital camera that you sell? <span class="id">ecpa/2205908</span></td><td><i>top of line</i> without the article</td><td>An informal reduction of <i>top-of-the-line</i>. If anywhere, it belongs in the robust lexicon.</td></tr>
+<tr><td class="ex">You advertize computers on your website. <span class="id">ecpa/2242408</span></td><td><i>advertize</i></td><td>We took it for a misspelling, which would belong in the robust lexicon; your draft lexicon lists it as a standard entry.</td></tr>
+<tr><td class="ex">This got bust, so I got a Panasonic model instead, but it was no good. <span class="id">ecpa/2219409</span></td><td><i>bust</i> as a past participle (<i>got bust</i> = <i>got broken</i>)</td><td>Colloquial. If anywhere, an irregular past participle of <code>bust_v1</code>, not an adjective; not yet tested.</td></tr>
+<tr><td class="ex">Our hotel was clean, central, and affordable, but the breakfast was bland and the Wi-Fi unreliable. <span class="id">(test sentence)</span><br><span class="ex">In other cases, the underlying relationships can be very complex and the mathematical form of the dependencies unknown.</span> <span class="id">ws212/1000007201950</span></td><td>Gapping</td><td>A construction, not a lexical entry.</td></tr>
+<tr><td class="ex">There are two types of training in neural networks used by different networks, supervised and unsupervised training, with supervised being the most common one. <span class="id">ws212/1000007202040</span></td><td>An adjective standing for a noun phrase (<i>supervised</i>)</td><td>Noun ellipsis: a construction.</td></tr>
+<tr><td class="ex">I reckon I might could be talked into buying a new sony vaio laptop if you got one. <span class="id">ecpa/2267708</span></td><td>The double modal <i>might could</i></td><td>Dialect.</td></tr>
+<tr><td class="ex">Whatta ya got? <span class="id">ecpa/2239509</span><br><span class="ex">Thx 4 the help!</span> <span class="id">ecpa/2214810</span></td><td>Nonstandard spellings</td><td>Better handled in preprocessing.</td></tr>
+</table></div>
 </section>
 </main>

@@ -77,10 +77,15 @@ display when there is no display to show it on (`--non-interactive`, or no X dis
 other items parse or fail normally. So the [incr tsdb()] route does not hit the race, and the report reduces to
 a note that `do-parse-tty` is not safe to call repeatedly from a script.
 
-## Not checked
+## Latest release
 
-- Whether the latest release (24 July 2026; downloaded, not yet run) still behaves this way. Its README lists no
-  fix for this, but also none about `do-parse-tty` at all.
+The same repro with the latest release (banner "Welcome to LKB 5.6 (built with SBCL, 15:11:43 24 Jul 2026)") fails
+the same way, in two runs out of two: both parses report 4 readings, then the summary thread quits the process with
+`Unification failure (CYCLE (SYNSEM LOCAL CAT VAL COMPS FIRST) NIL NIL)`, `Attempt to reunify #D[v_vp_mdl-p_le ...]
+into rule V_AUX-SB-INV_DLR at < ARGS : FIRST > failed when constructing full FS`. With `(sleep 5)` after each call,
+or with `*show-parse-p*` nil, there is no error (two and one runs). One of the three runs with the pause failed
+before parsing, in the main thread, with an unrelated error from the display code: `There is no applicable method
+for the generic function CLIM:DISPATCH-REPAINT when called with arguments (NIL #<CLIM-BACKEND:EVERYWHERE-REGION>)`.
 
 ## Where to send
 
