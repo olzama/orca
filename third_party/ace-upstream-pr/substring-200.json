@@ -1,0 +1,326 @@
+{
+ "(1) lexicon.tdl": {
+  "entry names": 44379,
+  "names occurring inside another name": 5401,
+  "share": 0.12170170576173416,
+  "pairs (name, containing name)": 73425,
+  "most contained": {
+   "i": [
+    19918,
+    [
+     "a+bit_det",
+     "a+little_det",
+     "a_bit_adv1",
+     "a_bit_deg",
+     "a_dollarsign_n1"
+    ]
+   ],
+   "in": [
+    5255,
+    [
+     "a_minus_n1",
+     "a_smidgin_adv1",
+     "a_smidgin_deg",
+     "abacinate_v1",
+     "abdominal_a1"
+    ]
+   ],
+   "on": [
+    4201,
+    [
+     "a_colon_root_pre",
+     "a_conj_det",
+     "a_long_way_a",
+     "a_one_adj",
+     "a_one_fract"
+    ]
+   ],
+   "at": [
+    3437,
+    [
+     "a_great_deal_adv",
+     "a_great_deal_deg",
+     "a_great_many_det",
+     "a_what_np",
+     "abacinate_v1"
+    ]
+   ],
+   "it": [
+    2070,
+    [
+     "a+bit_det",
+     "a+little_det",
+     "a_bit_adv1",
+     "a_bit_deg",
+     "a_little"
+    ]
+   ],
+   "he": [
+    1785,
+    [
+     "a_further_deg",
+     "a_further_pl",
+     "a_hyphen_np1",
+     "aachen_n1",
+     "abashed_a1"
+    ]
+   ],
+   "me": [
+    1666,
+    [
+     "abandonment_n1",
+     "abasement_n1",
+     "abatement_n1",
+     "abdomen_n1",
+     "abetment_n1"
+    ]
+   ],
+   "to": [
+    1638,
+    [
+     "a_to_z_n1",
+     "a_total_pn1",
+     "a_totter_adv1",
+     "a_totter_adv2",
+     "ablator_n1"
+    ]
+   ]
+  }
+ },
+ "(1) all lexical and generic entries (ERG 2025 as loaded by Orca)": {
+  "entry names": 44595,
+  "names occurring inside another name": 5423,
+  "share": 0.12160556116156519,
+  "pairs (name, containing name)": 73739,
+  "most contained": {
+   "i": [
+    20004,
+    [
+     "a+bit_det",
+     "a+little_det",
+     "a_bit_adv1",
+     "a_bit_deg",
+     "a_dollarsign_n1"
+    ]
+   ],
+   "in": [
+    5257,
+    [
+     "a_minus_n1",
+     "a_smidgin_adv1",
+     "a_smidgin_deg",
+     "abacinate_v1",
+     "abdominal_a1"
+    ]
+   ],
+   "on": [
+    4216,
+    [
+     "a_colon_root_pre",
+     "a_conj_det",
+     "a_long_way_a",
+     "a_one_adj",
+     "a_one_fract"
+    ]
+   ],
+   "at": [
+    3439,
+    [
+     "a_great_deal_adv",
+     "a_great_deal_deg",
+     "a_great_many_det",
+     "a_what_np",
+     "abacinate_v1"
+    ]
+   ],
+   "it": [
+    2085,
+    [
+     "a+bit_det",
+     "a+little_det",
+     "a_bit_adv1",
+     "a_bit_deg",
+     "a_little"
+    ]
+   ],
+   "he": [
+    1829,
+    [
+     "a_further_deg",
+     "a_further_pl",
+     "a_hyphen_np1",
+     "aachen_n1",
+     "abashed_a1"
+    ]
+   ],
+   "me": [
+    1678,
+    [
+     "abandonment_n1",
+     "abasement_n1",
+     "abatement_n1",
+     "abdomen_n1",
+     "abetment_n1"
+    ]
+   ],
+   "to": [
+    1642,
+    [
+     "a_to_z_n1",
+     "a_total_pn1",
+     "a_totter_adv1",
+     "a_totter_adv2",
+     "ablator_n1"
+    ]
+   ]
+  }
+ },
+ "(2) Orca chart mode, 200 dev sentences": {
+  "sentences": 200,
+  "wanted (proposed) entries": 3088,
+  "disabled names per sentence, before the guard": 98.37,
+  "disabled names per sentence, as sent": 71.77,
+  "(a) without the guard: sentences where some wanted entry would be disabled": 179,
+  "(a) without the guard: wanted entries that would be disabled": 616,
+  "(b) with the guard: sentences where some unwanted entry stays enabled": 179,
+  "(b) with the guard: unwanted entries left enabled (total)": 5320,
+  "guarded lists contain no wanted name (checked)": true,
+  "examples": [
+   {
+    "id": "ecpa/2243008",
+    "wanted entry disabled": [
+     "on"
+    ],
+    "because of": [
+     "on_adv",
+     "on_day",
+     "on_ppcomp",
+     "on_prtcl"
+    ]
+   },
+   {
+    "id": "ws212/1000007202220",
+    "wanted entry disabled": [
+     "best_adv1",
+     "generic_pl_noun",
+     "it",
+     "of_poss"
+    ],
+    "because of": [
+     "be_it_cop_is",
+     "be_it_cop_is_scop",
+     "dimensionality_n1",
+     "generic_pl_noun_ne"
+    ]
+   },
+   {
+    "id": "ecpa/2217909",
+    "wanted entry disabled": [
+     "i",
+     "you"
+    ],
+    "because of": [
+     "afraid_a1",
+     "afraid_a3",
+     "be_id_am_cx_3",
+     "gen_generic_noun"
+    ]
+   },
+   {
+    "id": "ecpa/2234608",
+    "wanted entry disabled": [
+     "you"
+    ],
+    "because of": [
+     "you_plus_nbar",
+     "you_plus_np",
+     "you_stutter_2-3_mal",
+     "you_stutter_2_mal"
+    ]
+   },
+   {
+    "id": "ecpa/2248109",
+    "wanted entry disabled": [
+     "about",
+     "and_conj",
+     "can_aux_pos",
+     "me"
+    ],
+    "because of": [
+     "about_a1",
+     "about_adv",
+     "about_adv2",
+     "about_deg"
+    ]
+   },
+   {
+    "id": "ws212/1000007201460",
+    "wanted entry disabled": [
+     "a_det",
+     "and_conj",
+     "not"
+    ],
+    "because of": [
+     "a_a_det_rbst",
+     "a_det_compadj",
+     "a_det_rbst",
+     "and_conj_stutter3_rbst"
+    ]
+   },
+   {
+    "id": "ecpa/2254308",
+    "wanted entry disabled": [
+     "i"
+    ],
+    "because of": [
+     "do_imp_1",
+     "do_in_v1",
+     "do_with_v1",
+     "do_without_v1"
+    ]
+   },
+   {
+    "id": "ecpa/2268209",
+    "wanted entry disabled": [
+     "how_deg",
+     "in",
+     "you"
+    ],
+    "because of": [
+     "do_in_v1",
+     "have_fin_aux",
+     "how_deg_nc",
+     "how_deg_nonwh"
+    ]
+   },
+   {
+    "id": "ws212/1000007400770",
+    "wanted entry disabled": [
+     "a_det",
+     "and_conj",
+     "generic_pl_noun",
+     "in"
+    ],
+    "because of": [
+     "a_a_det_2_rbst",
+     "a_a_det_rbst",
+     "a_det_compadj",
+     "a_det_rbst"
+    ]
+   },
+   {
+    "id": "ecpa/2285209",
+    "wanted entry disabled": [
+     "in",
+     "you"
+    ],
+    "because of": [
+     "do_in_v1",
+     "have_fin_aux",
+     "in_pp",
+     "in_ppcomp"
+    ]
+   }
+  ]
+ }
+}
