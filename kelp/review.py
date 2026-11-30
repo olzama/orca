@@ -146,10 +146,8 @@ class Review:
         self.groups_file, self.resolved = base + '.groups.jsonl', base + '.resolved.jsonl'
         self.moves, self.labels = {}, {}        # item id -> the group it was put in (None: none); group -> label
         self.notes = re.sub(r'\.jsonl?$', '', path) + '.explanations.json'     # {id: {difference, a, b}}
-        self.explained = {}
-        if os.path.exists(self.notes):
-            with open(self.notes, encoding='utf-8') as f:
-                self.explained = json.load(f)
+        self.explained, self._notes_mtime = {}, None
+        self._reload_explained()
         with open(path, encoding='utf-8') as f:
             for line in f:
                 if line.strip():
@@ -183,6 +181,23 @@ class Review:
                         v = json.loads(line)
                         self.verdicts[v['id']] = v
 
+    def _reload_explained(self):
+        """Read the explanations file again if it changed on disk (another process, such as a run that fetches
+        explanations ahead, may write to it while the server runs); explanations already held are kept."""
+        try:
+            m = os.path.getmtime(self.notes)
+        except OSError:
+            return
+        if m == self._notes_mtime:
+            return
+        try:
+            with open(self.notes, encoding='utf-8') as f:
+                disk = json.load(f)
+        except ValueError:                  # being written: try again next time
+            return
+        self._notes_mtime = m
+        self.explained = {**disk, **self.explained}
+
     def _group(self, it):
         """The group the item is in now: its own, or where the reviewer put it (None: in no group)."""
         return self.moves[it['id']] if it['id'] in self.moves else it['group']
@@ -207,6 +222,7 @@ class Review:
                 .get(v.get('verdict'), v.get('verdict', '')), 'note': v.get('note', '')}
 
     def listing(self):
+        self._reload_explained()
         return [self.entry(it) for it in self.items]
 
     def changed(self, ident):
@@ -280,6 +296,7 @@ class Review:
         if self.explain is None:
             raise ValueError('this server has no model for explanations (see --explain)')
         it = self.by_id[ident]
+        self._reload_explained()
         if ident not in self.explained:
             sides = [it['a'], it['b']]
             if not all(s['tree'] or s['dmrs'] for s in sides):
@@ -294,11 +311,13 @@ class Review:
             text = X.prompt(it['sentence'], [(k + 1, facts[k], _tree_notes(s, sides[1 - k])) for k, s in enumerate(sides)], grammar)
             answer = self.explain(text)                 # outside the lock: this takes seconds
             with self.lock:
+                self._reload_explained()            # keep what others wrote to the file meanwhile
                 self.explained[ident] = {'difference': answer.get('difference', ''), 'a': answer.get('1', ''), 'b': answer.get('2', '')}
                 tmp = self.notes + '.tmp'
                 with open(tmp, 'w', encoding='utf-8') as f:
                     json.dump(self.explained, f, ensure_ascii=False, indent=1)
                 os.replace(tmp, self.notes)
+                self._notes_mtime = os.path.getmtime(self.notes)
         return self._shown(it)
 
     def explain_ahead(self):

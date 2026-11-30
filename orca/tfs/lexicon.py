@@ -49,6 +49,17 @@ class Lexicon:
                 self.generic[supers[0]].append(name)
             else:
                 self.by_type_orth[(supers[0], ' '.join(_orth(d)))].append(name)
+        # Entries a local grammar retyped (orca-retyped.json: entry -> its type in the release) are also found
+        # under the old type, which taggers trained on the release treebank predict for them.
+        retyped = os.path.join(grammar_dir, 'orca-retyped.json')
+        if os.path.exists(retyped):
+            import json
+            for name, old in json.load(open(retyped)).items():
+                d = grammar.instances.get(name)
+                if not name.startswith('_') and d is not None:
+                    key = (old.lower(), ' '.join(_orth(d)))
+                    if name not in self.by_type_orth[key]:
+                        self.by_type_orth[key].append(name)
         # lexical rules by status, for grammars whose rule names don't end in 'lr' (HaG's _ir rules)
         self.lexrules = {n.lower() for n, s in grammar.status.items() if s == 'lex-rule'}
         self.undo: Dict[str, list] = {}          # rule -> [(regex on the word, stem ending)]
