@@ -6,7 +6,10 @@ Checks (analysis/diagnosis/gaps1/proposals-check.json, proposals-test.json):
   exist (knock_out_v1, line_up_v1, hand_out_v1, pull_over_v2, portable_n1): those were tagging errors.
 - test: motivating sentences, and 300 random dev sentences (ACE first-ranked MRS, original vs. copy).
 
-Outcome per draft:
+additions.tdl holds the entries proposed to the ERG (proposals.html, for the grammar's maintainer);
+held-back.tdl the rest, which the test script does not load. gig_n2 was remodeled on meg_n1 (n_pp_c-of_le).
+
+Outcome per draft (first round):
 - keep (motivating sentence parses with it, no dev change against gold seen): gig_n2, vegan_a1, reveler_n1,
   advertize_v1, migrate_v2, consider_v9, unprepared_n1, bust_a1, top_of_line_a1; retype muslin_n1,
   ultrasound_n1, steel_n1 to n_-_mc_le.

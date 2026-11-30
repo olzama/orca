@@ -70,10 +70,17 @@ The same sentence parses without error when it is the first one in the session.
 Either have `do-parse-tty` wait for the summary thread before returning, or skip the summary
 display when there is no display to show it on (`--non-interactive`, or no X display).
 
+## Batch parsing through [incr tsdb()]
+
+(Checked 30 Nov 2026, same 20 June 2023 build, default `*show-parse-p*` of T.) `(tsdb:tsdb :process "race")` on a
+12-item profile whose first two items are the repro sentence parses both with 4 readings each and no error; the
+other items parse or fail normally. So the [incr tsdb()] route does not hit the race, and the report reduces to
+a note that `do-parse-tty` is not safe to call repeatedly from a script.
+
 ## Not checked
 
-- Whether a later LKB-FOS release than the 20 June 2023 build already behaves differently.
-- Whether this is the intended way to batch-parse; `do-parse-tty` was used because it applies the grammar's REPP preprocessing to raw text. If the [incr tsdb()] route is the recommended one for batch work, the report reduces to a note that `do-parse-tty` is not safe to call repeatedly from a script.
+- Whether the latest release (24 July 2026; downloaded, not yet run) still behaves this way. Its README lists no
+  fix for this, but also none about `do-parse-tty` at all.
 
 ## Where to send
 

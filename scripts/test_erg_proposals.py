@@ -88,10 +88,10 @@ def parse_one(args):
         return {'readings': None, 'mrs': None, 'derivation': None, 'error': f'{type(e).__name__}: {e}'[:200]}
 
 
-def dev_sample(n, seed=7):
+def dev_sample(n, seed=7, split='dev'):
     from delphin import itsdb
     items = []
-    for prof in sorted(glob.glob(os.path.join(ORCA, 'data/profiles-2025/dev/*'))):
+    for prof in sorted(glob.glob(os.path.join(ORCA, f'data/profiles-2025/{split}/*'))):
         if os.path.exists(os.path.join(prof, 'relations')):
             ts = itsdb.TestSuite(prof)
             items += [(f"{os.path.basename(prof)}/{r['i-id']}", r['i-input']) for r in ts['item']]
@@ -101,20 +101,20 @@ def dev_sample(n, seed=7):
 
 def parse(a):
     dat = os.path.join(a.build, 'erg-proposals.dat')
-    sents = [('motivating', i, s) for i, s in MOTIVATING] + [('dev', i, s) for i, s in dev_sample(a.n)]
+    sents = [('motivating', i, s) for i, s in MOTIVATING] + [('dev', i, s) for i, s in dev_sample(a.n, split=a.split)]
     jobs = [(g, d, kind, i, s) for kind, i, s in sents for g, d in (('base', BASE_DAT), ('new', dat))]
     out = {}
     with concurrent.futures.ProcessPoolExecutor(a.workers) as ex:
         for (g, d, kind, i, s), r in zip(jobs, ex.map(parse_one, [(d, s) for g, d, kind, i, s in jobs], chunksize=4)):
             out.setdefault(f'{kind}|{i}', {'kind': kind, 'id': i, 'sentence': s})[g] = r
-    json.dump(out, open(os.path.join(a.build, 'parses.json'), 'w'), indent=1, ensure_ascii=False)
+    json.dump(out, open(os.path.join(a.build, f'parses-{a.split}.json'), 'w'), indent=1, ensure_ascii=False)
     print('parsed', len(out))
 
 
 def report(a):
     from delphin import mrs as M
     from delphin.codecs import simplemrs
-    out = json.load(open(os.path.join(a.build, 'parses.json')))
+    out = json.load(open(os.path.join(a.build, f'parses-{a.split}.json')))
 
     def same(x, y):
         if not x or not y:
@@ -139,7 +139,7 @@ def report(a):
                 dev['changed'].append({'id': r['id'], 'sentence': r['sentence'], 'readings': [b['readings'], n['readings']],
                                        'first MRS same': same(b['mrs'], n['mrs']), 'errors': [b['error'], n['error']]})
     res = {'motivating': mot, 'dev regression': dev}
-    json.dump(res, open(os.path.join(ORCA, 'analysis/diagnosis/gaps1/proposals-test.json'), 'w'), indent=1, ensure_ascii=False)
+    json.dump(res, open(a.out or os.path.join(ORCA, 'analysis/diagnosis/gaps1/proposals-test.json'), 'w'), indent=1, ensure_ascii=False)
     for m in mot:
         print(f"{m['id']:18} {str(m['readings before']):>5} -> {str(m['readings after']):>5}  {'uses proposal' if m['uses a proposal'] else ''}")
     print('dev', dev['n'], 'unchanged', dev['same readings and first MRS'])
@@ -153,6 +153,8 @@ def main():
     ap.add_argument('--build', default='/mnt/kesha/grammars/erg-proposals-build')
     ap.add_argument('--n', type=int, default=300)
     ap.add_argument('--workers', type=int, default=3)
+    ap.add_argument('--split', default='dev', help='profiles-2025 split for the regression sample')
+    ap.add_argument('--out', help='report file (default analysis/diagnosis/gaps1/proposals-test.json)')
     a = ap.parse_args()
     os.makedirs(a.build, exist_ok=True)
     {'build': build, 'parse': parse, 'report': report}[a.cmd](a)
