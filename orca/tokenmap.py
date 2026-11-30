@@ -260,7 +260,7 @@ class Rule:
         fg = mapper.fg
         self.name = name
         R = fg.instance(name)
-        self.ninput = self._count(fg, R, '+INPUT')
+        self.ninput = self._ninput = self._count(fg, R, '+INPUT')
         self.ncontext = self._count(fg, R, '+CONTEXT')
         self.noutput = self._count(fg, R, '+OUTPUT')
         self.nslots = self.ninput + self.ncontext
@@ -268,6 +268,26 @@ class Rule:
         self.position = parse_position(pos[1:-1]) if pos.startswith('"') else []
         # constraints checked while matching (no output side)
         self.checks = [c for c in self.position if 'O' not in (c.lhs[0], c.rhs[0])]
+        # the same, with slot indices: (kind, lhs anchor or None, lhs slot, rhs anchor or None, rhs slot)
+        self.fast_checks = [(c.kind, c.lhs[0] if c.lhs[0] in '^$' else None,
+                             None if c.lhs[0] in '^$' else self.index_of(c.lhs),
+                             c.rhs[0] if c.rhs[0] in '^$' else None,
+                             None if c.rhs[0] in '^$' else self.index_of(c.rhs)) for c in self.checks]
+        self.paths = self.slot_paths(fg)
+        # where each output has strings with ${...}: [(feature ids, string type)]
+        self.fill_paths = [[] for _ in range(self.noutput)]
+        for i in range(self.noutput):
+            stack, seen = [(fg._check(C.get(R, self.paths[self.nslots + i])), [])], set()
+            while stack:
+                n, path = stack.pop()
+                n = C.deref(n)
+                t = fg.type_names[C.type(n)]
+                if t[0] == '"' and '${' in t:
+                    self.fill_paths[i].append((path, t))
+                if n in seen:
+                    continue
+                seen.add(n)
+                stack.extend((v, path + [f]) for f, v in C.arcs(n))
         self.backrefs = '${' in tdl.format(mapper.fg.g.instances[name])
         self.regex = [[] for _ in range(self.nslots)]      # per slot: [(feature ids, label, compiled)]
         for path, pat in mapper.rule_regexes(name):
@@ -311,6 +331,9 @@ class Rule:
         """Slot index of an I or C side."""
         return side[1] + (self.ninput if side[0] == 'C' else 0)
 
+    def index_of(self, side):
+        return side[1] + (self._ninput if side[0] == 'C' else 0)
+
 
 # --------------------------------------------------------------------------
 # the lattice
@@ -338,6 +361,7 @@ class Lattice:
         self.start, self.end = self.vertices[0], self.vertices[-1]
         self.edges = []
         self.next_id = 10000
+        self._reach = {}                # (a, b) -> follows(a, b), until the lattice changes
 
     def new_vertex(self):
         v = Vertex(self.next_id)
@@ -348,8 +372,10 @@ class Lattice:
     def add(self, e):
         self.edges.append(e)
         e.frm.followers.append(e)
+        self._reach.clear()
 
     def remove(self, e):
+        self._reach.clear()
         self.edges.remove(e)
         e.frm.followers.remove(e)
         self._maybe_dead(e.frm)
@@ -367,16 +393,22 @@ class Lattice:
         """Whether vertex a can be reached from vertex b (a is not b)."""
         if a is b:
             return False
-        seen, stack = set(), [b]
+        key = (id(a), id(b))
+        hit = self._reach.get(key)
+        if hit is not None:
+            return hit
+        seen, stack, found = set(), [b], False
         while stack:
             v = stack.pop()
             if v is a:
-                return True
+                found = True
+                break
             if id(v) in seen:
                 continue
             seen.add(id(v))
             stack.extend(e.to for e in v.followers)
-        return False
+        self._reach[key] = found
+        return found
 
     def sort(self):
         """ACE's sort_lattice: vertex numbers in topological order."""
@@ -449,6 +481,7 @@ class TokenMapper:
         self.string_paths = paths           # every path a rule's regex reads
         self.stats = {'applications': 0}
         self._texts = {}
+        self.failed = set()          # unifications that failed with nothing in force (see _unify)
         self.trace = None           # a list: (rule, input forms, output texts) of every application
 
     def rule_regexes(self, name):
@@ -503,7 +536,7 @@ class TokenMapper:
         self.spots = {}
         for r in self.rules:
             R = fg.instance(r.name)
-            self.spots[r.name] = [fg._check(C.get(R, p)) for p in r.slot_paths(fg)]
+            self.spots[r.name] = [fg._check(C.get(R, p)) for p in r.paths]
         self.gm = C.mark()
         for r in self.rules:
             possible = None
@@ -539,51 +572,67 @@ class TokenMapper:
         caps[k] = found
         return True
 
-    def _matches(self, lat, r, slots, frm, to, caps):
-        """ACE's lattice_rule_matches for slots frm..to-1: position
-        constraints among them, their regexes, then (temporary) unification
-        with the rule; a failed unification bumps the generation."""
-        for c in r.checks:
-            ends, skip = [], False
-            for side in (c.lhs, c.rhs):
-                if side[0] in '^$':
-                    ends.append(None)
-                    continue
-                k = r.index(side)
-                if k >= to or k < frm:
-                    skip = True
-                    break
-                ends.append(slots[k])
-            if skip:
+    def _pure(self, lat, r, slots, frm, to, caps):
+        """The checks of lattice_rule_matches that unify nothing: position
+        constraints among slots frm..to-1 and their regexes."""
+        for kind, la, lk, ra, rk in r.fast_checks:
+            if lk is not None and (lk >= to or lk < frm):
                 continue
-            a, b = ends
-            if c.kind == '<':
-                if c.lhs[0] == '^':
+            if rk is not None and (rk >= to or rk < frm):
+                continue
+            a = slots[lk] if lk is not None else None
+            b = slots[rk] if rk is not None else None
+            if kind == '<':
+                if la == '^':
                     if lat.start is not b.frm:
                         return False
-                elif c.rhs[0] == '$':
+                elif ra == '$':
                     if lat.end is not a.to:
                         return False
                 elif a.to is not b.frm:
                     return False
-            elif c.kind == '<<':
-                if not (lat.follows(b.frm, a.to) or a.to is b.frm):
+            elif kind == '<<':
+                if not (a.to is b.frm or lat.follows(b.frm, a.to)):
                     return False
             else:                                   # '@': a covers b
-                if not ((lat.follows(b.frm, a.frm) or b.frm is a.frm)
-                        and (lat.follows(a.to, b.to) or a.to is b.to)):
+                if not ((b.frm is a.frm or lat.follows(b.frm, a.frm))
+                        and (a.to is b.to or lat.follows(a.to, b.to))):
                     return False
         for k in range(frm, to):
-            if not self._regex(r, k, slots[k], caps):
+            if r.regex[k] and not self._regex(r, k, slots[k], caps):
                 return False
-        spots = self.spots[r.name]
+            if not r.regex[k]:
+                caps[k] = None
+        return True
+
+    def _unify(self, r, slots, frm, to):
+        """The unification part of lattice_rule_matches: slots frm..to-1
+        into the rule, temporarily; a failure bumps the generation. A
+        failure that happened with no unification in force is remembered
+        (by rule, slots and the edges' encodings): it will happen again."""
         if not self.ace_compatible:
             self.bump()
+        clean = C.mark() == self.gm
+        if clean:
+            key = (r.name, frm, tuple(e.key for e in slots[frm:to]))
+            if key in self.failed:
+                return False
+        spots = self.spots[r.name]
         for k in range(frm, to):
             if not isinstance(C.unify(spots[k], slots[k].node), int):
                 self.bump()
+                if clean:
+                    if len(self.failed) > 500000:
+                        self.failed.clear()
+                    self.failed.add(key)
                 return False
         return True
+
+    def _matches(self, lat, r, slots, frm, to, caps):
+        """ACE's lattice_rule_matches for slots frm..to-1: position
+        constraints among them, their regexes, then (temporary) unification
+        with the rule; a failed unification bumps the generation."""
+        return self._pure(lat, r, slots, frm, to, caps) and self._unify(r, slots, frm, to)
 
     def _possible(self, lat, r):
         """ACE's possible map: which edges can fill each slot, checked one
@@ -613,15 +662,18 @@ class TokenMapper:
         return self._search(lat, r, possible, slots, caps, 0)
 
     def _search(self, lat, r, possible, slots, caps, have):
-        if have > 0 and not self._matches(lat, r, slots, 0, have, caps):
+        """apply_lattice_rule1. The checks without side effects for the slot
+        just filled were made by the caller; here the prefix is unified
+        again, as ACE does."""
+        if have > 0 and not self._unify(r, slots, 0, have):
             return 0
         if have == r.nslots:
             spots = self.spots[r.name]
             copies = [C.copy(spots[r.nslots + i]) for i in range(r.noutput)]
             self.bump()
             if r.backrefs:
-                for c in copies:
-                    self._fill(r, caps, c)
+                for i, c in enumerate(copies):
+                    self._fill(r, caps, i, c)
             outs = [encode(self.fg, c) for c in copies]      # expanded for good: no unification in force
             self.gm = C.mark()
             return self._output(lat, r, possible, slots, caps, outs, copies)
@@ -633,6 +685,8 @@ class TokenMapper:
             if any(s is e for s in slots[:have]):
                 continue
             slots[have] = e
+            if not self._pure(lat, r, slots, 0, have + 1, caps):
+                continue
             n = self._search(lat, r, possible, slots, caps, have + 1)
             if n:
                 return n
@@ -655,19 +709,15 @@ class TokenMapper:
             s = ''.join(c.upper() if len(c.upper()) == 1 else c for c in s)
         return s
 
-    def _fill(self, r, caps, node):
-        """Fill in the ${...} strings of a copied output (ACE's replace_backrefs)."""
-        fg, seen, stack = self.fg, set(), [node]
-        while stack:
-            n = C.deref(stack.pop())
-            if n in seen:
-                continue
-            seen.add(n)
-            t = fg.type_names[C.type(n)]
-            if t[0] == '"' and '${' in t:
+    def _fill(self, r, caps, i, node):
+        """Fill in the ${...} strings of copied output i (ACE's
+        replace_backrefs: only strings that are still the rule's own)."""
+        fg = self.fg
+        for path, t in r.fill_paths[i]:
+            n = C.get(node, path)
+            if isinstance(n, int) and fg.type_names[C.type(n)] == t:
                 body = BACKREF.sub(lambda m: self._backref(r, caps, m.group(1)), t[1:-1])
                 C.set_type(n, fg.tid('"' + body + '"'))
-            stack.extend(v for _, v in C.arcs(n))
 
     def _output(self, lat, r, possible, slots, caps, outs, nodes):
         """ACE's lattice_mapping_rule_output (called right after a bump).
