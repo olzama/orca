@@ -65,16 +65,59 @@ def _unesc(s):
 # feature structures as text
 
 
+_RANKED = None      # (FastGrammar id, number of features, order) the core's feature ranks were last set for
+
+
 def _ranks(fg):
-    """Tell the core to order features by name (as the text form does)."""
+    """Tell the core how to order features in encodings and text: by name (the default), or, when
+    `fg.feature_order` is set (a list of feature names, e.g. ACE's printing order from `ace_feature_order`), in
+    that order, with features not in the list after them by name. The ranks live in the core, which all
+    FastGrammars in a process share, so they are set again whenever another grammar or order asks for them."""
+    global _RANKED
     n = len(fg.feat_names)
-    if getattr(fg, '_ranked', -1) != n:
-        order = sorted(range(n), key=lambda f: fg.feat_names[f])
+    order_names = getattr(fg, 'feature_order', None)
+    key = (id(fg), n, id(order_names))
+    if _RANKED != key:
+        pos = {f: i for i, f in enumerate(order_names or ())}
+        order = sorted(range(n), key=lambda f: (pos.get(fg.feat_names[f], len(pos)), fg.feat_names[f]))
         ranks = [0] * n
         for r, f in enumerate(order):
             ranks[f] = r
         C.set_feature_ranks(ranks)
-        fg._ranked = n
+        _RANKED = key
+
+
+def ace_feature_order(texts):
+    """The order in which ACE prints features, from token structures ACE printed (e.g. the strings of
+    orca.tokens.token_chart): every feature list inside one pair of brackets gives precedence pairs, and the
+    order is a topological sort of them (ties by name)."""
+    import collections
+    after, feats = collections.defaultdict(set), set()
+    for t in texts:
+        stack = [[]]
+        for tok in re.findall(r'"(?:\\.|[^"\\])*"|\[|\]|[^\s\[\]]+', t):
+            if tok == '[':
+                stack.append([])
+            elif tok == ']':
+                fs = stack.pop()
+                feats.update(fs)
+                for a, b in zip(fs, fs[1:]):
+                    after[a].add(b)
+            elif re.fullmatch(r'[+-]?[A-Z][A-Z0-9+-]*', tok):
+                stack[-1].append(tok)
+    indeg = collections.Counter(b for a in after for b in after[a])
+    ready = sorted(f for f in feats if not indeg[f])
+    out = []
+    while ready:
+        f = ready.pop(0)
+        out.append(f)
+        for b in sorted(after[f]):
+            indeg[b] -= 1
+            if not indeg[b]:
+                ready.append(b)
+        ready.sort()
+    assert len(out) == len(feats), 'ACE\'s feature order has a cycle'
+    return out
 
 
 def encode(fg, node):

@@ -1,0 +1,310 @@
+{
+ "runs": {
+  "dev 2025bothsurf-debertav3large off": {
+   "sentences": 2062,
+   "same MRS": 1548,
+   "any analysis": 1935,
+   "accepted at first try": 1518,
+   "retry used": 0,
+   "sentences with tags changed": 0
+  },
+  "dev 2025bothsurf-debertav3large retry": {
+   "sentences": 2062,
+   "same MRS": 1548,
+   "any analysis": 1946,
+   "accepted at first try": 1520,
+   "retry used": 11,
+   "sentences with tags changed": 0
+  },
+  "dev 2025bothsurf-debertav3large-seed2 off": {
+   "sentences": 2062,
+   "same MRS": 1461,
+   "any analysis": 1894,
+   "accepted at first try": 1471,
+   "retry used": 0,
+   "sentences with tags changed": 0
+  },
+  "dev 2025bothsurf-debertav3large-seed2 retry": {
+   "sentences": 2062,
+   "same MRS": 1461,
+   "any analysis": 1913,
+   "accepted at first try": 1481,
+   "retry used": 19,
+   "sentences with tags changed": 0
+  },
+  "dev 2025bothsurf-debertav3large-seed3 off": {
+   "sentences": 2062,
+   "same MRS": 1560,
+   "any analysis": 1945,
+   "accepted at first try": 1507,
+   "retry used": 0,
+   "sentences with tags changed": 0
+  },
+  "dev 2025bothsurf-debertav3large-seed3 retry": {
+   "sentences": 2062,
+   "same MRS": 1560,
+   "any analysis": 1958,
+   "accepted at first try": 1512,
+   "retry used": 13,
+   "sentences with tags changed": 0
+  },
+  "gen pilot1 off": {
+   "sentences": 1932,
+   "same MRS": 1289,
+   "any analysis": 1796,
+   "accepted at first try": 1235,
+   "retry used": 0,
+   "sentences with tags changed": 0
+  },
+  "gen pilot1 retry": {
+   "sentences": 1932,
+   "same MRS": 1289,
+   "any analysis": 1811,
+   "accepted at first try": 1244,
+   "retry used": 15,
+   "sentences with tags changed": 0
+  },
+  "gen round2 off": {
+   "sentences": 2288,
+   "same MRS": 1453,
+   "any analysis": 2066,
+   "accepted at first try": 1376,
+   "retry used": 0,
+   "sentences with tags changed": 0
+  },
+  "gen round2 retry": {
+   "sentences": 2288,
+   "same MRS": 1453,
+   "any analysis": 2114,
+   "accepted at first try": 1399,
+   "retry used": 48,
+   "sentences with tags changed": 0
+  },
+  "gen round3 off": {
+   "sentences": 1819,
+   "same MRS": 1328,
+   "any analysis": 1697,
+   "accepted at first try": 1220,
+   "retry used": 0,
+   "sentences with tags changed": 0
+  },
+  "gen round3 retry": {
+   "sentences": 1819,
+   "same MRS": 1328,
+   "any analysis": 1718,
+   "accepted at first try": 1231,
+   "retry used": 21,
+   "sentences with tags changed": 0
+  },
+  "news 2025bothsurf-debertav3large off": {
+   "sentences": 1000,
+   "same MRS": 615,
+   "any analysis": 905,
+   "accepted at first try": 570,
+   "retry used": 0,
+   "sentences with tags changed": 0
+  },
+  "news 2025bothsurf-debertav3large retry": {
+   "sentences": 1000,
+   "same MRS": 614,
+   "any analysis": 915,
+   "accepted at first try": 573,
+   "retry used": 0,
+   "sentences with tags changed": 0
+  },
+  "news 2025bothsurf-debertav3large-seed2 off": {
+   "sentences": 1000,
+   "same MRS": 475,
+   "any analysis": 840,
+   "accepted at first try": 504,
+   "retry used": 0,
+   "sentences with tags changed": 0
+  },
+  "news 2025bothsurf-debertav3large-seed2 retry": {
+   "sentences": 1000,
+   "same MRS": 476,
+   "any analysis": 855,
+   "accepted at first try": 509,
+   "retry used": 0,
+   "sentences with tags changed": 0
+  },
+  "dev 2025bothsurf-debertav3large pos-consistent": {
+   "sentences": 2062,
+   "same MRS": 1533,
+   "any analysis": 1939,
+   "accepted at first try": 1525,
+   "retry used": 0,
+   "sentences with tags changed": 698
+  },
+  "news 2025bothsurf-debertav3large pos-consistent": {
+   "sentences": 1000,
+   "same MRS": 609,
+   "any analysis": 914,
+   "accepted at first try": 579,
+   "retry used": 0,
+   "sentences with tags changed": 529
+  },
+  "dev 2025bothsurf-debertav3large pos-consistent-retry": {
+   "sentences": 2062,
+   "same MRS": 1534,
+   "any analysis": 1946,
+   "accepted at first try": 1525,
+   "retry used": 7,
+   "sentences with tags changed": 698
+  },
+  "news 2025bothsurf-debertav3large pos-consistent-retry": {
+   "sentences": 1000,
+   "same MRS": 609,
+   "any analysis": 918,
+   "accepted at first try": 579,
+   "retry used": 4,
+   "sentences with tags changed": 529
+  },
+  "dev 2025bothsurf-debertav3large pos-full": {
+   "sentences": 2062,
+   "same MRS": 1533,
+   "any analysis": 1939,
+   "accepted at first try": 1525,
+   "retry used": 0,
+   "sentences with tags changed": 1350
+  },
+  "news 2025bothsurf-debertav3large pos-full": {
+   "sentences": 1000,
+   "same MRS": 607,
+   "any analysis": 914,
+   "accepted at first try": 579,
+   "retry used": 0,
+   "sentences with tags changed": 835
+  }
+ },
+ "pairs": {
+  "dev 2025bothsurf-debertav3large retry vs dev 2025bothsurf-debertav3large off": {
+   "same MRS gained": 0,
+   "same MRS lost": 0,
+   "analysis gained": 11,
+   "analysis lost": 0,
+   "first try gained": 2,
+   "first try lost": 0
+  },
+  "dev 2025bothsurf-debertav3large-seed2 retry vs dev 2025bothsurf-debertav3large-seed2 off": {
+   "same MRS gained": 0,
+   "same MRS lost": 0,
+   "analysis gained": 19,
+   "analysis lost": 0,
+   "first try gained": 10,
+   "first try lost": 0
+  },
+  "dev 2025bothsurf-debertav3large-seed3 retry vs dev 2025bothsurf-debertav3large-seed3 off": {
+   "same MRS gained": 0,
+   "same MRS lost": 0,
+   "analysis gained": 13,
+   "analysis lost": 0,
+   "first try gained": 5,
+   "first try lost": 0
+  },
+  "gen pilot1 retry vs gen pilot1 off": {
+   "same MRS gained": 0,
+   "same MRS lost": 0,
+   "analysis gained": 15,
+   "analysis lost": 0,
+   "first try gained": 9,
+   "first try lost": 0
+  },
+  "gen round2 retry vs gen round2 off": {
+   "same MRS gained": 0,
+   "same MRS lost": 0,
+   "analysis gained": 48,
+   "analysis lost": 0,
+   "first try gained": 23,
+   "first try lost": 0
+  },
+  "gen round3 retry vs gen round3 off": {
+   "same MRS gained": 0,
+   "same MRS lost": 0,
+   "analysis gained": 21,
+   "analysis lost": 0,
+   "first try gained": 11,
+   "first try lost": 0
+  },
+  "news 2025bothsurf-debertav3large retry vs news 2025bothsurf-debertav3large off": {
+   "same MRS gained": 0,
+   "same MRS lost": 1,
+   "analysis gained": 10,
+   "analysis lost": 0,
+   "first try gained": 3,
+   "first try lost": 0
+  },
+  "news 2025bothsurf-debertav3large-seed2 retry vs news 2025bothsurf-debertav3large-seed2 off": {
+   "same MRS gained": 1,
+   "same MRS lost": 0,
+   "analysis gained": 15,
+   "analysis lost": 0,
+   "first try gained": 5,
+   "first try lost": 0
+  },
+  "dev 2025bothsurf-debertav3large pos-consistent vs dev 2025bothsurf-debertav3large off": {
+   "same MRS gained": 0,
+   "same MRS lost": 15,
+   "analysis gained": 7,
+   "analysis lost": 3,
+   "first try gained": 7,
+   "first try lost": 0
+  },
+  "news 2025bothsurf-debertav3large pos-consistent vs news 2025bothsurf-debertav3large off": {
+   "same MRS gained": 0,
+   "same MRS lost": 6,
+   "analysis gained": 9,
+   "analysis lost": 0,
+   "first try gained": 9,
+   "first try lost": 0
+  },
+  "dev 2025bothsurf-debertav3large pos-consistent-retry vs dev 2025bothsurf-debertav3large off": {
+   "same MRS gained": 0,
+   "same MRS lost": 14,
+   "analysis gained": 11,
+   "analysis lost": 0,
+   "first try gained": 7,
+   "first try lost": 0
+  },
+  "news 2025bothsurf-debertav3large pos-consistent-retry vs news 2025bothsurf-debertav3large off": {
+   "same MRS gained": 0,
+   "same MRS lost": 6,
+   "analysis gained": 13,
+   "analysis lost": 0,
+   "first try gained": 9,
+   "first try lost": 0
+  },
+  "dev 2025bothsurf-debertav3large pos-consistent-retry vs dev 2025bothsurf-debertav3large retry": {
+   "same MRS gained": 0,
+   "same MRS lost": 14,
+   "analysis gained": 0,
+   "analysis lost": 0,
+   "first try gained": 5,
+   "first try lost": 0
+  },
+  "news 2025bothsurf-debertav3large pos-consistent-retry vs news 2025bothsurf-debertav3large retry": {
+   "same MRS gained": 1,
+   "same MRS lost": 6,
+   "analysis gained": 3,
+   "analysis lost": 0,
+   "first try gained": 6,
+   "first try lost": 0
+  },
+  "dev 2025bothsurf-debertav3large pos-full vs dev 2025bothsurf-debertav3large off": {
+   "same MRS gained": 0,
+   "same MRS lost": 15,
+   "analysis gained": 7,
+   "analysis lost": 3,
+   "first try gained": 7,
+   "first try lost": 0
+  },
+  "news 2025bothsurf-debertav3large pos-full vs news 2025bothsurf-debertav3large off": {
+   "same MRS gained": 0,
+   "same MRS lost": 8,
+   "analysis gained": 9,
+   "analysis lost": 0,
+   "first try gained": 9,
+   "first try lost": 0
+  }
+ }
+}
