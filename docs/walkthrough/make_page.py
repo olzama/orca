@@ -1068,7 +1068,7 @@ def exp_corpus_modes(open_=False):
     n = sum(S[d]['sentences'] for d, _ in CORPUS)
     t = table([(f'Corpus sample ({n:,} sentences)', ''), ('ACE parsed', 'n'), ('Same as ACE', 'n hl'), ('Any analysis', 'n'), ('Same as ACE', 'n hl'), ('Any analysis', 'n'),
                ('Same as ACE', 'n hl'), ('Any analysis', 'n')], rows, group=[('', 2), ('Replay', 2), ('Fallback', 2), ('Chart', 2)])
-    body = t + notes('1,000 sentences each from held-out novel excerpts (human, LLM) and from the held-out tenth of the 2025 news (NYT, LLM), none of them in Orca\'s training data. Reference: ACE\'s first parse (6 GB, 60 seconds), unchecked.',
+    body = t + notes('1,000 sentences each from held-out novel excerpts (human, LLM) and from the held-out tenth of the 2025 news (NYT, LLM), none of them in Orca\'s training data. Reference: ACE\'s first parse (5 GB, 60 seconds), unchecked.',
                      RAW_NOTE,
                      '<b>Same as ACE</b> is a share of the sentences ACE parsed; <b>Any analysis</b> is a share of all sampled sentences.',
                      'Chart mode shares ACE\'s ranking model, so part of its agreement with ACE is built in.',

@@ -1,0 +1,23 @@
+{
+ "what": "generated rounds 1-3, runs -o121: agreement with ACE first parse, with properties (check_properties.py) and with ICONS (check_icons.py), separately",
+ "by system": {
+  "debertav3large-o121": {
+   "sentences": 6039,
+   "same without properties": 4127,
+   "same with properties": 4097,
+   "same with ICONS": 4127
+  },
+  "bert-o121": {
+   "sentences": 6039,
+   "same without properties": 3983,
+   "same with properties": 3960,
+   "same with ICONS": 3981
+  },
+  "debertav3large-chart-o121": {
+   "sentences": 6039,
+   "same without properties": 5276,
+   "same with properties": 5273,
+   "same with ICONS": 5276
+  }
+ }
+}

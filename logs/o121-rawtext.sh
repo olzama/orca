@@ -4,11 +4,17 @@
 # (tags derived from the headline tagger's first labels on TnT's chart, scripts/pos_from_supertagger.py).
 # Reruns every raw-text table of the walkthrough: the corpus modes (held-out novels, unseen news), the generated
 # rounds (headline, BERT-base, chart mode, the gen12 tagger on round 3) and the agreement stimuli.
-# Runs on mortimer in ~/orca-o121d (CPU only: its GPUs belong to another user; kesha's GPUs are taken), niced.
+# Where: WORKDIR (a checkout with data/ in place), GPUS (the GPUs jobs take in turn; empty = CPU), MAXJOBS parallel
+# jobs, MARGIN GB left free, ACEW x ACEMEM for ACE (one ACE run at a time), SHARDS per generated run. 1 Dec: started
+# on kesha (GPUS=1 MAXJOBS=1 ACEW=4 ACEMEM=5000: the predictions and half of the news ACE run), finished on flash:
+#   WORKDIR=~/orca GPUS='0 1' MAXJOBS=8 MARGIN=12 ACEW=12 ACEMEM=5000 SHARDS=2, niced.
 # Outputs carry -o121; the judges run on kesha afterwards (logs/o121-rawtext-judge.sh).
-cd ~/orca-o121d
-export LC_ALL=C.UTF-8 HF_HUB_OFFLINE=1 CUDA_VISIBLE_DEVICES= OMP_NUM_THREADS=2 MKL_NUM_THREADS=2
-export ORCA_ACE=$HOME/orca/tools/ace/ace ORCA_ACE_PATCHED=$PWD/third_party/ace-orca/ace
+cd ${WORKDIR:-$HOME/orca-o121d}
+export LC_ALL=C.UTF-8 HF_HUB_OFFLINE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2
+read -ra GPUL <<< "${GPUS:-}"; JOBN=0
+export CUDA_VISIBLE_DEVICES=${GPUL[0]:-}
+export ORCA_ACE=${ORCA_ACE:-$HOME/orca/tools/ace/ace} ORCA_ACE_PATCHED=$PWD/third_party/ace-orca/ace
+ACEW=${ACEW:-6}; ACEMEM=${ACEMEM:-6000}
 PY="nice -n 19 .venv/bin/python"; T=data/pos-from-supertagger/table.json
 L=logs/o121-rawtext; P=runs/o121-pos; A=analysis/mrs; M=data/models
 mkdir -p $L $P
@@ -18,8 +24,9 @@ avail() { awk '/MemAvailable/ {print int($2 / 1048576)}' /proc/meminfo; }
 run() {  # run NEED_GB NAME COMMAND...: in the background, once fewer than MAXJOBS run and NEED_GB are free
   local need=$1 name=$2; shift 2
   while [ "$(jobs -rp | wc -l)" -ge $MAXJOBS ] || [ "$(avail)" -lt $((need + MARGIN)) ]; do sleep 20; done
-  note "start $name"
-  ( "$@" > $L/$name.log 2>&1; note "done $name ($?)" ) &
+  local g=; [ ${#GPUL[@]} -gt 0 ] && g=${GPUL[$((JOBN % ${#GPUL[@]}))]}; JOBN=$((JOBN + 1))
+  note "start $name (GPU ${g:-none})"
+  ( CUDA_VISIBLE_DEVICES=$g "$@" > $L/$name.log 2>&1; note "done $name ($?)" ) &
   sleep 30     # let it allocate before the next memory check
 }
 
@@ -35,10 +42,10 @@ for x in $SETS; do n=${x%%:*}
 done
 # corpus samples and agreement stimuli: every sentence (the new reference, on the current grammar);
 # generated rounds: only the sentences whose tags change (the others keep ACE's parse, as the tags are the same)
-for n in novels news; do run 40 ace-$n $PY scripts/pos_from_supertagger.py ace --yy $P/yy-$n.jsonl --out $P/ace-$n.jsonl --workers 6 --memory 6000 --timeout 60; done
-run 20 ace-agree $PY scripts/pos_from_supertagger.py ace --yy $P/yy-agree.jsonl --out $P/ace-agree.jsonl --workers 6 --memory 3000 --timeout 60
-for r in pilot1 round2 round3; do run 40 ace-$r $PY scripts/pos_from_supertagger.py ace --yy $P/yy-$r.jsonl --out $P/ace-$r.jsonl --workers 6 --memory 6000 --timeout 60 --only-changed; done
-wait
+ace() { note "start ace-$1"; $PY scripts/pos_from_supertagger.py ace --yy $P/yy-$1.jsonl --out $P/ace-$1.jsonl --workers $ACEW --timeout 60 "${@:2}" > $L/ace-$1.log 2>&1; note "done ace-$1"; }
+for n in news novels; do ace $n --memory $ACEMEM; done
+ace agree --memory 3000
+for r in pilot1 round2 round3; do ace $r --memory $ACEMEM --only-changed; done
 cp $P/ace-novels.jsonl analysis/corpus-modes-novels/reference-o121.jsonl
 cp $P/ace-news.jsonl analysis/corpus-modes-unseen/reference-o121.jsonl
 for r in pilot1 round2 round3; do
@@ -58,7 +65,7 @@ for k in bert debertav3large-replay debertav3large-chart; do D=analysis/agreemen
   md=${k#debertav3large-}; [ $k = bert ] && md=replay
   [ -s $D/orca.jsonl ] || run 6 agree-$k $PY scripts/agreement_test.py orca --out $D --tagger $tg --mode $md
 done
-N=3
+N=${SHARDS:-3}
 gen() {  # gen ROUND KEY TAGGER [args]
   local r=$1 k=$2 tg=$3; shift 3
   for i in $(seq 0 $((N - 1))); do
