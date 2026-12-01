@@ -76,12 +76,40 @@ LISP = r'''
     (handler-case (apply f args)
       (error (e) (format t "~%%=== O104 restore-gc-strategy failed, ignored: ~a~%%" e)
         (setf (sb-ext:bytes-consed-between-gcs) 524288000)))))
+;; O104 tagged input (run --tags): ACE's POS tags for each item, computed by Orca's copy of ACE's preprocessing
+;; (orca/preprocess.py, identical to ACE's token chart on dev) and written to tags.lisp by `lkb_tsdb.py tags`; LKB-FOS has no
+;; tagger, and its token-mapping code takes the tags of a token as the optional POS argument of create-token-edge-dag,
+;; a flat list (tag probability), which tsdb::parse-item leaves empty. A token is matched by position, else by form.
+%(tagcode)s
 (tsdb:tsdb :home "%(home)s/")
 (dolist (p '(%(profiles)s))
   (format t "~%%=== O104 PROCESS ~a~%%" p)
   (tsdb:tsdb :process p)
   (with-open-file (o (format nil "%(home)s/~a/DONE" p) :direction :output :if-exists :supersede) (format o "done~%%"))
   (format t "~%%=== O104 DONE ~a~%%" p) (finish-output))
+'''
+
+TAGCODE = r'''
+(load "%(tagfile)s")
+(defvar cl-user::*o104-cur* nil)
+(defvar cl-user::*o104-tagstats* (open "%(tagstats)s" :direction :output :if-exists :append :if-does-not-exist :create))
+(sb-int:encapsulate 'tsdb::parse-item 'o104-tags
+  (lambda (f string &rest args)
+    (let ((cl-user::*o104-cur* (gethash string cl-user::*o104-tags* :missing)))
+      (when (eq cl-user::*o104-cur* :missing)
+        (format cl-user::*o104-tagstats* "nosentence\t~a~%%" string) (finish-output cl-user::*o104-tagstats*)
+        (setf cl-user::*o104-cur* nil))
+      (apply f string args))))
+(sb-int:encapsulate 'lkb::create-token-edge-dag 'o104-tags
+  (lambda (f e &optional id pos)
+    (let* ((form (lkb::edge-string e))
+           (at (and (integerp id) (nth id cl-user::*o104-cur*)))
+           (hit (cond ((and at (equal (first at) form)) at)
+                      (t (find form cl-user::*o104-cur* :key #'first :test #'equal)))))
+      (unless (and at (equal (first at) form))
+        (format cl-user::*o104-tagstats* "~a\t~a\t~a~%%" (if hit "byform" "untagged") form (and at (first at)))
+        (finish-output cl-user::*o104-tagstats*))
+      (funcall f e id (if hit (list (second hit) "1.0") pos)))))
 '''
 
 EMPTY = ['analysis', 'daughter', 'decision', 'edge', 'fold', 'item-phenomenon', 'item-set', 'output', 'parameter', 'parse',
@@ -132,9 +160,34 @@ def make(a):
     print(len(its), 'items in', (len(its) + a.chunk - 1) // a.chunk, 'chunks under', a.dir)
 
 
+def lisp_str(x):
+    return '"' + x.replace('\\', '\\\\').replace('"', '\\"') + '"'
+
+
+def tags(a):
+    """tags.lisp for `run --tags`: for every item input in the chunks under D, ACE's tokens and POS tags
+    (one tag per token, as ACE's built-in tagger gives them), from orca.preprocess with the release grammar's ACE
+    configuration. Keys are the item strings as LKB receives them."""
+    sys.path.insert(0, os.path.join(HERE, '..'))
+    from delphin import tsdb
+    from orca.preprocess import Preprocessor
+    pp = Preprocessor(os.path.join(GRAMMAR, 'ace/config.tdl'))
+    n = 0
+    with open(os.path.join(a.dir, 'tags.lisp'), 'w', encoding='utf-8') as f:
+        f.write('(defvar cl-user::*o104-tags* (make-hash-table :test #\'equal))\n')
+        for item in sorted(glob.glob(os.path.join(a.dir, 'c[0-9][0-9][0-9]', 'item'))):
+            for line in open(item, encoding='utf-8'):
+                s = tsdb.split(line)[6]
+                toks = pp.lattice(s)
+                body = ' '.join(f'({lisp_str(t.form)} {lisp_str(t.tags[0][0] if t.tags else "")})' for t in toks)
+                f.write(f'(setf (gethash {lisp_str(s)} cl-user::*o104-tags*) \'({body}))\n')
+                n += 1
+    print(n, 'items tagged in', os.path.join(a.dir, 'tags.lisp'))
+
+
 def lkb_run(a, home, profiles, tag):
-    text = LISP
-    for k, v in {'grammar': GRAMMAR, 'edges': a.edges, 'nbest': a.nbest, 'timeout': a.timeout, 'home': home,
+    text = LISP.replace('%(tagcode)s', TAGCODE if getattr(a, 'tags', False) else '')
+    for k, v in {'tagfile': os.path.join(a.dir, 'tags.lisp'), 'tagstats': os.path.join(a.dir, 'tag-mismatches.tsv'), 'grammar': GRAMMAR, 'edges': a.edges, 'nbest': a.nbest, 'timeout': a.timeout, 'home': home,
                  'timelog': os.path.join(a.dir, 'times.tsv'), 'profiles': ' '.join(f'"{p}"' for p in profiles)}.items():
         text = text.replace('%%(%s)s' % k, str(v))
     text = text.replace('%%', '%')
@@ -152,7 +205,8 @@ def lkb_run(a, home, profiles, tag):
 def run(a):
     a.dir = os.path.abspath(a.dir)
     json.dump({'lkb': LKB, 'grammar': GRAMMAR, 'edges': a.edges, 'timeout seconds': a.timeout, 'core': a.core,
-               'tsdb': {'exhaustive': False, 'nanalyses': a.nbest, 'nresults': a.nbest}},
+               'tsdb': {'exhaustive': False, 'nanalyses': a.nbest, 'nresults': a.nbest},
+               'tagged input': bool(a.tags)},
               open(os.path.join(a.dir, 'settings.json'), 'w'), indent=1)
     t0 = time.time()
     for attempt in range(1000):
@@ -330,10 +384,13 @@ if __name__ == '__main__':
     r.add_argument('--core', type=int, default=7)
     r.add_argument('--nbest', type=int, default=1,
                    help='readings unpacked per item (selective unpacking, in LKB ranking order); >1 to rerank with the full model')
+    r.add_argument('--tags', action='store_true', help='tagged input: ACE\'s POS tags from D/tags.lisp (made by the tags command)')
+    t = sub.add_parser('tags')
+    t.add_argument('--dir', required=True)
     s = sub.add_parser('score')
     s.add_argument('--dir', required=True)
     s.add_argument('--out', required=True)
     s.add_argument('--ace', default='')
     s.add_argument('--rerank', action='store_true', help='also pick among the unpacked readings by the full redwoods.mem score (mem_score.py)')
     a = ap.parse_args()
-    {'make': make, 'run': run, 'score': score}[a.cmd](a)
+    {'make': make, 'run': run, 'tags': tags, 'score': score}[a.cmd](a)
