@@ -1,0 +1,36 @@
+Headline tagger, ERG 2025 (reference)                                         1549   1935
+Headline tagger, ERG 2020, no map, no word fallback                           1319   1628
+Headline tagger, ERG 2020, type map + word fallback (step 3)                  1420   1771
+Updated (1 epoch on replayed data), no map, no word fallback                  1377   1724
+Updated, type map + word fallback                                             1419   1794
+Retrained on replayed data (headline recipe), no map, no word fallback        1360   1724
+Retrained, type map + word fallback                                           1383   1786
+{
+ "train": {
+  "sentences": 590721,
+  "replayed under ERG 2020": 354065,
+  "failed": {
+   "ReplayFailure": 236656
+  },
+  "relabeled leaves": 26642,
+  "relabelings": 31
+ },
+ "dev": {
+  "sentences": 2062,
+  "replayed under ERG 2020": 1737,
+  "failed": {
+   "ReplayFailure": 325
+  },
+  "relabeled leaves": 107,
+  "relabelings": 8
+ },
+ "test": {
+  "sentences": 8004,
+  "replayed under ERG 2020": 5985,
+  "failed": {
+   "ReplayFailure": 2019
+  },
+  "relabeled leaves": 537,
+  "relabelings": 15
+ }
+}

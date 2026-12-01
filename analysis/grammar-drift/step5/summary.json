@@ -1,0 +1,110 @@
+{
+ "runs": [
+  {
+   "run": "Headline tagger, ERG 2025 (reference)",
+   "tagger": "headline",
+   "arm": "2025",
+   "file": "/home/olga/orca/analysis/grammar-drift/step5/dev-headline-2025.json",
+   "sentences": 2062,
+   "same MRS as gold": 1549,
+   "gold among accepted": 1658,
+   "any analysis": 1935,
+   "replays per sentence": 173.6
+  },
+  {
+   "run": "Headline tagger, ERG 2020, no map, no word fallback",
+   "tagger": "headline",
+   "arm": "2020-plain",
+   "file": "/home/olga/orca/analysis/grammar-drift/step5/dev-headline-2020-plain.json",
+   "sentences": 2062,
+   "same MRS as gold": 1319,
+   "gold among accepted": 1399,
+   "any analysis": 1628,
+   "replays per sentence": 146.1
+  },
+  {
+   "run": "Headline tagger, ERG 2020, type map + word fallback (step 3)",
+   "tagger": "headline",
+   "arm": "2020-map-fallback",
+   "file": "/home/olga/orca/analysis/grammar-drift/step5/dev-headline-2020-map-fallback.json",
+   "sentences": 2062,
+   "same MRS as gold": 1420,
+   "gold among accepted": 1509,
+   "any analysis": 1771,
+   "replays per sentence": 164.0
+  },
+  {
+   "run": "Updated (1 epoch on replayed data), no map, no word fallback",
+   "tagger": "update1",
+   "arm": "2020-plain",
+   "file": "/home/olga/orca/analysis/grammar-drift/step5/dev-update1-2020-plain.json",
+   "sentences": 2062,
+   "same MRS as gold": 1377,
+   "gold among accepted": 1456,
+   "any analysis": 1724,
+   "replays per sentence": 165.1
+  },
+  {
+   "run": "Updated, type map + word fallback",
+   "tagger": "update1",
+   "arm": "2020-map-fallback",
+   "file": "/home/olga/orca/analysis/grammar-drift/step5/dev-update1-2020-map-fallback.json",
+   "sentences": 2062,
+   "same MRS as gold": 1419,
+   "gold among accepted": 1501,
+   "any analysis": 1794,
+   "replays per sentence": 173.3
+  },
+  {
+   "run": "Retrained on replayed data (headline recipe), no map, no word fallback",
+   "tagger": "retrain",
+   "arm": "2020-plain",
+   "file": "/home/olga/orca/analysis/grammar-drift/step5/dev-retrain-2020-plain.json",
+   "sentences": 2062,
+   "same MRS as gold": 1360,
+   "gold among accepted": 1429,
+   "any analysis": 1724,
+   "replays per sentence": 162.5
+  },
+  {
+   "run": "Retrained, type map + word fallback",
+   "tagger": "retrain",
+   "arm": "2020-map-fallback",
+   "file": "/home/olga/orca/analysis/grammar-drift/step5/dev-retrain-2020-map-fallback.json",
+   "sentences": 2062,
+   "same MRS as gold": 1383,
+   "gold among accepted": 1457,
+   "any analysis": 1786,
+   "replays per sentence": 169.0
+  }
+ ],
+ "data": {
+  "train": {
+   "sentences": 590721,
+   "replayed under ERG 2020": 354065,
+   "failed": {
+    "ReplayFailure": 236656
+   },
+   "relabeled leaves": 26642,
+   "relabelings": 31
+  },
+  "dev": {
+   "sentences": 2062,
+   "replayed under ERG 2020": 1737,
+   "failed": {
+    "ReplayFailure": 325
+   },
+   "relabeled leaves": 107,
+   "relabelings": 8
+  },
+  "test": {
+   "sentences": 8004,
+   "replayed under ERG 2020": 5985,
+   "failed": {
+    "ReplayFailure": 2019
+   },
+   "relabeled leaves": 537,
+   "relabelings": 15
+  }
+ }
+}

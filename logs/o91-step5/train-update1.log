@@ -1,0 +1,210 @@
+vocabulary extended by 14 leaf and 0 tree labels
+train 354065 dev 1737 test 5985 | leaf labels 6585 tree labels 10415
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "/home/olga/orca/scripts/train_tagger.py", line 587, in <module>
+    main()
+  File "/home/olga/orca/scripts/train_tagger.py", line 426, in main
+    model = Tagger(args.encoder, len(leaf_itos), len(tree_itos), lora=args.lora, bilstm=args.bilstm).to(device)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/scripts/train_tagger.py", line 76, in __init__
+    self.encoder = AutoModel.from_pretrained(encoder, torch_dtype=torch.float32)  # some checkpoints (deberta-v3) default to fp16
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 406, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4322, in from_pretrained
+    checkpoint_files, sharded_metadata = _get_resolved_checkpoint_files(
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 742, in _get_resolved_checkpoint_files
+    raise OSError(
+OSError: microsoft/deberta-v3-large does not appear to have a file named pytorch_model.bin or model.safetensors.
+vocabulary extended by 14 leaf and 0 tree labels
+train 354065 dev 1737 test 5985 | leaf labels 6585 tree labels 10415
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "/home/olga/orca/scripts/train_tagger.py", line 587, in <module>
+    main()
+  File "/home/olga/orca/scripts/train_tagger.py", line 426, in main
+    model = Tagger(args.encoder, len(leaf_itos), len(tree_itos), lora=args.lora, bilstm=args.bilstm).to(device)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/scripts/train_tagger.py", line 76, in __init__
+    self.encoder = AutoModel.from_pretrained(encoder, torch_dtype=torch.float32)  # some checkpoints (deberta-v3) default to fp16
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 406, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4322, in from_pretrained
+    checkpoint_files, sharded_metadata = _get_resolved_checkpoint_files(
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 742, in _get_resolved_checkpoint_files
+    raise OSError(
+OSError: microsoft/deberta-v3-large does not appear to have a file named pytorch_model.bin or model.safetensors.
+vocabulary extended by 14 leaf and 0 tree labels
+train 354065 dev 1737 test 5985 | leaf labels 6585 tree labels 10415
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]Loading weights: 100%|██████████| 390/390 [00:00<00:00, 5028.34it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+14 new leaf labels start from an old label's row
+continuing from data/models/tagger-2025bothsurf-debertav3large
+/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py:3195: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+resumed at epoch 1, batch 6631, step 6631
+  step 7000/11065 loss 0.188
+  step 7500/11065 loss 0.244
+  step 8000/11065 loss 0.251
+  step 8500/11065 loss 0.242
+  step 9000/11065 loss 0.239
+  step 9500/11065 loss 0.240
+  step 10000/11065 loss 0.238
+  step 10500/11065 loss 0.237
+  step 11000/11065 loss 0.230
+epoch 1: leaf 0.9573 tree 0.9236 exact 0.6160 (20.3 min)
+{
+ "dev": {
+  "tokens": 19114,
+  "sentences": 1737,
+  "leaf_acc": 0.9572564612326043,
+  "tree_acc": 0.9236161975515329,
+  "both_acc": 0.906874542220362,
+  "exact_match": 0.6160046056419114,
+  "exact_match_by_length": {
+   "0": [
+    709,
+    917
+   ],
+   "10": [
+    333,
+    645
+   ],
+   "20": [
+    22,
+    125
+   ],
+   "30": [
+    6,
+    36
+   ],
+   "40": [
+    0,
+    11
+   ],
+   "50": [
+    0,
+    2
+   ],
+   "60": [
+    0,
+    1
+   ]
+  },
+  "lextype_acc_by_train_frequency": {
+   "1000+": [
+    17838,
+    18463
+   ],
+   "100-999": [
+    552,
+    583
+   ],
+   "10-99": [
+    47,
+    62
+   ],
+   "1-9": [
+    1,
+    6
+   ]
+  },
+  "lextype_types_gold": 479,
+  "lextype_types_predicted": 481,
+  "lextype_types_gold_never_predicted": 26,
+  "lextype_jsd_bits": 0.003307790540851372,
+  "truncated_sentences": 0,
+  "sentences_per_second": 633.8456365521436,
+  "tokens_per_second": 6974.856359848977
+ },
+ "test": {
+  "tokens": 83871,
+  "sentences": 5985,
+  "leaf_acc": 0.9533688640888984,
+  "tree_acc": 0.9039954215402225,
+  "both_acc": 0.8834758140477639,
+  "exact_match": 0.5144527986633249,
+  "exact_match_by_length": {
+   "0": [
+    1782,
+    2314
+   ],
+   "10": [
+    1049,
+    2223
+   ],
+   "20": [
+    218,
+    995
+   ],
+   "30": [
+    30,
+    353
+   ],
+   "40": [
+    0,
+    79
+   ],
+   "50": [
+    0,
+    16
+   ],
+   "60": [
+    0,
+    5
+   ]
+  },
+  "lextype_acc_by_train_frequency": {
+   "1000+": [
+    78623,
+    81283
+   ],
+   "100-999": [
+    2002,
+    2330
+   ],
+   "10-99": [
+    175,
+    230
+   ],
+   "1-9": [
+    8,
+    26
+   ],
+   "0": [
+    0,
+    2
+   ]
+  },
+  "lextype_types_gold": 801,
+  "lextype_types_predicted": 784,
+  "lextype_types_gold_never_predicted": 37,
+  "lextype_jsd_bits": 0.0011062638114729996,
+  "truncated_sentences": 0,
+  "sentences_per_second": 615.5707680638291,
+  "tokens_per_second": 8626.321785844848
+ }
+}

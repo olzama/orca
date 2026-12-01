@@ -1,0 +1,334 @@
+train 354065 dev 1737 test 5985 | leaf labels 5161 tree labels 6911
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "/home/olga/orca/scripts/train_tagger.py", line 587, in <module>
+    main()
+  File "/home/olga/orca/scripts/train_tagger.py", line 426, in main
+    model = Tagger(args.encoder, len(leaf_itos), len(tree_itos), lora=args.lora, bilstm=args.bilstm).to(device)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/scripts/train_tagger.py", line 76, in __init__
+    self.encoder = AutoModel.from_pretrained(encoder, torch_dtype=torch.float32)  # some checkpoints (deberta-v3) default to fp16
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 406, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4322, in from_pretrained
+    checkpoint_files, sharded_metadata = _get_resolved_checkpoint_files(
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 742, in _get_resolved_checkpoint_files
+    raise OSError(
+OSError: microsoft/deberta-v3-large does not appear to have a file named pytorch_model.bin or model.safetensors.
+train 354065 dev 1737 test 5985 | leaf labels 5161 tree labels 6911
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "/home/olga/orca/scripts/train_tagger.py", line 587, in <module>
+    main()
+  File "/home/olga/orca/scripts/train_tagger.py", line 426, in main
+    model = Tagger(args.encoder, len(leaf_itos), len(tree_itos), lora=args.lora, bilstm=args.bilstm).to(device)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/scripts/train_tagger.py", line 76, in __init__
+    self.encoder = AutoModel.from_pretrained(encoder, torch_dtype=torch.float32)  # some checkpoints (deberta-v3) default to fp16
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 406, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4322, in from_pretrained
+    checkpoint_files, sharded_metadata = _get_resolved_checkpoint_files(
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 742, in _get_resolved_checkpoint_files
+    raise OSError(
+OSError: microsoft/deberta-v3-large does not appear to have a file named pytorch_model.bin or model.safetensors.
+train 354065 dev 1737 test 5985 | leaf labels 5161 tree labels 6911
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]Loading weights: 100%|██████████| 390/390 [00:00<00:00, 5771.94it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/home/olga/orca/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py:3195: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+/home/olga/orca/scripts/train_tagger.py:559: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+  step 500/66390 loss 9.793
+  step 1000/66390 loss 2.673
+  step 1500/66390 loss 1.702
+  step 2000/66390 loss 1.291
+  step 2500/66390 loss 1.122
+  step 3000/66390 loss 1.029
+  step 3500/66390 loss 0.972
+  step 4000/66390 loss 0.925
+  step 4500/66390 loss 0.879
+  step 5000/66390 loss 0.854
+  step 5500/66390 loss 0.810
+  step 6000/66390 loss 0.763
+  step 6500/66390 loss 0.751
+  step 7000/66390 loss 0.737
+  step 7500/66390 loss 0.714
+  step 8000/66390 loss 0.708
+  step 8500/66390 loss 0.696
+  step 9000/66390 loss 0.693
+  step 9500/66390 loss 0.672
+  step 10000/66390 loss 0.667
+  step 10500/66390 loss 0.664
+  step 11000/66390 loss 0.648
+epoch 1: leaf 0.9394 tree 0.8929 exact 0.4692 (49.0 min)
+  step 11500/66390 loss 0.507
+  step 12000/66390 loss 0.561
+  step 12500/66390 loss 0.541
+  step 13000/66390 loss 0.547
+  step 13500/66390 loss 0.543
+  step 14000/66390 loss 0.551
+  step 14500/66390 loss 0.525
+  step 15000/66390 loss 0.533
+  step 15500/66390 loss 0.538
+  step 16000/66390 loss 0.530
+  step 16500/66390 loss 0.531
+  step 17000/66390 loss 0.528
+  step 17500/66390 loss 0.521
+  step 18000/66390 loss 0.512
+  step 18500/66390 loss 0.511
+  step 19000/66390 loss 0.519
+  step 19500/66390 loss 0.517
+  step 20000/66390 loss 0.504
+  step 20500/66390 loss 0.507
+  step 21000/66390 loss 0.500
+  step 21500/66390 loss 0.504
+  step 22000/66390 loss 0.517
+epoch 2: leaf 0.9469 tree 0.9057 exact 0.5164 (48.7 min)
+  step 22500/66390 loss 0.303
+  step 23000/66390 loss 0.406
+  step 23500/66390 loss 0.396
+  step 24000/66390 loss 0.398
+  step 24500/66390 loss 0.399
+  step 25000/66390 loss 0.406
+  step 25500/66390 loss 0.404
+  step 26000/66390 loss 0.403
+  step 26500/66390 loss 0.399
+  step 27000/66390 loss 0.398
+  step 27500/66390 loss 0.404
+  step 28000/66390 loss 0.406
+  step 28500/66390 loss 0.408
+  step 29000/66390 loss 0.395
+  step 29500/66390 loss 0.400
+  step 30000/66390 loss 0.399
+  step 30500/66390 loss 0.393
+  step 31000/66390 loss 0.392
+  step 31500/66390 loss 0.386
+  step 32000/66390 loss 0.401
+  step 32500/66390 loss 0.403
+  step 33000/66390 loss 0.403
+epoch 3: leaf 0.9538 tree 0.9107 exact 0.5682 (48.6 min)
+  step 33500/66390 loss 0.192
+  step 34000/66390 loss 0.319
+  step 34500/66390 loss 0.303
+  step 35000/66390 loss 0.317
+  step 35500/66390 loss 0.317
+  step 36000/66390 loss 0.304
+  step 36500/66390 loss 0.311
+  step 37000/66390 loss 0.321
+  step 37500/66390 loss 0.309
+  step 38000/66390 loss 0.309
+  step 38500/66390 loss 0.325
+  step 39000/66390 loss 0.310
+  step 39500/66390 loss 0.310
+  step 40000/66390 loss 0.319
+  step 40500/66390 loss 0.310
+  step 41000/66390 loss 0.309
+  step 41500/66390 loss 0.304
+  step 42000/66390 loss 0.299
+  step 42500/66390 loss 0.310
+  step 43000/66390 loss 0.318
+  step 43500/66390 loss 0.319
+  step 44000/66390 loss 0.330
+epoch 4: leaf 0.9531 tree 0.9131 exact 0.5682 (48.8 min)
+  step 44500/66390 loss 0.120
+  step 45000/66390 loss 0.235
+  step 45500/66390 loss 0.243
+  step 46000/66390 loss 0.241
+  step 46500/66390 loss 0.250
+  step 47000/66390 loss 0.250
+  step 47500/66390 loss 0.236
+  step 48000/66390 loss 0.247
+  step 48500/66390 loss 0.253
+  step 49000/66390 loss 0.246
+  step 49500/66390 loss 0.248
+  step 50000/66390 loss 0.235
+  step 50500/66390 loss 0.252
+  step 51000/66390 loss 0.245
+  step 51500/66390 loss 0.237
+  step 52000/66390 loss 0.253
+  step 52500/66390 loss 0.246
+  step 53000/66390 loss 0.246
+  step 53500/66390 loss 0.244
+  step 54000/66390 loss 0.253
+  step 54500/66390 loss 0.252
+  step 55000/66390 loss 0.245
+epoch 5: leaf 0.9556 tree 0.9146 exact 0.5953 (48.5 min)
+  step 55500/66390 loss 0.073
+  step 56000/66390 loss 0.198
+  step 56500/66390 loss 0.197
+  step 57000/66390 loss 0.208
+  step 57500/66390 loss 0.195
+  step 58000/66390 loss 0.197
+  step 58500/66390 loss 0.201
+  step 59000/66390 loss 0.200
+  step 59500/66390 loss 0.207
+  step 60000/66390 loss 0.195
+  step 60500/66390 loss 0.201
+  step 61000/66390 loss 0.199
+  step 61500/66390 loss 0.201
+  step 62000/66390 loss 0.191
+  step 62500/66390 loss 0.198
+  step 63000/66390 loss 0.198
+  step 63500/66390 loss 0.193
+  step 64000/66390 loss 0.194
+  step 64500/66390 loss 0.193
+  step 65000/66390 loss 0.190
+  step 65500/66390 loss 0.193
+  step 66000/66390 loss 0.195
+epoch 6: leaf 0.9555 tree 0.9160 exact 0.5982 (48.7 min)
+{
+ "dev": {
+  "tokens": 19114,
+  "sentences": 1737,
+  "leaf_acc": 0.9555299780265774,
+  "tree_acc": 0.9159778173066861,
+  "both_acc": 0.897718949461128,
+  "exact_match": 0.5981577432354634,
+  "exact_match_by_length": {
+   "0": [
+    699,
+    917
+   ],
+   "10": [
+    318,
+    645
+   ],
+   "20": [
+    19,
+    125
+   ],
+   "30": [
+    3,
+    36
+   ],
+   "40": [
+    0,
+    11
+   ],
+   "50": [
+    0,
+    2
+   ],
+   "60": [
+    0,
+    1
+   ]
+  },
+  "lextype_acc_by_train_frequency": {
+   "1000+": [
+    17830,
+    18463
+   ],
+   "100-999": [
+    547,
+    583
+   ],
+   "10-99": [
+    44,
+    62
+   ],
+   "1-9": [
+    2,
+    6
+   ]
+  },
+  "lextype_types_gold": 479,
+  "lextype_types_predicted": 479,
+  "lextype_types_gold_never_predicted": 26,
+  "lextype_jsd_bits": 0.003261684139276475,
+  "truncated_sentences": 0,
+  "sentences_per_second": 612.3262974070266,
+  "tokens_per_second": 6738.056907678702
+ },
+ "test": {
+  "tokens": 83871,
+  "sentences": 5985,
+  "leaf_acc": 0.9516400185999928,
+  "tree_acc": 0.8990354234479141,
+  "both_acc": 0.8780865853513133,
+  "exact_match": 0.49473684210526314,
+  "exact_match_by_length": {
+   "0": [
+    1754,
+    2314
+   ],
+   "10": [
+    991,
+    2223
+   ],
+   "20": [
+    195,
+    995
+   ],
+   "30": [
+    21,
+    353
+   ],
+   "40": [
+    0,
+    79
+   ],
+   "50": [
+    0,
+    16
+   ],
+   "60": [
+    0,
+    5
+   ]
+  },
+  "lextype_acc_by_train_frequency": {
+   "1000+": [
+    78499,
+    81283
+   ],
+   "100-999": [
+    1995,
+    2330
+   ],
+   "10-99": [
+    170,
+    230
+   ],
+   "1-9": [
+    7,
+    26
+   ],
+   "0": [
+    0,
+    2
+   ]
+  },
+  "lextype_types_gold": 801,
+  "lextype_types_predicted": 779,
+  "lextype_types_gold_never_predicted": 45,
+  "lextype_jsd_bits": 0.0012034306977812528,
+  "truncated_sentences": 0,
+  "sentences_per_second": 640.5663031767896,
+  "tokens_per_second": 8976.597562863913
+ }
+}

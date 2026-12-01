@@ -40,4 +40,21 @@ often. The most frequent relabeling is `p_np_i-nm-no-tm-to_le -> p_np_i-nm-no-tm
 60% of the original data; the retrain uses the same 60%, so the comparison between them is fair, but neither has the
 data a real treebank update under a new grammar would give (re-parsing the silver text).
 
-Results: pending (see `step5/summary.json` once `eval.sh all` has run).
+Results (Redwoods dev, 2,062 sentences, replay mode, raw text; `step5/summary.json`):
+
+| Tagger | Map + word fallback | Same MRS as gold | Gold among accepted | Any analysis | Replays per sentence |
+|---|---|---|---|---|---|
+| Headline, on ERG 2025 (reference) | n/a | 1,549 | 1,658 | 1,935 | 173.6 |
+| Headline, untouched | no | 1,319 | 1,399 | 1,628 | 146.1 |
+| Headline, untouched | yes | 1,420 | 1,509 | 1,771 | 164.0 |
+| Updated, 1 epoch | no | 1,377 | 1,456 | 1,724 | 165.1 |
+| Updated, 1 epoch | yes | 1,419 | 1,501 | 1,794 | 173.3 |
+| Retrained from scratch | no | 1,360 | 1,429 | 1,724 | 162.5 |
+| Retrained from scratch | yes | 1,383 | 1,457 | 1,786 | 169.0 |
+
+Verdict (seed spread on dev: about 26 sentences). Without the map, the one-epoch update clearly helps the untouched
+tagger, and a full retrain helps less. With the type map and the word fallback, the untouched tagger already does as
+well as the updated one on meaning; the update adds a little coverage, near the edge of the spread. The retrain is
+worse than the untouched tagger with the map. It sees only the 60% of the training data that replays under ERG 2020,
+while the updated tagger keeps what it learned from all of it. So, for a grammar change of this size: map the changed
+types and keep the tagger; a short update is optional; a retrain on the replayable subset is not worth its cost.
