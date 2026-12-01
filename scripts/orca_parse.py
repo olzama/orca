@@ -3,7 +3,9 @@
 
 Steps, each timed:
   1. tokens:  the grammar's own preprocessing (REPP, POS tags, token
-              mapping), from ACE without parsing (orca.tokens)
+              mapping): Orca's own (orca/preprocess.py, orca/tokenmap.py;
+              the same chart as ACE's), or with --preprocess ace from ACE
+              without parsing (orca.tokens)
   2. tag:     the tagger's k best labels per token
   3. repair:  best-first replay over the labels until up to --kbest
               derivations are accepted (scripts/repair.py)
@@ -36,6 +38,7 @@ DEFAULTS = {
     # O122: how often each lexical entry occurs in the gold derivations of the Redwoods training profiles
     # (scripts/entry_choice.py counts); orders entries of the same type that fit the same word
     'entry_counts': os.path.join(ROOT, 'analysis/entry-choice/train-entry-counts.json'),
+    'feature_order': os.path.join(ROOT, 'analysis/native-preprocessing/ace-feature-order.json'),   # how ACE prints token structures
 }
 
 
@@ -66,7 +69,7 @@ class Parser:
                  fragments=False, mode='replay', chart_k=5, chart_min_prob=0.001, chart_timeout=60, label_filter=None,
                  label_map=None, word_fallback=True, readings=1, margin=None, lexical_filter=True,
                  tag_from_supertagger=False, retag_exclude=(), pos_tags=None, pos_table=None, ensemble=(),
-                 entry_order='treebank'):
+                 entry_order='treebank', preprocess='native', ace_compatible=True):
         import torch
         from transformers import AutoTokenizer
         import repair
@@ -151,11 +154,21 @@ class Parser:
             self.pos_fixed = FixedTagger()
             self.pos_tnt = Preprocessor(os.path.join(gdir, 'ace/config.tdl'))
             self.pos_pre = Preprocessor(os.path.join(gdir, 'ace/config.tdl'), tagger=self.pos_fixed)
-            self.pos_mapper = TokenMapper(self.fg)
-            # the rebuilt chart must print its structures as ACE does (orca.tokens reads them as text)
-            from orca.tokenmap import ace_feature_order
-            from orca.tokens import token_chart
-            self.fg.feature_order = ace_feature_order(t[4] for s in POS_ORDER_SENTENCES for t in token_chart(s, ace, dat))
+            self.pos_mapper = TokenMapper(self.fg, ace_compatible=ace_compatible)
+            self._ace_feature_order()
+        # O101: the token chart from Orca's own preprocessing (orca/preprocess.py: REPP and TnT's model; orca/tokenmap.py:
+        # the grammar's token mapping), identical to ACE's on dev and train, so replay needs no ACE process; the default
+        # since 1 Dec (replay on Redwoods dev gives the same result on all 2,062 items, token chart about 40% faster).
+        # 'ace' keeps ACE's chart. ace_compatible keeps a quirk of ACE's unifier in token mapping (see orca.tokenmap.TokenMapper);
+        # without it 15 dev items (mixed-case names) get a more general token
+        assert preprocess in ('ace', 'native'), preprocess
+        self.preprocess = preprocess
+        if preprocess == 'native':
+            from orca.preprocess import Preprocessor
+            from orca.tokenmap import TokenMapper
+            self.native_pre = Preprocessor(os.path.join(gdir, 'ace/config.tdl'))
+            self.native_mapper = TokenMapper(self.fg, ace_compatible=ace_compatible)
+            self._ace_feature_order()
         if lexical_filter:                          # O105: the grammar's lexical filtering of generic entries (orca/tfs/lexfilter.py)
             from orca.tfs.lexfilter import LexicalFilter
             self.lx.lexical_filter = LexicalFilter(self.fg, self.lx)
@@ -176,6 +189,19 @@ class Parser:
         if mode != 'replay':
             from supertag_ace import chart_index
             self.chart_orth, self.chart_generic = chart_index(self.lx)
+
+    def _ace_feature_order(self):
+        """A chart Orca builds itself must print its structures as ACE does (orca.tokens reads them as text): ACE's
+        printing order, saved from ACE's charts of POS_ORDER_SENTENCES (orca.tokenmap.ace_feature_order)."""
+        self.fg.feature_order = json.load(open(DEFAULTS['feature_order']))['order']
+
+    def token_chart(self, text):
+        """The sentence's final token chart, from ACE or from Orca's own preprocessing (O101)."""
+        if self.preprocess == 'native':
+            from orca.tokenmap import native_token_chart
+            return native_token_chart(text, self.fg, self.native_mapper, self.native_pre)
+        from orca.tokens import token_chart
+        return token_chart(text, self.ace, self.dat)
 
     def _set_retag(self, on):
         """Switch retagged tokens (O121) on or off; the lexical filter's memo depends on it, so it is cleared."""
@@ -270,7 +296,7 @@ class Parser:
         from eval_trees import to_leaves
         from orca.encoding import decode
         from orca.tfs.fast import extract
-        from orca.tokens import lattice_path, token_chart
+        from orca.tokens import lattice_path
         from rerank import with_entries
         out, t = {'input': text, 'tagger': self.tagger_name, 'seconds': {}}, time.perf_counter()
 
@@ -280,7 +306,7 @@ class Parser:
             out['seconds'][name] = now - t
             t = now
 
-        path = lattice_path(token_chart(text, self.ace, self.dat), self.known)
+        path = lattice_path(self.token_chart(text), self.known)
         lap('tokens')
         forms = [text[a:b] for _, _, (a, b) in path] if self.surface else [p[0] for p in path]
         out['tokens'] = [{'form': f, 'from': span[0], 'to': span[1], 'alternatives': len(alts)}
@@ -596,7 +622,7 @@ def evaluate(parser, split_dir, gold_path, out_path, limit=None, save_mrs=False,
                      **({'mrs': r.get('mrs'), 'labels': r.get('labels')} if save_mrs else {})})
     wall = time.perf_counter() - t0
     res = {'tagger': parser.tagger_name, 'mode': parser.mode, 'chart_k': parser.chart_k, 'chart_min_prob': parser.chart_min_prob, 'k': parser.k, 'kbest': parser.args.kbest, 'budget': parser.args.budget, 'label_filter': parser.args.label_filter,
-           'commit': parser.args.commit, 'commit_min': parser.args.commit_min, 'root_focus': parser.args.root_focus, 'locate_missing': parser.lx.locate_missing, 'normalized_lookup': parser.normalized_lookup, 'patterns': getattr(parser, 'patterns_name', None) if parser.patterns is not None else None, 'tag_from_supertagger': parser.retag_mode, 'retag_exclude': sorted(parser.fg.retag_exclude), 'pos_tags': parser.pos_tags, 'entry_order': parser.entry_order, 'min_tokens': min_tokens, 'shard': shard, 'counts': dict(c), 'seconds by step': dict(secs), 'wall seconds': wall,
+           'commit': parser.args.commit, 'commit_min': parser.args.commit_min, 'root_focus': parser.args.root_focus, 'locate_missing': parser.lx.locate_missing, 'normalized_lookup': parser.normalized_lookup, 'patterns': getattr(parser, 'patterns_name', None) if parser.patterns is not None else None, 'tag_from_supertagger': parser.retag_mode, 'retag_exclude': sorted(parser.fg.retag_exclude), 'pos_tags': parser.pos_tags, 'entry_order': parser.entry_order, 'preprocess': parser.preprocess, 'ace_compatible': getattr(parser, 'native_mapper', None) is None or parser.native_mapper.ace_compatible, 'min_tokens': min_tokens, 'shard': shard, 'counts': dict(c), 'seconds by step': dict(secs), 'wall seconds': wall,
            'sentences per second': c['sentences'] / wall, 'records': recs}
     with open(out_path, 'w') as f:
         json.dump(res, f, indent=1)
@@ -649,6 +675,12 @@ def main():
     ap.add_argument('--readings', type=int, default=1, help='return up to this many distinct readings (O97), best first, with MaxEnt score and probability; default 1')
     ap.add_argument('--margin', type=float, help='with or without --readings: only readings whose MaxEnt score is within this of the best (log space); off by default')
     ap.add_argument('--no-fragments', dest='fragments', action='store_false', help='parsing sentences: give no fragments when there is no full analysis (never used in --eval)')
+    ap.add_argument('--preprocess', choices=('ace', 'native'), default='native',
+                    help="O101: the token chart from Orca's own preprocessing (default: REPP, TnT's model and token mapping in "
+                         "Python and the C core; identical to ACE's on dev and train, so replay runs without ACE) or from ACE")
+    ap.add_argument('--clean-token-mapping', dest='ace_compatible', action='store_false',
+                    help="with --preprocess native or --pos-tags: token mapping without ACE's unifier quirk (orca.tokenmap.TokenMapper); "
+                         "changes the tokens of a few mixed-case names")
     args = ap.parse_args()
     p = Parser(tagger=args.tagger, ensemble=args.ensemble, all_mrs=args.all_mrs, k=args.k, kbest=args.kbest, budget=args.budget,
                commit=args.commit, commit_min=args.commit_min, root_focus=args.root_focus,
@@ -659,7 +691,7 @@ def main():
                label_map=args.label_map, word_fallback=args.word_fallback, readings=args.readings, margin=args.margin,
                lexical_filter=not args.no_lexical_filter, tag_from_supertagger=args.tag_from_supertagger,
                retag_exclude=[t for t in args.retag_exclude.split(',') if t], pos_tags=args.pos_tags, entry_order=args.entry_order,
-               pos_table=args.pos_table)
+               pos_table=args.pos_table, preprocess=args.preprocess, ace_compatible=args.ace_compatible)
     if args.eval:
         evaluate(p, args.eval, args.gold, args.out, args.limit, args.save_mrs, args.min_tokens, args.shard)
         return

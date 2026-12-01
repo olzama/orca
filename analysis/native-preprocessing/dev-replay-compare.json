@@ -1,0 +1,87 @@
+{
+ "base": "analysis/native-preprocessing/dev-replay-ace.json",
+ "runs": {
+  "analysis/native-preprocessing/dev-replay-ace.json": {
+   "preprocess": "ace",
+   "ace_compatible": true,
+   "counts": {
+    "sentences": 2062,
+    "with MRS": 1935,
+    "same MRS": 1549,
+    "same forms as treebank": 2061
+   },
+   "sentences per second": 5.95,
+   "token chart ms per sentence": 25.28,
+   "seconds by step": {
+    "tokens": 52.1,
+    "tag": 101.2,
+    "repair": 165.2,
+    "rank": 7.9,
+    "mrs": 14.2
+   }
+  },
+  "analysis/native-preprocessing/dev-replay-native.json": {
+   "preprocess": "native",
+   "ace_compatible": true,
+   "counts": {
+    "sentences": 2062,
+    "with MRS": 1935,
+    "same MRS": 1549,
+    "same forms as treebank": 2061
+   },
+   "sentences per second": 7.01,
+   "token chart ms per sentence": 14.91,
+   "seconds by step": {
+    "tokens": 30.7,
+    "tag": 84.5,
+    "repair": 155.5,
+    "rank": 8.6,
+    "mrs": 11.1
+   },
+   "items differing from base": 0,
+   "differences": []
+  },
+  "analysis/native-preprocessing/dev-replay-native2.json": {
+   "preprocess": "native",
+   "ace_compatible": true,
+   "counts": {
+    "sentences": 2062,
+    "with MRS": 1935,
+    "same MRS": 1549,
+    "same forms as treebank": 2061
+   },
+   "sentences per second": 7.09,
+   "token chart ms per sentence": 14.61,
+   "seconds by step": {
+    "tokens": 30.1,
+    "tag": 91.5,
+    "repair": 147.0,
+    "rank": 8.9,
+    "mrs": 9.7
+   },
+   "items differing from base": 0,
+   "differences": []
+  },
+  "analysis/native-preprocessing/dev-replay-native-clean.json": {
+   "preprocess": "native",
+   "ace_compatible": false,
+   "counts": {
+    "sentences": 2062,
+    "with MRS": 1935,
+    "same MRS": 1549,
+    "same forms as treebank": 2061
+   },
+   "sentences per second": 7.9,
+   "token chart ms per sentence": 14.59,
+   "seconds by step": {
+    "tokens": 30.1,
+    "tag": 77.5,
+    "repair": 133.8,
+    "rank": 5.4,
+    "mrs": 10.6
+   },
+   "items differing from base": 0,
+   "differences": []
+  }
+ }
+}
