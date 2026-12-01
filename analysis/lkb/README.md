@@ -92,7 +92,7 @@ Reading the table:
 - **No analysis.** The items with no analysis are mostly ws212 wiki markup lines (`⌊=Grammar¦2=⌋`, `⌊δSYSTRANδ⌋`) and a
   few sentences with words outside the lexicon. LKB has no POS tagger here (`*tagger-application*` points to a TnT
   binary that is not installed), so the ERG's generic entries for unknown words, which ACE reaches through its
-  built-in tagger, are out of reach.
+  built-in tagger, are out of reach. The tagged pass below gives LKB ACE's tags.
 
 Scratch outputs of the pilot (not kept): `pilot1`, `pilot100`, `pilot1000` under the session scratchpad.
 
@@ -111,6 +111,31 @@ also has `seconds`, `cpu seconds`, `status` (analysis, no analysis, edge limit, 
 as ACE first` and `ACE same MRS`. A `summary` holds the counts, mean wall and CPU seconds per sentence, and the
 agreement with ACE. `settings` holds the limits. The progress log is `logs/o104/run.log`, and LKB's own log is
 `data/lkb/o104-dev/*/lkb.log`.
+
+3. The 100-best pass with tagged input (1 Dec): `data/lkb/o104-dev/nbest100-tagged/`, scored into
+   **`analysis/lkb/dev-o104-nbest100-tagged-rerank.json`** (`logs/o104-nbest-tagged.sh`). The first full 100-best run
+   crashed on 1,834 items because LKB inherited `DISPLAY` and started its GUI; `lkb_tsdb.py` now drops it, and the
+   crashed run is kept as `nbest100-display-crash`.
+
+## Tagged input
+
+LKB-FOS runs the ERG's token mapping (`:chart-mapping` is in its features), but `tsdb::parse-item` never calls a
+tagger: each token's `+TNT` comes out empty, so no generic entry for an unknown word can fire. The token-mapping code
+takes a token's tags as the optional POS argument of `lkb::create-token-edge-dag`, a flat list `(tag probability)`,
+which `parse-item` leaves empty. `lkb_tsdb.py tags --dir D` computes ACE's tokens and tags for every item with
+`orca/preprocess.py` (identical to ACE's token chart on dev) and writes `D/tags.lisp`; `run --tags` loads it and
+encapsulates `create-token-edge-dag` to pass each token's tag, matched by position (else by form; mismatches go to
+`D/tag-mismatches.tsv`). On dev every token matched by position. Nothing in LKB is modified.
+
+| Redwoods dev (2,062), one core, release ERG | With an analysis | Same as gold, 100 best reranked | Gold among the 100 best | s/sentence |
+|---|---|---|---|---|
+| LKB, no tags | 1,737 | 1,359 | 1,522 | 0.41 |
+| LKB, ACE's tags | 1,909 | 1,446 | 1,638 | 0.55 |
+| ACE, first reading | 2,048 | 1,766 | – | – |
+
+Tags only add: 172 items gain an analysis and none lose one; 87 become right and none turn wrong. The 144 items still
+without an analysis are ws212 wiki markup lines and ecpa items (not inspected one by one); one item hit LKB's limit of
+200,000 pending tasks.
 
 ## Caveats
 
