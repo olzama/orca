@@ -184,7 +184,7 @@ def cmd_pool(a):
 def cmd_parse(a):
     """Orca fallback mode on one shard of a source's sample."""
     import time
-    from orca_parse import Parser
+    from orca_parse import Parser, RAW_TEXT
     d = os.path.join(OUT, a.source)
     sample = [json.loads(l) for l in open(os.path.join(d, 'sample.jsonl'))]
     mine = sample[a.shard::a.shards]
@@ -192,7 +192,7 @@ def cmd_parse(a):
     done = set()
     if os.path.exists(out_path):
         done = {json.loads(l)['id'] for l in open(out_path)}
-    p = Parser(tagger=a.tagger, mode='fallback', fragments=False)
+    p = Parser(tagger=a.tagger, mode='fallback', fragments=False, **RAW_TEXT)   # POS tags derived from the supertagger (O121)
     orig_tag = p.tag
     last = {}
 

@@ -1,0 +1,5011 @@
+{
+ "pool sizes": {
+  "novels/LLM": 9247,
+  "novels/human": 2593,
+  "news/LLM": 267239,
+  "news/human": 23110
+ },
+ "sample": [
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229029",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254068",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229084",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229027",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231106",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278016",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069033",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069012",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231122",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229125",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292117",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292051",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069018",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015032",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229006",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__eliot_felix_54/10131085",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049035",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015017",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_wood_32/10250023",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005103",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278049",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196049",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229032",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292058",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_shirley_18/10053046",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292089",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002065",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242044",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012083",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012068",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005078",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069035",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111020",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278067",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005055",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229077",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137080",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_novel_70/10222050",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278031",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069056",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242006",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108111",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__eliot_felix_54/10131047",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231073",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002021",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014078",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229050",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_micah_50/10118054",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200022",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254032",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014070",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111070",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137035",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108094",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231126",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__eliot_felix_54/10131026",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005053",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014017",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254082",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016026",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196067",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016025",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__eliot_felix_54/10131034",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196010",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014003",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005001",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002004",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108028",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108013",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012039",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229102",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195055",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196054",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_kenelm_40/10217018",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014029",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__thackeray_virginians_122/10271001",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069069",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_micah_50/10118020",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163021",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015002",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137018",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163004",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002066",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200035",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016068",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049005",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111039",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015062",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002048",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012070",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229081",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231020",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_innocence_27/10061054",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254066",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069027",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229009",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231110",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069037",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033049",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_kenelm_40/10217013",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195089",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016062",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196044",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_kenelm_40/10217022",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108025",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002003",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292052",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278038",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__eliot_felix_54/10131088",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005012",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108017",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069023",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196041",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292002",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__thackeray_virginians_122/10271046",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015059",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005104",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049054",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108027",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_novel_70/10222054",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111087",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002043",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137091",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__eliot_felix_54/10131056",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196008",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014030",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014034",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015015",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108008",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__thackeray_virginians_122/10271069",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111025",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002067",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195028",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195040",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229033",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033034",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292125",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231007",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__thackeray_virginians_122/10271036",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049010",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292005",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069004",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_shirley_18/10053032",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137017",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108089",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111051",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292124",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_shirley_18/10053050",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254043",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069061",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196017",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231002",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014051",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_kenelm_40/10217025",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012019",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016009",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016030",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005090",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231124",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111075",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111006",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196031",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111082",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292026",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231037",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__eliot_felix_54/10131044",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242010",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_innocence_27/10061045",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014011",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033030",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278059",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229140",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254067",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014033",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_micah_50/10118062",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108023",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069091",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002072",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014013",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_micah_50/10118017",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200041",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229002",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111050",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012072",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012015",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_innocence_27/10061048",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_micah_50/10118069",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278071",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242054",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__thackeray_virginians_122/10271026",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033051",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015024",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195001",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049021",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229021",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137099",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242017",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278004",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049029",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005075",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005005",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229121",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163106",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137021",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005069",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005019",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014036",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231001",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014005",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292049",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137050",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049014",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014026",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014038",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292108",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254010",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195024",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012007",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033043",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163041",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163083",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014077",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229115",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014048",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_kenelm_40/10217004",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292096",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292086",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__thackeray_virginians_122/10271029",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002063",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195084",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195071",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002054",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014025",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014058",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292113",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016058",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111083",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200060",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137096",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196018",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229051",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292092",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229071",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_wood_32/10250033",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014073",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242004",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231133",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005054",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137014",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015005",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229146",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005023",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108096",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016047",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231062",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231017",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111077",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002050",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195025",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__eliot_felix_54/10131076",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049041",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069085",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242003",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_innocence_27/10061021",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163044",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_novel_70/10222056",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231067",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111019",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137083",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200013",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111056",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292053",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_novel_70/10222010",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069076",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108031",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196001",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108053",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137040",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292061",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049012",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292044",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231059",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163078",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005098",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012087",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_micah_50/10118048",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_innocence_27/10061019",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__thackeray_virginians_122/10271022",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229022",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229107",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_micah_50/10118042",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108030",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200051",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292015",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242009",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231048",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292077",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229030",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137056",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014035",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005060",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292082",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005101",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_micah_50/10118066",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163092",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137009",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005010",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049011",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200015",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229039",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278057",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005033",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_micah_50/10118006",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111002",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049032",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012017",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016057",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229005",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278047",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_wood_32/10250009",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292097",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014049",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069067",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069072",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229123",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111078",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_innocence_27/10061058",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292041",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229111",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_wood_32/10250007",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005080",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_innocence_27/10061060",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108081",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_micah_50/10118030",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163058",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_wood_32/10250027",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242011",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231075",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_shirley_18/10053053",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196038",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108071",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015003",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200037",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196016",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033045",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254080",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229034",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069062",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002030",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195061",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231084",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163047",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229076",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137081",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069095",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015054",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033017",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292011",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111022",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196025",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278014",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137013",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_wood_32/10250016",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254070",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111102",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002068",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163069",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231093",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014069",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005084",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_novel_70/10222051",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163043",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278050",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254078",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231022",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005048",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108048",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254084",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_novel_70/10222001",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278006",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_innocence_27/10061035",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242064",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163014",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049030",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229104",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_shirley_18/10053007",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231141",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242002",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_novel_70/10222048",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231043",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014082",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108060",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_novel_70/10222045",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242037",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__eliot_felix_54/10131031",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_shirley_18/10053074",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242021",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231132",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111080",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137020",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195079",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108006",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__eliot_felix_54/10131090",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049033",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242027",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_micah_50/10118033",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231064",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069079",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200039",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016053",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231087",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002023",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195062",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005045",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012005",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231139",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__ward_harvest_29/10292069",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033011",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278039",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015028",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_innocence_27/10061010",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_rosary_68/10012094",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229056",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200050",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200011",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278024",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111038",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__thackeray_virginians_122/10271053",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231045",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033033",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163033",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_novel_70/10222022",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229128",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_roots_97/10242030",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137043",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016028",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069040",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_kenelm_40/10217015",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005052",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111095",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__thackeray_virginians_122/10271057",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005025",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005077",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069051",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_shirley_18/10053038",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108084",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_ladies_27/10002052",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__eliot_felix_54/10131006",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137063",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163097",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111031",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231069",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_5/10016013",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231072",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033014",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231116",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__thackeray_virginians_122/10271005",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069065",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_novel_70/10222035",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005027",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_ambassadors_77/10195057",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200049",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_shirley_18/10053055",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069092",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__thackeray_virginians_122/10271032",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108039",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049013",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108106",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163065",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_innocence_27/10061068",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137037",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__forster_howards_36/10137034",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069053",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_10/10108047",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069052",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015043",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__cbronte_jane_51/10049001",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111010",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033055",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015007",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__doyle_hound_36/10111092",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_hudson_12/10196015",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015044",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__lytton_novel_70/10222026",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_wood_32/10250038",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__braddon_quest_112/10033029",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069077",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__james_muse_133/10200005",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__barclay_postern_11/10005004",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_48/10015040",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__morris_wood_32/10250002",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__trollope_angel_8/10278001",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163121",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__stevenson_arrow_4/10254052",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231097",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__gissing_warburton_8/10163048",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_87/10231085",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__chesterton_thursday_35/10069030",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__blackmore_erema_109/10014018",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__human__meredith_feverel_33/10229151",
+   "corpus": "novels",
+   "kind": "human"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_ladies_27/30002039",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__braddon_quest_112/20033062",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__chesterton_thursday_35/20069048",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__stevenson_arrow_4/50254026",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_ambassadors_77/50195012",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__cbronte_shirley_18/50053071",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__cbronte_shirley_18/30053044",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_ambassadors_77/30195046",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__gissing_warburton_8/30163062",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_rosary_68/30012018",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_muse_133/30200095",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__eliot_felix_54/30131032",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_hound_10/30108033",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_48/40015094",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__thackeray_virginians_122/20271021",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__james_ambassadors_77/20195025",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__braddon_quest_112/30033020",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__blackmore_erema_48/50015071",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__meredith_feverel_33/20229002",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__trollope_angel_8/20278019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_10/40108082",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_novel_70/40222011",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__blackmore_erema_5/50016038",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__stevenson_arrow_4/40254096",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_ambassadors_77/50195020",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__forster_howards_36/40137096",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__thackeray_virginians_122/40271059",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__lytton_novel_70/30222023",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_hudson_12/40196045",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__blackmore_erema_109/20014025",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__doyle_hound_10/20108050",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_muse_133/30200036",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__gissing_warburton_8/30163008",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_87/40231071",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__barclay_rosary_68/50012036",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__gissing_warburton_8/40163069",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_ambassadors_77/40195116",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_87/40231028",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_hudson_12/30196061",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_hound_36/30111048",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__thackeray_virginians_122/20271012",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__gissing_warburton_8/50163057",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__blackmore_erema_48/20015013",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_10/40108031",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__morris_roots_97/20242021",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_87/40231015",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_ambassadors_77/30195069",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__forster_howards_36/50137006",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_micah_50/40118079",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_postern_11/40005007",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_48/40015035",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_rosary_68/30012040",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_hound_10/30108066",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_87/40231033",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__blackmore_erema_5/30016069",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_10/40108133",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_33/50229034",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_ambassadors_77/40195110",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__thackeray_virginians_122/40271085",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__gissing_warburton_8/30163013",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_87/40231035",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__lytton_kenelm_40/30217047",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__gissing_warburton_8/30163067",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__lytton_kenelm_40/20217010",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_micah_50/40118091",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__cbronte_jane_51/40049069",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__braddon_quest_112/50033011",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__ward_harvest_29/20292024",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__barclay_rosary_68/20012055",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__gissing_warburton_8/40163004",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__eliot_felix_54/20131005",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__stevenson_arrow_4/30254032",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_109/40014022",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__cbronte_jane_51/40049023",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_micah_50/40118027",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__meredith_feverel_33/30229020",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_87/40231042",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__gissing_warburton_8/30163020",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__lytton_kenelm_40/50217065",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__lytton_novel_70/20222050",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_kenelm_40/40217083",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_ambassadors_77/50195010",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__doyle_micah_50/50118017",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__lytton_novel_70/30222074",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_rosary_68/30012094",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_novel_70/40222084",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__braddon_quest_112/20033037",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_rosary_68/30012015",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_ladies_27/30002070",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__thackeray_virginians_122/30271014",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_ladies_27/40002097",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__ward_harvest_29/40292094",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_33/40229068",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__forster_howards_36/50137014",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__eliot_felix_54/20131019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_hudson_12/30196067",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_hudson_12/40196087",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__barclay_rosary_68/20012058",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__trollope_angel_8/20278047",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_postern_11/40005012",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_ladies_27/40002003",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_109/40014066",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_micah_50/40118077",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__morris_wood_32/50250039",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_33/50229061",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__forster_howards_36/50137064",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__morris_wood_32/40250017",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_hudson_12/50196005",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__ward_harvest_29/20292003",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__ward_harvest_29/40292106",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__lytton_novel_70/20222040",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__morris_wood_32/50250027",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__doyle_hound_36/20111054",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_kenelm_40/40217031",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_hound_10/30108064",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_kenelm_40/40217022",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__braddon_quest_112/50033059",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_micah_50/30118052",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__doyle_hound_36/50111057",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_87/50231012",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__gissing_warburton_8/20163029",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__thackeray_virginians_122/40271051",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__doyle_hound_36/50111041",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__stevenson_arrow_4/40254002",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_5/40016003",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_muse_133/50200052",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_33/40229019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_innocence_27/40061056",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_ambassadors_77/40195040",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__lytton_kenelm_40/50217022",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_5/40016024",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__chesterton_innocence_27/50061019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_rosary_68/40012072",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__ward_harvest_29/50292001",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_48/40015101",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__braddon_quest_112/40033085",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__cbronte_jane_51/20049040",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__blackmore_erema_109/20014037",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__ward_harvest_29/30292007",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__doyle_hound_36/20111015",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_hound_10/30108009",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_87/40231085",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_kenelm_40/40217089",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__forster_howards_36/20137002",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_thursday_35/40069002",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_33/40229006",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__eliot_felix_54/20131014",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_thursday_35/40069069",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__lytton_kenelm_40/20217059",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__morris_roots_97/30242015",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__thackeray_virginians_122/40271050",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__cbronte_shirley_18/50053011",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_ladies_27/40002004",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__trollope_angel_8/30278053",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__doyle_hound_36/20111059",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_hudson_12/50196049",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__trollope_angel_8/20278048",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__braddon_quest_112/50033003",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__cbronte_shirley_18/30053008",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__ward_harvest_29/30292010",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_rosary_68/30012020",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__eliot_felix_54/20131018",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__morris_wood_32/40250041",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__barclay_rosary_68/50012065",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_rosary_68/30012067",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_muse_133/30200091",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__eliot_felix_54/20131046",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__gissing_warburton_8/40163022",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_muse_133/50200074",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__chesterton_thursday_35/30069047",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__blackmore_erema_109/30014070",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_ambassadors_77/40195003",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__ward_harvest_29/40292081",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__cbronte_jane_51/30049016",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__morris_wood_32/40250038",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__barclay_rosary_68/50012062",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_postern_11/40005070",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__morris_wood_32/40250080",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_ambassadors_77/40195015",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__lytton_kenelm_40/50217028",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__braddon_quest_112/30033062",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_5/40016096",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__blackmore_erema_48/30015070",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__thackeray_virginians_122/30271037",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__cbronte_shirley_18/50053068",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_postern_11/30005092",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__eliot_felix_54/50131048",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__cbronte_shirley_18/40053090",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__forster_howards_36/50137056",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__gissing_warburton_8/40163062",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_109/40014051",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_rosary_68/40012101",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_ambassadors_77/30195054",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_48/40015021",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__thackeray_virginians_122/30271053",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_ambassadors_77/30195050",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__ward_harvest_29/30292071",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__eliot_felix_54/50131035",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_hudson_12/30196075",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__doyle_hound_10/20108028",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__james_ambassadors_77/20195005",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__barclay_rosary_68/20012037",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_rosary_68/40012092",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_postern_11/40005027",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__stevenson_arrow_4/40254076",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__doyle_hound_10/20108004",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__ward_harvest_29/20292050",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__meredith_feverel_87/30231053",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_87/50231006",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_48/40015015",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__lytton_kenelm_40/20217042",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__morris_roots_97/20242048",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_hound_10/30108079",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__stevenson_arrow_4/50254008",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__stevenson_arrow_4/30254076",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_hudson_12/40196046",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__chesterton_innocence_27/50061032",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__cbronte_shirley_18/50053026",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__forster_howards_36/40137088",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__lytton_novel_70/30222032",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_micah_50/40118034",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__eliot_felix_54/40131024",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__doyle_hound_36/50111039",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__braddon_quest_112/30033003",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__lytton_novel_70/20222009",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_rosary_68/30012097",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__barclay_postern_11/50005010",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__lytton_novel_70/30222073",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__stevenson_arrow_4/40254062",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_postern_11/40005004",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_kenelm_40/40217091",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__chesterton_innocence_27/30061042",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_ambassadors_77/40195095",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__chesterton_thursday_35/30069026",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_10/40108059",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_5/40016108",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__morris_wood_32/50250012",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__gissing_warburton_8/30163051",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__thackeray_virginians_122/40271019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_ambassadors_77/40195100",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__trollope_angel_8/20278024",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__blackmore_erema_48/50015070",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_10/40108038",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__meredith_feverel_33/20229018",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_87/50231039",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__meredith_feverel_87/20231048",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__thackeray_virginians_122/40271090",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__ward_harvest_29/50292061",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__chesterton_innocence_27/50061045",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__blackmore_erema_48/50015095",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__barclay_rosary_68/20012033",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__lytton_novel_70/20222038",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_innocence_27/40061019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__lytton_novel_70/30222075",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__meredith_feverel_87/20231025",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__cbronte_shirley_18/40053011",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__doyle_hound_36/50111045",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_10/40108101",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_48/40015091",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__cbronte_jane_51/30049067",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__meredith_feverel_33/30229065",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__gissing_warburton_8/40163040",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_10/40108086",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_ambassadors_77/40195054",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_rosary_68/30012058",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_10/40108010",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__ward_harvest_29/40292051",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_48/40015030",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__ward_harvest_29/40292002",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__lytton_kenelm_40/50217018",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__cbronte_shirley_18/40053027",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__blackmore_erema_48/50015009",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_thursday_35/40069042",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__meredith_feverel_87/30231031",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_33/40229035",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_ambassadors_77/50195034",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__ward_harvest_29/30292061",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__morris_roots_97/20242010",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__gissing_warburton_8/40163103",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__braddon_quest_112/20033059",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_novel_70/40222088",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_kenelm_40/40217050",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_hudson_12/30196059",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__ward_harvest_29/50292054",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_ambassadors_77/40195084",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_kenelm_40/40217093",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_33/50229062",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__chesterton_thursday_35/30069048",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__ward_harvest_29/50292037",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__forster_howards_36/30137014",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__forster_howards_36/30137003",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__morris_wood_32/20250053",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__barclay_rosary_68/50012043",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_48/40015067",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__braddon_quest_112/20033027",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_ambassadors_77/50195026",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__gissing_warburton_8/20163014",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_87/50231048",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_hound_10/30108043",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__braddon_quest_112/40033082",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__braddon_quest_112/20033029",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__stevenson_arrow_4/40254036",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__james_hudson_12/20196010",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__morris_roots_97/50242035",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__cbronte_shirley_18/40053038",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__morris_roots_97/50242010",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__morris_roots_97/20242007",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_36/40111071",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_109/40014033",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_ladies_27/30002026",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_innocence_27/40061079",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__morris_roots_97/20242019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__cbronte_jane_51/20049025",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__cbronte_jane_51/30049083",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__trollope_angel_8/20278031",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__stevenson_arrow_4/40254024",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__ward_harvest_29/30292014",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__meredith_feverel_87/30231018",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__doyle_hound_10/50108009",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_hudson_12/50196020",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_micah_50/40118033",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__blackmore_erema_48/50015022",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_novel_70/40222068",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__forster_howards_36/40137028",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_36/40111046",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__braddon_quest_112/30033057",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__doyle_hound_36/50111027",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__chesterton_thursday_35/50069044",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_33/50229009",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__doyle_micah_50/20118001",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__morris_roots_97/40242016",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__forster_howards_36/40137007",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__barclay_postern_11/20005016",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_muse_133/40200021",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__morris_wood_32/20250045",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__blackmore_erema_48/50015113",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_87/50231001",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_muse_133/50200004",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__gissing_warburton_8/40163109",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__barclay_rosary_68/20012048",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_postern_11/30005028",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__stevenson_arrow_4/40254017",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__morris_wood_32/40250095",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__cbronte_shirley_18/30053038",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__ward_harvest_29/30292018",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_hound_36/30111002",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_hudson_12/40196084",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_micah_50/30118028",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_thursday_35/40069096",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__lytton_kenelm_40/30217007",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_kenelm_40/40217078",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__stevenson_arrow_4/40254072",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_muse_133/50200090",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__braddon_quest_112/40033019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_109/40014039",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__gissing_warburton_8/20163040",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__braddon_quest_112/50033054",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__cbronte_shirley_18/40053087",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_rosary_68/30012016",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__cbronte_shirley_18/40053006",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__chesterton_thursday_35/30069059",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__forster_howards_36/30137049",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__james_ambassadors_77/20195032",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__blackmore_erema_48/50015017",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__blackmore_erema_48/20015044",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__cbronte_shirley_18/50053067",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__chesterton_thursday_35/20069030",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_innocence_27/40061058",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_postern_11/30005007",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_hudson_12/30196102",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__gissing_warburton_8/40163065",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__meredith_feverel_33/30229042",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__stevenson_arrow_4/30254086",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__cbronte_jane_51/50049002",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__forster_howards_36/50137077",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__morris_roots_97/30242019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__ward_harvest_29/40292066",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__gissing_warburton_8/30163069",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_48/40015060",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_33/40229083",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_innocence_27/40061045",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__morris_wood_32/50250006",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__stevenson_arrow_4/50254003",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__cbronte_shirley_18/50053041",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_postern_11/40005043",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__chesterton_innocence_27/50061044",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_33/40229085",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_micah_50/40118097",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__morris_roots_97/50242043",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__stevenson_arrow_4/20254038",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__chesterton_innocence_27/50061009",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__meredith_feverel_87/30231027",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_33/40229033",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__eliot_felix_54/20131007",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__meredith_feverel_33/30229043",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__braddon_quest_112/30033018",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_kenelm_40/40217007",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_muse_133/50200065",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_ambassadors_77/50195029",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_109/40014048",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__gissing_warburton_8/20163018",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__thackeray_virginians_122/30271024",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__barclay_rosary_68/20012060",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__cbronte_jane_51/50049014",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_hudson_12/40196019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__barclay_postern_11/50005055",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__ward_harvest_29/30292032",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__stevenson_arrow_4/40254014",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_hound_10/30108021",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__morris_wood_32/40250019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_hound_10/30108014",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_thursday_35/40069111",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__cbronte_shirley_18/30053014",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_postern_11/40005026",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__blackmore_erema_5/30016035",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_rosary_68/40012019",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_ambassadors_77/50195031",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__lytton_novel_70/50222016",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__forster_howards_36/20137005",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__forster_howards_36/30137031",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__barclay_ladies_27/20002024",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__lytton_kenelm_40/30217006",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__chesterton_innocence_27/30061015",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__blackmore_erema_48/30015062",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__meredith_feverel_87/20231038",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__forster_howards_36/40137049",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_rosary_68/40012075",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_muse_133/50200071",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__trollope_angel_8/20278026",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__cbronte_shirley_18/50053051",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__braddon_quest_112/50033008",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__meredith_feverel_87/20231045",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_87/50231036",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__forster_howards_36/50137033",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__cbronte_shirley_18/40053008",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__blackmore_erema_5/20016027",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_ambassadors_77/30195017",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_hudson_12/30196028",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__stevenson_arrow_4/20254013",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__ward_harvest_29/40292038",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__lytton_kenelm_40/30217073",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__chesterton_thursday_35/20069044",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_87/50231035",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__morris_roots_97/40242058",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__james_muse_133/50200034",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__doyle_hound_36/50111035",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__doyle_hound_10/30108025",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_innocence_27/40061040",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_thursday_35/40069017",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_innocence_27/40061029",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__meredith_feverel_87/40231031",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__lytton_novel_70/20222037",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__thackeray_virginians_122/50271040",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__cbronte_shirley_18/40053042",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__blackmore_erema_5/50016043",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__james_muse_133/20200022",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__gissing_warburton_8/40163071",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__cbronte_jane_51/30049028",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_ladies_27/30002032",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_novel_70/40222066",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__blackmore_erema_48/50015066",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__blackmore_erema_109/30014031",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__barclay_ladies_27/50002007",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__blackmore_erema_109/20014009",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_muse_133/40200007",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__cbronte_jane_51/50049057",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__thackeray_virginians_122/30271021",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__braddon_quest_112/40033043",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__ward_harvest_29/50292059",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_postern_11/30005083",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__blackmore_erema_48/50015006",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__barclay_rosary_68/20012053",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__lytton_kenelm_40/30217046",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__chesterton_thursday_35/30069004",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_5/40016100",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_hudson_12/40196092",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__meredith_feverel_33/50229049",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__cbronte_jane_51/40049012",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_micah_50/40118020",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__lytton_novel_70/40222032",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__thackeray_virginians_122/50271026",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__morris_wood_32/20250007",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__barclay_ladies_27/40002094",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_ambassadors_77/30195031",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__james_muse_133/30200030",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_hudson_12/40196101",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__barclay_postern_11/30005022",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_10/40108124",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__chesterton_innocence_27/40061012",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__blackmore_erema_109/40014036",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__ward_harvest_29/50292038",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__braddon_quest_112/50033027",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__doyle_hound_36/40111024",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__mistral_large_4__barclay_postern_11/50005002",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gpt_6_sol__james_muse_133/40200094",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__stevenson_arrow_4/20254035",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__ward_harvest_29/20292040",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__cbronte_jane_51/30049033",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__claude_sonnet_5_5__thackeray_virginians_122/20271005",
+   "corpus": "novels",
+   "kind": "LLM"
+  },
+  {
+   "id": "novels-..__..__..__..__Human-LLM-Matched-Excerpts-Corpus__profiles__merged-sofar__gemini_3_1_pro__blackmore_erema_5/30016040",
+   "corpus": "novels",
+   "kind": "LLM"
+  }
+ ],
+ "from": "analysis/corpus-modes/sample.json, the novels only (O121 rerun, 1 Dec)"
+}

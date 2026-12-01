@@ -108,10 +108,10 @@ def collect(a):
     os.makedirs(a.out, exist_ok=True)
     of, af = os.path.join(a.out, 'orca.jsonl'), os.path.join(a.out, 'ace.jsonl')
     if not os.path.exists(of):
-        from orca_parse import Parser
+        from orca_parse import Parser, RAW_TEXT
         cands = candidates()
         print(len(cands), 'candidates', flush=True)
-        P = Parser(tagger=TAGGER, device='cpu')
+        P = Parser(tagger=TAGGER, device='cpu', **RAW_TEXT)   # sentences without gold: raw text, derived POS tags (O121)
         with open(of + '.tmp', 'w') as f:
             for kind, sid, text in cands:
                 try:

@@ -37,6 +37,10 @@ DEFAULTS = {
     # (scripts/entry_choice.py counts); orders entries of the same type that fit the same word
     'entry_counts': os.path.join(ROOT, 'analysis/entry-choice/train-entry-counts.json'),
 }
+# O121 (decided 1 Dec): raw text is parsed with POS tags derived from the supertagger, and with the retry for
+# generic entries; Parser(**RAW_TEXT). Comparisons with Redwoods gold keep TnT's tags (Parser's defaults, --eval),
+# because the treebank was built with them and follows them where they are wrong.
+RAW_TEXT = {'pos_tags': 'consistent', 'tag_from_supertagger': 'retry'}
 
 
 def dmrs_json(m):
@@ -143,6 +147,7 @@ class Parser:
         # own preprocessing (orca/tokenmap.py) with those tags, where they differ from TnT's.
         assert pos_tags in (None, 'consistent', 'full'), pos_tags
         self.pos_tags = pos_tags
+        self.pos_yy = None
         if pos_tags:
             from orca.postag import FixedTagger, TagTable
             from orca.preprocess import Preprocessor
@@ -225,6 +230,9 @@ class Parser:
                 break
             top = self.tag(forms)
         out['pos changed'] = [(r[0], r[3], t) for r, t in zip(repp, current) if t != r[3]]
+        # chart mode gives ACE the same tags, as YY input (None: TnT's tags, plain text)
+        from orca.postag import yy_input
+        self.pos_yy = yy_input(repp, current) if out['pos changed'] else None
         return path, forms, top
 
     def tag(self, forms):
@@ -450,10 +458,10 @@ class Parser:
                                                              self.lx, self.chart_orth, self.chart_generic)
         several = self.readings > 1 or self.margin is not None
         if several:            # O97: ACE's n best restricted parses; several parses usually share one meaning
-            parses = run_restricted_nbest(text, disabled, max(20, 4 * self.readings), self.chart_timeout, self.ace, self.dat)
+            parses = run_restricted_nbest(text, disabled, max(20, 4 * self.readings), self.chart_timeout, self.ace, self.dat, yy=self.pos_yy)
             mrs_s, deriv_s = (parses[0][1], parses[0][2]) if parses else (None, None)
         else:
-            mrs_s, deriv_s, _ = run_restricted(text, disabled, self.chart_timeout, self.ace, self.dat, trees=True)
+            mrs_s, deriv_s, _ = run_restricted(text, disabled, self.chart_timeout, self.ace, self.dat, trees=True, yy=self.pos_yy)
         lap('chart')
         import supertag_ace
         out['chart'] = {'allowed entries': len(allowed), 'disabled entries': len(disabled), 'unresolved labels': unresolved,
@@ -514,13 +522,14 @@ def strip_private(r):
     return r
 
 
-def ace_parse(text, ace=DEFAULTS['ace'], dat=DEFAULTS['dat'], timeout=30):
-    """ACE's first-ranked analysis, for comparison."""
+def ace_parse(text, ace=DEFAULTS['ace'], dat=DEFAULTS['dat'], timeout=30, yy=None):
+    """ACE's first-ranked analysis, for comparison; yy: the sentence as YY input with the POS tags Orca derived
+    (Parser.pos_yy after parsing it), so that ACE gets the same tags."""
     from delphin import ace as A
     from delphin.codecs import simplemrs
     t = time.perf_counter()
     try:
-        resp = A.parse(dat, text, executable=ace, cmdargs=['-1', f'--timeout={timeout}'], stderr=open(os.devnull, 'w'))
+        resp = A.parse(dat, yy or text, executable=ace, cmdargs=['-1', f'--timeout={timeout}'] + (['-y'] if yy else []), stderr=open(os.devnull, 'w'))
         res = resp.results()
         secs = time.perf_counter() - t
         own = resp.get('treal')                    # ACE's own measurement of the parse, in ms: without starting up and loading the grammar
@@ -637,19 +646,22 @@ def main():
     ap.add_argument('--word-fallback', dest='word_fallback', action='store_true', default=True, help='a word without an entry of the proposed lexical type: try its entries of the same part of speech (O91); on by default since 24 Nov (gains on three tagger seeds)')
     ap.add_argument('--no-word-fallback', dest='word_fallback', action='store_false', help='do not try a word\'s entries of other lexical types')
     ap.add_argument('--no-lexical-filter', action='store_true', help='do not apply the grammar\'s lexical filtering to generic (unknown-word) entries (O105); on by default')
-    ap.add_argument('--tag-from-supertagger', nargs='?', const='retry', choices=('always', 'retry'), default=None,
-                    help='O121: where the tagger chose a generic (unknown-word) entry that TnT\'s POS tag does not license, give its token the tag the entry requires (replay and fallback modes; ACE\'s chart keeps its own tags). retry (the default when given): only in a second search when TnT\'s tags give no analysis; always: in every search. Off by default')
+    ap.add_argument('--tag-from-supertagger', nargs='?', const='retry', choices=('always', 'retry', 'off'), default=None,
+                    help='(raw text: retry by default; --eval: off by default) O121: where the tagger chose a generic (unknown-word) entry that TnT\'s POS tag does not license, give its token the tag the entry requires (replay and fallback modes; ACE\'s chart keeps its own tags). retry (the default when given): only in a second search when TnT\'s tags give no analysis; always: in every search')
     ap.add_argument('--retag-exclude', default='', help='with --tag-from-supertagger: comma-separated POS tags never given this way (e.g. NNP,NNPS)')
     ap.add_argument('--entry-order', choices=('treebank', 'fixed'), default='treebank',
                     help='O122: among entries of the same type that fit a word, try the most frequent in the training treebank first (default), or keep the lexicon order')
-    ap.add_argument('--pos-tags', choices=('consistent', 'full'), default=None,
-                    help="O121 step 2: POS tags from the supertagger's lexical types (orca/postag.py) instead of TnT's; "
+    ap.add_argument('--pos-tags', choices=('consistent', 'full', 'tnt'), default=None,
+                    help="(raw text: consistent by default; --eval, a comparison with gold: tnt by default) O121 step 2: POS tags from the supertagger's lexical types (orca/postag.py) instead of TnT's; "
                          "'consistent' keeps TnT's tag where the predicted type takes it")
     ap.add_argument('--pos-table', help='with --pos-tags: the tag table (scripts/pos_from_supertagger.py table)')
     ap.add_argument('--readings', type=int, default=1, help='return up to this many distinct readings (O97), best first, with MaxEnt score and probability; default 1')
     ap.add_argument('--margin', type=float, help='with or without --readings: only readings whose MaxEnt score is within this of the best (log space); off by default')
     ap.add_argument('--no-fragments', dest='fragments', action='store_false', help='parsing sentences: give no fragments when there is no full analysis (never used in --eval)')
     args = ap.parse_args()
+    raw = {} if args.eval else RAW_TEXT       # --eval compares with gold, which follows TnT's tags
+    args.pos_tags = None if args.pos_tags == 'tnt' else args.pos_tags or raw.get('pos_tags')
+    args.tag_from_supertagger = None if args.tag_from_supertagger == 'off' else args.tag_from_supertagger or raw.get('tag_from_supertagger')
     p = Parser(tagger=args.tagger, ensemble=args.ensemble, all_mrs=args.all_mrs, k=args.k, kbest=args.kbest, budget=args.budget,
                commit=args.commit, commit_min=args.commit_min, root_focus=args.root_focus,
                locate_missing=args.locate_missing, normalized_lookup=args.normalized_lookup,

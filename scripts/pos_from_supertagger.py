@@ -3,12 +3,13 @@
 
     table    --profiles data/profiles-2025/train --out T.json
              TnT's tag per token under each gold lexical type + inflectional rules (from the gold derivations' tokens)
-    predict  --set dev|news --out P.jsonl [--tagger DIR]
+    predict  --set dev|news|gen:ROUND|CORPUS_MODES_DIR|ITEMS.jsonl --out P.jsonl [--tagger DIR]
              per sentence: REPP tokens with TnT's tags, the chart tokens' spans and the supertagger's first leaf labels
              (also the gold leaf labels for dev, for the oracle)
     yy       --pred P.jsonl --table T.json --mode tnt|consistent|full|oracle-consistent|oracle-full --out Y.jsonl
              ACE's YY input with those tags
     ace      --yy Y.jsonl --out A.jsonl [--workers 16]          ACE -y, first reading
+    swap     --profiles DIR --ace A.jsonl --out DIR   profiles whose first parse is ACE's from A.jsonl where it has one
     score    --ace A.jsonl [--set dev|news] [--against B.jsonl]  same MRS as gold (dev) or as another run, coverage;
              also with unknown-word predicates compared without their tag (`_x/nn_u_unknown` = `_x/jj_u_unknown`)
 """
@@ -121,9 +122,20 @@ def items_of(name):
     if name == 'dev':
         for sid, s, der, m in gold_items(os.path.join(ROOT, 'data/profiles-2025/dev')):
             yield sid, s, der
-    else:
+    elif name.startswith('gen:'):        # a generated round: the sentences of its eval (data/generated/<round>)
+        from check_raw_tokens import raw_inputs
+        from llm_label import read
+        d = os.path.join(ROOT, 'data/generated', name[4:])
+        raw = raw_inputs(os.path.join(d, 'profiles'))
+        for s in read(os.path.join(d, 'train.jsonl')):
+            yield s['id'], raw[s['id']], None
+    elif name.endswith('.jsonl'):        # JSON lines {id, sentence} (e.g. agreement_test.py items)
+        for l in open(name):
+            r = json.loads(l)
+            yield r['id'], r['sentence'], None
+    else:                                # 'news' (the unseen news sample) or a corpus_modes.py output directory
         from corpus_modes import load_sample
-        sample, texts = load_sample(os.path.join(ROOT, 'analysis/corpus-modes-unseen'))
+        sample, texts = load_sample(os.path.join(ROOT, 'analysis/corpus-modes-unseen') if name == 'news' else name)
         for x in sample:
             yield x['id'], texts[x['id']][0], None
 
@@ -152,7 +164,7 @@ def cmd_predict(a):
 
 
 def cmd_yy(a):
-    from orca.postag import TagTable, derive
+    from orca.postag import TagTable, derive, yy_input
     table = TagTable(a.table)
     st = collections.Counter()
     with open(a.out, 'w') as out:
@@ -167,16 +179,12 @@ def cmd_yy(a):
                 st['no gold leaves'] += leaves is None and a.mode != 'tnt'
             else:
                 tags = derive(r['repp'], r['spans'], leaves, table, mode)
-            toks = []
-            for i, ((f, x, y, _), (t, ch)) in enumerate(zip(r['repp'], tags)):
-                esc = f.replace('\\', '\\\\').replace('"', '\\"')
-                toks.append(f'({i + 1}, {i}, {i + 1}, <{x}:{y}>, 1, "{esc}", 0, "null"' + (f', "{t}" 1.0)' if t else ')'))
             nch = sum(ch for _, ch in tags)
             st['tokens'] += len(tags)
             st['changed tokens'] += nch
             st['sentences with a change'] += nch > 0
             st['sentences'] += 1
-            out.write(json.dumps({'id': r['id'], 'sentence': r['sentence'], 'yy': ''.join(toks), 'changed': nch,
+            out.write(json.dumps({'id': r['id'], 'sentence': r['sentence'], 'yy': yy_input(r['repp'], [t for t, _ in tags]), 'changed': nch,
                                   'tags': [t for t, _ in tags]}, ensure_ascii=False) + '\n')
     print(json.dumps(dict(st)))
 
@@ -204,7 +212,8 @@ def cmd_ace(a):
         try:
             res = parser().interact(r['yy'])
             rs = res.results()
-            return {'id': r['id'], 'mrs': rs[0].get('mrs') if rs else None, 'error': res.get('error') or ''}
+            return {'id': r['id'], 'mrs': rs[0].get('mrs') if rs else None, 'derivation': rs[0].get('derivation') if rs else None,
+                    'error': res.get('error') or ''}
         except Exception as e:
             try:
                 local.p.close()
@@ -267,6 +276,48 @@ def cmd_score(a):
                   open(a.out, 'w'))
 
 
+def cmd_swap(a):
+    """A copy of PROFILES whose first results carry ACE's parse from --ace (MRS and derivation) where it has one: the
+    reference for raw text with derived tags (O121), e.g. the generated rounds' ACE parses for the sentences whose
+    tags change. Sentences ACE does not parse with the new tags keep their old parse; the count is printed."""
+    import shutil
+    from delphin import tsdb
+    ace = {}
+    for l in open(a.ace):
+        r = json.loads(l)
+        ace[r['id']] = r
+    if os.path.exists(a.out):
+        shutil.rmtree(a.out)
+    shutil.copytree(a.profiles, a.out, symlinks=False)
+    st = collections.Counter()
+    for prof in sorted(glob.glob(os.path.join(a.out, '*'))):
+        if not os.path.exists(os.path.join(prof, 'relations')):
+            continue
+        fields = tsdb.read_schema(prof)['result']
+        names = [f.name for f in fields]
+        rows = []
+        with tsdb.open(prof, 'result') as f:
+            for line in f:
+                r = list(tsdb.split(line))
+                sid = f"{os.path.basename(prof)}/{r[names.index('parse-id')]}"
+                x = ace.get(sid)
+                if x is not None and r[names.index('result-id')] == '0':
+                    if x.get('mrs') and x.get('derivation'):
+                        st['swapped'] += r[names.index('mrs')] != x['mrs']
+                        st['same as before'] += r[names.index('mrs')] == x['mrs']
+                        r[names.index('mrs')], r[names.index('derivation')] = x['mrs'], x['derivation']
+                    else:
+                        st['kept: no parse with the new tags'] += 1
+                rows.append(tsdb.join(r))
+        for ext in ('', '.gz'):
+            if os.path.exists(os.path.join(prof, 'result' + ext)):
+                os.remove(os.path.join(prof, 'result' + ext))
+        with open(os.path.join(prof, 'result'), 'w', encoding='utf-8') as f:
+            for line in rows:
+                f.write(line + '\n')
+    print(json.dumps(dict(st)))
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest='cmd', required=True)
@@ -280,8 +331,10 @@ def main():
     s.add_argument('--timeout', type=int, default=60); s.add_argument('--only-changed', action='store_true')
     s = sub.add_parser('score'); s.add_argument('--ace', required=True); s.add_argument('--against')
     s.add_argument('--base'); s.add_argument('--out')
+    s = sub.add_parser('swap'); s.add_argument('--profiles', required=True); s.add_argument('--ace', required=True)
+    s.add_argument('--out', required=True)
     a = ap.parse_args()
-    {'table': cmd_table, 'predict': cmd_predict, 'yy': cmd_yy, 'ace': cmd_ace, 'score': cmd_score}[a.cmd](a)
+    {'table': cmd_table, 'predict': cmd_predict, 'yy': cmd_yy, 'ace': cmd_ace, 'score': cmd_score, 'swap': cmd_swap}[a.cmd](a)
 
 
 if __name__ == '__main__':

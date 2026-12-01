@@ -25,7 +25,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, '..'))
 
-from orca_parse import DEFAULTS, Parser, ace_parse, dmrs_json  # noqa: E402
+from orca_parse import DEFAULTS, RAW_TEXT, Parser, ace_parse, dmrs_json  # noqa: E402
 from ace_sign import replay_sign  # noqa: E402
 
 PAGE = os.path.join(HERE, '..', 'docs', 'demo', 'index.html')
@@ -287,6 +287,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 PARSER.mode, budget = METHODS[method]
                 PARSER.args.budget = budget or BUDGET
                 r = PARSER.parse(text)
+                ace_yy = PARSER.pos_yy                    # the tags Orca derived, for ACE below (outside the lock)
                 t_parsed = time.perf_counter()
                 fs_for = req.get('fs_for')
                 if fs_for is not None:                    # the sign of one further reading, fetched when its tab opens
@@ -321,7 +322,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 r.pop('_tokens', None)
                 t_views = time.perf_counter()
                 if req.get('ace'):
-                    a = ace_parse(text, timeout=ACE_TIMEOUT)
+                    a = ace_parse(text, timeout=ACE_TIMEOUT, yy=ace_yy)
                     am = a.pop('_mrs_obj', None)
                     a['mrs_view'] = mrs_view(am)
                     der = a.pop('_derivation', None)       # ACE prints no feature structure: rebuild it by replaying its derivation
@@ -364,7 +365,8 @@ def main():
     ap.add_argument('--port', type=int, default=8017)
     ap.add_argument('--tagger', default=DEFAULTS['tagger'])
     args = ap.parse_args()
-    PARSER = Parser(tagger=args.tagger, fragments=True, mode='chart')   # the demo shows one sentence at a time: the most accurate mode
+    # the demo shows one sentence at a time: the most accurate mode; raw text, so POS tags derived from the supertagger (O121)
+    PARSER = Parser(tagger=args.tagger, fragments=True, mode='chart', **RAW_TEXT)
     PARSER.parse('The dog barked.')
     global TYPES, BUDGET
     BUDGET = PARSER.args.budget

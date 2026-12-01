@@ -25,6 +25,7 @@ SPS = RAW['sentences per second']
 RAW_WITH = RAW['counts']['with MRS']
 ORACLE = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothsurf-bert-rawtext-o119.json'))     # BERT-base, forms as typed, current parser
 BEST_KEY, BEST_NAME = 'debertav3large', 'DeBERTa-v3 large tagger, all data'
+RAWSFX = '-o121'   # raw-text runs with POS tags derived from the supertagger (O121, decided 1 Dec; logs/o121-rawtext.sh)
 BEST = json.load(open(f'{ORCA}/analysis/mrs/dev-modes-speed-quiet4-replay.json'))
 ACE_RETRIES = json.load(open(f'{ORCA}/analysis/orca-ace/ace-retries-o119.json'))
 CORES = json.load(open(f'{ORCA}/analysis/mrs/dev-local-cores.json'))   # local ERG, 1 Dec (logs/retime-local.sh)
@@ -232,10 +233,10 @@ def summary(part='dev'):
     cnt, verdicts, _, labels = gen_counts()
     if labels:
         g = cnt['all']
-        cb, vb, _, _ = gen_counts('bert-o119')
-        cc, vc, _, _ = gen_counts(f'{BEST_KEY}-chart-o119')
+        cb, vb, _, _ = gen_counts(f'bert{RAWSFX}')
+        cc, vc, _, _ = gen_counts(f'{BEST_KEY}-chart{RAWSFX}')
         gb, gc = cb.get('all'), cc.get('all')
-        GP = (load(f'{ORCA}/analysis/mrs/gen-properties-summary-o119.json') or {}).get('by system', {})
+        GP = (load(f'{ORCA}/analysis/mrs/gen-properties-summary{RAWSFX}.json') or {}).get('by system', {})
         GS = (load(f'{ORCA}/analysis/mrs/gen-modes-speed-loaded.json') or {}).get('runs', {})
         gprop = lambda k, n: pct(GP[k]['same with properties'], n) if k in GP else na('not measured')
         gspd = lambda m: na('see ' + link('generated', 'Generated sentences')) if m in GS else na('not measured')
@@ -246,17 +247,18 @@ def summary(part='dev'):
             ace_j = f'{100 * lo / g["n"]:.1f}–{100 * hi / g["n"]:.1f}%'
         else:
             ace_j = na('being judged on the current run')
-        rows += [row('Orca (DeBERTa-v3 large), from raw text', g['n'], pct(g['agree'], g['n']), gprop('debertav3large-o119', g['n']), judged(g, verdicts),
+        rows += [row('Orca (DeBERTa-v3 large), from raw text', g['n'], pct(g['agree'], g['n']), gprop(f'debertav3large{RAWSFX}', g['n']), judged(g, verdicts),
                      pct(g['mrs'], g['n']), gspd('replay')),
-                 (row('Orca (BERT-base), from raw text', gb['n'], pct(gb['agree'], gb['n']), gprop('bert-o119', gb['n']), judged(gb, vb),
+                 (row('Orca (BERT-base), from raw text', gb['n'], pct(gb['agree'], gb['n']), gprop(f'bert{RAWSFX}', gb['n']), judged(gb, vb),
                       pct(gb['mrs'], gb['n']), na('not timed')) if gb else ''),
-                 (row('Orca chart mode (DeBERTa-v3 large; ACE restricted to the tagger\'s entries)', gc['n'], pct(gc['agree'], gc['n']), gprop('debertav3large-chart-o119', gc['n']), judged(gc, vc),
+                 (row('Orca chart mode (DeBERTa-v3 large; ACE restricted to the tagger\'s entries)', gc['n'], pct(gc['agree'], gc['n']), gprop(f'debertav3large-chart{RAWSFX}', gc['n']), judged(gc, vc),
                       pct(gc['mrs'], gc['n']), gspd('chart')) if gc else ''),
                  row('ACE, first-ranked parse', g['n'], na('the reference'), na('the reference'),
                      ace_j, pct(g['n'], g['n']), na('not timed on these'))]
     t = table([(f'Rounds 1 to {len(labels)}, against ACE\'s unchecked first parse' if labels else 'Generated sentences', ''), ('Sentences', 'n'), ('Same meaning as ACE', 'n hl'), ('… with tense, number and information structure too', 'n hl'),
                ('Right according to the LLM judge', 'n hl'), ('Any analysis', 'n'), ('Sentences per second', 'n')], rows)
     c = notes('<b>Same meaning as ACE:</b> ACE\'s first parse is the reference here, and nobody checked it, so the judge column is the fairer comparison.',
+              RAW_NOTE + ' ACE\'s parse is redone with these tags where they differ from TnT\'s.',
               '<b>ACE:</b> a range; sentences the judge never saw count as wrong for the low end, right for the high end.',
               '<b>Chart mode</b> uses ACE\'s chart and ranking model, so agreeing with ACE\'s parse is partly built in.',
               '<b>Scope-only differences</b> from ACE count as wrong: the judge is shown no difference there.',
@@ -647,7 +649,7 @@ def exp_encoders(open_=False):
 GEN_ROUNDS = (('pilot1', 'Round 1'), ('round2', 'Round 2'), ('round3', 'Round 3'))
 
 
-def gen_counts(key=f'{BEST_KEY}-o119'):
+def gen_counts(key=f'{BEST_KEY}{RAWSFX}'):
     """Per round, per phenomenon and overall: sentences, analyses, and how each sentence came out
     (agree with ACE; judge says orca / reference / both / neither; none = Orca no analysis; scope = differ only in scope)."""
     import collections
@@ -706,13 +708,14 @@ def exp_generated():
     t2 = '' if not verdicts else table([('Sentences where Orca and the reference mean different things', ''), ('Sentences', 'n'), ('Orca\'s reading is right', 'n hl'),
                 ('The reference is right', 'n hl'), ('Both are acceptable', 'n'), ('Neither is right', 'n')], rows,
                group=[('', 2), ('The judge says', 4)])
-    # the o119 generated-sentence runs reused verdicts for unchanged readings, so their cost_usd counts new calls only:
+    # the generated-sentence runs reused verdicts for unchanged readings, so their cost_usd counts new calls only:
     # report the cost of the full first judging of the same sets
     cost = sum((load(f'{ORCA}/analysis/adjudicate/gen-{r}-{BEST_KEY}-current/score.json') or {}).get('cost_usd', 0) for r, _ in GEN_ROUNDS) \
         + (load(CHECKED_JUDGE['orca']) or {}).get('cost_usd', 0)
     sizes = '; '.join(f'{l}: {a:,} written, {b:,} parsed by ACE and replayable' for l, (a, b) in info.items())
     body = (t + notes('Claude Sonnet wrote the sentences. Round 1: ten phenomena; round 2: the seven hardest; round 3: agreement, control against raising, four of the hardest.',
                       f'Kept if ACE parses them and Orca can replay the parse. Orca: {BEST_NAME}, from raw text; reference: ACE\'s unchecked first parse.',
+                      RAW_NOTE + ' ACE\'s parse is redone with these tags where they differ from TnT\'s.',
                       *([] if verdicts else ['The judge is being rerun on the current parser\'s readings, which differ from the judged ones on a few percent of the sentences.']))
             + (t2 + notes(f'Claude Opus sees the two readings in random order, each by what the other lacks (about ${cost:.2f} for a full judging).',
                           'Verdicts for readings that did not change since the first judging were reused; the cost is that of the first full judging.',
@@ -723,8 +726,8 @@ def exp_generated():
     if all(v[0] for v in GEN12.values()):
         def grow(name, key):
             dv, dp = GEN12[key][0]['counts'], GEN12[key][1]
-            g3 = load(f'{ORCA}/analysis/mrs/gen-round3-bothsurf-{key}-o119-rawtext.json')['counts']
-            j3 = load(f'{ORCA}/analysis/adjudicate/gen-round3-{key}-o119/score.json')   # judged on this run, or none yet
+            g3 = load(f'{ORCA}/analysis/mrs/gen-round3-bothsurf-{key}{RAWSFX}-rawtext.json')['counts']
+            j3 = load(f'{ORCA}/analysis/adjudicate/gen-round3-{key}{RAWSFX}/score.json')   # judged on this run, or none yet
             n3 = g3['sentences']
             return (f'<tr><td>{name}</td>' + td(pct(dv['same MRS'], N), True) + td(pct(dp['same with properties'], N) if dp else na('not measured yet'))
                     + td(pct(dv['with MRS'], N)) + td(pct(g3['same MRS'], n3)) + td(pct(g3['same MRS'] + j3['verdicts']['orca'] + j3['verdicts'].get('both', 0), n3) if j3 else na('being judged on the current run'), True)
@@ -759,13 +762,16 @@ def exp_generated():
         body += ('    <h3>Checking the agreements</h3>\n' + t3
                  + notes(f'Rounds 1 and 2. Readings: up to eight distinct meanings from ACE\'s 30 best parses, in random order (${a["cost_usd"]:.2f}).',
                          'Inconclusive: the judge is unreliable when choosing among many readings, as the dev row shows.'))
-    gs = load(f'{ORCA}/analysis/mrs/gen-modes-speed-local.json')   # local ERG, quiet machine, 1 Dec (logs/retime-local-gen.sh)
-    ds = load(MODES_SPEED)   # dev timed in the same session (logs/retime-local.sh)
-    if gs and ds:
-        srow = lambda name, m: (f'<tr><td>{name}</td>' + td(f"{ds['runs'][m]['sentences per second']:.1f}") + td(f"{gs['runs'][m]['sentences per second']:.1f}", True) + '</tr>')
-        body += ('    <h3>Speed</h3>\n' + table([('Sentences per second, timed together', ''), (f'Redwoods dev ({N:,})', 'n'), (f'Generated round 3 ({gs["runs"]["replay"]["sentences"]:,})', 'n hl')],
+    # generated sentences are raw text, now parsed with derived POS tags (O121): timed again on a quiet machine
+    # (gen-modes-speed-o121.json, same procedure as the 1 Dec retiming); until then the cell says so
+    gs = load(f'{ORCA}/analysis/mrs/gen-modes-speed{RAWSFX}.json')
+    ds = load(MODES_SPEED)   # dev (TnT's tags, as for every gold comparison), quiet machine
+    if ds:
+        gcell = lambda m: td(f"{gs['runs'][m]['sentences per second']:.1f}", True) if gs else td(na('being timed again with the derived POS tags'), True)
+        srow = lambda name, m: (f'<tr><td>{name}</td>' + td(f"{ds['runs'][m]['sentences per second']:.1f}") + gcell(m) + '</tr>')
+        body += ('    <h3>Speed</h3>\n' + table([('Sentences per second, quiet machine', ''), (f'Redwoods dev ({N:,})', 'n'), ('Generated round 3' + (f' ({gs["runs"]["replay"]["sentences"]:,})' if gs else ''), 'n hl')],
                                                [srow('Orca (replay)', 'replay'), srow('Chart mode', 'chart')])
-                 + notes('Both timed in the same session on one GPU and one CPU core. Generated sentences are longer and harder than dev.'))
+                 + notes('One GPU and one CPU core. Generated sentences are longer and harder than dev.'))
     return fold('Generated sentences', 'Harder than dev; ACE\'s own parses of them are often wrong.', body, id_='generated')
 
 
@@ -1027,71 +1033,76 @@ def exp_ensemble():
             + notes('Label probabilities averaged per word. Speeds are end to end on one GPU, timed like the mode table: the seven taggers run one after another inside the parser (the six extra ones stored at half precision to fit the GPU, which changes the meaning counts by at most three sentences), so tagging takes about 230 ms per sentence instead of 36 ms. The xlarge tagger tags better word by word, but its exact meaning is within one run-to-run spread (about one point) of DeBERTa-v3 large. One run each on dev.'))
 
 
+RAW_NOTE = ('<b>POS tags:</b> on raw text, Orca and ACE get the same POS tags, derived from the tagger\'s lexical types: TnT\'s tag stays where the '
+            'predicted type takes it, otherwise the type\'s usual tag replaces it (<i>Sony</i> NNP, not JJ). Redwoods comparisons keep TnT\'s tags, which the treebank follows.')
+CORPUS = (('novels', 'Novels (held-out excerpts)'), ('unseen', 'News, 2025, not in Orca\'s training'))
+
+
 def exp_corpus_modes(open_=False):
-    d = load(f'{ORCA}/analysis/corpus-modes/summary.json')
-    if not d:
+    """The three modes on corpus text: held-out novel excerpts and unseen 2025 news, against ACE's first parse."""
+    S = {d: load(f'{ORCA}/analysis/corpus-modes-{d}/summary{RAWSFX}.json') for d, _ in CORPUS}
+    if not all(S.values()):
         return ''
-    M = d['modes']
-    groups = [('All', 'all'), ('Novels (held-out excerpts)', 'novels'), ('&nbsp;&nbsp;… human', 'novels/human'), ('&nbsp;&nbsp;… LLM', 'novels/LLM'),
-              ('News, 2025', 'news'), ('&nbsp;&nbsp;… human (NYT)', 'news/human'), ('&nbsp;&nbsp;… LLM', 'news/LLM'),
-              ('Under 10 words', 'band under 10'), ('10 to 19 words', 'band 10-19'), ('20 to 29 words', 'band 20-29'), ('30 words or more', 'band 30 and over')]
+    def counts(keys):
+        c = {m: collections.Counter() for m in ('replay', 'fallback', 'chart')}
+        for d, k in keys:
+            for m in c:
+                c[m].update(S[d]['modes'][m]['counts'].get(k, {}))
+        return c
+    groups = [('All', [(d, 'all') for d, _ in CORPUS])]
+    for d, name in CORPUS:
+        corpus = 'novels' if d == 'novels' else 'news'
+        groups += [(name, [(d, corpus)]), ('&nbsp;&nbsp;… human' + (' (NYT)' if corpus == 'news' else ''), [(d, f'{corpus}/human')]),
+                   ('&nbsp;&nbsp;… LLM', [(d, f'{corpus}/LLM')])]
+    groups += [(name, [(d, f'band {b}') for d, _ in CORPUS]) for b, name in (('under 10', 'Under 10 words'), ('10-19', '10 to 19 words'),
+                                                                           ('20-29', '20 to 29 words'), ('30 and over', '30 words or more'))]
     rows = []
-    for name, k in groups:
-        c0 = M['replay']['counts'].get(k)
-        if not c0:
+    for name, keys in groups:
+        c = counts(keys)
+        if not c['replay']['n']:
             continue
-        cells = td(f"{c0['ACE parsed']:,}")
+        cells = td(f"{c['replay']['ACE parsed']:,}")
         for m in ('replay', 'fallback', 'chart'):
-            c = M[m]['counts'][k]
-            cells += td(pct(c['same as ACE'], c['ACE parsed']), True) + td(pct(c['analysis'], c['n']))
+            cells += td(pct(c[m]['same as ACE'], c[m]['ACE parsed']), True) + td(pct(c[m]['analysis'], c[m]['n']))
         rows.append(f'<tr><td>{name}</td>' + cells + '</tr>')
-    ns = load(f'{ORCA}/analysis/corpus-modes/news-split.json')
-    if ns:
-        for name, k in (('News not in Orca\'s training', 'news, not in training'), ('&nbsp;&nbsp;… human', 'news, not in training/human'), ('&nbsp;&nbsp;… LLM', 'news, not in training/LLM'),
-                        ('News in Orca\'s training', 'news, in training')):
-            c0 = ns['modes']['replay'].get(k)
-            if not c0:
-                continue
-            cells = td(f"{c0['ACE parsed']:,}")
-            for m in ('replay', 'fallback', 'chart'):
-                c = ns['modes'][m][k]
-                cells += td(pct(c['same as ACE'], c['ACE parsed']), True) + td(pct(c['analysis'], c['n']))
-            rows.append(f'<tr><td>{name}</td>' + cells + '</tr>')
-    t = table([('Corpus sample (2,000 sentences)', ''), ('ACE parsed', 'n'), ('Same as ACE', 'n hl'), ('Any analysis', 'n'), ('Same as ACE', 'n hl'), ('Any analysis', 'n'),
+    n = sum(S[d]['sentences'] for d, _ in CORPUS)
+    t = table([(f'Corpus sample ({n:,} sentences)', ''), ('ACE parsed', 'n'), ('Same as ACE', 'n hl'), ('Any analysis', 'n'), ('Same as ACE', 'n hl'), ('Any analysis', 'n'),
                ('Same as ACE', 'n hl'), ('Any analysis', 'n')], rows, group=[('', 2), ('Replay', 2), ('Fallback', 2), ('Chart', 2)])
-    j = load(f'{ORCA}/analysis/corpus-modes/judge-fallback/score.json')
-    body = t + notes('500 sentences each from held-out novel excerpts (human, LLM) and 2025 news (NYT, LLM). Reference: ACE\'s first parse, unchecked silver; Orca\'s grammar replays 1,917 of ACE\'s 1,927 derivations, so the grammar versions barely differ.',
+    body = t + notes('1,000 sentences each from held-out novel excerpts (human, LLM) and from the held-out tenth of the 2025 news (NYT, LLM), none of them in Orca\'s training data. Reference: ACE\'s first parse (6 GB, 60 seconds), unchecked.',
+                     RAW_NOTE,
                      '<b>Same as ACE</b> is a share of the sentences ACE parsed; <b>Any analysis</b> is a share of all sampled sentences.',
                      'Chart mode shares ACE\'s ranking model, so part of its agreement with ACE is built in.',
-                     '815 of the 1,000 news sentences were in Orca\'s training data; the last rows split them. On unseen news, replay agrees with ACE about ten points less, while chart mode barely changes. The novels were all unseen.',
-
-                     'Speeds were not timed for these runs.')
-    pairs = [('Fallback', 'ACE', 'judge-fallback'), ('Chart', 'replay', 'judge-chart-replay'), ('Chart', 'ACE', 'judge-chart-ace')]
+                     'Not timed: these runs shared a loaded machine.')
+    pairs = [('Fallback', 'ACE', 'fallback-ace'), ('Chart', 'replay', 'chart-replay'), ('Chart', 'ACE', 'chart-ace')]
     jrows, cost = [], 0
     for first, second, f in pairs:
-        jj = load(f'{ORCA}/analysis/corpus-modes/{f}/score.json')
-        if not jj:
+        js = [load(f'{ORCA}/analysis/corpus-modes-{d}/judge-{f}{RAWSFX}/score.json') for d, _ in CORPUS]
+        if not all(js):
             continue
-        cost += jj.get('cost_usd', 0)
-        by = jj.get('by_id', {})
-        for gname, pre in (('all', ''), ('novels', 'novels-'), ('news', 'news-')):
-            v = collections.Counter(x for i2, x in by.items() if i2.startswith(pre)) if by else collections.Counter(jj['verdicts'])
-            n = sum(v.values())
-            if not n:
+        cost += sum(j.get('cost_usd', 0) for j in js)
+        for gname, sel in (('all', (0, 1)), ('novels', (0,)), ('news', (1,))):
+            v = collections.Counter()
+            for i2 in sel:
+                v.update(js[i2]['verdicts'])
+            nj = sum(v.values())
+            if not nj:
                 continue
             label = f'<b>{first} against {second}</b>' if gname == 'all' else f'&nbsp;&nbsp;… {gname}'
-            jrows.append(f'<tr><td>{label}</td>' + td(f'{n:,}') + td(pct(v.get('orca', 0), n), True) + td(pct(v.get('reference', 0), n), True)
-                         + td(pct(v.get('both', 0), n)) + td(pct(v.get('neither', 0), n)) + '</tr>')
+            jrows.append(f'<tr><td>{label}</td>' + td(f'{nj:,}') + td(pct(v.get('orca', 0), nj), True) + td(pct(v.get('reference', 0), nj), True)
+                         + td(pct(v.get('both', 0), nj)) + td(pct(v.get('neither', 0), nj)) + '</tr>')
     if jrows:
         body += (table([('Where two systems disagree, a random sample', ''), ('Judged', 'n'), ('First right', 'n hl'), ('Second right', 'n hl'), ('Both', 'n'), ('Neither', 'n')], jrows)
-                 + notes(f'Claude Opus, readings shown in random order (${cost:.2f} in all). Only sentences where both systems have an analysis.',
-                         'Head to head, chart and replay are about even: chart is preferred on news, replay on novels. Where chart and ACE differ, ACE is preferred about two to one.'))
-    return fold('The modes on real text: novels and news', 'Replay agrees with ACE far less on corpus text than on dev; fallback analyzes almost everything; chart mode agrees with ACE most.', body, open_=open_, id_='corpus')
+                 + notes(f'Claude Opus, readings shown in random order; up to 150 per pair and corpus, only where both systems have an analysis. Verdicts on pairs unchanged since the previous judging were reused (${cost:.2f} for the new ones).',
+                         'Nobody has checked these verdicts on corpus text yet; on dev the judge agrees with a person in about two thirds of cases.'))
+    return fold('The modes on real text: novels and news', CORPUS_TAKEAWAY, body, open_=open_, id_='corpus')
+
+
+CORPUS_TAKEAWAY = 'Replay agrees with ACE far less on corpus text than on dev; fallback analyzes almost everything; chart mode agrees with ACE most.'
 
 
 def exp_agreement():
     D = f'{ORCA}/analysis/agreement-attractors'
-    runs = [(n, load(f'{D}{f}/score.json')) for n, f in (('BERT-base, replay', '-bert-o119'), ('DeBERTa-v3 large, replay', '-debertav3large-replay-o119'), ('DeBERTa-v3 large, chart mode', '-debertav3large-chart-o119'))]
+    runs = [(n, load(f'{D}{f}/score.json')) for n, f in (('BERT-base, replay', f'-bert{RAWSFX}'), ('DeBERTa-v3 large, replay', f'-debertav3large-replay{RAWSFX}'), ('DeBERTa-v3 large, chart mode', f'-debertav3large-chart{RAWSFX}'))]
     runs = [(n, x) for n, x in runs if x]
     if not runs:
         return ''
@@ -1122,7 +1133,7 @@ def exp_agreement():
         return table(head, rows)
     t1 = table_for(False)
     t2 = table_for(True)
-    sg = load(f'{D}/attractor-significance-o119.json') or {}
+    sg = load(f'{D}/attractor-significance{RAWSFX}.json') or {}
     srows = []
     for nm, key in (('BERT-base, replay', 'BERT-base replay'), ('DeBERTa-v3 large, replay', 'DeBERTa replay')):
         v = (sg.get(key) or {}).get('first guess accepted')
@@ -1131,7 +1142,7 @@ def exp_agreement():
             srows.append(f'<tr><td>{nm}</td>' + td(pct(*a)) + td(pct(*b)) + td(f"{v['fisher p (two-sided)']:.4f}") + '</tr>')
     t3 = table([('First guess accepted, verb agrees, clause before the subject', ''), ('Its noun has the subject\'s number', 'n'), ('Its noun has the other number', 'n'), ('p (Fisher\'s exact test)', 'n')], srows) if srows else ''
     body = ('    <h3>Verb does not agree: no analysis found</h3>\n' + t1
-            + notes('Chaves and Richter (2021) stimuli, each filled with the agreeing and the non-agreeing verb. Raw text, current parser defaults.',
+            + notes('Chaves and Richter (2021) stimuli, each filled with the agreeing and the non-agreeing verb. Raw text, current parser defaults.', RAW_NOTE,
                     'A share near 100% means the wrong agreement is turned down. The grammar does license readings where the verb agrees with something else (<i>A scientist … said I thought the boys is lost</i>, read as the scientist being lost); ACE and chart mode find them almost every time, and the better tagger finds them in replay too, especially behind several embedded clauses.')
             + '    <h3>Verb agrees: same meaning as ACE</h3>\n' + t2
             + ('    <h3>Does the distracting noun\'s number matter?</h3>\n' + t3
