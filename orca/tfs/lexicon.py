@@ -171,6 +171,12 @@ class Lexicon:
         for sp in spellings:
             found += self.by_type_orth.get((lextype, ' '.join(sp)), [])
         if found:
+            counts = getattr(self, 'entry_counts', None)
+            if counts and len(found) > 1:
+                # O122: entries of the same type that fit the same word (mate_v1 / mat_v1 for "mating") get the same
+                # score from the ranking model, whose features name types and words only; try the one the treebank
+                # uses most often first (ties keep the fixed lookup order)
+                found = sorted(found, key=lambda e: -counts.get(e, 0))
             return found
         # another grammar version (scripts/label_map.py): a type this grammar lacks, through its entries' new types
         for t in getattr(self, 'type_map', {}).get(lextype, ()):

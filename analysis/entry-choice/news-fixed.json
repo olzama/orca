@@ -1,0 +1,5932 @@
+{
+ "set": "news",
+ "policy": "fixed",
+ "shard": null,
+ "counts": {
+  "sentences": 1000,
+  "with analysis": 904,
+  "same as reference": 614,
+  "with same-type alternatives": 1,
+  "... whose MRS differs": 1,
+  "... reference only among the alternatives": 1,
+  "... alternative scored differently by the ranking model": 0
+ },
+ "parse seconds": 537.4745916230604,
+ "variant seconds": 2.606947962194681,
+ "records": [
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23697",
+   "analysis": true,
+   "reference": false,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23758",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23694",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/23948",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22518",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22495",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/23966",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23799",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22501",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22078",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23671",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23027",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22303",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22061",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21847",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23446",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23701",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22375",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21723",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21937",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21921",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21818",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22520",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22751",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21792",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23749",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23130",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23645",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22543",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/23997",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22715",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22987",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23911",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21676",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22037",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23721",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22916",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23494",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22027",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22805",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23077",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22697",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/23970",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22963",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21790",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21970",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22148",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23465",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22147",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22971",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23404",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21952",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21732",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21659",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22630",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22615",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21891",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23776",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23347",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23452",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23550",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21985",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22560",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22876",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23178",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22046",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23060",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23158",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21724",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23508",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22192",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22271",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22772",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22112",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21703",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21923",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23753",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23853",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22463",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22510",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23674",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/23953",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22523",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22255",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23548",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23388",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22185",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23441",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23554",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22627",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21658",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/23982",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23030",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21744",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22619",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22506",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23436",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22108",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21848",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22325",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22629",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23649",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22824",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21698",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23142",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22996",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23401",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21986",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21990",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22059",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22609",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22758",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21725",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23319",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23331",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23702",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22238",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23839",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22276",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23933",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22486",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22358",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23059",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22692",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22784",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24049",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22379",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22549",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23205",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23796",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22538",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23647",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22749",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23020",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21835",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24050",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21763",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21889",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21900",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21743",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22814",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23827",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22239",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22198",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23324",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23243",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22546",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22244",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22617",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23515",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23699",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23004",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22768",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22326",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22833",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22049",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23752",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23281",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23861",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21811",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24033",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22175",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22742",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22922",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23132",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23581",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23047",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23044",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21825",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22295",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22140",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23726",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24012",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22116",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23342",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21692",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21813",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/23973",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22597",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22669",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22225",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24027",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21761",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22050",
+   "analysis": true,
+   "reference": false,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22299",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22494",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22857",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22951",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21948",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21864",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22479",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21963",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23665",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22679",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22410",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23140",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23308",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23214",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22836",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22979",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23790",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24000",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22991",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21735",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23739",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21695",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22732",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23712",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22469",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23236",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22367",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21731",
+   "analysis": true,
+   "reference": false,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21702",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23008",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23089",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21827",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22748",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21808",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23304",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22366",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22384",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21958",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21820",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21828",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22684",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22890",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22491",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23318",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21757",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23686",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23768",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23798",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23794",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23242",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21944",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23448",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23862",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22435",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22456",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21849",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23202",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22728",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23687",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21834",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23623",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23593",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23929",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23443",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24034",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23607",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22786",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22953",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21687",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23065",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23152",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22525",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22516",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22976",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21683",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23031",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21819",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21840",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21861",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23096",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21914",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23890",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23641",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22607",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23299",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22408",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23908",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23313",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23220",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22969",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22694",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22659",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22704",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23547",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22880",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24038",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22829",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23346",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22818",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23777",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22364",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23015",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21855",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22745",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21704",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22179",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23231",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21909",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22781",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23419",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23868",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23147",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23928",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22241",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23677",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21681",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24045",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22343",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21979",
+   "analysis": true,
+   "reference": false,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23187",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23038",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22113",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22828",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22036",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23354",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23700",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22437",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23727",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22662",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22783",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23668",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22205",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22400",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22579",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23159",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22229",
+   "analysis": true,
+   "reference": false,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22103",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23085",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22638",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23472",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23476",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23358",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/23945",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23642",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22144",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22529",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22155",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22977",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22378",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22134",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21957",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21954",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22779",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22454",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23545",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23676",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23572",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21748",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23258",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21801",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22288",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23512",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22035",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23731",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23921",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22723",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22285",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23690",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23530",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22602",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23770",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23067",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22832",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22774",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23175",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24035",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23269",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23549",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23555",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23772",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22683",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22387",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21826",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23526",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21727",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22291",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23627",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23029",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21750",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23188",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23252",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22297",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22948",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22461",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22359",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23120",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23445",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22935",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23936",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23099",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23682",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22582",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22688",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22081",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21709",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23394",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23528",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22265",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22196",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23417",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21971",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23456",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21762",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23074",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23761",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22671",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23900",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23076",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22866",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23135",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23097",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23479",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23848",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23782",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23200",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22102",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22105",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23516",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22733",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22242",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22055",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23265",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21680",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23359",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22726",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22865",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23597",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21738",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22056",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22171",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22279",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23416",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22444",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/23952",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23228",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23883",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22787",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23728",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23361",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22013",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24015",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23724",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23634",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23234",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22166",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21854",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22595",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23285",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22537",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21945",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23708",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22685",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22100",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23660",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21671",
+   "analysis": true,
+   "reference": false,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/23965",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22898",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/22944",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/24022",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22793",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23618",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23507",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22438",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22706",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22399",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23125",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22122",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21879",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23284",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23504",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23459",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23101",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23272",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/21931",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22142",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22207",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22542",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23736",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22362",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22869",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23778",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23650",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-046/23961",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23274",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21691",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22449",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22798",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21845",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21740",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23748",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22436",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22903",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23903",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-044/23391",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23840",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22761",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-041/21720",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22153",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23483",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23673",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22634",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23463",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-045/23897",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-042/22044",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22861",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-NYT-2025-human__NYT-2025-human-043/22420",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50240",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-068/34478",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50511",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32313",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32369",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33441",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31496",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34408",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48419",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37867",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33415",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32653",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/33731",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36660",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/33825",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/35914",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32520",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32232",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/33773",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/39069",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37393",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-062/31439",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37410",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-073/37150",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50263",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33252",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32571",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-071/36071",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34206",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31669",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/37164",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32452",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32958",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49367",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31856",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-091/45698",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39599",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46464",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/33038",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-093/47008",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32295",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/32092",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33228",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/33869",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/49621",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31443",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48661",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/36000",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-095/47742",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/33051",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-067/34081",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32543",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32220",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-071/35944",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/38726",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-068/34567",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31512",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/49788",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38337",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33213",
+   "analysis": true,
+   "reference": false,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-068/34687",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32596",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37581",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49176",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36841",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/32735",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46521",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/39191",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/49873",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46296",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-093/46733",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36932",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-069/35595",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/38069",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-091/45930",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36450",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37744",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/38868",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-075/38666",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31708",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/49049",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31737",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34518",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/49649",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32105",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/38868",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/37053",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32774",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33320",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46312",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39556",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32531",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32741",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/35737",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/33034",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37272",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32894",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37764",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32750",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37689",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33193",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50106",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-075/38251",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38604",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-071/36488",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37536",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37504",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36951",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37757",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36946",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48782",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/50021",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-075/38486",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/49975",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48490",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/39168",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-062/31662",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48789",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33254",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/32806",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33205",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/49756",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/37153",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/32167",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46126",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48755",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/37163",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34103",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/38941",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/39069",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49405",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31942",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38467",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31842",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36753",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-095/47896",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-069/34880",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49092",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46349",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-093/46793",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33487",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32256",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/34065",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-069/34849",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50442",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36771",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-071/36602",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49390",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37260",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-071/36192",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/35681",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36416",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48729",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34435",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-095/47608",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/50038",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-067/34188",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48139",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48778",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-075/37902",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/31765",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-068/34357",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/32969",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32271",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/38842",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/33092",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37474",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39468",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-091/45978",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-093/46906",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/37141",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-071/36492",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32349",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-067/33905",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/39010",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39366",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32259",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36965",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/35940",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48714",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32178",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-091/46050",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-075/37798",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48380",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32232",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/34096",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36821",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31893",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34597",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false,
+   "variants": [
+    {
+     "position": 12,
+     "chosen": "mat_v1",
+     "other": "mate_v2",
+     "score difference": 0.0,
+     "same MRS as chosen": false,
+     "same as reference": true
+    }
+   ]
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38382",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/39127",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36297",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49434",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/35752",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32270",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/49997",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-075/38007",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/33056",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39355",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/33144",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-071/36502",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32274",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37361",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-071/36613",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38407",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-073/37053",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-068/34420",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48916",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-091/45889",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/38877",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-094/47195",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-075/38233",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-073/36954",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38274",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37685",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32289",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/34092",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-071/36515",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32863",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48113",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/31720",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32252",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31668",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37585",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49543",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/31916",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34272",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46297",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49384",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49156",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-075/38404",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/39073",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33558",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/32125",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31910",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-094/47225",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36977",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39554",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-091/45895",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48835",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/39137",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/38879",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-071/36165",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38376",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33432",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33110",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/32015",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32608",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32450",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/34039",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48875",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33583",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48090",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33408",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-093/47047",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-062/31613",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/35746",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-062/31596",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-068/34519",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/36079",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31598",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33159",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-094/47495",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/33076",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31563",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/32774",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36463",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32656",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/32025",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37417",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/39214",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32776",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36509",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31185",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-071/35962",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/33796",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36430",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-073/36859",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46435",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-091/46003",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-075/38684",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-093/46969",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-069/35630",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32377",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/31732",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-094/47303",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37511",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/31998",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-094/47215",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34502",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37650",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-095/47999",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37943",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/33074",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-069/34722",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/38880",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-075/38641",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-093/47057",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32540",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48836",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-068/34404",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50368",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-075/38690",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49395",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-094/47223",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32656",
+   "analysis": true,
+   "reference": false,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-067/33963",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49489",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37252",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-094/47279",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/38912",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32700",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-069/35567",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/49701",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/39136",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33531",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50217",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32650",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-067/33958",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-077/39259",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/39160",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32788",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50123",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36658",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/49852",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-075/38455",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-069/34842",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49354",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31848",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37288",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31998",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/38996",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-071/36134",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-071/36020",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/33935",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36786",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36267",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-075/38489",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36779",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/38813",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-063/31821",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36994",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-093/46861",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-095/47570",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-091/45851",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-071/36002",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/32927",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46436",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-093/46813",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48969",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37904",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33149",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-071/36255",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-095/47962",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48433",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/35782",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33451",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-075/38322",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39469",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31212",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-069/34755",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/38827",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37495",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38288",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38474",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31559",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-099/50003",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-095/48027",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49549",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33681",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37583",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/32900",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/39121",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/31737",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-069/35429",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39325",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-069/35525",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-075/37855",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36685",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33381",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-071/36580",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/33011",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39335",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34464",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-067/34186",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-075/37813",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48169",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33216",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48320",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/33156",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/33913",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31240",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-068/34237",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-091/45844",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48086",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37338",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-073/37587",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48275",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-073/37127",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31571",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-075/37942",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36410",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50321",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37779",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/38948",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-075/37910",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/39241",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49470",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37756",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33468",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/34082",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36285",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-066/33365",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/32769",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-073/37160",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-067/34056",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37595",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37860",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/32059",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32301",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/38792",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48362",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/39082",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/39213",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46343",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/39137",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/31924",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-069/34605",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-062/31652",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-072/36960",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/33899",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39301",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/31741",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33113",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-069/35570",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/33866",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-071/36358",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-071/36332",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48545",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-067/33918",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-072/36360",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46277",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37861",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32283",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-094/47468",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33233",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/35702",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-067/34022",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-073/36854",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46281",
+   "analysis": false,
+   "reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/32844",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-095/47680",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34509",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33321",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-073/37183",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33276",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48355",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-075/38165",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48274",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-071/36094",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/49066",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-074/37465",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48376",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46404",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50352",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-097/48803",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/32820",
+   "analysis": true,
+   "reference": false,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/38698",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-074/37835",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31376",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32480",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38286",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-067/34085",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-063/31883",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38703",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-075/38110",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50114",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31534",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-062/31345",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-065/33006",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-095/47961",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-094/47084",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-064/32436",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-076/38660",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-091/45661",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39630",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-096/48529",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-068/34275",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-066/33139",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-092/46350",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-064/32558",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-077/39094",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-091/45873",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-098/49220",
+   "analysis": false,
+   "reference": true
+  },
+  {
+   "id": "news-Qwen32B-2025-llm__Qwen32B-2025-llm-065/32766",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-GPT4o-2025-llm__GPT4o-2025-llm-100/50429",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-076/38707",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/35834",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  },
+  {
+   "id": "news-Mistral7B_i-2025-llm__Mistral7B_i-2025-llm-078/39549",
+   "analysis": true,
+   "reference": true,
+   "same as reference": true
+  },
+  {
+   "id": "news-Llama70B-2025-llm__Llama70B-2025-llm-070/36029",
+   "analysis": true,
+   "reference": true,
+   "same as reference": false
+  }
+ ]
+}
