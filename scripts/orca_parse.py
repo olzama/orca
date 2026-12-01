@@ -628,6 +628,7 @@ def evaluate(parser, split_dir, gold_path, out_path, limit=None, save_mrs=False,
                      'replays to first accepted': r.get('replays to first accepted'),
                      'accepted': r.get('accepted derivations', 0), 'retagged': r.get('retagged', False), 'pos changed': len(r.get('pos changed') or []),
                      'gold among accepted': among if parser.all_mrs and m is not None else None,
+                     'seconds': {k: round(v, 5) for k, v in r['seconds'].items()}, 'tokens': len(r['tokens']),
                      **({'mrs': r.get('mrs'), 'labels': r.get('labels')} if save_mrs else {})})
     wall = time.perf_counter() - t0
     res = {'tagger': parser.tagger_name, 'mode': parser.mode, 'chart_k': parser.chart_k, 'chart_min_prob': parser.chart_min_prob, 'k': parser.k, 'kbest': parser.args.kbest, 'budget': parser.args.budget, 'label_filter': parser.args.label_filter,
