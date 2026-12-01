@@ -8,7 +8,7 @@
 #        eval.sh all   (everything missing, retrain included; tags on GPU 0)
 # Resumable: outputs that exist are skipped. Then scripts/drift_step5_summary.py writes the summary.
 cd "$(dirname "$0")/../.."
-O=analysis/grammar-drift/step5
+O=${OUTROOT:-$PWD}/analysis/grammar-drift/step5     # OUTROOT: the checkout that receives the outputs
 mkdir -p $O data/bench
 G20=data/erg/2020-orca/english.tdl
 M=data/label-map/erg-2025-to-2020.json
@@ -29,5 +29,5 @@ for n in $NAMES; do
   run 2020-map-fallback --grammar $G20 --label-map $M --map-types
   [ $n = headline ] && run 2025
 done
-nice .venv/bin/python scripts/drift_step5_summary.py $O > $O/summary.log 2>&1
+nice .venv/bin/python scripts/drift_step5_summary.py $O > $O/summary.log 2>&1   # run from the checkout root (reads data/encoded-erg2020-update)
 echo "eval $1 done $(date)"
