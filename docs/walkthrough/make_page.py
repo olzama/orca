@@ -165,7 +165,28 @@ def modes():
                     '<b>Speeds:</b> the three Orca modes were timed together in one session on one GPU and one CPU core, so they compare with each other; the headline is the replay run of that session. Full-ACE rows add ACE\'s measured time for each sentence sent; ACE alone runs on one core. ACE alone first tries each sentence with 6 GB and 60 seconds, then retries the failures with 16 GB and 28 GB; the retries take two fifths of its time and add 13 analyses, two of them right.',
 
                     '<b>EDM<sub>NA</sub> F1:</b> predicates and arguments with partial credit (' + link('edm', 'EDM') + '); all and properties in that section.',
-                    'On novels and news the modes come in the same order, with a wider gap between replay and chart mode (' + link('corpus', 'Novels and news') + ').'))
+                    'On novels and news the modes come in the same order, with a wider gap between replay and chart mode (' + link('corpus', 'Novels and news') + ').')
+            + lkb_table())
+
+
+def lkb_table():
+    """The LKB (LKB-FOS) on dev beside the mode table: ACE's POS tags as input, its 100 best readings reranked with the
+    full ranking model (analysis/lkb/README.md)."""
+    L = load(f'{ORCA}/analysis/lkb/dev-o104-nbest100-tagged-rerank.json')
+    own = load(f'{ORCA}/analysis/lkb/dev-o104.json')
+    if not (L and own):
+        return ''
+    s, ace = L['summary'], T['ace']['all']
+    row = lambda name, ex, an, sec: f'<tr><td>{name}</td>' + td(ex, True) + td(an) + td(sec) + '</tr>'
+    rows = [row('The LKB, 100 best readings reranked with the full ranking model', pct(s['same MRS (full-model rerank of the unpacked readings)'], N),
+                pct(s['with MRS'], N), f"{s['CPU seconds per sentence']:.2f}"),
+            row('ACE alone, full lexicon', pct(ace['same MRS'], N), pct(ace['with MRS'], N), f'{(ACE_PASS + ACE_RETRY) / N:.2f}')]
+    t = table([('Redwoods dev, raw text', ''), ('Same meaning as gold', 'n hl'), ('Any analysis', 'n'),
+               ('Seconds per sentence, one core', 'n')], rows)
+    return ('    <h3>The LKB, the grammar\'s other parser</h3>\n' + t
+            + notes('Same grammar and ranking model as ACE, with ACE\'s part-of-speech tags as input; the LKB here loads the release lexicon (on these dev sentences the local entries change none of ACE\'s first readings), and its own first reading, ranked without the full model, matches gold on only '
+                    + f"{own['summary']['same MRS']:,}" + ' sentences.',
+                    'LKB time: parsing and unpacking each sentence on one core, without loading the grammar or reranking; ACE time includes its retries with more memory.'))
 
 
 def runs():
