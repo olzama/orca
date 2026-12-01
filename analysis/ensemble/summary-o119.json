@@ -97,7 +97,74 @@
    "k": 5,
    "min_prob": 0.001,
    "wall seconds": 165.0866997241974
+  },
+  "ens2": {
+   "sentences": 2062,
+   "parsed": 1977,
+   "same MRS": 1643,
+   "ace seconds per sentence": 0.18306226654034236,
+   "prep seconds per sentence": 0.0025007160512367345,
+   "k": 5,
+   "min_prob": 0.001,
+   "wall seconds": 150.36854076385498
   }
  },
- "tagging accuracy": "file\twords\tleaf\ttree\tboth\tsentences all right\ns1.pkl\t25815\t95.32\t91.07\t89.20\t57.98 (1195/2061)\nseed2.pkl\t25815\t95.29\t90.89\t89.04\t58.52 (1206/2061)\ncv0.pkl\t25815\t94.87\t90.27\t88.14\t54.20 (1117/2061)\ncv1.pkl\t25815\t95.12\t90.73\t88.68\t56.23 (1159/2061)\ncv2.pkl\t25815\t94.92\t90.37\t88.20\t54.54 (1124/2061)\ncv3.pkl\t25815\t95.22\t90.44\t88.57\t56.14 (1157/2061)\ncv4.pkl\t25815\t95.10\t90.47\t88.50\t56.04 (1155/2061)\nens2.pkl\t25815\t95.41\t91.15\t89.34\t59.24 (1221/2061)\nens7.pkl\t25815\t95.45\t91.11\t89.32\t58.81 (1212/2061)\n"
+ "tagging accuracy": "file\twords\tleaf\ttree\tboth\tsentences all right\ns1.pkl\t25815\t95.32\t91.07\t89.20\t57.98 (1195/2061)\nseed2.pkl\t25815\t95.29\t90.89\t89.04\t58.52 (1206/2061)\ncv0.pkl\t25815\t94.87\t90.27\t88.14\t54.20 (1117/2061)\ncv1.pkl\t25815\t95.12\t90.73\t88.68\t56.23 (1159/2061)\ncv2.pkl\t25815\t94.92\t90.37\t88.20\t54.54 (1124/2061)\ncv3.pkl\t25815\t95.22\t90.44\t88.57\t56.14 (1157/2061)\ncv4.pkl\t25815\t95.10\t90.47\t88.50\t56.04 (1155/2061)\nens2.pkl\t25815\t95.41\t91.15\t89.34\t59.24 (1221/2061)\nens7.pkl\t25815\t95.45\t91.11\t89.32\t58.81 (1212/2061)\n",
+ "end to end (orca_parse.py, quiet machine, one GPU)": {
+  "what": "O73: averaging inside the parser (orca_parse.py --ensemble; the six extra taggers in fp16), Redwoods dev, local ERG, same conventions as the other walkthrough speeds; one tagger = the plain timing runs of logs/retime-local.sh",
+  "one tagger": {
+   "replay": {
+    "same MRS": 1549,
+    "with MRS": 1935,
+    "sentences per second": 7.929061492387161,
+    "ms per sentence by step": {
+     "tokens": 20.864793999621032,
+     "tag": 35.51037053403261,
+     "repair": 60.09548094492156,
+     "rank": 2.71738491993972,
+     "mrs": 4.63254078021264
+    },
+    "file": "analysis/mrs/dev-retime-local-plain-replay.json"
+   },
+   "chart": {
+    "same MRS": 1645,
+    "with MRS": 1975,
+    "sentences per second": 4.344966648545489,
+    "ms per sentence by step": {
+     "tokens": 20.83759495914416,
+     "tag": 35.39507408110582,
+     "chart": 171.14554543976757,
+     "mrs": 0.6412084514291453
+    },
+    "file": "analysis/mrs/dev-retime-local-plain-chart.json"
+   }
+  },
+  "average of seven": {
+   "replay": {
+    "same MRS": 1577,
+    "with MRS": 1971,
+    "sentences per second": 3.0470247579901084,
+    "ms per sentence by step": {
+     "tokens": 20.907724041773584,
+     "tag": 228.75454220478176,
+     "repair": 69.02126345881031,
+     "rank": 3.654465244163395,
+     "mrs": 4.202195093176615
+    },
+    "file": "analysis/ensemble/dev-ens7-endtoend-replay.json"
+   },
+   "chart": {
+    "same MRS": 1657,
+    "with MRS": 1989,
+    "sentences per second": 2.2321775857691297,
+    "ms per sentence by step": {
+     "tokens": 20.880022838668378,
+     "tag": 233.05100804216488,
+     "chart": 190.99050031787021,
+     "mrs": 0.6287852681587901
+    },
+    "file": "analysis/ensemble/dev-ens7-endtoend-chart.json"
+   }
+  }
+ }
 }

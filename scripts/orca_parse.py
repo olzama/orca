@@ -62,7 +62,7 @@ class Parser:
                  normalized_lookup=True, patterns=None, pattern_weight=1.0, pattern_only_new=False,
                  fragments=False, mode='replay', chart_k=5, chart_min_prob=0.001, chart_timeout=60, label_filter=None,
                  label_map=None, word_fallback=True, readings=1, margin=None, lexical_filter=True,
-                 tag_from_supertagger=False, retag_exclude=(), pos_tags=None, pos_table=None):
+                 tag_from_supertagger=False, retag_exclude=(), pos_tags=None, pos_table=None, ensemble=()):
         import torch
         from transformers import AutoTokenizer
         import repair
@@ -95,6 +95,20 @@ class Parser:
         self.model = Tagger(labels['encoder'], len(self.itos['leaf']), len(self.itos['tree'])).to(self.device)
         self.model.load_state_dict(torch.load(os.path.join(tagger, 'model.pt'), map_location=self.device), strict=False)
         self.model.eval()
+        # Averaging taggers (O73): further models' label probabilities averaged per word with the main tagger's, as
+        # scripts/ensemble_tags.py does on cached tags (each model's top 10, union renormalized, top k kept)
+        self.members = []
+        for d in ensemble:
+            lb = json.load(open(os.path.join(d, 'labels.json')))
+            assert lb.get('forms') == labels.get('forms'), f'{d}: word forms differ from the main tagger'
+            it = {'leaf': lb['leaf'], 'tree': lb['tree']}
+            m = Tagger(lb['encoder'], len(it['leaf']), len(it['tree']))
+            m.load_state_dict(torch.load(os.path.join(d, 'model.pt'), map_location='cpu'), strict=False)
+            if self.device.type == 'cuda':
+                m.half()          # seven large taggers do not fit one 11 GB GPU in fp32; tagging runs under fp16 autocast anyway
+            m.to(self.device).eval()
+            tk = self.tok if lb['encoder'] == labels['encoder'] else AutoTokenizer.from_pretrained(lb['encoder'])
+            self.members.append((tk, m, it, {k: {l: i for i, l in enumerate(v)} for k, v in it.items()}))
         gdir = os.path.dirname(grammar)
         g = Grammar(grammar)
         self.lx = Lexicon(g, gdir)
@@ -142,6 +156,8 @@ class Parser:
             if status in ('rule', 'lex-rule'):
                 self.fg.instance(name)
         self.tagger_name = os.path.basename(os.path.normpath(tagger))
+        if ensemble:
+            self.tagger_name += ' + ' + ', '.join(os.path.basename(os.path.normpath(d)) for d in ensemble)
         # mode: 'replay' (the tagger's labels replayed and repaired), 'chart' (ACE restricted to the
         # tagger's lexical entries, scripts/supertag_ace.py), or 'fallback' (replay; chart where replay finds nothing)
         assert mode in ('replay', 'chart', 'fallback'), mode
@@ -201,6 +217,8 @@ class Parser:
         return path, forms, top
 
     def tag(self, forms):
+        if self.members:
+            return self.tag_ensemble(forms)
         from train_tagger import UNK, collate
         torch, n = self.torch, len(forms)
         s = {'forms': forms, 'leaf': [UNK] * n, 'tree': [UNK] * n}
@@ -215,6 +233,25 @@ class Parser:
                          for ps, idx in zip(p.values.tolist(), p.indices.tolist())]
             top[kind] += [[(UNK, 0.0, 1.0)]] * (n - kept[0])
         return top
+
+    def tag_ensemble(self, forms, k_each=10):
+        from ensemble_tags import combine_tops
+        from train_tagger import UNK, collate
+        torch, n = self.torch, len(forms)
+        s = {'forms': forms, 'leaf': [UNK] * n, 'tree': [UNK] * n}
+        tops = []
+        for tk, m, itos, stoi in [(self.tok, self.model, self.itos, self.stoi)] + self.members:
+            with torch.no_grad():
+                ids, mask, first, _, _, kept = collate([s], tk, stoi['leaf'], stoi['tree'], self.device)
+                with torch.autocast('cuda', dtype=torch.float16, enabled=self.device.type == 'cuda'):
+                    logits = dict(zip(('leaf', 'tree'), m(ids, mask, first)))
+            top = {}
+            for kind in ('leaf', 'tree'):
+                p = logits[kind].float().softmax(-1).topk(k_each, -1)
+                top[kind] = [[(itos[kind][i], q) for q, i in zip(ps, idx)] for ps, idx in zip(p.values.tolist(), p.indices.tolist())]
+                top[kind] += [[(UNK, 1.0)]] * (n - kept[0])
+            tops.append(top)
+        return combine_tops(tops, keep=self.k)
 
     def parse(self, text, sid='input'):
         from compare_mrs import to_pydelphin
@@ -567,6 +604,8 @@ def main():
     ap.add_argument('--all-mrs', action='store_true', help='with --eval: also check whether the gold MRS is among the accepted derivations')
     ap.add_argument('--save-mrs', action='store_true', help='with --eval: keep each sentence\'s chosen MRS in the output')
     ap.add_argument('--k', type=int, default=5, help='tagger labels per word')
+    ap.add_argument('--ensemble', nargs='+', default=(), metavar='MODEL_DIR',
+                    help='O73: further taggers whose label probabilities are averaged with --tagger\'s per word (off by default)')
     ap.add_argument('--kbest', type=int, default=30, help='stop after this many accepted derivations')
     ap.add_argument('--budget', type=int, default=600, help='at most this many replays per sentence')
     ap.add_argument('--commit', action='store_true', help='repair: keep a fix once the failure moves to another part of the tree (scripts/repair.py)')
@@ -598,7 +637,7 @@ def main():
     ap.add_argument('--margin', type=float, help='with or without --readings: only readings whose MaxEnt score is within this of the best (log space); off by default')
     ap.add_argument('--no-fragments', dest='fragments', action='store_false', help='parsing sentences: give no fragments when there is no full analysis (never used in --eval)')
     args = ap.parse_args()
-    p = Parser(tagger=args.tagger, all_mrs=args.all_mrs, k=args.k, kbest=args.kbest, budget=args.budget,
+    p = Parser(tagger=args.tagger, ensemble=args.ensemble, all_mrs=args.all_mrs, k=args.k, kbest=args.kbest, budget=args.budget,
                commit=args.commit, commit_min=args.commit_min, root_focus=args.root_focus,
                locate_missing=args.locate_missing, normalized_lookup=args.normalized_lookup,
                patterns=args.patterns, pattern_weight=args.pattern_weight, pattern_only_new=args.pattern_only_new,

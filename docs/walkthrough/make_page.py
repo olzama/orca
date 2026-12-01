@@ -1004,21 +1004,27 @@ def exp_ensemble():
         return ''
     rp = e['repair (replay mode, cutoff 0.001)']
     ch = next((v for k, v in e.items() if k.startswith('chart')), {})
-    def row(name, k):
+    sp = e.get('end to end (orca_parse.py, quiet machine, one GPU)', {})
+    def speed(key, mode):
+        v = sp.get(key, {}).get(mode)
+        return td(f'{v["sentences per second"]:.1f}') if v else td(na('not timed'))
+    def row(name, k, key=None):
         r = rp.get(k, {})
         c = ch.get(k, {}) if isinstance(ch, dict) else {}
         cx = c.get('exact', c.get('same MRS'))
         return (f'<tr><td>{name}</td>' + td(pct(r['exact'], N), True) + td(pct(r['any analysis'], N)) + td(pct(r['gold among accepted'], N))
-                + (td(pct(cx, N), True) if cx is not None else td(na('not run'))) + '</tr>')
-    rows = [row('One tagger (seed 1)', 's1-top5'), row('Average of two (two seeds)', 'ens2'), row('Average of seven (two seeds, five folds)', 'ens7')]
+                + speed(key, 'replay') + (td(pct(cx, N), True) if cx is not None else td(na('not run'))) + speed(key, 'chart') + '</tr>')
+    rows = [row('One tagger (seed 1)', 's1-top5', 'one tagger'), row('Average of two (two seeds)', 'ens2'), row('Average of seven (two seeds, five folds)', 'ens7', 'average of seven')]
     xr, xc = load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav2xlarge-rawtext-o119.json'), load(f'{ORCA}/analysis/mrs/dev-2025bothsurf-debertav2xlarge-rawtext-chart-0.001-o119.json')
     if xr:
         rows.append('<tr><td>One larger tagger: DeBERTa-v2 xlarge (about 900M parameters)</td>' + td(pct(xr['counts']['same MRS'], N), True) + td(pct(xr['counts']['with MRS'], N))
-                    + (td(pct(xr['counts']['gold MRS among accepted'], N)) if 'gold MRS among accepted' in xr['counts'] else td(na('not recorded'))) + (td(pct(xc['counts']['same MRS'], N), True) if xc else td(na('not measured yet'))) + '</tr>')
-    t = table([('DeBERTa-v3 large taggers', ''), ('Same meaning as gold', 'n hl'), ('Any analysis', 'n'), ('Gold among the analyses', 'n'), ('Same meaning as gold', 'n hl')], rows,
-              group=[('', 1), ('Replay', 3), ('Chart mode', 1)])
+                    + (td(pct(xr['counts']['gold MRS among accepted'], N)) if 'gold MRS among accepted' in xr['counts'] else td(na('not recorded'))) + td(na('not timed'))
+                    + (td(pct(xc['counts']['same MRS'], N), True) if xc else td(na('not measured yet'))) + td(na('not timed')) + '</tr>')
+    t = table([('DeBERTa-v3 large taggers', ''), ('Same meaning as gold', 'n hl'), ('Any analysis', 'n'), ('Gold among the analyses', 'n'), ('Sentences per second', 'n'),
+               ('Same meaning as gold', 'n hl'), ('Sentences per second', 'n')], rows,
+              group=[('', 1), ('Replay', 4), ('Chart mode', 2)])
     return ('    <h3>Averaging taggers, and a larger one</h3>\n' + t
-            + notes('Label probabilities averaged per word; each extra model adds about 37 ms of tagging per sentence on GPU. The xlarge tagger tags better word by word, but its exact meaning is within one run-to-run spread (about one point) of DeBERTa-v3 large. One run each on dev.', NOT_YET + 'end-to-end speed with several taggers.'))
+            + notes('Label probabilities averaged per word. Speeds are end to end on one GPU, timed like the mode table: the seven taggers run one after another inside the parser (the six extra ones stored at half precision to fit the GPU, which changes the meaning counts by at most three sentences), so tagging takes about 230 ms per sentence instead of 36 ms. The xlarge tagger tags better word by word, but its exact meaning is within one run-to-run spread (about one point) of DeBERTa-v3 large. One run each on dev.'))
 
 
 def exp_corpus_modes(open_=False):
