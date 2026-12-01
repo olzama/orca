@@ -27,15 +27,15 @@ ORACLE = json.load(open(f'{ORCA}/analysis/mrs/dev-2025bothsurf-bert-rawtext-o119
 BEST_KEY, BEST_NAME = 'debertav3large', 'DeBERTa-v3 large tagger, all data'
 BEST = json.load(open(f'{ORCA}/analysis/mrs/dev-modes-speed-quiet4-replay.json'))
 ACE_RETRIES = json.load(open(f'{ORCA}/analysis/orca-ace/ace-retries-o119.json'))
-CORES = json.load(open(f'{ORCA}/analysis/mrs/dev-o76-cores.json'))
-_TIMED = json.load(open(f'{ORCA}/analysis/mrs/dev-retime-o114-plain.json'))   # same run settings without --all-mrs (evaluation only): the speed and step times; no plain retime on the local ERG (outputs identical; the --all-mrs speed is the same, 5.44 s/s both)
+CORES = json.load(open(f'{ORCA}/analysis/mrs/dev-local-cores.json'))   # local ERG, 1 Dec (logs/retime-local.sh)
+_TIMED = json.load(open(f'{ORCA}/analysis/mrs/dev-retime-local-plain-replay.json'))   # plain timing run on the local ERG (1 Dec, quiet; logs/retime-local.sh): the speed and step times
 BEST['sentences per second'], BEST['seconds by step'] = _TIMED['sentences per second'], _TIMED['seconds by step']
 BEST_PROPS = f'{ORCA}/analysis/mrs/dev-quiet4-replay-properties.json'
 BEST_ICONS = f'{ORCA}/analysis/mrs/dev-quiet4-replay-icons.json'
 BEST_JUDGE = f'{ORCA}/analysis/adjudicate/dev-quiet4-replay-o119/score.json'   # judged afresh on the local-ERG run
 # The person's check of the judge (judge-check*) sampled from the first judging of these same readings; its table keeps those denominators.
 CHECKED_JUDGE = {'orca': f'{ORCA}/analysis/adjudicate/dev-quiet2-replay/score.json', 'ace': f'{ORCA}/analysis/adjudicate/dev-ace/score.json'}
-MODES_SPEED = f'{ORCA}/analysis/mrs/dev-modes-speed-o119.json'   # quiet4 accuracy (local ERG), plain-run speeds (O114)
+MODES_SPEED = f'{ORCA}/analysis/mrs/dev-modes-speed-local.json'   # quiet4 accuracy (local ERG), plain-run speeds on the local ERG (1 Dec)
 ROUTE = f'{ORCA}/analysis/ace-fallback/route-quiet4.json'
 EDM_CUR = f'{ORCA}/analysis/edm/dev-quiet4.json'
 BERT_CUR = f'{ORCA}/analysis/mrs/dev-2025bothsurf-bert-rawtext-o119.json'   # BERT-base with the current defaults
@@ -738,8 +738,8 @@ def exp_generated():
         body += ('    <h3>Checking the agreements</h3>\n' + t3
                  + notes(f'Rounds 1 and 2. Readings: up to eight distinct meanings from ACE\'s 30 best parses, in random order (${a["cost_usd"]:.2f}).',
                          'Inconclusive: the judge is unreliable when choosing among many readings, as the dev row shows.'))
-    gs = load(f'{ORCA}/analysis/mrs/gen-modes-speed-loaded.json')
-    ds = load(f'{ORCA}/analysis/mrs/dev-modes-speed-loaded.json')   # timed in the same session as the generated rounds
+    gs = load(f'{ORCA}/analysis/mrs/gen-modes-speed-local.json')   # local ERG, quiet machine, 1 Dec (logs/retime-local-gen.sh)
+    ds = load(MODES_SPEED)   # dev timed in the same session (logs/retime-local.sh)
     if gs and ds:
         srow = lambda name, m: (f'<tr><td>{name}</td>' + td(f"{ds['runs'][m]['sentences per second']:.1f}") + td(f"{gs['runs'][m]['sentences per second']:.1f}", True) + '</tr>')
         body += ('    <h3>Speed</h3>\n' + table([('Sentences per second, timed together', ''), (f'Redwoods dev ({N:,})', 'n'), (f'Generated round 3 ({gs["runs"]["replay"]["sentences"]:,})', 'n hl')],

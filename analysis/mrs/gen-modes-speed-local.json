@@ -1,0 +1,20 @@
+{
+ "when": "2026-12-01, quiet machine, one GPU and one CPU core, local ERG, plain runs (no --all-mrs)",
+ "reference": "ACE first parse (data/generated/round3/profiles)",
+ "runs": {
+  "replay": {
+   "same MRS": 1329,
+   "with MRS": 1697,
+   "sentences": 1819,
+   "wall seconds": 280.6,
+   "sentences per second": 6.48
+  },
+  "chart": {
+   "same MRS": 1557,
+   "with MRS": 1697,
+   "sentences": 1819,
+   "wall seconds": 533.2,
+   "sentences per second": 3.41
+  }
+ }
+}

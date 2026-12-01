@@ -1,0 +1,32 @@
+{
+ "what": "Modes on Redwoods dev, local ERG: accuracy from the quiet4 runs (30 Nov); sentences per second from plain timing runs without --all-mrs on the local ERG (1 Dec, quiet machine, GPU 1; same MRS and coverage as the accuracy runs).",
+ "runs": {
+  "replay": {
+   "same MRS": 1549,
+   "with MRS": 1935,
+   "sentences per second": 7.93,
+   "wall seconds": 260.1,
+   "timed run": "dev-retime-local-plain-replay.json",
+   "file": "analysis/mrs/dev-modes-speed-quiet4-replay.json",
+   "sentences per second (with --all-mrs, quiet, 30 Nov)": 5.444175462445999
+  },
+  "fallback": {
+   "same MRS": 1613,
+   "with MRS": 2045,
+   "sentences per second": 5.94,
+   "wall seconds": 347.4,
+   "timed run": "dev-retime-local-plain-fallback.json",
+   "file": "analysis/mrs/dev-modes-speed-quiet4-fallback.json",
+   "sentences per second (with --all-mrs, quiet, 30 Nov)": 4.330671340904242
+  },
+  "chart": {
+   "same MRS": 1645,
+   "with MRS": 1975,
+   "sentences per second": 4.34,
+   "wall seconds": 474.6,
+   "timed run": "dev-retime-local-plain-chart.json",
+   "file": "analysis/mrs/dev-modes-speed-quiet4-chart.json",
+   "sentences per second (with --all-mrs, quiet, 30 Nov)": 4.311585437611028
+  }
+ }
+}
