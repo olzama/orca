@@ -1,0 +1,940 @@
+{
+ "items": 2267,
+ "first: parsed base / new": [
+  2153,
+  2160
+ ],
+ "first: lost": [
+  "ws212/1000007401100",
+  "ws212/1000007401160",
+  "ws212/1000007401440",
+  "ws212/1000007401720",
+  "ws212/1000007401790",
+  "ws212/1000007401820",
+  "ws212/1000007401860",
+  "ws212/1000007401880",
+  "ws212/1000007500030",
+  "ws212/1000007500080",
+  "ws212/1000007500120",
+  "ws212/1000007600040",
+  "ws212/1000007600080",
+  "ws212/1000007600100",
+  "ws212/1000007600180",
+  "ws212/1000007600200",
+  "ws212/1000007600220",
+  "ws212/1000007600260",
+  "ws212/1000007600280"
+ ],
+ "first: gained": [
+  "ws212/1000007400420",
+  "ws212/1000007401500",
+  "ws212/1000007401660",
+  "ws212/1000007401800",
+  "ws212/1000007401920",
+  "ws212/1000007401940",
+  "ws212/1000007401960",
+  "ws212/1000007500050",
+  "ws212/1000007600010",
+  "ws212/1000007600050",
+  "ws212/1000007600110",
+  "ws212/1000007600190",
+  "ws212/1000007600210",
+  "ws212/1000007600230",
+  "ws212/1000007600250",
+  "ws212/1000007600270",
+  "ws212/1000007600290",
+  "ws212/1000007600300",
+  "ws212/1000007600320",
+  "ws212/1000007600360",
+  "ws212/1000007600380",
+  "ws212/1000007600400",
+  "ws212/1000007600420",
+  "ws212/1000007600440",
+  "ws212/1000007600480",
+  "ws212/1000007600500"
+ ],
+ "first: MRS changed": [],
+ "first: changed items with gold, base = gold, new = gold": [
+  0,
+  0,
+  0
+ ],
+ "first: changed items": [
+  {
+   "id": "ws212/1000007400420",
+   "sentence": "Similarly, in ⌊>Estonia>⌋, the Soviet-era immigrants and their Russian-speaking descendants constitute 25,6% of the country's current population and 58,6% of the native Estonian population is also able to speak Russian.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401100",
+   "sentence": "⌊#⌊>Russenorsk>⌋ is an extinct ⌊>pidgin>⌋ language with mostly Russian vocabulary and mostly ⌊>Norwegian>⌋ grammar, used for communication between ⌊>Russians>⌋ and ⌊>Norwegian>⌋ traders in the Pomor trade in ⌊>Finnmark>⌋ and the ⌊>Kola Peninsula>⌋.#⌋•⌋",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401160",
+   "sentence": "Older letters of the Russian alphabet include <ѣ>, which merged to <е> (⌊λ/e/¦/e/¦IPAλ⌋); <і> and <ѵ>, which both merged to <и>(⌊λ/i/¦/i/¦IPAλ⌋); <ѳ>, which merged to <ф> (⌊λ/f/¦/f/¦IPAλ⌋); and <ѧ>, which merged to <я> (⌊λ/ja/¦/ja/¦IPAλ⌋ or ⌊λ/ʲa/¦/ʲa/¦IPAλ⌋).",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401440",
+   "sentence": "Using a formula with V standing for the nucleus (vowel) and C for each consonant the structure can be described as follows:",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401500",
+   "sentence": "Palatalization means that the center of the tongue is raised during and after the articulation of the consonant.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401660",
+   "sentence": "The number of listed words or entries in some of the major dictionaries published during the last two centuries, and the total vocabulary of ⌊>Pushkin>⌋ (who is credited with greatly augmenting and codifying literary Russian), are as follows:",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401720",
+   "sentence": "⌊=History and examples¦2=⌋",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401790",
+   "sentence": "Judging by the historical records, by approximately 1000 AD the predominant ethnic group over much of modern European ⌊>Russia>⌋, ⌊>Ukraine>⌋, and ⌊>Belarus>⌋ was the Eastern branch of the ⌊>Slavs>⌋, speaking a closely related group of dialects.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401800",
+   "sentence": "The political unification of this region into ⌊>Kievan Rus'>⌋ in about 880, from which modern Russia, Ukraine and Belarus trace their origins, established ⌊>Old East Slavic>⌋ as a literary and commercial language.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401820",
+   "sentence": "Borrowings and ⌊>calque>⌋s from Byzantine ⌊>Greek>⌋ began to enter the ⌊>Old East Slavic>⌋ and spoken dialects at this time, which in their turn modified the ⌊>Old Church Slavonic>⌋ as well.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401860",
+   "sentence": "The official language in Moscow and Novgorod, and later, in the growing Moscow Rus’, was ⌊>Church Slavonic>⌋ which evolved from ⌊>Old Church Slavonic>⌋ and remained ⌊>the literary language>⌋ until the Petrine age, when its usage shrank drastically to biblical and liturgical texts.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401880",
+   "sentence": "The political reforms of ⌊>Peter the Great>⌋ were accompanied by a reform of the alphabet, and achieved their goal of secularization and Westernization.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401920",
+   "sentence": "The modern literary language is usually considered to date from the time of ⌊>Aleksandr Pushkin>⌋ in the first third of the nineteenth century.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401940",
+   "sentence": "Even modern readers of younger age may only experience slight difficulties understanding some words in Pushkin’s texts, since only few words used by Pushkin became archaic or changed meaning.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401960",
+   "sentence": "The political upheavals of the early twentieth century and the wholesale changes of political ideology gave written Russian its modern appearance after the spelling reform of 1918.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007500030",
+   "sentence": "SYSTRAN has done extensive work for the ⌊>United States Department of Defense>⌋ and the ⌊>European Commission>⌋.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007500050",
+   "sentence": "Commercial versions of SYSTRAN operate with operating systems ⌊>Microsoft Windows>⌋ (including ⌊>Windows Mobile>⌋), ⌊>Linux>⌋ and ⌊>Solaris>⌋.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007500080",
+   "sentence": "The company was established in ⌊>La Jolla>⌋, ⌊>California>⌋ to work on translation of Russian to English text for the ⌊>United States Air Force>⌋ during the \"⌊>Cold War>⌋\".",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007500120",
+   "sentence": "It has a main office at the ⌊>Grande Arche>⌋ in ⌊>La Defense>⌋ and maintains a secondary office in ⌊>La Jolla, San Diego, California>⌋.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600010",
+   "sentence": "⌊δSemanticsδ⌋",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600040",
+   "sentence": "In ⌊>linguistics>⌋ it is the study of interpretation of signs as used by ⌊>agent>⌋s or ⌊>communities>⌋ within particular circumstances and contexts.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600050",
+   "sentence": "It has related meanings in several other fields.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600080",
+   "sentence": "Traditionally, the ⌊>formal semantic>⌋ view restricts semantics to its literal meaning, and relegates all figurative associations to ⌊>pragmatics>⌋, but this distinction is increasingly difficult to defend.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600100",
+   "sentence": "The word ⌊/semantic/⌋ in its modern sense is considered to have first appeared in ⌊>French>⌋ as ⌊/sémantique/⌋ in ⌊>Michel Bréal>⌋'s 1897 book, ⌊/Essai de sémantique'./⌋",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600110",
+   "sentence": "In ⌊>International Scientific Vocabulary>⌋ semantics is also called ⌊/⌊>semasiology>⌋/⌋.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600180",
+   "sentence": "⌊>Formal semanticists>⌋ are concerned with the modeling of meaning in terms of the semantics of logic.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600190",
+   "sentence": "Thus the sentence ⌊/John loves a bagel/⌋ above can be broken down into its constituents (signs), of which the unit ⌊/loves/⌋ may serve as both syntactic and semantic ⌊>head>⌋.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600200",
+   "sentence": "In the late 1960s, ⌊>Richard Montague>⌋ proposed a system for defining semantic entries in the lexicon in terms of ⌊>lambda calculus>⌋.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600210",
+   "sentence": "Thus, the syntactic ⌊>parse>⌋ of the sentence above would now indicate ⌊/loves/⌋ as the head, and its entry in the lexicon would point to the arguments as the agent, ⌊/John/⌋, and the object, ⌊/bagel/⌋, with a special role for the article \"a\" (which Montague called a quantifier).",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600220",
+   "sentence": "This resulted in the sentence being associated with the logical predicate ⌊/loves (John, bagel)/⌋, thus linking semantics to ⌊>categorial grammar>⌋ models of ⌊>syntax>⌋.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600230",
+   "sentence": "The logical predicate thus obtained would be elaborated further, e.g. using truth theory models, which ultimately relate meanings to a set of ⌊>Tarski>⌋ian universals, which may lie outside the logic.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600250",
+   "sentence": "Despite its elegance, ⌊>Montague grammar>⌋ was limited by the context-dependent variability in word sense, and led to several attempts at incorporating context, such as :",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600260",
+   "sentence": "⌊•⌊#⌊>situation semantics>⌋ ('80s): Truth-values are incomplete, they get assigned based on context#⌋",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600270",
+   "sentence": "⌊#⌊>generative lexicon>⌋ ('90s): categories (types) are incomplete, and get assigned based on context#⌋•⌋",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600280",
+   "sentence": "⌊=The dynamic turn in semantics¦3=⌋",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600290",
+   "sentence": "In the ⌊>Chomskian>⌋ tradition in linguistics there was no mechanism for the learning of semantic relations, and the ⌊>nativist>⌋ view considered all semantic notions as inborn.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600300",
+   "sentence": "Thus, even novel concepts were proposed to have been dormant in some sense.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600320",
+   "sentence": "Another issue not addressed by the nativist model was how perceptual cues are combined in thought, e.g. in ⌊>mental rotation>⌋.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600360",
+   "sentence": "In these situations \"context\" serves as the input, but the interpreted utterance also modifies the context, so it is also the output.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600380",
+   "sentence": "⌊#factors external to language, i.e. language is not a set of labels stuck on things, but \"a toolbox, the importance of whose elements lie in the way they function rather than their attachments to things.\"",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600400",
+   "sentence": "A concrete example of the latter phenomenon is semantic ⌊>underspecification>⌋ — meanings are not complete without some elements of context.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600420",
+   "sentence": "However, the colours implied in phrases such as \"red wine\" (very dark), and \"red hair\" (coppery), or \"red soil\", or \"red skin\" are very different.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600440",
+   "sentence": "These instances are contrastive, so \"red wine\" is so called only in comparison with the other kind of wine (which also is not \"white\" for the same reasons).",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600480",
+   "sentence": "and may go back to earlier ⌊>India>⌋n views on language, especially the ⌊>Nyaya>⌋ view of words as ⌊>indicators>⌋ and not carriers of meaning.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600500",
+   "sentence": "Thus meanings are generated on the fly based on finite context.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  }
+ ],
+ "first: resource failures base / new": [
+  63,
+  57
+ ],
+ "first: CPU s base / new": [
+  1397.0,
+  1481.2
+ ],
+ "count: counted base / new / both": [
+  1978,
+  1976,
+  1969
+ ],
+ "count: resource failures base / new": [
+  285,
+  288
+ ],
+ "count: failure only base / only new": [
+  [
+   "ws212/1000007401500",
+   "ws212/1000007600010",
+   "ws212/1000007600050",
+   "ws212/1000007600090",
+   "ws212/1000007600300",
+   "ws212/1000007600320",
+   "ws212/1000007600360"
+  ],
+  [
+   "ws212/1000007400820",
+   "ws212/1000007400880",
+   "ws212/1000007401020",
+   "ws212/1000007401640",
+   "ws212/1000007401720",
+   "ws212/1000007401850",
+   "ws212/1000007401880",
+   "ws212/1000007600200",
+   "ws212/1000007600280"
+  ]
+ ],
+ "count: readings grow / shrink / same": [
+  0,
+  0,
+  1969
+ ],
+ "count: growth": [],
+ "count: shrink": [],
+ "count: growth ratio buckets (<=1.1, <=1.5, <=2, <=10, >10)": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "new entries in the first derivation (new image)": [],
+ "count: crossing 100": [],
+ "count: total readings base / new": [
+  5938738,
+  5938738
+ ],
+ "count: max readings base / new": [
+  157568,
+  157568
+ ],
+ "edges: passive edges differ": [
+  [
+   "ecpa/2204508",
+   464,
+   465
+  ],
+  [
+   "ecpa/2204708",
+   1213,
+   1211
+  ],
+  [
+   "ecpa/2208608",
+   2351,
+   2350
+  ],
+  [
+   "ecpa/2210409",
+   1719,
+   1721
+  ],
+  [
+   "ecpa/2211809",
+   1685,
+   1686
+  ],
+  [
+   "ecpa/2211910",
+   1884,
+   1886
+  ],
+  [
+   "ecpa/2212310",
+   1407,
+   1408
+  ],
+  [
+   "ecpa/2212311",
+   1745,
+   1747
+  ],
+  [
+   "ecpa/2214808",
+   1330,
+   1331
+  ],
+  [
+   "ecpa/2217109",
+   477,
+   476
+  ],
+  [
+   "ecpa/2218308",
+   804,
+   803
+  ],
+  [
+   "ecpa/2220908",
+   1621,
+   1620
+  ],
+  [
+   "ecpa/2221508",
+   1031,
+   1034
+  ],
+  [
+   "ecpa/2222508",
+   477,
+   481
+  ],
+  [
+   "ecpa/2223708",
+   2306,
+   2319
+  ],
+  [
+   "ecpa/2224108",
+   973,
+   974
+  ],
+  [
+   "ecpa/2224408",
+   2062,
+   2063
+  ],
+  [
+   "ecpa/2225108",
+   2406,
+   2408
+  ],
+  [
+   "ecpa/2226808",
+   1270,
+   1271
+  ],
+  [
+   "ecpa/2227708",
+   1156,
+   1154
+  ],
+  [
+   "ecpa/2228109",
+   1707,
+   1705
+  ],
+  [
+   "ecpa/2228209",
+   3363,
+   3361
+  ],
+  [
+   "ecpa/2228808",
+   2696,
+   2695
+  ],
+  [
+   "ecpa/2229208",
+   945,
+   947
+  ],
+  [
+   "ecpa/2229508",
+   709,
+   706
+  ],
+  [
+   "ecpa/2229708",
+   785,
+   782
+  ],
+  [
+   "ecpa/2230908",
+   1561,
+   1562
+  ],
+  [
+   "ecpa/2233508",
+   1035,
+   1037
+  ],
+  [
+   "ecpa/2238008",
+   1937,
+   1936
+  ],
+  [
+   "ecpa/2238808",
+   2218,
+   2221
+  ],
+  [
+   "ecpa/2239210",
+   666,
+   669
+  ],
+  [
+   "ecpa/2240008",
+   2614,
+   2612
+  ],
+  [
+   "ecpa/2240608",
+   4424,
+   4425
+  ],
+  [
+   "ecpa/2242508",
+   2024,
+   2023
+  ],
+  [
+   "ecpa/2243009",
+   1498,
+   1500
+  ],
+  [
+   "ecpa/2243708",
+   242,
+   241
+  ],
+  [
+   "ecpa/2244308",
+   4817,
+   4820
+  ],
+  [
+   "ecpa/2246208",
+   2694,
+   2697
+  ],
+  [
+   "ecpa/2246708",
+   1506,
+   1501
+  ],
+  [
+   "ecpa/2246908",
+   2909,
+   2914
+  ],
+  [
+   "ecpa/2247508",
+   1877,
+   1878
+  ],
+  [
+   "ecpa/2247708",
+   326,
+   327
+  ],
+  [
+   "ecpa/2248008",
+   2399,
+   2397
+  ],
+  [
+   "ecpa/2248208",
+   2034,
+   2035
+  ],
+  [
+   "ecpa/2248308",
+   688,
+   689
+  ],
+  [
+   "ecpa/2248910",
+   1301,
+   1302
+  ],
+  [
+   "ecpa/2249609",
+   889,
+   886
+  ],
+  [
+   "ecpa/2250609",
+   368,
+   369
+  ],
+  [
+   "ecpa/2250908",
+   1177,
+   1176
+  ],
+  [
+   "ecpa/2251408",
+   438,
+   439
+  ],
+  [
+   "ecpa/2253608",
+   2209,
+   2208
+  ],
+  [
+   "ecpa/2254008",
+   1853,
+   1852
+  ],
+  [
+   "ecpa/2254308",
+   920,
+   919
+  ],
+  [
+   "ecpa/2255508",
+   960,
+   959
+  ],
+  [
+   "ecpa/2256008",
+   2301,
+   2300
+  ],
+  [
+   "ecpa/2256208",
+   915,
+   914
+  ],
+  [
+   "ecpa/2258208",
+   780,
+   779
+  ],
+  [
+   "ecpa/2262808",
+   5272,
+   5271
+  ],
+  [
+   "ecpa/2268508",
+   1765,
+   1766
+  ],
+  [
+   "ecpa/2271708",
+   680,
+   679
+  ],
+  [
+   "ecpa/2272109",
+   428,
+   427
+  ],
+  [
+   "ecpa/2273008",
+   821,
+   820
+  ],
+  [
+   "ecpa/2273108",
+   784,
+   783
+  ],
+  [
+   "ecpa/2273708",
+   850,
+   849
+  ],
+  [
+   "ecpa/2274009",
+   798,
+   799
+  ],
+  [
+   "ecpa/2274510",
+   435,
+   434
+  ],
+  [
+   "ecpa/2276308",
+   2133,
+   2135
+  ],
+  [
+   "ecpa/2277808",
+   713,
+   716
+  ],
+  [
+   "ecpa/2281308",
+   669,
+   668
+  ],
+  [
+   "ecpa/2283309",
+   2010,
+   2011
+  ],
+  [
+   "ecpa/2290908",
+   2286,
+   2285
+  ],
+  [
+   "ecpa/2291608",
+   681,
+   684
+  ],
+  [
+   "ecpa/2292908",
+   1065,
+   1064
+  ],
+  [
+   "ecpa/2296208",
+   909,
+   907
+  ],
+  [
+   "ecpa/2296808",
+   691,
+   690
+  ],
+  [
+   "ecpa/2299108",
+   2013,
+   2012
+  ],
+  [
+   "ecpa/2300409",
+   3933,
+   3935
+  ],
+  [
+   "ecpa/2300511",
+   647,
+   650
+  ],
+  [
+   "ecpa/2301608",
+   3508,
+   3509
+  ],
+  [
+   "ws212/1000007200100",
+   4056,
+   4058
+  ],
+  [
+   "ws212/1000007200380",
+   3018,
+   3024
+  ],
+  [
+   "ws212/1000007200500",
+   4177,
+   4182
+  ],
+  [
+   "ws212/1000007200680",
+   2040,
+   2042
+  ],
+  [
+   "ws212/1000007200870",
+   2621,
+   2626
+  ],
+  [
+   "ws212/1000007200880",
+   5820,
+   5822
+  ],
+  [
+   "ws212/1000007200980",
+   4082,
+   4106
+  ],
+  [
+   "ws212/1000007201280",
+   3959,
+   3951
+  ],
+  [
+   "ws212/1000007201800",
+   599,
+   598
+  ],
+  [
+   "ws212/1000007202020",
+   2193,
+   2192
+  ],
+  [
+   "ws212/1000007202080",
+   3958,
+   3960
+  ],
+  [
+   "ws212/1000007300150",
+   534,
+   532
+  ],
+  [
+   "ws212/1000007400640",
+   1227,
+   1225
+  ],
+  [
+   "ws212/1000007400950",
+   15792,
+   15790
+  ],
+  [
+   "ws212/1000007401080",
+   213,
+   212
+  ],
+  [
+   "ws212/1000007600540",
+   2184,
+   2185
+  ],
+  [
+   "ws212/1000007600710",
+   1412,
+   1413
+  ]
+ ],
+ "edges: total passive base / new": [
+  1562958,
+  1563019
+ ],
+ "edges: total active base / new": [
+  4123713,
+  4123694
+ ],
+ "count: CPU s base / new (both counted)": [
+  2075.2,
+  2073.1
+ ],
+ "count: memory GB base / new (both counted)": [
+  308.88,
+  308.91
+ ]
+}
