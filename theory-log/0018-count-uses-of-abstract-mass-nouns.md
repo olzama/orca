@@ -128,6 +128,23 @@ model has no evidence for either; none of the changes reaches or loses a gold an
 Redwoods, and the item it gains is the pattern itself: *Some evinced an optimism that had been rewarded when they
 didn't flee the market in 1987.* (wsj23/22386008, no gold tree). Parse time moves within the run-to-run noise.
 
+Table 4: V2 against the same source without it, all readings (ACE exhaustive unpacking, 60 s and 4 GB chart
+limits; `data/erg-proposals/mass-nouns/ambiguity/`, `scripts/ambiguity_compare.py`). Items counted under both grammars.
+
+| | dev | test |
+|---|---:|---:|
+| items counted under both | 1,969 | 6,926 |
+| readings grow / shrink / same | 0 / 0 / 1,969 | 9 / 0 / 6,917 |
+| items crossing 100 readings | 0 | 1 |
+| total readings, status quo | 5,938,738 | 55,087,209 |
+| total readings, V2 | 5,938,738 | 55,123,725 |
+| CPU seconds, status quo / V2 | 2,075 / 2,073 | 13,657 / 13,719 |
+| memory GB, status quo / V2 | 308.9 / 308.9 | 2,588.4 / 2,589.6 |
+
+The item that crosses 100 readings is the one V2 gains (wsj23/22386008, none before, 8,184 after). Of the other eight,
+four grow by under 10%, three by under 50%, and one doubles, from 12 to 24 readings (cb/6430); none of them uses a V2
+entry in its first reading. V2 adds no explosion and costs no measurable time or memory.
+
 ## Status
 
 Tested 30 November 2026. Recommendation: adopt V2 in the local ERG, the type `n_-_c-indiv_le` (in

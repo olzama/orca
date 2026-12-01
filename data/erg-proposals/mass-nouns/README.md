@@ -18,6 +18,7 @@ was not modified.
 | `dependent/suite.txt`, `suite-results.json` | 31-item suite and results (status quo, V1, V2) |
 | `dependent/family-b.txt`, `family-b-results.json` | the 12 family-B news sentences and results (status quo, count entries, V1, V2) |
 | `regression/count-*.json`, `v1-*.json`, `v2-*.json` | Redwoods dev and test regression reports and gold comparisons |
+| `ambiguity/v2-ambiguity-{dev,test}.json` | V2: all readings, edges, CPU time and memory per item against the status quo (`scripts/ambiguity_compare.py`; Table 4 of theory-log/0018) |
 
 Rerun:
 
