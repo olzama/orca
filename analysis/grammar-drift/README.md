@@ -1,0 +1,43 @@
+# Grammar drift (roadmap O91)
+
+Steps 1 to 3 (24 November; `run.sh`, `run-map*.sh`, `summary-map.json`, `labels-2020.json`, `compare-2025-2020.json`):
+the headline tagger, trained for ERG 2025, run against ERG 2020; a label map between the versions
+(`scripts/label_map.py`, `data/label-map/erg-2025-to-2020.json`) and a word-level fallback.
+
+## Step 5: update instead of retrain
+
+Question: when the grammar changes, is a short update of the existing tagger enough, or does it need a full retrain?
+Simulated with ERG 2020 as the "new" grammar.
+
+1. Data (`logs/o91-step5/data.sh`, `scripts/drift_update_data.py`): the headline tagger's training, dev and test data
+   (`data/encoded-2025-bothall-surface`) replayed under ERG 2020 with the profiles' token feature structures. Lexical
+   types ERG 2020 lacks are looked up through the label map and relabeled with the type of the entry replay used;
+   rules are not mapped (the map has none). Sentences that do not replay are dropped. Output
+   `data/encoded-erg2020-update/` (not in git), with `stats-{train,dev,test}.json` (kept, failures, relabelings).
+2. Update (`logs/o91-step5/pipeline.sh`): the headline tagger fine-tuned for one epoch on the kept data, same learning
+   rates as the headline recipe (`train_tagger.py --init --init-extend`: labels new to the tagger get output rows).
+   `data/models/tagger-erg2020-update1`.
+3. Retrain: the headline recipe (DeBERTa-v3 large, 6 epochs, seed 1) from scratch on the same kept data.
+   `data/models/tagger-erg2020-retrain`.
+4. Evaluation (`logs/o91-step5/eval.sh`, resumable; `scripts/drift_step5_summary.py`): Redwoods dev, raw text, replay
+   mode, under ERG 2020, for the untouched, updated and retrained taggers, each with no map and no word fallback, and
+   with the type map and the word fallback (step 3). Same meaning = same MRS as the 2025 gold; some gold MRSs may be
+   out of ERG 2020's reach, which caps every row alike. Reference row: the untouched tagger on ERG 2025. Seed spread
+   on dev: about 26 sentences. Outputs in `step5/`.
+
+Tokens are ACE's ERG 2025 preprocessing throughout (as in step 1).
+
+Data replayed under ERG 2020 (1 December):
+
+| Split | Sentences | Replay under ERG 2020 | Leaves relabeled |
+|---|---|---|---|
+| train | 590,721 | 354,065 | 26,642 |
+| dev | 2,062 | 1,737 | 107 |
+| test | 8,004 | 5,985 | 537 |
+
+The silver part loses far more than Redwoods: the silver trees use constructions and entries ERG 2020 lacks more
+often. The most frequent relabeling is `p_np_i-nm-no-tm-to_le -> p_np_i-nm-no-tm_le`. The update therefore trains on
+60% of the original data; the retrain uses the same 60%, so the comparison between them is fair, but neither has the
+data a real treebank update under a new grammar would give (re-parsing the silver text).
+
+Results: pending (see `step5/summary.json` once `eval.sh all` has run).

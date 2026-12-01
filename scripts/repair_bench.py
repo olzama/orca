@@ -36,7 +36,7 @@ def prepare(a):
     from llm_label import read
     from orca.tokens import lattice_path, token_chart
     from orca_parse import Parser
-    p = Parser(tagger=a.tagger, device='cpu')
+    p = Parser(tagger=a.tagger, device=a.device)
     raw = raw_inputs(a.eval)
     out = {}
     for i, s in enumerate(read(a.gold)):
@@ -203,6 +203,7 @@ def main():
     ap.add_argument('--gold', default='data/encoded-2025-bothall-surface/dev.jsonl')
     ap.add_argument('--tagger', default='data/models/tagger-2025bothsurf-debertav3large')
     ap.add_argument('--cache', default='data/bench/dev-debertav3large-tags.pkl')
+    ap.add_argument('--device', default='cpu', help='prepare: where the tagger runs (cpu, cuda)')
     ap.add_argument('--grammar', help='english.tdl of another grammar version (default: the parser\'s, ERG 2025); tokens stay the cached ones')
     ap.add_argument('--out')
     ap.add_argument('--limit', type=int)

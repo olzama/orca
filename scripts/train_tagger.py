@@ -373,6 +373,10 @@ def main():
                     'adds an unlikelihood term -W log(1 - p(rejected label)) at those words')
     ap.add_argument('--rej-weight', type=float, default=1.0, help='W for --rejections, relative to the per-word cross-entropy')
     ap.add_argument('--init', help='continue from this tagger (MODEL_DIR): its label vocabulary, encoder and weights')
+    ap.add_argument('--init-extend', action='store_true', help='with --init: add the training data\'s labels the tagger lacks '
+                    '(a new grammar version, O91 step 5) as new output rows')
+    ap.add_argument('--init-extend-map', help='with --init-extend: label map (scripts/label_map.py); a new leaf label starts '
+                    'from the row of the old label whose lexical type maps to it')
     ap.add_argument('--raw-rejections', help='raw-text sentences with labels the grammar rejected (O113 option b; '
                     'scripts/rawtext_rejections.py negatives): added to training without gold (no cross-entropy), '
                     'only the --raw-loss term at the rejected labels')
@@ -395,7 +399,13 @@ def main():
     tree_itos, tree_stoi, _ = vocab(train, 'tree')
     if args.init:                      # keep the vocabulary the weights were trained with
         init_meta = json.load(open(os.path.join(args.init, 'labels.json')))
-        leaf_itos, tree_itos = init_meta['leaf'], init_meta['tree']
+        new_leaf, new_tree = [l for l in leaf_itos if l not in set(init_meta['leaf'])], \
+            [l for l in tree_itos if l not in set(init_meta['tree'])]
+        leaf_itos, tree_itos = list(init_meta['leaf']), list(init_meta['tree'])
+        if args.init_extend:           # O91 step 5: labels of a new grammar version get new output rows
+            leaf_itos += new_leaf
+            tree_itos += new_tree
+            print(f'vocabulary extended by {len(new_leaf)} leaf and {len(new_tree)} tree labels', flush=True)
         leaf_stoi = {l: i for i, l in enumerate(leaf_itos)}
         tree_stoi = {l: i for i, l in enumerate(tree_itos)}
         args.encoder = init_meta['encoder']
@@ -415,7 +425,34 @@ def main():
     tok.orca_last_subword = args.last_subword
     model = Tagger(args.encoder, len(leaf_itos), len(tree_itos), lora=args.lora, bilstm=args.bilstm).to(device)
     if args.init:
-        model.load_state_dict(torch.load(os.path.join(args.init, 'model.pt'), map_location=device), strict=False)
+        state = torch.load(os.path.join(args.init, 'model.pt'), map_location='cpu')   # not a second copy on the GPU
+        if args.init_extend:
+            # new rows start as a copy of the row of the old label they replace (same label with the old grammar's
+            # lexical type, through the label map), so the update starts from what the tagger already knows
+            src = {}
+            if args.init_extend_map:
+                back = collections.defaultdict(list)
+                for old, news in json.load(open(args.init_extend_map))['types'].items():
+                    for t in news:
+                        back[t].append(old)
+                old_leaf = {l: i for i, l in enumerate(init_meta['leaf'])}
+                for l in new_leaf:
+                    t, rest = l.split('|', 1)
+                    for o in back.get(t, ()):
+                        if f'{o}|{rest}' in old_leaf:
+                            src[l] = old_leaf[f'{o}|{rest}']
+                            break
+            for name, itos, n_old in (('leaf', leaf_itos, len(init_meta['leaf'])), ('tree', tree_itos, len(init_meta['tree']))):
+                w, b = state[f'{name}.weight'], state[f'{name}.bias']
+                extra_w = torch.zeros(len(itos) - n_old, w.size(1), device=w.device)
+                extra_b = torch.full((len(itos) - n_old,), float(b.min()), device=b.device)
+                for j, l in enumerate(itos[n_old:]):
+                    if name == 'leaf' and l in src:
+                        extra_w[j], extra_b[j] = w[src[l]], b[src[l]]
+                state[f'{name}.weight'], state[f'{name}.bias'] = torch.cat([w, extra_w]), torch.cat([b, extra_b])
+            print(f'{len(src)} new leaf labels start from an old label\'s row', flush=True)
+        model.load_state_dict(state, strict=False)
+        del state
         print(f'continuing from {args.init}', flush=True)
     if args.grad_checkpointing:
         model.encoder.gradient_checkpointing_enable()
