@@ -1,0 +1,393 @@
+{
+ "e1|grammatical|all": {
+  "n": 720,
+  "accepted at first try": 422,
+  "orca analysis": 675,
+  "ace judged": 720,
+  "ace analysis": 720,
+  "same as ace": 572,
+  "accepted after repair": 253,
+  "rejected, budget used": 40,
+  "rejected, nothing left to try": 5
+ },
+ "e1|grammatical|attractor matches": {
+  "n": 400,
+  "accepted at first try": 227,
+  "orca analysis": 366,
+  "ace judged": 400,
+  "ace analysis": 400,
+  "same as ace": 320,
+  "rejected, budget used": 31,
+  "accepted after repair": 139,
+  "rejected, nothing left to try": 3
+ },
+ "e1|grammatical|attractor mismatches": {
+  "n": 320,
+  "accepted at first try": 195,
+  "orca analysis": 309,
+  "ace judged": 320,
+  "ace analysis": 320,
+  "same as ace": 252,
+  "accepted after repair": 114,
+  "rejected, budget used": 9,
+  "rejected, nothing left to try": 2
+ },
+ "e1|grammatical|level 0": {
+  "n": 80,
+  "accepted at first try": 80,
+  "orca analysis": 80,
+  "ace judged": 80,
+  "ace analysis": 80,
+  "same as ace": 80
+ },
+ "e1|grammatical|level 1": {
+  "n": 160,
+  "accepted at first try": 89,
+  "orca analysis": 145,
+  "ace judged": 160,
+  "ace analysis": 160,
+  "same as ace": 126,
+  "accepted after repair": 56,
+  "rejected, budget used": 11,
+  "rejected, nothing left to try": 4
+ },
+ "e1|grammatical|level 2": {
+  "n": 160,
+  "accepted after repair": 56,
+  "orca analysis": 148,
+  "ace judged": 160,
+  "ace analysis": 160,
+  "same as ace": 123,
+  "accepted at first try": 92,
+  "rejected, budget used": 11,
+  "rejected, nothing left to try": 1
+ },
+ "e1|grammatical|level 3": {
+  "n": 160,
+  "accepted after repair": 68,
+  "orca analysis": 150,
+  "ace judged": 160,
+  "ace analysis": 160,
+  "same as ace": 125,
+  "accepted at first try": 82,
+  "rejected, budget used": 10
+ },
+ "e1|grammatical|level 4": {
+  "n": 160,
+  "accepted after repair": 73,
+  "orca analysis": 152,
+  "ace judged": 160,
+  "ace analysis": 160,
+  "same as ace": 118,
+  "rejected, budget used": 8,
+  "accepted at first try": 79
+ },
+ "e1|grammatical|no top clause": {
+  "n": 80,
+  "accepted at first try": 80,
+  "orca analysis": 80,
+  "ace judged": 80,
+  "ace analysis": 80,
+  "same as ace": 80
+ },
+ "e1|grammatical|top clause, attractor matches": {
+  "n": 320,
+  "rejected, budget used": 31,
+  "orca analysis": 286,
+  "ace judged": 320,
+  "ace analysis": 320,
+  "same as ace": 240,
+  "accepted after repair": 139,
+  "rejected, nothing left to try": 3,
+  "accepted at first try": 147
+ },
+ "e1|grammatical|top clause, attractor mismatches": {
+  "n": 320,
+  "accepted at first try": 195,
+  "orca analysis": 309,
+  "ace judged": 320,
+  "ace analysis": 320,
+  "same as ace": 252,
+  "accepted after repair": 114,
+  "rejected, budget used": 9,
+  "rejected, nothing left to try": 2
+ },
+ "e1|ungrammatical|all": {
+  "n": 720,
+  "rejected, nothing left to try": 296,
+  "orca analysis": 33,
+  "ace judged": 720,
+  "ace analysis": 599,
+  "same as ace": 26,
+  "rejected, budget used": 391,
+  "accepted after repair": 25,
+  "accepted at first try": 8
+ },
+ "e1|ungrammatical|attractor matches": {
+  "n": 400,
+  "rejected, nothing left to try": 155,
+  "orca analysis": 9,
+  "ace judged": 400,
+  "ace analysis": 279,
+  "same as ace": 8,
+  "rejected, budget used": 236,
+  "accepted after repair": 8,
+  "accepted at first try": 1
+ },
+ "e1|ungrammatical|attractor mismatches": {
+  "n": 320,
+  "rejected, nothing left to try": 141,
+  "orca analysis": 24,
+  "ace judged": 320,
+  "ace analysis": 320,
+  "same as ace": 18,
+  "rejected, budget used": 155,
+  "accepted after repair": 17,
+  "accepted at first try": 7
+ },
+ "e1|ungrammatical|level 0": {
+  "n": 80,
+  "rejected, nothing left to try": 47,
+  "orca analysis": 1,
+  "ace judged": 80,
+  "ace analysis": 5,
+  "same as ace": 0,
+  "rejected, budget used": 32,
+  "accepted after repair": 1
+ },
+ "e1|ungrammatical|level 1": {
+  "n": 160,
+  "rejected, nothing left to try": 49,
+  "orca analysis": 14,
+  "ace judged": 160,
+  "ace analysis": 140,
+  "same as ace": 10,
+  "rejected, budget used": 97,
+  "accepted after repair": 9,
+  "accepted at first try": 5
+ },
+ "e1|ungrammatical|level 2": {
+  "n": 160,
+  "rejected, nothing left to try": 63,
+  "orca analysis": 9,
+  "ace judged": 160,
+  "ace analysis": 143,
+  "same as ace": 8,
+  "rejected, budget used": 88,
+  "accepted after repair": 7,
+  "accepted at first try": 2
+ },
+ "e1|ungrammatical|level 3": {
+  "n": 160,
+  "rejected, nothing left to try": 77,
+  "orca analysis": 5,
+  "ace judged": 160,
+  "ace analysis": 154,
+  "same as ace": 4,
+  "rejected, budget used": 78,
+  "accepted after repair": 5
+ },
+ "e1|ungrammatical|level 4": {
+  "n": 160,
+  "rejected, nothing left to try": 60,
+  "orca analysis": 4,
+  "ace judged": 160,
+  "ace analysis": 157,
+  "same as ace": 4,
+  "accepted after repair": 3,
+  "accepted at first try": 1,
+  "rejected, budget used": 96
+ },
+ "e1|ungrammatical|no top clause": {
+  "n": 80,
+  "rejected, nothing left to try": 47,
+  "orca analysis": 1,
+  "ace judged": 80,
+  "ace analysis": 5,
+  "same as ace": 0,
+  "rejected, budget used": 32,
+  "accepted after repair": 1
+ },
+ "e1|ungrammatical|top clause, attractor matches": {
+  "n": 320,
+  "rejected, budget used": 204,
+  "orca analysis": 8,
+  "ace judged": 320,
+  "ace analysis": 274,
+  "same as ace": 8,
+  "rejected, nothing left to try": 108,
+  "accepted after repair": 7,
+  "accepted at first try": 1
+ },
+ "e1|ungrammatical|top clause, attractor mismatches": {
+  "n": 320,
+  "rejected, nothing left to try": 141,
+  "orca analysis": 24,
+  "ace judged": 320,
+  "ace analysis": 320,
+  "same as ace": 18,
+  "rejected, budget used": 155,
+  "accepted after repair": 17,
+  "accepted at first try": 7
+ },
+ "e2|grammatical|all": {
+  "n": 480,
+  "accepted at first try": 396,
+  "orca analysis": 470,
+  "ace judged": 480,
+  "ace analysis": 477,
+  "same as ace": 445,
+  "accepted after repair": 74,
+  "rejected, nothing left to try": 4,
+  "rejected, budget used": 6
+ },
+ "e2|grammatical|complex": {
+  "n": 160,
+  "accepted after repair": 54,
+  "orca analysis": 152,
+  "ace judged": 160,
+  "ace analysis": 160,
+  "same as ace": 132,
+  "accepted at first try": 98,
+  "rejected, budget used": 5,
+  "rejected, nothing left to try": 3
+ },
+ "e2|grammatical|level 1": {
+  "n": 120,
+  "accepted at first try": 89,
+  "orca analysis": 117,
+  "ace judged": 120,
+  "ace analysis": 118,
+  "same as ace": 110,
+  "accepted after repair": 28,
+  "rejected, nothing left to try": 2,
+  "rejected, budget used": 1
+ },
+ "e2|grammatical|level 2": {
+  "n": 120,
+  "accepted at first try": 97,
+  "orca analysis": 117,
+  "ace judged": 120,
+  "ace analysis": 119,
+  "same as ace": 111,
+  "accepted after repair": 20,
+  "rejected, budget used": 2,
+  "rejected, nothing left to try": 1
+ },
+ "e2|grammatical|level 3": {
+  "n": 120,
+  "accepted at first try": 104,
+  "orca analysis": 118,
+  "ace judged": 120,
+  "ace analysis": 120,
+  "same as ace": 112,
+  "accepted after repair": 14,
+  "rejected, budget used": 1,
+  "rejected, nothing left to try": 1
+ },
+ "e2|grammatical|level 4": {
+  "n": 120,
+  "accepted at first try": 106,
+  "orca analysis": 118,
+  "ace judged": 120,
+  "ace analysis": 120,
+  "same as ace": 112,
+  "accepted after repair": 12,
+  "rejected, budget used": 2
+ },
+ "e2|grammatical|none": {
+  "n": 160,
+  "accepted at first try": 160,
+  "orca analysis": 160,
+  "ace judged": 160,
+  "ace analysis": 160,
+  "same as ace": 160
+ },
+ "e2|grammatical|simple": {
+  "n": 160,
+  "accepted at first try": 138,
+  "orca analysis": 158,
+  "ace judged": 160,
+  "ace analysis": 157,
+  "same as ace": 153,
+  "accepted after repair": 20,
+  "rejected, nothing left to try": 1,
+  "rejected, budget used": 1
+ },
+ "e2|ungrammatical|all": {
+  "n": 480,
+  "rejected, nothing left to try": 56,
+  "orca analysis": 17,
+  "ace judged": 480,
+  "ace analysis": 477,
+  "same as ace": 14,
+  "rejected, budget used": 407,
+  "accepted after repair": 17
+ },
+ "e2|ungrammatical|complex": {
+  "n": 160,
+  "rejected, nothing left to try": 11,
+  "orca analysis": 11,
+  "ace judged": 160,
+  "ace analysis": 160,
+  "same as ace": 8,
+  "rejected, budget used": 138,
+  "accepted after repair": 11
+ },
+ "e2|ungrammatical|level 1": {
+  "n": 120,
+  "rejected, nothing left to try": 44,
+  "orca analysis": 16,
+  "ace judged": 120,
+  "ace analysis": 118,
+  "same as ace": 13,
+  "rejected, budget used": 60,
+  "accepted after repair": 16
+ },
+ "e2|ungrammatical|level 2": {
+  "n": 120,
+  "rejected, budget used": 107,
+  "orca analysis": 1,
+  "ace judged": 120,
+  "ace analysis": 119,
+  "same as ace": 1,
+  "rejected, nothing left to try": 12,
+  "accepted after repair": 1
+ },
+ "e2|ungrammatical|level 3": {
+  "n": 120,
+  "rejected, budget used": 120,
+  "orca analysis": 0,
+  "ace judged": 120,
+  "ace analysis": 120,
+  "same as ace": 0
+ },
+ "e2|ungrammatical|level 4": {
+  "n": 120,
+  "rejected, budget used": 120,
+  "orca analysis": 0,
+  "ace judged": 120,
+  "ace analysis": 120,
+  "same as ace": 0
+ },
+ "e2|ungrammatical|none": {
+  "n": 160,
+  "rejected, nothing left to try": 26,
+  "orca analysis": 2,
+  "ace judged": 160,
+  "ace analysis": 160,
+  "same as ace": 2,
+  "rejected, budget used": 132,
+  "accepted after repair": 2
+ },
+ "e2|ungrammatical|simple": {
+  "n": 160,
+  "rejected, budget used": 137,
+  "orca analysis": 4,
+  "ace judged": 160,
+  "ace analysis": 157,
+  "same as ace": 4,
+  "rejected, nothing left to try": 19,
+  "accepted after repair": 4
+ }
+}

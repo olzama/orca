@@ -10,6 +10,10 @@ Steps:
   run      parse every sampled sentence in each mode (GPU tagging), OUT/run-<mode>.json
   score    tables by source, text kind and length band: OUT/summary.json
   judgeeval  write OUT/eval-<mode>.json in orca_parse's eval format, for adjudicate.py
+  texts    OUT/texts.json: the sampled sentences and ACE's parses, so runs need no profiles
+
+Raw text is parsed with the POS tags derived from the supertagger and the retry for generic entries (O121, decided
+1 December); the reference should then be ACE given the same tags (--reference, from pos_from_supertagger.py ace).
 
 Usage:
   corpus_modes.py sample --out analysis/corpus-modes [--novels 1000 --news 1000]
@@ -104,14 +108,35 @@ def cmd_sample(a):
     print({f'{c}/{k}': len(v) for (c, k), v in pool.items()}, len(sample), 'profiles', len(used))
 
 
+REFERENCE = None     # --reference: ACE's parses to compare with, in place of the profiles' (set in main)
+
+
 def load_sample(out):
+    """The sample and {id: (text, ACE's first MRS, derivation)}: from the profiles, or from OUT/texts.json (the same,
+    written by `texts`, for a machine without the profiles). With --reference, ACE's MRS and derivation come from
+    that file (JSON lines {id, mrs, derivation}; none if the id is missing or its mrs is empty)."""
     s = json.load(open(os.path.join(out, 'sample.json')))['sample']
-    texts = {}
-    profs = sorted({x['id'].split('/')[0] for x in s})
-    for name in profs:
-        for pid, v in read_profile(os.path.join(out, 'profiles', name)).items():
-            texts[f'{name}/{pid}'] = v
+    cache = os.path.join(out, 'texts.json')
+    if os.path.exists(cache):
+        texts = {k: tuple(v) for k, v in json.load(open(cache)).items()}
+    else:
+        texts = {}
+        profs = sorted({x['id'].split('/')[0] for x in s})
+        for name in profs:
+            for pid, v in read_profile(os.path.join(out, 'profiles', name)).items():
+                texts[f'{name}/{pid}'] = v
+    if REFERENCE:
+        ref = {r['id']: r for r in map(json.loads, open(REFERENCE))}
+        texts = {k: (v[0], (ref.get(k) or {}).get('mrs') or None, (ref.get(k) or {}).get('derivation') or None) for k, v in texts.items()}
     return s, texts
+
+
+def cmd_texts(a):
+    """OUT/texts.json: the sampled sentences with ACE's parses from the profiles (see load_sample)."""
+    s, texts = load_sample(a.out)
+    want = {x['id'] for x in s}
+    json.dump({k: v for k, v in texts.items() if k in want}, open(os.path.join(a.out, 'texts.json'), 'w'), ensure_ascii=False)
+    print(len(want))
 
 
 def cmd_replay(a):
@@ -189,7 +214,7 @@ def cmd_run(a):
                      'replays to first accepted': r.get('replays to first accepted'), 'retagged': r.get('retagged', False),
                      'pos changed': len(r.get('pos changed') or [])})
     wall = time.time() - t0
-    json.dump({'mode': a.mode, 'tagger': a.tagger, 'tag_from_supertagger': a.tag_from_supertagger, 'pos_tags': a.pos_tags, 'chart_min_prob': a.chart_min_prob, 'wall seconds': wall, 'sentences per second': len(recs) / wall, 'records': recs},
+    json.dump({'mode': a.mode, 'tagger': a.tagger, 'tag_from_supertagger': a.tag_from_supertagger, 'pos_tags': a.pos_tags, 'reference': a.reference, 'chart_min_prob': a.chart_min_prob, 'wall seconds': wall, 'sentences per second': len(recs) / wall, 'records': recs},
               open(os.path.join(a.out, f'run-{a.mode}{a.suffix}.json'), 'w'))
     print(a.mode, len(recs), round(len(recs) / wall, 2))
 
@@ -273,7 +298,7 @@ def cmd_judgeitems(a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=('sample', 'replay', 'run', 'score', 'judgeeval', 'judgeitems'))
+    ap.add_argument('cmd', choices=('sample', 'replay', 'run', 'score', 'judgeeval', 'judgeitems', 'texts'))
     ap.add_argument('--out', default=os.path.join(ROOT, 'analysis/corpus-modes'))
     ap.add_argument('--novels', type=int, default=1000)
     ap.add_argument('--news', type=int, default=1000)
@@ -284,15 +309,22 @@ def main():
     ap.add_argument('--max', type=int, default=150)
     ap.add_argument('--ids', help='judgeitems: only these sentence ids (a JSON list)')
     ap.add_argument('--tagger', help='run: another tagger directory (default: the headline tagger)')
-    ap.add_argument('--tag-from-supertagger', nargs='?', const='retry', choices=('always', 'retry'), default=None,
-                    help='O121: where the tagger chose a generic (unknown-word) entry that TnT\'s POS tag does not license, give its token the tag the entry requires (replay and fallback modes; ACE\'s chart keeps its own tags). retry (the default when given): only in a second search when TnT\'s tags give no analysis; always: in every search. Off by default')
-    ap.add_argument('--pos-tags', choices=('consistent', 'full'), default=None,
-                    help="run: POS tags from the supertagger's lexical types (orca_parse.py --pos-tags)")
+    ap.add_argument('--tag-from-supertagger', nargs='?', const='retry', choices=('always', 'retry', 'off'), default='retry',
+                    help='(default retry, the raw-text setting decided 1 Dec; off: none) O121: where the tagger chose a generic (unknown-word) entry that TnT\'s POS tag does not license, give its token the tag the entry requires (replay and fallback modes; ACE\'s chart keeps its own tags). retry (the default when given): only in a second search when TnT\'s tags give no analysis; always: in every search. Off by default')
+    ap.add_argument('--pos-tags', choices=('consistent', 'full', 'tnt'), default='consistent',
+                    help="run: POS tags from the supertagger's lexical types (orca_parse.py --pos-tags); default consistent, the raw-text "
+                         "setting decided 1 Dec (O121); tnt: TnT's tags")
+    ap.add_argument('--reference', help="ACE's parses to compare with (JSON lines {id, mrs, derivation}), e.g. ACE given the "
+                    "same derived tags as YY input (pos_from_supertagger.py ace); default: the profiles' parses")
     ap.add_argument('--retag-exclude', default='', help='run: with --tag-from-supertagger, tags never given (orca_parse.py)')
     ap.add_argument('--suffix', default='', help='run/score: suffix of run-<mode><suffix>.json (another tagger)')
     ap.add_argument('--run-suffix', default='', help='judgeitems: read run-<mode><run-suffix>.json (e.g. -o119); the output directory takes --suffix')
     a = ap.parse_args()
-    {'sample': cmd_sample, 'replay': cmd_replay, 'run': cmd_run, 'score': cmd_score, 'judgeeval': cmd_judgeeval, 'judgeitems': cmd_judgeitems}[a.cmd](a)
+    global REFERENCE
+    REFERENCE = a.reference
+    a.pos_tags = None if a.pos_tags == 'tnt' else a.pos_tags
+    a.tag_from_supertagger = None if a.tag_from_supertagger == 'off' else a.tag_from_supertagger
+    {'texts': cmd_texts, 'sample': cmd_sample, 'replay': cmd_replay, 'run': cmd_run, 'score': cmd_score, 'judgeeval': cmd_judgeeval, 'judgeitems': cmd_judgeitems}[a.cmd](a)
 
 
 if __name__ == '__main__':

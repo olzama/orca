@@ -54,11 +54,11 @@ def done_ids(path):
 
 
 def orca(args):
-    from orca_parse import Parser
+    from orca_parse import Parser, RAW_TEXT
     items = [json.loads(l) for l in open(os.path.join(args.out, 'items.jsonl'))]
     path = os.path.join(args.out, 'orca.jsonl')
     done = done_ids(path)
-    p = Parser(tagger=args.tagger, mode=args.mode)
+    p = Parser(tagger=args.tagger, mode=args.mode, **RAW_TEXT)   # raw text: POS tags derived from the supertagger (O121)
     with open(path, 'a') as f:
         for it in items:
             if it['id'] in done:

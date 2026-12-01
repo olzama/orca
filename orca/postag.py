@@ -97,3 +97,13 @@ class FixedTagger:
     def tag(self, forms):
         assert self.tags is not None and len(self.tags) == len(forms), (self.tags, forms)
         return list(self.tags)
+
+
+def yy_input(repp, tags):
+    """ACE's YY input (`ace -y`) for REPP tokens [(form, cfrom, cto, tnt_tag)] with the given tags, one tag per
+    token at probability 1. With TnT's own tags this gives exactly ACE's own parse (checked on Redwoods dev, O121)."""
+    toks = []
+    for i, ((f, x, y, _), t) in enumerate(zip(repp, tags)):
+        esc = f.replace('\\', '\\\\').replace('"', '\\"')
+        toks.append(f'({i + 1}, {i}, {i + 1}, <{x}:{y}>, 1, "{esc}", 0, "null"' + (f', "{t}" 1.0)' if t else ')'))
+    return ''.join(toks)

@@ -1,0 +1,214 @@
+{
+ "sentences": 1000,
+ "ACE parsed": 921,
+ "ACE derivation replayable": 949,
+ "modes": {
+  "replay": {
+   "sentences per second": 2.3924505860531227,
+   "counts": {
+    "all": {
+     "n": 1000,
+     "analysis": 836,
+     "ACE parsed": 921,
+     "same as ACE": 611,
+     "n replayable": 949,
+     "same as ACE, replayable": 605
+    },
+    "novels": {
+     "n": 1000,
+     "analysis": 836,
+     "ACE parsed": 921,
+     "same as ACE": 611,
+     "n replayable": 949,
+     "same as ACE, replayable": 605
+    },
+    "novels/human": {
+     "n": 500,
+     "analysis": 385,
+     "ACE parsed": 451,
+     "same as ACE": 276,
+     "n replayable": 465,
+     "same as ACE, replayable": 271
+    },
+    "band 10-19": {
+     "n": 330,
+     "analysis": 282,
+     "ACE parsed": 318,
+     "same as ACE": 224,
+     "n replayable": 315,
+     "same as ACE, replayable": 222
+    },
+    "band under 10": {
+     "n": 365,
+     "analysis": 345,
+     "ACE parsed": 356,
+     "same as ACE": 300,
+     "n replayable": 351,
+     "same as ACE, replayable": 296
+    },
+    "band 20-29": {
+     "n": 158,
+     "analysis": 132,
+     "ACE parsed": 153,
+     "same as ACE": 73,
+     "n replayable": 150,
+     "same as ACE, replayable": 73
+    },
+    "band 30 and over": {
+     "n": 147,
+     "analysis": 77,
+     "ACE parsed": 94,
+     "same as ACE": 14,
+     "n replayable": 133,
+     "same as ACE, replayable": 14
+    },
+    "novels/LLM": {
+     "n": 500,
+     "analysis": 451,
+     "ACE parsed": 470,
+     "same as ACE": 335,
+     "n replayable": 484,
+     "same as ACE, replayable": 334
+    }
+   }
+  },
+  "fallback": {
+   "sentences per second": 1.0197052764669106,
+   "counts": {
+    "all": {
+     "n": 1000,
+     "analysis": 955,
+     "ACE parsed": 921,
+     "same as ACE": 686,
+     "n replayable": 949,
+     "same as ACE, replayable": 677
+    },
+    "novels": {
+     "n": 1000,
+     "analysis": 955,
+     "ACE parsed": 921,
+     "same as ACE": 686,
+     "n replayable": 949,
+     "same as ACE, replayable": 677
+    },
+    "novels/human": {
+     "n": 500,
+     "analysis": 473,
+     "ACE parsed": 451,
+     "same as ACE": 332,
+     "n replayable": 465,
+     "same as ACE, replayable": 324
+    },
+    "band 10-19": {
+     "n": 330,
+     "analysis": 318,
+     "ACE parsed": 318,
+     "same as ACE": 249,
+     "n replayable": 315,
+     "same as ACE, replayable": 247
+    },
+    "band under 10": {
+     "n": 365,
+     "analysis": 357,
+     "ACE parsed": 356,
+     "same as ACE": 311,
+     "n replayable": 351,
+     "same as ACE, replayable": 307
+    },
+    "band 20-29": {
+     "n": 158,
+     "analysis": 153,
+     "ACE parsed": 153,
+     "same as ACE": 89,
+     "n replayable": 150,
+     "same as ACE, replayable": 87
+    },
+    "band 30 and over": {
+     "n": 147,
+     "analysis": 127,
+     "ACE parsed": 94,
+     "same as ACE": 37,
+     "n replayable": 133,
+     "same as ACE, replayable": 36
+    },
+    "novels/LLM": {
+     "n": 500,
+     "analysis": 482,
+     "ACE parsed": 470,
+     "same as ACE": 354,
+     "n replayable": 484,
+     "same as ACE, replayable": 353
+    }
+   }
+  },
+  "chart": {
+   "sentences per second": 0.9096069694373027,
+   "counts": {
+    "all": {
+     "n": 1000,
+     "analysis": 910,
+     "ACE parsed": 921,
+     "same as ACE": 765,
+     "n replayable": 949,
+     "same as ACE, replayable": 754
+    },
+    "novels": {
+     "n": 1000,
+     "analysis": 910,
+     "ACE parsed": 921,
+     "same as ACE": 765,
+     "n replayable": 949,
+     "same as ACE, replayable": 754
+    },
+    "novels/human": {
+     "n": 500,
+     "analysis": 447,
+     "ACE parsed": 451,
+     "same as ACE": 373,
+     "n replayable": 465,
+     "same as ACE, replayable": 365
+    },
+    "band 10-19": {
+     "n": 330,
+     "analysis": 297,
+     "ACE parsed": 318,
+     "same as ACE": 262,
+     "n replayable": 315,
+     "same as ACE, replayable": 260
+    },
+    "band under 10": {
+     "n": 365,
+     "analysis": 346,
+     "ACE parsed": 356,
+     "same as ACE": 323,
+     "n replayable": 351,
+     "same as ACE, replayable": 318
+    },
+    "band 20-29": {
+     "n": 158,
+     "analysis": 148,
+     "ACE parsed": 153,
+     "same as ACE": 116,
+     "n replayable": 150,
+     "same as ACE, replayable": 113
+    },
+    "band 30 and over": {
+     "n": 147,
+     "analysis": 119,
+     "ACE parsed": 94,
+     "same as ACE": 64,
+     "n replayable": 133,
+     "same as ACE, replayable": 63
+    },
+    "novels/LLM": {
+     "n": 500,
+     "analysis": 463,
+     "ACE parsed": 470,
+     "same as ACE": 392,
+     "n replayable": 484,
+     "same as ACE, replayable": 389
+    }
+   }
+  }
+ }
+}

@@ -57,11 +57,12 @@ def candidates():
     return cands
 
 
-def ace_rerun(text):
-    """ACE with generous limits: 'parsed', 'time limit', 'memory limit', or 'no parse'."""
+def ace_rerun(text, yy=None):
+    """ACE with generous limits: 'parsed', 'time limit', 'memory limit', or 'no parse'. yy: the sentence as YY input
+    with the POS tags Orca derived for it (O121), so that ACE gets the same tags."""
     from orca_parse import DEFAULTS
     try:
-        p = subprocess.run([DEFAULTS['ace'], '-g', DEFAULTS['dat'], *ACE_OPTS], input=text + '\n',
+        p = subprocess.run([DEFAULTS['ace'], '-g', DEFAULTS['dat'], *ACE_OPTS] + (['-y'] if yy else []), input=(yy or text) + '\n',
                            capture_output=True, text=True, timeout=420)
         out, err = p.stdout, p.stderr
     except subprocess.TimeoutExpired:
@@ -108,10 +109,10 @@ def collect(a):
     os.makedirs(a.out, exist_ok=True)
     of, af = os.path.join(a.out, 'orca.jsonl'), os.path.join(a.out, 'ace.jsonl')
     if not os.path.exists(of):
-        from orca_parse import Parser
+        from orca_parse import Parser, RAW_TEXT
         cands = candidates()
         print(len(cands), 'candidates', flush=True)
-        P = Parser(tagger=TAGGER, device='cpu')
+        P = Parser(tagger=TAGGER, device='cpu', **RAW_TEXT)   # sentences without gold: raw text, derived POS tags (O121)
         with open(of + '.tmp', 'w') as f:
             for kind, sid, text in cands:
                 try:
@@ -122,7 +123,7 @@ def collect(a):
                 out.pop('_fs', None)
                 if not out.get('accepted derivations') or m is None:
                     continue
-                f.write(json.dumps({'kind': kind, 'id': sid, 'sentence': text, 'mrs': out['mrs'],
+                f.write(json.dumps({'kind': kind, 'id': sid, 'sentence': text, 'mrs': out['mrs'], 'yy': P.pos_yy,
                                     'facts': sorted(facts(normalized(m)).elements())}, ensure_ascii=False) + '\n')
                 f.flush()
         os.rename(of + '.tmp', of)
@@ -138,7 +139,7 @@ def collect(a):
             while free_gb() < MIN_FREE_GB:
                 print(f'waiting: {free_gb():.1f} GB available', flush=True)
                 time.sleep(60)
-            r = ace_rerun(g['sentence'])
+            r = ace_rerun(g['sentence'], g.get('yy'))
             r.update({'id': g['id'], 'limits': dict(ACE_LIMITS)})
             f.write(json.dumps(r, ensure_ascii=False) + '\n')
             f.flush()
@@ -174,7 +175,14 @@ def prompt(batch):
 def judge(a):
     from llm_label import call
     items = [json.loads(l) for l in open(os.path.join(a.out, 'items.jsonl'))]
-    batches = [items[i:i + 5] for i in range(0, len(items), 5)]
+    out, cost = {}, 0.0
+    if a.reuse:     # keep an earlier verdict where Orca's reading is unchanged (same facts)
+        old = {json.loads(l)['id']: json.loads(l) for l in open(os.path.join(a.reuse, 'items.jsonl'))}
+        ov = json.load(open(os.path.join(a.reuse, 'verdicts.json')))['verdicts']
+        out = {it['id']: ov[it['id']] for it in items if it['id'] in ov and it['id'] in old and old[it['id']]['facts'] == it['facts']}
+        print(len(out), 'verdicts reused from', a.reuse)
+    todo = [it for it in items if it['id'] not in out]
+    batches = [todo[i:i + 5] for i in range(0, len(todo), 5)]
 
     def one(batch):
         r = call(a.model, SYSTEM, prompt(batch), a.out)
@@ -184,12 +192,11 @@ def judge(a):
             if m and 1 <= int(m.group(1)) <= len(batch):
                 verdict[batch[int(m.group(1)) - 1]['id']] = (m.group(2), m.group(3).strip())
         return verdict, r.get('total_cost_usd', 0) or 0
-    out, cost = {}, 0.0
     with concurrent.futures.ThreadPoolExecutor(4) as ex:
         for v, c in ex.map(one, batches):
             out.update(v)
             cost += c
-    json.dump({'verdicts': out, 'cost_usd': cost, 'calls': len(batches), 'model': a.model},
+    json.dump({'verdicts': out, 'cost_usd': cost, 'calls': len(batches), 'model': a.model, 'reused from': a.reuse},
               open(os.path.join(a.out, 'verdicts.json'), 'w'), indent=1, ensure_ascii=False)
     print(len(out), 'judged', f'${cost:.2f}')
 
@@ -217,6 +224,7 @@ def main():
     ap.add_argument('cmd', choices=('collect', 'judge', 'score'))
     ap.add_argument('--out', default='analysis/beyond-ace')
     ap.add_argument('--model', default='claude-opus-5-5')
+    ap.add_argument('--reuse', help='judge: an earlier output directory whose verdicts are kept where Orca\'s reading is unchanged')
     a = ap.parse_args()
     {'collect': collect, 'judge': judge, 'score': score}[a.cmd](a)
 

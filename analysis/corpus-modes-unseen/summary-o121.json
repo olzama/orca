@@ -1,0 +1,214 @@
+{
+ "sentences": 1000,
+ "ACE parsed": 942,
+ "ACE derivation replayable": 966,
+ "modes": {
+  "replay": {
+   "sentences per second": 2.2725913798000996,
+   "counts": {
+    "all": {
+     "n": 1000,
+     "analysis": 917,
+     "ACE parsed": 942,
+     "same as ACE": 615,
+     "n replayable": 966,
+     "same as ACE, replayable": 613
+    },
+    "news": {
+     "n": 1000,
+     "analysis": 917,
+     "ACE parsed": 942,
+     "same as ACE": 615,
+     "n replayable": 966,
+     "same as ACE, replayable": 613
+    },
+    "news/human": {
+     "n": 500,
+     "analysis": 437,
+     "ACE parsed": 460,
+     "same as ACE": 297,
+     "n replayable": 475,
+     "same as ACE, replayable": 295
+    },
+    "band 30 and over": {
+     "n": 256,
+     "analysis": 222,
+     "ACE parsed": 212,
+     "same as ACE": 92,
+     "n replayable": 235,
+     "same as ACE, replayable": 92
+    },
+    "band 20-29": {
+     "n": 437,
+     "analysis": 403,
+     "ACE parsed": 428,
+     "same as ACE": 273,
+     "n replayable": 430,
+     "same as ACE, replayable": 272
+    },
+    "band 10-19": {
+     "n": 219,
+     "analysis": 206,
+     "ACE parsed": 215,
+     "same as ACE": 170,
+     "n replayable": 214,
+     "same as ACE, replayable": 169
+    },
+    "band under 10": {
+     "n": 88,
+     "analysis": 86,
+     "ACE parsed": 87,
+     "same as ACE": 80,
+     "n replayable": 87,
+     "same as ACE, replayable": 80
+    },
+    "news/LLM": {
+     "n": 500,
+     "analysis": 480,
+     "ACE parsed": 482,
+     "same as ACE": 318,
+     "n replayable": 491,
+     "same as ACE, replayable": 318
+    }
+   }
+  },
+  "fallback": {
+   "sentences per second": 1.5040567460694207,
+   "counts": {
+    "all": {
+     "n": 1000,
+     "analysis": 979,
+     "ACE parsed": 942,
+     "same as ACE": 661,
+     "n replayable": 966,
+     "same as ACE, replayable": 658
+    },
+    "news": {
+     "n": 1000,
+     "analysis": 979,
+     "ACE parsed": 942,
+     "same as ACE": 661,
+     "n replayable": 966,
+     "same as ACE, replayable": 658
+    },
+    "news/human": {
+     "n": 500,
+     "analysis": 486,
+     "ACE parsed": 460,
+     "same as ACE": 334,
+     "n replayable": 475,
+     "same as ACE, replayable": 331
+    },
+    "band 30 and over": {
+     "n": 256,
+     "analysis": 246,
+     "ACE parsed": 212,
+     "same as ACE": 107,
+     "n replayable": 235,
+     "same as ACE, replayable": 106
+    },
+    "band 20-29": {
+     "n": 437,
+     "analysis": 431,
+     "ACE parsed": 428,
+     "same as ACE": 296,
+     "n replayable": 430,
+     "same as ACE, replayable": 295
+    },
+    "band 10-19": {
+     "n": 219,
+     "analysis": 215,
+     "ACE parsed": 215,
+     "same as ACE": 177,
+     "n replayable": 214,
+     "same as ACE, replayable": 176
+    },
+    "band under 10": {
+     "n": 88,
+     "analysis": 87,
+     "ACE parsed": 87,
+     "same as ACE": 81,
+     "n replayable": 87,
+     "same as ACE, replayable": 81
+    },
+    "news/LLM": {
+     "n": 500,
+     "analysis": 493,
+     "ACE parsed": 482,
+     "same as ACE": 327,
+     "n replayable": 491,
+     "same as ACE, replayable": 327
+    }
+   }
+  },
+  "chart": {
+   "sentences per second": 0.8183086252049889,
+   "counts": {
+    "all": {
+     "n": 1000,
+     "analysis": 917,
+     "ACE parsed": 942,
+     "same as ACE": 784,
+     "n replayable": 966,
+     "same as ACE, replayable": 781
+    },
+    "news": {
+     "n": 1000,
+     "analysis": 917,
+     "ACE parsed": 942,
+     "same as ACE": 784,
+     "n replayable": 966,
+     "same as ACE, replayable": 781
+    },
+    "news/human": {
+     "n": 500,
+     "analysis": 458,
+     "ACE parsed": 460,
+     "same as ACE": 383,
+     "n replayable": 475,
+     "same as ACE, replayable": 380
+    },
+    "band 30 and over": {
+     "n": 256,
+     "analysis": 226,
+     "ACE parsed": 212,
+     "same as ACE": 160,
+     "n replayable": 235,
+     "same as ACE, replayable": 159
+    },
+    "band 20-29": {
+     "n": 437,
+     "analysis": 400,
+     "ACE parsed": 428,
+     "same as ACE": 352,
+     "n replayable": 430,
+     "same as ACE, replayable": 351
+    },
+    "band 10-19": {
+     "n": 219,
+     "analysis": 206,
+     "ACE parsed": 215,
+     "same as ACE": 187,
+     "n replayable": 214,
+     "same as ACE, replayable": 186
+    },
+    "band under 10": {
+     "n": 88,
+     "analysis": 85,
+     "ACE parsed": 87,
+     "same as ACE": 85,
+     "n replayable": 87,
+     "same as ACE, replayable": 85
+    },
+    "news/LLM": {
+     "n": 500,
+     "analysis": 459,
+     "ACE parsed": 482,
+     "same as ACE": 401,
+     "n replayable": 491,
+     "same as ACE, replayable": 401
+    }
+   }
+  }
+ }
+}

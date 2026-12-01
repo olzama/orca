@@ -244,9 +244,12 @@ class _Out:
         self.stdout, self.stderr = stdout, stderr
 
 
-def _run(args, text, disabled, timeout, ace, dat, ace_time_field=False):
+def _run(args, text, disabled, timeout, ace, dat, ace_time_field=False, yy=None):
     """One restricted ACE parse: the kept patched process if available (and ace is the default),
-    else one ACE run with -L. Records LAST timings."""
+    else one ACE run with -L. Records LAST timings. yy: ACE's YY input for the sentence (REPP tokens with POS
+    tags derived from the supertagger, O121), parsed with -y in place of the text."""
+    if yy:
+        args, text = list(args) + ['-y'], yy
     pr = _persistent(args, dat) if _compatible(ace) else None
     t1 = time.time()
     if pr is not None:
@@ -268,13 +271,13 @@ def _run(args, text, disabled, timeout, ace, dat, ace_time_field=False):
     return p, wall
 
 
-def run_restricted(text, disabled, timeout=60, ace=ACE, dat=DAT, trees=False):
+def run_restricted(text, disabled, timeout=60, ace=ACE, dat=DAT, trees=False, yy=None):
     """ACE's first-ranked analysis with the given lexemes disabled: (mrs, derivation, seconds);
     mrs and derivation are strings (derivation only with trees=True), None when ACE finds nothing."""
     args = ['-1', f'--timeout={timeout}', '--max-chart-megabytes=6000', '--max-unpack-megabytes=7000']
     if not trees:
         args.append('-T')
-    p, secs = _run(args, text, disabled, timeout, ace, dat)
+    p, secs = _run(args, text, disabled, timeout, ace, dat, yy=yy)
     line = next((l for l in p.stdout.splitlines() if l.startswith('[')), None)
     if line is None:
         return None, None, secs
@@ -285,14 +288,14 @@ def run_restricted(text, disabled, timeout=60, ace=ACE, dat=DAT, trees=False):
     return line, None, secs
 
 
-def run_restricted_nbest(text, disabled, n, timeout=60, ace=ACE, dat=DAT):
+def run_restricted_nbest(text, disabled, n, timeout=60, ace=ACE, dat=DAT, yy=None):
     """ACE's n best analyses with the given lexemes disabled, best first: [(maxent score, mrs, derivation), ...]
     (strings; empty when ACE finds nothing). The score is ACE's MaxEnt score of the parse (:ascore), read from
     ACE's [incr tsdb()] output; called directly, like run_restricted, so the long -L list stays one argument."""
     import re
     args = ['-n', str(max(1, n)), '--tsdb-stdout', f'--timeout={timeout}',
             '--max-chart-megabytes=6000', '--max-unpack-megabytes=7000']
-    p, _ = _run(args, text, disabled, timeout, ace, dat, ace_time_field=True)
+    p, _ = _run(args, text, disabled, timeout, ace, dat, ace_time_field=True, yy=yy)
     field = re.compile(r'\(:([a-z-]+) \. ?("(?:[^"\\]|\\.)*"|[^()"]*)\)')
     unq = lambda v: re.sub(r'\\(.)', r'\1', v[1:-1]) if v.startswith('"') else v.strip()
     out = []
