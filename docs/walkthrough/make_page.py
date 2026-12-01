@@ -767,7 +767,7 @@ def exp_generated():
     gs = load(f'{ORCA}/analysis/mrs/gen-modes-speed{RAWSFX}.json')
     ds = load(MODES_SPEED)   # dev (TnT's tags, as for every gold comparison), quiet machine
     if ds:
-        gcell = lambda m: td(f"{gs['runs'][m]['sentences per second']:.1f}", True) if gs else td(na('being timed again with the derived POS tags'), True)
+        gcell = lambda m: td(f"{gs['runs'][m]['sentences per second']:.1f}", True) if gs else td(na('not yet timed with the derived POS tags'), True)
         srow = lambda name, m: (f'<tr><td>{name}</td>' + td(f"{ds['runs'][m]['sentences per second']:.1f}") + gcell(m) + '</tr>')
         body += ('    <h3>Speed</h3>\n' + table([('Sentences per second, quiet machine', ''), (f'Redwoods dev ({N:,})', 'n'), ('Generated round 3' + (f' ({gs["runs"]["replay"]["sentences"]:,})' if gs else ''), 'n hl')],
                                                [srow('Orca (replay)', 'replay'), srow('Chart mode', 'chart')])
