@@ -90,3 +90,21 @@ for the generic function CLIM:DISPATCH-REPAINT when called with arguments (NIL #
 ## Where to send
 
 LKB-FOS is maintained by John Carroll. The DELPH-IN Discourse forum has been the usual place for LKB questions (address to verify); a GitHub issue tracker for LKB-FOS, if there is one, was not checked. To confirm with Olga before sending.
+
+## The fix (1 Dec 2026)
+
+John Carroll sent a fix (`patch-1-dec-2026.lsp`): the parser lock moves from `display-parse-tree` into
+`make-new-parse-tree`, which the parse-summary thread calls. Checked with the latest release (24 Jul 2026), the
+ERG 2025 copy, and the patch loaded after the grammar.
+
+`repro.lisp` itself could not be rerun: the only display available was a desktop session, and without a display the
+summary window fails earlier for an unrelated reason (no X server). `race-test.lisp` does what the summary thread
+does, without windows: after each parse, a new thread builds the full tree of every reading while the main thread
+parses the next sentence.
+
+| Run (`race-test.lisp`) | Without the fix | With the fix |
+|---|---|---|
+| 8 rounds, one core, two runs each | 1 error in a tree-building thread (`Unification of V_P-NP_LE and V_NP_LE failed`) | no error |
+| 30 rounds, two cores, two runs each | both runs crash in the main thread within a few rounds (`The value STRING is not of type STRING`, in token mapping) | no error, all rounds done |
+
+The fix removes the race in this setting. The window path itself remains unchecked here.
