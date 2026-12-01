@@ -33,6 +33,9 @@ DEFAULTS = {
     'tagger': os.path.join(ROOT, 'data/models/tagger-2025bothsurf-debertav3large'),   # the headline tagger (word forms as typed)
     'ace': os.environ.get('ORCA_ACE', '/home/olga/delphin/tools/ACE/ace-0.9.34/ace'),   # ORCA_ACE: the binary on another machine
     'dat': os.path.join(ROOT, 'data/ace/erg-2025.dat'),
+    # O122: how often each lexical entry occurs in the gold derivations of the Redwoods training profiles
+    # (scripts/entry_choice.py counts); orders entries of the same type that fit the same word
+    'entry_counts': os.path.join(ROOT, 'analysis/entry-choice/train-entry-counts.json'),
 }
 
 
@@ -62,7 +65,8 @@ class Parser:
                  normalized_lookup=True, patterns=None, pattern_weight=1.0, pattern_only_new=False,
                  fragments=False, mode='replay', chart_k=5, chart_min_prob=0.001, chart_timeout=60, label_filter=None,
                  label_map=None, word_fallback=True, readings=1, margin=None, lexical_filter=True,
-                 tag_from_supertagger=False, retag_exclude=(), pos_tags=None, pos_table=None):
+                 tag_from_supertagger=False, retag_exclude=(), pos_tags=None, pos_table=None,
+                 entry_order='treebank'):
         import torch
         from transformers import AutoTokenizer
         import repair
@@ -100,6 +104,13 @@ class Parser:
         self.lx = Lexicon(g, gdir)
         self.lx.locate_missing = locate_missing
         self.lx.word_fallback = word_fallback      # O91: a word without an entry of the proposed type: its entries of the same part of speech
+        # O122: entries of the same type that fit the same word (mate_v2 / mat_v1 for "mating") get the same ranking-model
+        # score, so replay keeps the first one tried: 'treebank' tries the one the training treebank uses most often
+        # first, 'fixed' keeps the lexicon's lookup order
+        assert entry_order in ('treebank', 'fixed'), entry_order
+        if entry_order == 'treebank':
+            self.lx.entry_counts = json.load(open(DEFAULTS['entry_counts']))['counts']
+        self.entry_order = entry_order
         self.known = known_words(self.lx)
         self.me = MaxEnt(os.path.join(gdir, 'redwoods.mem'))
         self.generic = lambda e: g.status.get(e) == 'generic-lex-entry'
@@ -548,7 +559,7 @@ def evaluate(parser, split_dir, gold_path, out_path, limit=None, save_mrs=False,
                      **({'mrs': r.get('mrs'), 'labels': r.get('labels')} if save_mrs else {})})
     wall = time.perf_counter() - t0
     res = {'tagger': parser.tagger_name, 'mode': parser.mode, 'chart_k': parser.chart_k, 'chart_min_prob': parser.chart_min_prob, 'k': parser.k, 'kbest': parser.args.kbest, 'budget': parser.args.budget, 'label_filter': parser.args.label_filter,
-           'commit': parser.args.commit, 'commit_min': parser.args.commit_min, 'root_focus': parser.args.root_focus, 'locate_missing': parser.lx.locate_missing, 'normalized_lookup': parser.normalized_lookup, 'patterns': getattr(parser, 'patterns_name', None) if parser.patterns is not None else None, 'tag_from_supertagger': parser.retag_mode, 'retag_exclude': sorted(parser.fg.retag_exclude), 'pos_tags': parser.pos_tags, 'min_tokens': min_tokens, 'shard': shard, 'counts': dict(c), 'seconds by step': dict(secs), 'wall seconds': wall,
+           'commit': parser.args.commit, 'commit_min': parser.args.commit_min, 'root_focus': parser.args.root_focus, 'locate_missing': parser.lx.locate_missing, 'normalized_lookup': parser.normalized_lookup, 'patterns': getattr(parser, 'patterns_name', None) if parser.patterns is not None else None, 'tag_from_supertagger': parser.retag_mode, 'retag_exclude': sorted(parser.fg.retag_exclude), 'pos_tags': parser.pos_tags, 'entry_order': parser.entry_order, 'min_tokens': min_tokens, 'shard': shard, 'counts': dict(c), 'seconds by step': dict(secs), 'wall seconds': wall,
            'sentences per second': c['sentences'] / wall, 'records': recs}
     with open(out_path, 'w') as f:
         json.dump(res, f, indent=1)
@@ -590,6 +601,8 @@ def main():
     ap.add_argument('--tag-from-supertagger', nargs='?', const='retry', choices=('always', 'retry'), default=None,
                     help='O121: where the tagger chose a generic (unknown-word) entry that TnT\'s POS tag does not license, give its token the tag the entry requires (replay and fallback modes; ACE\'s chart keeps its own tags). retry (the default when given): only in a second search when TnT\'s tags give no analysis; always: in every search. Off by default')
     ap.add_argument('--retag-exclude', default='', help='with --tag-from-supertagger: comma-separated POS tags never given this way (e.g. NNP,NNPS)')
+    ap.add_argument('--entry-order', choices=('treebank', 'fixed'), default='treebank',
+                    help='O122: among entries of the same type that fit a word, try the most frequent in the training treebank first (default), or keep the lexicon order')
     ap.add_argument('--pos-tags', choices=('consistent', 'full'), default=None,
                     help="O121 step 2: POS tags from the supertagger's lexical types (orca/postag.py) instead of TnT's; "
                          "'consistent' keeps TnT's tag where the predicted type takes it")
@@ -606,7 +619,7 @@ def main():
                chart_min_prob=args.chart_min_prob, label_filter=args.label_filter,
                label_map=args.label_map, word_fallback=args.word_fallback, readings=args.readings, margin=args.margin,
                lexical_filter=not args.no_lexical_filter, tag_from_supertagger=args.tag_from_supertagger,
-               retag_exclude=[t for t in args.retag_exclude.split(',') if t], pos_tags=args.pos_tags,
+               retag_exclude=[t for t in args.retag_exclude.split(',') if t], pos_tags=args.pos_tags, entry_order=args.entry_order,
                pos_table=args.pos_table)
     if args.eval:
         evaluate(p, args.eval, args.gold, args.out, args.limit, args.save_mrs, args.min_tokens, args.shard)

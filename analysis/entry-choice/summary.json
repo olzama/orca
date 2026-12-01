@@ -1,0 +1,95 @@
+{
+ "dev": {
+  "sentences": 2062,
+  "fixed order": {
+   "with analysis": 1935,
+   "same as reference": 1549
+  },
+  "treebank frequency": {
+   "with analysis": 1935,
+   "same as reference": 1549
+  },
+  "sentences whose outcome differs": 0,
+  "differing": [],
+  "ranking model choosing among the alternatives (fixed run)": {
+   "same as reference": 1549
+  },
+  "sentences with alternatives of the same type": 0,
+  "... same type, MRS differs": 0,
+  "... same type, ranking-model score differs": 0,
+  "... same type, reference only among the alternatives": 0,
+  "same-type alternatives": [],
+  "sentences with alternatives of another type (word fallback, generic entries)": 1,
+  "... other type, reference only among the alternatives": 0,
+  "alternative positions": 1,
+  "alternative positions with a different MRS": 1,
+  "largest ranking-model score difference": 0.27092000000000205,
+  "entry pairs with a different MRS (chosen, other: positions)": [
+   [
+    "be_id_are",
+    "be_th_cop_are",
+    1
+   ]
+  ],
+  "parse seconds per sentence": {
+   "fixed": 0.3877044283964687,
+   "freq": 0.38660686341846934
+  }
+ },
+ "news": {
+  "sentences": 1000,
+  "fixed order": {
+   "with analysis": 904,
+   "same as reference": 614
+  },
+  "treebank frequency": {
+   "with analysis": 904,
+   "same as reference": 615
+  },
+  "sentences whose outcome differs": 1,
+  "differing": [
+   {
+    "id": "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34597",
+    "fixed": false,
+    "freq": true,
+    "fixed analysis": true,
+    "freq analysis": true
+   }
+  ],
+  "ranking model choosing among the alternatives (fixed run)": {
+   "same as reference": 614
+  },
+  "sentences with alternatives of the same type": 1,
+  "... same type, MRS differs": 1,
+  "... same type, ranking-model score differs": 0,
+  "... same type, reference only among the alternatives": 1,
+  "same-type alternatives": [
+   [
+    "news-Qwen72B-2025-llm__Qwen72B-2025-llm-068/34597",
+    "mat_v1",
+    "mate_v2",
+    0,
+    6,
+    false,
+    true,
+    0.0
+   ]
+  ],
+  "sentences with alternatives of another type (word fallback, generic entries)": 0,
+  "... other type, reference only among the alternatives": 0,
+  "alternative positions": 1,
+  "alternative positions with a different MRS": 1,
+  "largest ranking-model score difference": 0.0,
+  "entry pairs with a different MRS (chosen, other: positions)": [
+   [
+    "mat_v1",
+    "mate_v2",
+    1
+   ]
+  ],
+  "parse seconds per sentence": {
+   "fixed": 0.5374745916230604,
+   "freq": 0.5370219822973012
+  }
+ }
+}
