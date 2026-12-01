@@ -1,0 +1,268 @@
+{
+ "replay": {
+  "steps": [
+   "mrs",
+   "rank",
+   "repair",
+   "tag",
+   "tokens"
+  ],
+  "by band": {
+   "under 10": {
+    "sentences": 953,
+    "mrs": {
+     "median": 0.0023,
+     "p90": 0.0032
+    },
+    "rank": {
+     "median": 0.0002,
+     "p90": 0.0008
+    },
+    "repair": {
+     "median": 0.0034,
+     "p90": 0.0213
+    },
+    "tag": {
+     "median": 0.0394,
+     "p90": 0.0436
+    },
+    "tokens": {
+     "median": 0.0054,
+     "p90": 0.0072
+    },
+    "total": {
+     "median": 0.0519,
+     "p90": 0.0802
+    },
+    "replays": {
+     "median": 3,
+     "p90": 108,
+     "mean": 49.2
+    }
+   },
+   "10-19": {
+    "sentences": 781,
+    "mrs": {
+     "median": 0.0043,
+     "p90": 0.0064
+    },
+    "rank": {
+     "median": 0.0012,
+     "p90": 0.0052
+    },
+    "repair": {
+     "median": 0.0266,
+     "p90": 0.1248
+    },
+    "tag": {
+     "median": 0.0403,
+     "p90": 0.0446
+    },
+    "tokens": {
+     "median": 0.0106,
+     "p90": 0.0161
+    },
+    "total": {
+     "median": 0.0889,
+     "p90": 0.191
+    },
+    "replays": {
+     "median": 99,
+     "p90": 600,
+     "mean": 222.5
+    }
+   },
+   "20-29": {
+    "sentences": 213,
+    "mrs": {
+     "median": 0.0083,
+     "p90": 0.0105
+    },
+    "rank": {
+     "median": 0.0063,
+     "p90": 0.0095
+    },
+    "repair": {
+     "median": 0.1271,
+     "p90": 0.1991
+    },
+    "tag": {
+     "median": 0.0423,
+     "p90": 0.0463
+    },
+    "tokens": {
+     "median": 0.0228,
+     "p90": 0.0312
+    },
+    "total": {
+     "median": 0.2074,
+     "p90": 0.2808
+    },
+    "replays": {
+     "median": 536,
+     "p90": 600,
+     "mean": 402.6
+    }
+   },
+   "30+": {
+    "sentences": 115,
+    "mrs": {
+     "median": 0.0127,
+     "p90": 0.019
+    },
+    "rank": {
+     "median": 0.0106,
+     "p90": 0.015
+    },
+    "repair": {
+     "median": 0.1927,
+     "p90": 0.3471
+    },
+    "tag": {
+     "median": 0.0428,
+     "p90": 0.0458
+    },
+    "tokens": {
+     "median": 0.0478,
+     "p90": 0.0859
+    },
+    "total": {
+     "median": 0.3067,
+     "p90": 0.48
+    },
+    "replays": {
+     "median": 600,
+     "p90": 600,
+     "mean": 448.2
+    }
+   }
+  },
+  "sentences per second": 6.9551358517166095
+ },
+ "chart": {
+  "steps": [
+   "chart",
+   "mrs",
+   "tag",
+   "tokens"
+  ],
+  "by band": {
+   "under 10": {
+    "sentences": 953,
+    "chart": {
+     "median": 0.0189,
+     "p90": 0.0389
+    },
+    "mrs": {
+     "median": 0.0005,
+     "p90": 0.001
+    },
+    "tag": {
+     "median": 0.0411,
+     "p90": 0.0469
+    },
+    "tokens": {
+     "median": 0.0073,
+     "p90": 0.013
+    },
+    "total": {
+     "median": 0.0705,
+     "p90": 0.0952
+    }
+   },
+   "10-19": {
+    "sentences": 781,
+    "chart": {
+     "median": 0.0546,
+     "p90": 0.1413
+    },
+    "mrs": {
+     "median": 0.001,
+     "p90": 0.0025
+    },
+    "tag": {
+     "median": 0.0411,
+     "p90": 0.0459
+    },
+    "tokens": {
+     "median": 0.0145,
+     "p90": 0.0227
+    },
+    "total": {
+     "median": 0.1134,
+     "p90": 0.2034
+    }
+   },
+   "20-29": {
+    "sentences": 213,
+    "chart": {
+     "median": 0.2134,
+     "p90": 0.5757
+    },
+    "mrs": {
+     "median": 0.0029,
+     "p90": 0.0047
+    },
+    "tag": {
+     "median": 0.0422,
+     "p90": 0.0468
+    },
+    "tokens": {
+     "median": 0.0292,
+     "p90": 0.0382
+    },
+    "total": {
+     "median": 0.2877,
+     "p90": 0.6464
+    }
+   },
+   "30+": {
+    "sentences": 115,
+    "chart": {
+     "median": 1.1028,
+     "p90": 5.5258
+    },
+    "mrs": {
+     "median": 0.0047,
+     "p90": 0.0077
+    },
+    "tag": {
+     "median": 0.0427,
+     "p90": 0.0465
+    },
+    "tokens": {
+     "median": 0.0538,
+     "p90": 0.0999
+    },
+    "total": {
+     "median": 1.2839,
+     "p90": 5.7243
+    }
+   }
+  },
+  "sentences per second": 3.645934038617807
+ },
+ "log-log slope of seconds against tokens": {
+  "replay step, all sentences (with repair)": [
+   1.88,
+   2062
+  ],
+  "replay step, accepted at the first replay": [
+   0.71,
+   436
+  ],
+  "replay, whole sentence": [
+   0.73,
+   2062
+  ],
+  "chart mode, chart step": [
+   1.72,
+   2062
+  ],
+  "chart mode, whole sentence": [
+   0.98,
+   2062
+  ]
+ },
+ "note": "slopes are [slope, sentences]; 1 = linear in tokens, 2 = quadratic"
+}
