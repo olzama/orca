@@ -59,6 +59,23 @@ def build(old_tdl, new_tdl):
             continue
         types[t] = [x for x, _ in there.most_common()]
         stats['… one type there (rename or merge)' if len(there) == 1 else '… several types there (split)'] += 1
+    # step 4 (supertype back-off): for each lexical type the new grammar lacks, its supertypes in the old grammar
+    # that the new one still has, nearest first (breadth first)
+    ancestors = {}
+    for t in sorted(by_type0):
+        if t in g1.h.parents:
+            continue
+        out, seen, frontier = [], set(), list(g0.h.parents.get(t, []))
+        while frontier:
+            nxt = []
+            for x in frontier:
+                if x not in seen:
+                    seen.add(x)
+                    if x in g1.h.parents:
+                        out.append(x)
+                    nxt += g0.h.parents.get(x, [])
+            frontier = nxt
+        ancestors[t] = out
     rules = {}
     names0 = {n for n, s in g0.status.items() if s in RULE_STATUSES}
     names1 = {n for n, s in g1.status.items() if s in RULE_STATUSES}
@@ -76,7 +93,7 @@ def build(old_tdl, new_tdl):
             stats['… mapped by name family'] += 1
         else:
             stats['… not mapped (no or several candidates)'] += 1
-    return {'old': old_tdl, 'new': new_tdl, 'types': types, 'rules': rules, 'stats': dict(stats)}
+    return {'old': old_tdl, 'new': new_tdl, 'types': types, 'ancestors': ancestors, 'rules': rules, 'stats': dict(stats)}
 
 
 def main():

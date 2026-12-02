@@ -206,7 +206,44 @@ class Lexicon:
                 for e in self._by_orth().get(' '.join(sp), ()):
                     if self.type_of.get(e, '').split('_', 1)[0] == pos and e not in found:
                         found.append(e)
+            hier = getattr(self, 'backoff', None)
+            if hier is not None and len(found) > 1:
+                found = self._back_off(found, lextype, hier)
         return found
+
+    def _back_off(self, found, lextype, hier):
+        """Supertype back-off (O91 step 4): the word's other entries ordered by how close their type is to the
+        proposed one in the type hierarchy: entries under the type itself first (a type the new grammar split into
+        new subtypes), then under its parent, and so on up; with `backoff_strict`, only the closest group.
+        Ancestors come from this grammar's hierarchy, or, for a type it lacks, from the label map ('ancestors':
+        the old grammar's supertypes that this grammar still has)."""
+        if lextype in hier.parents:
+            anc, seen, frontier = [], set(), [lextype]
+            while frontier:                       # breadth first: nearest supertypes first
+                nxt = []
+                for t in frontier:
+                    if t not in seen:
+                        seen.add(t)
+                        anc.append(t)
+                        nxt += hier.parents.get(t, [])
+                frontier = nxt
+        else:
+            anc = [t for t in getattr(self, 'type_ancestors', {}).get(lextype, ()) if t in hier.code]
+        if not anc:
+            return found
+
+        def rank(e):
+            t = self.type_of.get(e)
+            if t in hier.code:
+                for i, a in enumerate(anc):
+                    if a in hier.code and hier.subsumes(a, t):
+                        return i
+            return len(anc)
+        ranks = {e: rank(e) for e in found}
+        out = sorted(found, key=ranks.get)        # stable: ties keep the lookup order
+        if getattr(self, 'backoff_strict', False):
+            out = [e for e in out if ranks[e] == ranks[out[0]]]
+        return out
 
     def _spellings(self, forms, lexrules):
         """The spellings (tuples of lowercased words) the entry could have, undoing the lexical rules, in a fixed

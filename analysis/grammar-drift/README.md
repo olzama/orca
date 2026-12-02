@@ -58,3 +58,32 @@ well as the updated one on meaning; the update adds a little coverage, near the 
 worse than the untouched tagger with the map. It sees only the 60% of the training data that replays under ERG 2020,
 while the updated tagger keeps what it learned from all of it. So, for a grammar change of this size: map the changed
 types and keep the tagger; a short update is optional; a retrain on the replayable subset is not worth its cost.
+
+## Step 4: supertype back-off
+
+Question: when the tagger proposes a lexical type and the word has no entry of it, does it help to try the word's
+other entries in order of how close their type is to the proposed one in the type hierarchy (entries under the type
+itself first, which is the case of a type the new grammar split into new subtypes, then under its parent, and so on)?
+The word fallback of step 3 tries all of the word's entries with the same part of speech in lexicon order.
+
+Run (`logs/o91-step4.sh`, 2 December; outputs in `step4/`): `repair_bench.py --backoff order` (the fallback's entries
+reordered) and `--backoff strict` (only the closest group kept), headline tagger, Redwoods dev, replay, raw text,
+on ERG 2020 with the type map and on ERG 2025. For a type the new grammar lacks, its supertypes come from the old
+grammar through the label map (`scripts/label_map.py` now writes them as `ancestors`;
+`data/label-map/erg-2025-to-2020-anc.json`).
+
+| Grammar | Word fallback | Same MRS as gold | Gold among accepted | Any analysis | Replays per sentence |
+|---|---|---|---|---|---|
+| ERG 2020, type map | same part of speech (step 3) | 1,420 | 1,509 | 1,771 | 164.0 |
+| ERG 2020, type map | ordered by supertype | 1,420 | 1,509 | 1,771 | 163.9 |
+| ERG 2020, type map | closest supertype only | 1,422 | 1,509 | 1,767 | 165.4 |
+| ERG 2025 | same part of speech | 1,549 | 1,658 | 1,935 | 173.6 |
+| ERG 2025 | ordered by supertype | 1,550 | 1,659 | 1,936 | 173.5 |
+| ERG 2025 | closest supertype only | 1,549 | 1,659 | 1,936 | 174.0 |
+
+Verdict: no change on either grammar; every difference is far inside the seed spread of about 26 sentences. Replay
+tries all of a word's fallback entries within the repair budget, so their order rarely decides anything, and the
+change from ERG 2020 to 2025 has almost no splits for the back-off to act on (the type map finds 39 renames or merges
+and one split). The option stays off. Training the tagger to predict supertypes as well (the plan's other form of
+step 4) would only pay off for a grammar change that adds many new subtypes; this pair of versions cannot test it, so
+it is not pursued unless such a release appears. Step 6 (a regression test per ERG release) remains.

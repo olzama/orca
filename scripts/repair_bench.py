@@ -73,6 +73,10 @@ def run(a):
         if a.map_rules:
             p.lx.rule_map = p.fg.rule_map = lm['rules']
     p.lx.word_fallback = 'missing-type' if a.word_fallback_missing_only else a.word_fallback
+    if a.backoff:                        # O91 step 4: the word fallback ordered by closeness in the type hierarchy
+        p.lx.backoff, p.lx.backoff_strict = p.fg.h, a.backoff == "strict"
+        if a.label_map:
+            p.lx.type_ancestors = json.load(open(a.label_map)).get('ancestors', {})
     if a.no_lexical_filter:              # O105: on by default in the Parser
         p.lx.lexical_filter = None
     gold = load_gold(a.gold_mrs) if a.gold_mrs else {}
@@ -230,6 +234,7 @@ def main():
     ap.add_argument('--word-fallback', dest='word_fallback', action='store_true', default=True, help='a word without an entry of the proposed type: offer its entries of other types with the same part of speech (default since 24 Nov)')
     ap.add_argument('--no-word-fallback', dest='word_fallback', action='store_false', help='do not offer a word\'s entries of other types')
     ap.add_argument('--no-lexical-filter', action='store_true', help='do not apply the grammar\'s lexical filtering to generic entries (O105)')
+    ap.add_argument('--backoff', choices=['order', 'strict'], help='supertype back-off (O91 step 4): order the word fallback\'s entries by closeness to the proposed type in the hierarchy; strict: keep only the closest')
     ap.add_argument('--word-fallback-missing-only', action='store_true', help='the word fallback only for lexical types this grammar does not have at all')
     a = ap.parse_args()
     {'prepare': prepare, 'run': run, 'compare': compare}[a.cmd](a)
