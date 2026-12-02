@@ -115,3 +115,9 @@ Variants implemented and tested 30 November 2026 (`data/erg-proposals/the-adject
 c2, in Orca's grammar copy and only where the tagger predicts it, with the listed entries kept. Not ready for an
 ERG baseline: it first needs ranking data for the human/abstract choice (or a lexical restriction on the two
 readings), a block for the non-WH *how* and *however*, and a decision on passive participles such as *alleged*.
+
+Readings marked in the lexicon from the usage survey (variant c2m, tested 1-2 December 2026): the starred items
+and controls come back to the status quo's level and the Redwoods damage shrinks about fivefold, but about half of
+the family-A news sentences lose the nominal, because the survey's corpora give their adjectives no reading, and
+c2m still moves 9 Redwoods first readings away from gold and none toward it. No variant is adopted; the tables are
+in `data/erg-proposals/the-adjective/README.md` (section "Marking the readings in the lexicon").
