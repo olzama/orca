@@ -145,9 +145,16 @@ The item that crosses 100 readings is the one V2 gains (wsj23/22386008, none bef
 four grow by under 10%, three by under 50%, and one doubles, from 12 to 24 readings (cb/6430); none of them uses a V2
 entry in its first reading. V2 adds no explosion and costs no measurable time or memory.
 
+On the raw-text samples (2,000 news and novel sentences, 1,000 unseen news, 210 hard news, the generated rounds),
+only sentences with *a/an* within four words before one of the 38 nouns can change: 28. ACE's first reading changes
+on four of them (the old and the new image, same limits). Three now use the new entry as intended: *of a purity and
+weight that suggested...*, *a constant interplay between refinement and rawness*, *preserving a cultural heritage*.
+The fourth, *... leaving only a weary and broken emptiness behind*, already needed 5.8 GB and now stops at the
+memory limit: V2's extra edges pushed a borderline sentence over, it is not rejected.
+
 ## Status
 
-Tested 30 November 2026. Recommendation: adopt V2 in the local ERG, the type `n_-_c-indiv_le` (in
+Tested 30 November 2026; adopted 2 December 2026 (orca-local 6ce9cbb). Recommendation was: adopt V2 in the local ERG, the type `n_-_c-indiv_le` (in
 `letypes-orca.tdl`) with count entries of that type beside the mass entries of the 38 abstract nouns. It
 recovers the pattern with no change to any Redwoods first reading, where the plain count entries (V1, the ERG's own
 precedent for *dignity*) change 12 and admit *a vigor* and *vigors*. Not yet done: the other modifier-licensed
