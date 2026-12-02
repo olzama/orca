@@ -411,19 +411,21 @@ readings its corpus use attests (`readings.json`, from `analysis/unify-failures/
 by `the_adjective_variants.py readings`; rules in `lemma_readings`), as two features on the entry, `--NJH` (human
 plural) and `--NJA` (abstract singular) (`marks.tdl`). Readings whose corpus examples turned out to be ellipsis,
 ordinary nouns or noise were removed by reading them (`readings-eyecheck.tsv`, 55 lemmas). The generic entries for
-unknown words get neither reading (`marks-generic.tdl`): with no evidence there is no reading. c2l is the same
-without the generic block.
+unknown words get neither reading (`marks-generic.tdl`): with no evidence there is no reading. c2l uses the loose
+table (`readings-loose.json`: class N words with a nominal use but no agreement evidence take both readings; no eye
+check) and leaves unknown words unmarked, so they take both readings; it differs from c2m in both respects at once.
 
-Suite and family A (`results.json`, now with c2m):
+Suite and family A (`results.json`, now with c2m and c2l; c2l run 1 December, summarized 2 December from
+`/mnt/kesha/grammars/o118-marked/results/`):
 
-| | status quo | c1 | c2 | c2m |
-|---|---:|---:|---:|---:|
-| correct, all 101 items | 48 | 73 | 67 | 70 |
-| ok nominals (67): intended reading first | 15 | 57 | 51 | 39 |
-| starred (25): no nominal in the best reading | 24 | 8 | 8 | 22 |
-| controls (9): no nominal in the best reading | 9 | 8 | 8 | 9 |
-| mean readings, parsed items | 7.2 | 12.1 | 19.9 | 13.1 |
-| family A (68): best reading has the nominal | 1 | 53 | 54 | 24 |
+| | status quo | c1 | c2 | c2m | c2l |
+|---|---:|---:|---:|---:|---:|
+| correct, all 101 items | 48 | 73 | 67 | 70 | 75 |
+| ok nominals (67): intended reading first | 15 | 57 | 51 | 39 | 48 |
+| starred (25): no nominal in the best reading | 24 | 8 | 8 | 22 | 18 |
+| controls (9): no nominal in the best reading | 9 | 8 | 8 | 9 | 9 |
+| mean readings, parsed items | 7.2 | 12.1 | 19.9 | 13.1 | 13.5 |
+| family A (68): best reading has the nominal | 1 | 53 | 54 | 24 | 32 |
 
 Redwoods 2025, against the status quo (ACE packed forests, `scripts/ace_forest.py`; items over the memory limit
 rerun with fewer parallel jobs; `forest/report-{dev,test}.json`):
@@ -447,9 +449,15 @@ corpora, or attested there only in uses that do not show number (class N with no
 words now get nothing. Parse times in these runs are not comparable: the status quo ran first on each item and
 was slower than every variant, so the run order dominates.
 
-Status: no variant is adopted. Even c2m changes 9 Redwoods first readings away from gold and none toward it. Next,
-if this continues: let class N words with a nominal use but no agreement evidence take both readings (the loose
-table, `readings-loose.json`) and measure family A and Redwoods again; ranking data remains the real fix.
+The loose variant c2l sits between c2m and c2, as expected: it has the most correct suite items of any variant and
+recovers a third of what c2m loses on family A, but lets more starred items through and costs Redwoods more than
+c2m (on test, 48 first readings changed against 30, 23 items lost to limits against 15), still with none changed
+toward gold.
+
+Status: no variant is adopted. Every marked variant moves some Redwoods first readings away from gold and none
+toward it, so the lexicon cannot make the construction safe on its own: the ranking model has never seen it.
+Ranking data with the construction in it (treebanked or judged sentences) is the next step, not another
+marking.
 
 ## Files
 
