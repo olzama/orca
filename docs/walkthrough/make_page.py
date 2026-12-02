@@ -771,7 +771,9 @@ def exp_generated():
         srow = lambda name, m: (f'<tr><td>{name}</td>' + td(f"{ds['runs'][m]['sentences per second']:.1f}") + gcell(m) + '</tr>')
         body += ('    <h3>Speed</h3>\n' + table([('Sentences per second, quiet machine', ''), (f'Redwoods dev ({N:,})', 'n'), ('Generated round 3' + (f' ({gs["runs"]["replay"]["sentences"]:,})' if gs else ''), 'n hl')],
                                                [srow('Orca (replay)', 'replay'), srow('Chart mode', 'chart')])
-                 + notes('One GPU and one CPU core. Generated sentences are longer and harder than dev.'))
+                 + notes('One GPU and one CPU core. Generated sentences are longer and harder than dev.',
+                         *(['Generated round 3 was timed on a second, slower machine, with the POS tags derived from the supertagger; '
+                            'on that machine they cost replay about a sixth of its speed, since a third of the sentences are tokenized and tagged again.'] if gs and 'control, same machine, TnT tags' in gs else [])))
     return fold('Generated sentences', 'Harder than dev; ACE\'s own parses of them are often wrong.', body, id_='generated')
 
 

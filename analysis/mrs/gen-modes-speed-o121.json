@@ -1,0 +1,64 @@
+{
+ "when": "2026-12-02, quiet second machine (slower than the one the dev speeds were measured on), one GPU and one CPU core, local ERG, plain runs (no --all-mrs); derived POS tags (--pos-tags consistent --tag-from-supertagger retry, the raw-text default)",
+ "reference": "ACE first parse (data/generated/round3/profiles-o121)",
+ "runs": {
+  "replay": {
+   "same MRS": 1346,
+   "with MRS": 1718,
+   "sentences": 1819,
+   "wall seconds": 414.8,
+   "sentences per second": 4.39,
+   "seconds by step": {
+    "tokens": 41.8,
+    "tag": 114.4,
+    "repair": 224.7,
+    "rank": 11.2,
+    "mrs": 13.9
+   }
+  },
+  "chart": {
+   "same MRS": 1565,
+   "with MRS": 1703,
+   "sentences": 1819,
+   "wall seconds": 676.8,
+   "sentences per second": 2.69,
+   "seconds by step": {
+    "tokens": 41.2,
+    "tag": 115.0,
+    "chart": 512.5,
+    "mrs": 1.7
+   }
+  }
+ },
+ "control, same machine, TnT tags": {
+  "replay": {
+   "same MRS": 1329,
+   "with MRS": 1697,
+   "sentences": 1819,
+   "wall seconds": 340.1,
+   "sentences per second": 5.35,
+   "seconds by step": {
+    "tokens": 41.3,
+    "tag": 73.2,
+    "repair": 198.7,
+    "rank": 11.5,
+    "mrs": 11.3
+   }
+  },
+  "chart": {
+   "same MRS": 1558,
+   "with MRS": 1697,
+   "sentences": 1819,
+   "wall seconds": 626.2,
+   "sentences per second": 2.9,
+   "seconds by step": {
+    "tokens": 39.6,
+    "tag": 76.4,
+    "chart": 502.1,
+    "mrs": 1.7
+   }
+  }
+ },
+ "sentences whose tags change": 588,
+ "files": "analysis/mrs/gen-speed-o121/; logs/gen-speed-o121*.sh"
+}

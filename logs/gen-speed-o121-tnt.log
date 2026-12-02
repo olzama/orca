@@ -1,0 +1,5 @@
+replay start 05:16:54 load average: 0,66, 0,92, 0,80
+replay end 05:23:18 load average: 1,19, 1,04, 0,91 rc 0
+chart start 05:23:18 load average: 1,19, 1,04, 0,91
+chart end 05:34:18 load average: 1,00, 1,00, 0,99 rc 0
+DONE
