@@ -146,7 +146,7 @@ four grow by under 10%, three by under 50%, and one doubles, from 12 to 24 readi
 entry in its first reading. V2 adds no explosion and costs no measurable time or memory.
 
 On the raw-text samples (2,000 news and novel sentences, 1,000 unseen news, 210 hard news, the generated rounds),
-only sentences with *a/an* within four words before one of the 38 nouns can change: 28. ACE's first reading changes
+only sentences with *a/an* within four words before one of the 38 nouns can change: 28 items, 25 distinct sentences. ACE's first reading changes
 on four of them (the old and the new image, same limits). Three now use the new entry as intended: *of a purity and
 weight that suggested...*, *a constant interplay between refinement and rawness*, *preserving a cultural heritage*.
 The fourth, *... leaving only a weary and broken emptiness behind*, already needed 5.8 GB and now stops at the
