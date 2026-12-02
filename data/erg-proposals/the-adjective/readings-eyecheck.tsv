@@ -1,0 +1,62 @@
+# O118 c2m: readings removed after reading the survey's corpus examples (eye check of every lemma whose
+# H or A reading comes from counts; 1 December 2026). Columns: lemma, readings removed, reason.
+# Reasons: ellipsis = the agreement comes from an understood noun from the context (the eastern [cape] is);
+# noun = the word is (also) an ordinary noun that the agreement belongs to; superlative = the ERG's own partitive
+# rule covers it; noise = the nominal hits are follower-heuristic leftovers (the long [run], the clear [sky]).
+# Kept although the examples look like nouns: ordinary (A). The examples show the bishop noun, but the family-A
+# news sentences show the abstract reading (out of the ordinary), which agreement counts cannot see.
+combined	A	noun/ellipsis (the combined [score])
+eastern	A	ellipsis
+western	A	ellipsis
+northern	A	ellipsis
+southern	A	ellipsis
+westernmost	A	ellipsis, superlative
+inner	A	ellipsis (the inner [layer])
+outer	A	ellipsis (the outer [layer])
+secondary	A	ellipsis (the secondary [star])
+fiscal	A	noun (procurator fiscal)
+infield	A	noun
+integral	A	noun
+hunebed	A	noun
+trackbed	A	noun
+bonebed	A	noun
+seabed	A	noun
+streambed	A	noun
+simplest	A	superlative
+nearest	HA	superlative, ellipsis
+brightest	H	superlative
+acquired	A	ellipsis
+defunct	A	ellipsis
+instrumental	A	noun (an instrumental)
+metropolitan	A	noun
+steep	A	noise
+vocal	A	noun (a vocal)
+chief	H	noun
+general	H	noun
+giant	H	noun
+individual	H	noun
+invalid	H	noun
+official	H	noun
+public	H	noun (collective)
+relative	H	noun
+attendant	H	noun
+folk	H	noun
+minority	H	noun
+native	H	noun
+stranger	H	noun
+kind	H	noun (all kinds)
+divers	H	noun (pearl divers)
+many	H	quantifier, the ERG's own analysis
+little	H	quantifier, the ERG's own analysis
+lower	H	ellipsis (the lower [classes])
+later	H	ellipsis
+leading	H	ellipsis
+remaining	H	ellipsis
+tight	H	noise
+orderly	H	noun
+clear	H	noise
+false	H	noise
+long	H	noise
+obscure	H	noise
+uttermost	H	noise
+ridiculous	H	abstract use (the sublime and the ridiculous); plural agreement is ellipsis

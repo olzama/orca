@@ -404,6 +404,53 @@ Before c2 could be proposed for the ERG or used in ACE's baseline:
 3. Decide on passive participles: the passive-VP daughter brings *the oppressed* but also *the alleged*.
 4. Animacy: *The wide arose.* needs either the lexical restriction of point 1 or a sortal check.
 
+## Marking the readings in the lexicon (c2m, 1 December 2026)
+
+Point 1 above, done from the usage survey instead of treebanking: each adjective and passive participle gets the
+readings its corpus use attests (`readings.json`, from `analysis/unify-failures/the-adjective/the-adjective-usage.csv`
+by `the_adjective_variants.py readings`; rules in `lemma_readings`), as two features on the entry, `--NJH` (human
+plural) and `--NJA` (abstract singular) (`marks.tdl`). Readings whose corpus examples turned out to be ellipsis,
+ordinary nouns or noise were removed by reading them (`readings-eyecheck.tsv`, 55 lemmas). The generic entries for
+unknown words get neither reading (`marks-generic.tdl`): with no evidence there is no reading. c2l is the same
+without the generic block.
+
+Suite and family A (`results.json`, now with c2m):
+
+| | status quo | c1 | c2 | c2m |
+|---|---:|---:|---:|---:|
+| correct, all 101 items | 48 | 73 | 67 | 70 |
+| ok nominals (67): intended reading first | 15 | 57 | 51 | 39 |
+| starred (25): no nominal in the best reading | 24 | 8 | 8 | 22 |
+| controls (9): no nominal in the best reading | 9 | 8 | 8 | 9 |
+| mean readings, parsed items | 7.2 | 12.1 | 19.9 | 13.1 |
+| family A (68): best reading has the nominal | 1 | 53 | 54 | 24 |
+
+Redwoods 2025, against the status quo (ACE packed forests, `scripts/ace_forest.py`; items over the memory limit
+rerun with fewer parallel jobs; `forest/report-{dev,test}.json`):
+
+| | c2 dev | c2l dev | c2m dev | c2 test | c2l test | c2m test |
+|---|---:|---:|---:|---:|---:|---:|
+| first MRS changed | 13 | 5 | 3 | 150 | 48 | 30 |
+| ... where the status quo matched gold | 7 | 2 | 1 | 25 | 9 | 8 |
+| ... where the variant matches gold | 0 | 0 | 0 | 0 | 0 | 0 |
+| lost to memory or time limits | 11 | 6 | 2 | 69 | 23 | 15 |
+| gained | 4 | 4 | 4 | 6 | 2 | 2 |
+| items whose tree count crosses 100 | 15 | 9 | 6 | 67 | 22 | 17 |
+| items whose tree count crosses 1,000,000 | 17 | 5 | 3 | 76 | 20 | 13 |
+| passive edges, % over the status quo | 11.8 | 2.0 | 2.5 | 10.0 | 3.6 | 2.3 |
+
+Marking does what it is for on precision: the starred items and controls come back to the status quo's level,
+and on Redwoods the damage shrinks about fivefold. It costs recall: about half of the family-A sentences lose
+the nominal, because the survey gives their adjectives no reading. Those words are productive in news (*the
+extraordinary*, *the surreal*, *the underprivileged*, *the impoverished*) but rare as nominals in the survey's
+corpora, or attested there only in uses that do not show number (class N with no agreement evidence), and unknown
+words now get nothing. Parse times in these runs are not comparable: the status quo ran first on each item and
+was slower than every variant, so the run order dominates.
+
+Status: no variant is adopted. Even c2m changes 9 Redwoods first readings away from gold and none toward it. Next,
+if this continues: let class N words with a nominal use but no agreement evidence take both readings (the loose
+table, `readings-loose.json`) and measure family A and Redwoods again; ranking data remains the real fix.
+
 ## Files
 
 | File | Content |
@@ -412,6 +459,9 @@ Before c2 could be proposed for the ERG or used in ACE's baseline:
 | `c1.tdl`, `c1-rules.tdl` | variant c1: type and rule instance |
 | `c2.tdl`, `c2-rules.tdl` | variant c2: types and rule instances |
 | `../the-adjective-suite.txt` | the test suite |
+| `marks.tdl`, `marks-generic.tdl` | c2m: readings marked on the lexical entries; no reading for the generic entries |
+| `readings.json`, `readings-loose.json`, `readings-eyecheck.tsv` | per-lemma readings from the usage survey (strict and loose), and the readings removed by reading the examples |
+| `forest/report-{dev,test}.json` | c2, c2l, c2m against the status quo on Redwoods, from ACE's packed forests (`scripts/ace_forest.py`) |
 | `results.json` | suite results per item and variant, suite and family-A summaries, regression summaries |
 | `regression/` | per-split regression reports (changed, lost and gained items with their sentences, gold comparison, new rule uses) |
 | `scripts/the_adjective_variants.py` | build, suite, family-A run, summary |

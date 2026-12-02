@@ -2,7 +2,8 @@
  "variants": [
   "a",
   "c1",
-  "c2"
+  "c2",
+  "c2m"
  ],
  "suite": {
   "a": {
@@ -271,6 +272,95 @@
      2
     ]
    }
+  },
+  "c2m": {
+   "items": 101,
+   "parsed": 68,
+   "ok nominal items": 67,
+   "ok nominal: intended reading among readings": 41,
+   "ok nominal: intended reading first": 39,
+   "starred items": 25,
+   "starred: no nominal in best reading": 22,
+   "starred: nominal in some reading": 3,
+   "attributive/other controls": 9,
+   "controls: no nominal in best reading": 9,
+   "correct (all items)": 70,
+   "mean readings (parsed items)": 13.1,
+   "total parse time s": 10.6,
+   "correct by group": {
+    "adverb": [
+     4,
+     8
+    ],
+    "predicative-only": [
+     1,
+     5
+    ],
+    "attributive-only": [
+     4,
+     4
+    ],
+    "how": [
+     2,
+     2
+    ],
+    "outer modification": [
+     3,
+     5
+    ],
+    "specifier": [
+     11,
+     14
+    ],
+    "number": [
+     7,
+     10
+    ],
+    "coordination": [
+     3,
+     7
+    ],
+    "participle": [
+     4,
+     7
+    ],
+    "unlisted H": [
+     6,
+     6
+    ],
+    "unlisted A": [
+     4,
+     8
+    ],
+    "attributive control": [
+     6,
+     6
+    ],
+    "noun/verb": [
+     3,
+     5
+    ],
+    "anaphoric": [
+     4,
+     4
+    ],
+    "not human": [
+     2,
+     2
+    ],
+    "complement": [
+     1,
+     3
+    ],
+    "listed": [
+     3,
+     3
+    ],
+    "comparative": [
+     2,
+     2
+    ]
+   }
   }
  },
  "suite items": [
@@ -303,6 +393,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 3,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 3,
     "intended rank": 1,
@@ -352,6 +453,15 @@
     "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
    }
   },
   {
@@ -383,6 +493,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 3,
     "intended rank": 1,
@@ -432,6 +553,17 @@
     "readings with nominal on span": 2,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -472,6 +604,15 @@
     "readings with nominal on span": 4,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -512,6 +653,15 @@
     "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -552,6 +702,15 @@
     "readings with nominal on span": 9,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -585,6 +744,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 2,
     "intended rank": 1,
@@ -634,6 +804,15 @@
     "readings with nominal on span": 2,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -674,6 +853,15 @@
     "readings with nominal on span": 2,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -714,6 +902,15 @@
     "readings with nominal on span": 6,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -754,6 +951,17 @@
     "readings with nominal on span": 12,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -792,6 +1000,15 @@
     "readings with nominal on span": 3,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -832,6 +1049,15 @@
     "readings with nominal on span": 1,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -872,6 +1098,15 @@
     "readings with nominal on span": 1,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -910,6 +1145,15 @@
     "readings with nominal on span": 0,
     "correct": true,
     "best top rule": null
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -941,6 +1185,15 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c2m": {
     "parsed": false,
     "readings": 0,
     "intended rank": null,
@@ -988,6 +1241,15 @@
     "readings with nominal on span": 2,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -1028,6 +1290,15 @@
     "readings with nominal on span": 6,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -1066,6 +1337,15 @@
     "readings with nominal on span": 2,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
    }
   },
   {
@@ -1104,6 +1384,15 @@
     "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -1146,6 +1435,17 @@
     "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -1177,6 +1477,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 1,
     "intended rank": 1,
@@ -1228,6 +1539,17 @@
     "readings with nominal on span": 4,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -1268,6 +1590,17 @@
     "readings with nominal on span": 42,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 35,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 35,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -1301,6 +1634,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 2,
     "intended rank": 1,
@@ -1352,6 +1696,17 @@
     "readings with nominal on span": 8,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -1385,6 +1740,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 5,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 5,
     "intended rank": 1,
@@ -1434,6 +1800,15 @@
     "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
    }
   },
   {
@@ -1474,6 +1849,15 @@
     "readings with nominal on span": 8,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -1507,6 +1891,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 1,
     "intended rank": null,
@@ -1556,6 +1951,15 @@
     "readings with nominal on span": 4,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -1585,6 +1989,15 @@
     "best top rule": null
    },
    "c2": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c2m": {
     "parsed": false,
     "readings": 0,
     "intended rank": null,
@@ -1628,6 +2041,15 @@
     "readings with nominal on span": 0,
     "correct": true,
     "best top rule": null
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -1657,6 +2079,15 @@
     "best top rule": null
    },
    "c2": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c2m": {
     "parsed": false,
     "readings": 0,
     "intended rank": null,
@@ -1700,6 +2131,15 @@
     "readings with nominal on span": 0,
     "correct": true,
     "best top rule": null
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -1736,6 +2176,15 @@
     "readings with nominal on span": 0,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -1765,6 +2214,15 @@
     "best top rule": null
    },
    "c2": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
+   },
+   "c2m": {
     "parsed": false,
     "readings": 0,
     "intended rank": null,
@@ -1814,6 +2272,17 @@
     "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -1851,6 +2320,15 @@
     ],
     "readings with nominal on span": 3,
     "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
     "best top rule": "sb-hd_mc_c"
    }
   },
@@ -1890,6 +2368,17 @@
      "n_aj-abs_c"
     ],
     "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 6,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 4,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
    }
@@ -1932,6 +2421,17 @@
     "readings with nominal on span": 8,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 4,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -1972,6 +2472,15 @@
     "readings with nominal on span": 2,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -2012,6 +2521,15 @@
     "readings with nominal on span": 2,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -2050,6 +2568,17 @@
      "n_aj-abs_c"
     ],
     "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
    }
@@ -2092,6 +2621,17 @@
     "readings with nominal on span": 2,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -2125,6 +2665,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 2,
     "intended rank": 1,
@@ -2174,6 +2725,15 @@
     "readings with nominal on span": 1,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -2214,6 +2774,15 @@
     "readings with nominal on span": 8,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -2254,6 +2823,15 @@
     "readings with nominal on span": 8,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -2294,6 +2872,15 @@
     "readings with nominal on span": 20,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
    }
   },
   {
@@ -2327,6 +2914,15 @@
    "c2": {
     "parsed": true,
     "readings": 4,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 2,
     "intended rank": null,
     "best reading nominal": [],
     "readings with nominal on span": 0,
@@ -2374,6 +2970,17 @@
     "readings with nominal on span": 32,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 27,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 27,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -2412,6 +3019,17 @@
      "n_aj-hum_c"
     ],
     "readings with nominal on span": 16,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 28,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 14,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
    }
@@ -2456,6 +3074,17 @@
     "readings with nominal on span": 6,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -2496,6 +3125,15 @@
     "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
    }
   },
   {
@@ -2536,6 +3174,17 @@
     "readings with nominal on span": 16,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 11,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_pas-hum_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -2569,6 +3218,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 6,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 6,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 6,
     "intended rank": 1,
@@ -2618,6 +3278,15 @@
     "readings with nominal on span": 2,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -2658,6 +3327,17 @@
     "readings with nominal on span": 16,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_pas-hum_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -2689,6 +3369,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_pas-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 1,
     "intended rank": 1,
@@ -2734,6 +3425,15 @@
     "readings with nominal on span": 0,
     "correct": false,
     "best top rule": "np_frg_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
    }
   },
   {
@@ -2765,6 +3465,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 4,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 8,
     "intended rank": 1,
@@ -2814,6 +3525,17 @@
     "readings with nominal on span": 2,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -2845,6 +3567,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 2,
     "intended rank": 1,
@@ -2894,6 +3627,17 @@
     "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -2925,6 +3669,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 2,
     "intended rank": 1,
@@ -2974,6 +3729,17 @@
     "readings with nominal on span": 16,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_pas-hum_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -3012,6 +3778,17 @@
      "n_aj-abs_c"
     ],
     "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
    }
@@ -3054,6 +3831,17 @@
     "readings with nominal on span": 500,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 384,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 384,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -3094,6 +3882,17 @@
     "readings with nominal on span": 16,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -3125,6 +3924,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 5,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 5,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 5,
     "intended rank": 1,
@@ -3174,6 +3984,15 @@
     "readings with nominal on span": 4,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -3205,6 +4024,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 8,
+    "intended rank": 2,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 8,
+    "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 8,
     "intended rank": 2,
@@ -3254,6 +4084,15 @@
     "readings with nominal on span": 4,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -3294,6 +4133,17 @@
     "readings with nominal on span": 4,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 3,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-abs_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -3328,6 +4178,15 @@
     "intended rank": 1,
     "best reading nominal": [],
     "readings with nominal on span": 10,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 16,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 6,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
    }
@@ -3366,6 +4225,15 @@
     "readings with nominal on span": 31,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 89,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 17,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -3400,6 +4268,15 @@
     "intended rank": 1,
     "best reading nominal": [],
     "readings with nominal on span": 36,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 40,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 24,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
    }
@@ -3438,6 +4315,15 @@
     "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 6,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -3467,6 +4353,15 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 2,
     "intended rank": 1,
@@ -3510,6 +4405,15 @@
     "readings with nominal on span": 15,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 19,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 5,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -3539,6 +4443,15 @@
     "best top rule": "np_frg_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 2,
     "intended rank": null,
@@ -3582,6 +4495,15 @@
     "readings with nominal on span": 12,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 12,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -3622,6 +4544,15 @@
     "readings with nominal on span": 2,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
    }
   },
   {
@@ -3655,6 +4586,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 2,
     "intended rank": 1,
@@ -3704,6 +4646,15 @@
     "readings with nominal on span": 2,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 12,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -3743,6 +4694,15 @@
     ],
     "readings with nominal on span": 2,
     "correct": false,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
     "best top rule": "sb-hd_mc_c"
    }
   },
@@ -3784,6 +4744,15 @@
     "readings with nominal on span": 46,
     "correct": false,
     "best top rule": "cl-cl_crd-t_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 23,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": "cl-cl_crd-t_c"
    }
   },
   {
@@ -3824,6 +4793,15 @@
     "readings with nominal on span": 42,
     "correct": false,
     "best top rule": "aj-hd_scp_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -3858,6 +4836,15 @@
     "intended rank": 1,
     "best reading nominal": [],
     "readings with nominal on span": 14,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 11,
+    "intended rank": 1,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
    }
@@ -3900,6 +4887,15 @@
     "readings with nominal on span": 2,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -3940,6 +4936,15 @@
     "readings with nominal on span": 1,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -3978,6 +4983,15 @@
     "readings with nominal on span": 8,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 12,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": "np_frg_c"
    }
   },
   {
@@ -4016,6 +5030,15 @@
     "readings with nominal on span": 42,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": true,
+    "best top rule": null
    }
   },
   {
@@ -4052,6 +5075,15 @@
     "readings with nominal on span": 5,
     "correct": false,
     "best top rule": "np_frg_c"
+   },
+   "c2m": {
+    "parsed": false,
+    "readings": 0,
+    "intended rank": null,
+    "best reading nominal": [],
+    "readings with nominal on span": 0,
+    "correct": false,
+    "best top rule": null
    }
   },
   {
@@ -4094,6 +5126,17 @@
     "readings with nominal on span": 24,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 12,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_-_c-pl-def_le"
+    ],
+    "readings with nominal on span": 6,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -4127,6 +5170,17 @@
     "best top rule": "sb-hd_mc_c"
    },
    "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-nc_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 2,
     "intended rank": 1,
@@ -4174,6 +5228,17 @@
     "readings with nominal on span": 2,
     "correct": false,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   },
   {
@@ -4203,6 +5268,17 @@
     "best top rule": null
    },
    "c2": {
+    "parsed": true,
+    "readings": 2,
+    "intended rank": 1,
+    "best reading nominal": [
+     "n_aj-hum_c"
+    ],
+    "readings with nominal on span": 2,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
     "parsed": true,
     "readings": 2,
     "intended rank": 1,
@@ -4254,6 +5330,17 @@
     "readings with nominal on span": 1,
     "correct": true,
     "best top rule": "sb-hd_mc_c"
+   },
+   "c2m": {
+    "parsed": true,
+    "readings": 1,
+    "intended rank": 1,
+    "best reading nominal": [
+     "aj_prt-det-nc_c"
+    ],
+    "readings with nominal on span": 1,
+    "correct": true,
+    "best top rule": "sb-hd_mc_c"
    }
   }
  ],
@@ -4281,6 +5368,14 @@
    "best reading has a the+adjective nominal": 54,
    "best reading uses a new rule": 54,
    "time s": 239.1
+  },
+  "c2m": {
+   "items": 68,
+   "parsed": 24,
+   "parsed, best reading not a fragment": 24,
+   "best reading has a the+adjective nominal": 24,
+   "best reading uses a new rule": 24,
+   "time s": 129.3
   }
  },
  "t3 items": [
@@ -6159,6 +7254,601 @@
    "nominals in best": [
     "n_pas-hum_c"
    ]
+  },
+  {
+   "variant": "c2m",
+   "id": "gen-pilot1/1837",
+   "target": "unprepared",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "gen-round3/1667",
+   "target": "the roadside .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/42918",
+   "target": "ordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/44060",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_-_m-def_le",
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Mistral7B_i-2025-llm/8756",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "TinyLlama-2025-llm/2305",
+   "target": "the infamous",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/42478",
+   "target": "the perfect",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/41674",
+   "target": "beloved",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "TinyLlama-2025-llm/11329",
+   "target": "unheard",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/4486",
+   "target": "an early",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen32B-2025-llm/30484",
+   "target": "the squat ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Mistral7B_i-2025-llm/13517",
+   "target": "a cheerful",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/33635",
+   "target": "surreal",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/16720",
+   "target": "the surreal",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "NYT-2025-human/13322",
+   "target": "a dangerous",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen32B-2025-llm/14803",
+   "target": "the deeply heartfelt .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/31720",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "NYT-2025-human/9170",
+   "target": "privileged",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen72B-2025-llm/18015",
+   "target": "visible",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen72B-2025-llm/10443",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "TinyLlama-2025-llm/10555",
+   "target": "hilarious",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Llama70B-2025-llm/8293",
+   "target": "the soon -",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen32B-2025-llm/3587",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen72B-2025-llm/23240",
+   "target": "tangible",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen32B-2025-llm/2576",
+   "target": "undead",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen72B-2025-llm/13970",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Llama70B-2025-llm/30657",
+   "target": "clear",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Quen14B-2025-llm/12835",
+   "target": "the impoverished .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen72B-2025-llm/34389",
+   "target": "a vibrant ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "TinyLlama-2025-llm/16120",
+   "target": "the unfamiliar ,",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Llama70B-2025-llm/13760",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen72B-2025-llm/14366",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "TinyLlama-2025-llm/27134",
+   "target": "the uncanny",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen72B-2025-llm/6744",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "TinyLlama-2025-llm/41853",
+   "target": "the worse .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Llama70B-2025-llm/22533",
+   "target": "seemingly",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen72B-2025-llm/28932",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Mistral7B_i-2025-llm/32689",
+   "target": "voiceless",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "NYT-2025-human/13616",
+   "target": "illegal",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Mistral7B_i-2025-llm/15717",
+   "target": "the unfamiliar ,",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "TinyLlama-2025-llm/24334",
+   "target": "the unexpected .",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Mistral7B_i-2025-llm/26159",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_-_m-def_le"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/47830",
+   "target": "for",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/3357",
+   "target": "untouched",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/33964",
+   "target": "bureaucratic",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Mistral7B_i-2025-llm/24569",
+   "target": "broken",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "NYT-2025-human/19981",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "cl-cl_crd-t_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen32B-2025-llm/946",
+   "target": "the everyday .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen32B-2025-llm/16953",
+   "target": "underprivileged",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Llama70B-2025-llm/28166",
+   "target": "truly",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Llama70B-2025-llm/7669",
+   "target": "the unseen",
+   "readings": 1,
+   "root": "flr-hd_nwh_c",
+   "nominals in best": [
+    "n_aj-abs_c",
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Qwen72B-2025-llm/21552",
+   "target": "uncanny",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Mistral7B_i-2025-llm/35752",
+   "target": "a massive ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/9910",
+   "target": "the seemingly mundane",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Llama70B-2025-llm/1120",
+   "target": "a backseat .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Llama70B-2025-llm/11167",
+   "target": "undead",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/25303",
+   "target": "ordinary",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Mistral7B_i-2025-llm/39017",
+   "target": "undead",
+   "readings": 1,
+   "root": "sb-hd_mc_c",
+   "nominals in best": [
+    "n_aj-abs_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/4610",
+   "target": "extraordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/9244",
+   "target": "extraordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/17992",
+   "target": "a pragmatic",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Llama70B-2025-llm/8842",
+   "target": "the worse ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/44480",
+   "target": "the everyday ,",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/27899",
+   "target": "unexpected",
+   "readings": 1,
+   "root": "aj-hd_scp_c",
+   "nominals in best": [
+    "n_aj-hum_c"
+   ]
+  },
+  {
+   "variant": "c2m",
+   "id": "Mistral7B_i-2025-llm/29451",
+   "target": "free",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Mistral7B_i-2025-llm/23294",
+   "target": "extraordinary",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "GPT4o-2025-llm/5900",
+   "target": "the extraordinary .",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
+  },
+  {
+   "variant": "c2m",
+   "id": "Mistral7B_i-2025-llm/1921",
+   "target": "scorned",
+   "readings": 0,
+   "root": null,
+   "nominals in best": []
   }
  ],
  "regression": {
@@ -6239,68 +7929,6 @@
     "ws212/1000007600280",
     "ws212/1000007600610",
     "ws212/1000007600640"
-   ]
-  },
-  "c2-dev-report.json": {
-   "items": 2267,
-   "parsed base": 2187,
-   "parsed new": 2180,
-   "lost (parsed by base only)": [
-    "ws212/1000007201430",
-    "ws212/1000007201550",
-    "ws212/1000007202580",
-    "ws212/1000007400240",
-    "ws212/1000007400400",
-    "ws212/1000007400420",
-    "ws212/1000007400920",
-    "ws212/1000007401940",
-    "ws212/1000007600420",
-    "ws212/1000007600770",
-    "ws212/1000007600810"
-   ],
-   "gained (parsed by new only)": [
-    "ecpa/2258809",
-    "ecpa/2271008",
-    "ws212/1000007400710",
-    "ws212/1000007600090"
-   ],
-   "first MRS changed (both parsed)": [
-    "ecpa/2217508",
-    "ecpa/2234708",
-    "ecpa/2280908",
-    "ecpa/2282409",
-    "ws212/1000007201950",
-    "ws212/1000007202040",
-    "ws212/1000007400020",
-    "ws212/1000007400120",
-    "ws212/1000007401310",
-    "ws212/1000007401680",
-    "ws212/1000007600100",
-    "ws212/1000007600280",
-    "ws212/1000007600610"
-   ],
-   "time base s": 1227.5,
-   "time new s": 1430.5,
-   "resource failures base": 29,
-   "resource failures new": 41,
-   "new rule in best reading": [
-    "ecpa/2217508",
-    "ecpa/2234708",
-    "ecpa/2258809",
-    "ecpa/2271008",
-    "ecpa/2280908",
-    "ecpa/2282409",
-    "ws212/1000007201950",
-    "ws212/1000007202040",
-    "ws212/1000007400020",
-    "ws212/1000007400120",
-    "ws212/1000007400710",
-    "ws212/1000007401310",
-    "ws212/1000007401680",
-    "ws212/1000007600090",
-    "ws212/1000007600100",
-    "ws212/1000007600280",
-    "ws212/1000007600610"
    ]
   },
   "c1-test-report.json": {
@@ -6744,6 +8372,68 @@
     "wsj23/22398023",
     "wsj23/22399001",
     "wsj23/22399021"
+   ]
+  },
+  "c2-dev-report.json": {
+   "items": 2267,
+   "parsed base": 2187,
+   "parsed new": 2180,
+   "lost (parsed by base only)": [
+    "ws212/1000007201430",
+    "ws212/1000007201550",
+    "ws212/1000007202580",
+    "ws212/1000007400240",
+    "ws212/1000007400400",
+    "ws212/1000007400420",
+    "ws212/1000007400920",
+    "ws212/1000007401940",
+    "ws212/1000007600420",
+    "ws212/1000007600770",
+    "ws212/1000007600810"
+   ],
+   "gained (parsed by new only)": [
+    "ecpa/2258809",
+    "ecpa/2271008",
+    "ws212/1000007400710",
+    "ws212/1000007600090"
+   ],
+   "first MRS changed (both parsed)": [
+    "ecpa/2217508",
+    "ecpa/2234708",
+    "ecpa/2280908",
+    "ecpa/2282409",
+    "ws212/1000007201950",
+    "ws212/1000007202040",
+    "ws212/1000007400020",
+    "ws212/1000007400120",
+    "ws212/1000007401310",
+    "ws212/1000007401680",
+    "ws212/1000007600100",
+    "ws212/1000007600280",
+    "ws212/1000007600610"
+   ],
+   "time base s": 1227.5,
+   "time new s": 1430.5,
+   "resource failures base": 29,
+   "resource failures new": 41,
+   "new rule in best reading": [
+    "ecpa/2217508",
+    "ecpa/2234708",
+    "ecpa/2258809",
+    "ecpa/2271008",
+    "ecpa/2280908",
+    "ecpa/2282409",
+    "ws212/1000007201950",
+    "ws212/1000007202040",
+    "ws212/1000007400020",
+    "ws212/1000007400120",
+    "ws212/1000007400710",
+    "ws212/1000007401310",
+    "ws212/1000007401680",
+    "ws212/1000007600090",
+    "ws212/1000007600100",
+    "ws212/1000007600280",
+    "ws212/1000007600610"
    ]
   },
   "c2-test-report.json": {

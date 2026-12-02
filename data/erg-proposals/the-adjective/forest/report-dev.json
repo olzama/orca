@@ -1,0 +1,873 @@
+{
+ "split": "dev",
+ "base": "a",
+ "items": 2267,
+ "variants": {
+  "c2": {
+   "summary": {
+    "items compared": 2267,
+    "parsed base": 2187,
+    "parsed variant": 2180,
+    "lost": 11,
+    "lost by memory or time-out": 11,
+    "gained": 4,
+    "first MRS changed": 13,
+    "changed or gained, with gold": 8,
+    "... base first MRS = gold": 7,
+    "... variant first MRS = gold": 0,
+    "new rule in first reading": 17,
+    "memory or time-out failures base": 29,
+    "memory or time-out failures variant": 41,
+    "items with trees in both": 2189,
+    "trees grew": 400,
+    "trees shrank": 2,
+    "growth distribution": {
+     "x1-1.5": 169,
+     "x1.5-2": 74,
+     "x2-5": 107,
+     "x5-10": 28,
+     "x10+": 22
+    },
+    "max ratio": 608.14,
+    "median trees base / variant": [
+     40,
+     44
+    ],
+    "crossed 100 trees": 15,
+    "crossed 1,000 trees": 9,
+    "crossed 1,000,000 trees": 17,
+    "items over 100 trees base / variant": [
+     913,
+     924
+    ],
+    "items over 1,000,000 trees base / variant": [
+     208,
+     221
+    ],
+    "passive edges total base / variant": [
+     5022140,
+     5612470
+    ],
+    "ACE parse time total s base / variant": [
+     1580.1,
+     1654.3
+    ],
+    "per-item time change ms: median, 99th percentile, max": [
+     0,
+     2435,
+     10868
+    ],
+    "memory MB total base / variant": [
+     412828,
+     463831
+    ],
+    "memory MB max base / variant": [
+     5000,
+     5000
+    ]
+   },
+   "top growth": [
+    {
+     "id": "ws212/1000007201010",
+     "trees": [
+      91870296,
+      55869970313
+     ],
+     "sentence": "It measures predictive power of the model i.e. the proportion of the total variation in the dependent variable that is “explained” (accounted for) by variation in the independent variables."
+    },
+    {
+     "id": "ws212/1000007400400",
+     "trees": [
+      1154199130674,
+      513866960321460
+     ],
+     "sentence": "Following the break-up of ⌊>1991>⌋, several of the newly independent states have encouraged their native languages, which has partly reversed the privileged status of Russian, though its role as the language of post-Soviet national intercourse throughout the region has continued."
+    },
+    {
+     "id": "ws212/1000007400120",
+     "trees": [
+      18240,
+      5600750
+     ],
+     "sentence": "Russian distinguishes between ⌊>consonant>⌋ ⌊>phoneme>⌋s with ⌊>palatal>⌋ ⌊>secondary articulation>⌋ and those without, the so-called ⌊/soft/⌋ and ⌊/hard/⌋ sounds."
+    },
+    {
+     "id": "ws212/1000007600360",
+     "trees": [
+      17462,
+      3829246
+     ],
+     "sentence": "In these situations \"context\" serves as the input, but the interpreted utterance also modifies the context, so it is also the output."
+    },
+    {
+     "id": "ws212/1000007201000",
+     "trees": [
+      755848,
+      144276173
+     ],
+     "sentence": "How well the model predicts the dependent variable based on the value of the independent variables can be assessed by using the R² statistic."
+    },
+    {
+     "id": "ws212/1000007401220",
+     "trees": [
+      2565169,
+      195024409
+     ],
+     "sentence": "Nevertheless, the spread of ⌊>MS-DOS>⌋ and ⌊>Microsoft Windows>⌋ created chaos and ended by establishing different encodings as de-facto standards."
+    },
+    {
+     "id": "ws212/1000007200200",
+     "trees": [
+      128358,
+      7597482
+     ],
+     "sentence": "But the descriptive models do not rank-order customers by their likelihood of taking a particular action the way predictive models do."
+    },
+    {
+     "id": "ws212/1000007600310",
+     "trees": [
+      277225544,
+      14080021609
+     ],
+     "sentence": "This traditional view was also unable to address many issues such as ⌊>metaphor>⌋ or associative meanings, and ⌊>semantic change>⌋, where meanings within a linguistic community change over time, and ⌊>qualia>⌋ or subjective experience."
+    },
+    {
+     "id": "ws212/1000007202370",
+     "trees": [
+      246141,
+      9667494
+     ],
+     "sentence": "For traditional statistical modeling some of the popular tools are ⌊>DAP>⌋/⌊>SAS>⌋, S-Plus, ⌊>PSPP>⌋/⌊>SPSS>⌋ and Stata."
+    },
+    {
+     "id": "ws212/1000007201950",
+     "trees": [
+      72,
+      2756
+     ],
+     "sentence": "In other cases, the underlying relationships can be very complex and the mathematical form of the dependencies unknown."
+    },
+    {
+     "id": "ws212/1000007400380",
+     "trees": [
+      466,
+      12730
+     ],
+     "sentence": "During the Soviet period, the policy toward the languages of the various other ethnic groups fluctuated in practice."
+    },
+    {
+     "id": "ws212/1000007400630",
+     "trees": [
+      1377133510,
+      32409949649
+     ],
+     "sentence": "According to the ⌊>United States 2000 Census>⌋, Russian is the primary language spoken in the homes of over 700,000 individuals living in the United States."
+    },
+    {
+     "id": "ws212/1000007202490",
+     "trees": [
+      650,
+      12760
+     ],
+     "sentence": "The widespread use of predictive analytics in industry has led to the proliferation of numerous productized solutions firms."
+    },
+    {
+     "id": "ws212/1000007201330",
+     "trees": [
+      646,
+      9349
+     ],
+     "sentence": "For practical purposes the only reasons for choosing the probit model over the logistic model would be:"
+    },
+    {
+     "id": "ws212/1000007401610",
+     "trees": [
+      1097,
+      14651
+     ],
+     "sentence": "The spoken language has been influenced by the literary one, but continues to preserve characteristic forms."
+    }
+   ],
+   "lost": [
+    {
+     "id": "ws212/1000007201430",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "The ⌊>Box-Jenkins>⌋ methodology (1976) developed by George Box and G.M. Jenkins combines the AR and MA models to produce the ⌊>ARMA>⌋ (autoregressive moving average) model which is the cornerstone of stationary time series analysis."
+    },
+    {
+     "id": "ws212/1000007201550",
+     "error": "ran out of RAM while building forest",
+     "sentence": "These techniques were primarily developed in the medical and biological sciences, but they are also widely used in the social sciences like economics, as well as in engineering (reliability and failure time analysis)."
+    },
+    {
+     "id": "ws212/1000007202580",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "⌊•⌊#Ghent University, Belgium: ⌊> Master of Marketing Analysis>⌋, an 8-month advanced master degree taught in English with strong emphasis on applications of predictive analytics in Analytical CRM.#⌋•⌋"
+    },
+    {
+     "id": "ws212/1000007400240",
+     "error": "ran out of RAM while building forest",
+     "sentence": "The vocabulary (mainly abstract and literary words), principles of word formation, and, to some extent, inflections and literary style of Russian have been also influenced by ⌊>Church Slavonic>⌋, a developed and partly adopted form of the ⌊>South Slavic>⌋ ⌊>Old Church Slavonic>⌋ language used by the ⌊>Russian Orthodox Church>⌋."
+    },
+    {
+     "id": "ws212/1000007400400",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "Following the break-up of ⌊>1991>⌋, several of the newly independent states have encouraged their native languages, which has partly reversed the privileged status of Russian, though its role as the language of post-Soviet national intercourse throughout the region has continued."
+    },
+    {
+     "id": "ws212/1000007400420",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "Similarly, in ⌊>Estonia>⌋, the Soviet-era immigrants and their Russian-speaking descendants constitute 25,6% of the country's current population and 58,6% of the native Estonian population is also able to speak Russian."
+    },
+    {
+     "id": "ws212/1000007400920",
+     "error": "ran out of RAM while building forest",
+     "sentence": "Some of these features (e.g. a ⌊>debuccalized>⌋ or ⌊>lenited>⌋ ⌊λ/g/¦/g/¦IPAλ⌋ and palatalized final ⌊λ/tʲ/¦/tʲ/¦IPAλ⌋ in 3rd person forms of verbs) are also present in modern ⌊>Ukrainian>⌋, indicating either a linguistic continuum or strong influence one way or the other."
+    },
+    {
+     "id": "ws212/1000007401940",
+     "error": "ran out of RAM while building forest",
+     "sentence": "Even modern readers of younger age may only experience slight difficulties understanding some words in Pushkin’s texts, since only few words used by Pushkin became archaic or changed meaning."
+    },
+    {
+     "id": "ws212/1000007600420",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "However, the colours implied in phrases such as \"red wine\" (very dark), and \"red hair\" (coppery), or \"red soil\", or \"red skin\" are very different."
+    },
+    {
+     "id": "ws212/1000007600770",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "In ⌊>psychology>⌋, ⌊/⌊>semantic memory>⌋/⌋ is memory for meaning, in other words, the aspect of memory that preserves only the ⌊/gist/⌋, the general significance, of remembered experience, while ⌊>episodic memory>⌋ is memory for the ephemeral details, the individual features, or the unique particulars of experience."
+    },
+    {
+     "id": "ws212/1000007600810",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "Various automated technologies are being developed to compute the meaning of words: ⌊>latent semantic indexing>⌋ and ⌊>support vector machines>⌋ as well as ⌊>natural language processing>⌋, ⌊>neural networks>⌋ and ⌊>predicate calculus>⌋ techniques."
+    }
+   ],
+   "gained": [
+    {
+     "id": "ecpa/2258809",
+     "sentence": "Do you sell batteris or Toshiba satellites?"
+    },
+    {
+     "id": "ecpa/2271008",
+     "sentence": "Is the toshiba satellite laptop still begin sold on your website?"
+    },
+    {
+     "id": "ws212/1000007400710",
+     "sentence": "It is also an official language of ⌊>Belarus>⌋, ⌊>Kazakhstan>⌋, ⌊>Kyrgyzstan>⌋, an unofficial but widely spoken language in ⌊>Ukraine>⌋ and the de facto official language of the ⌊>unrecognized>⌋ of ⌊>Transnistria>⌋, ⌊>South Ossetia>⌋ and ⌊>Abkhazia>⌋."
+    },
+    {
+     "id": "ws212/1000007600090",
+     "sentence": "The degree to which a theorist subscribes to the literal-figurative distinction decreases as one moves from the ⌊>formal semantic>⌋, ⌊>semiotic>⌋, ⌊>pragmatic>⌋, to the ⌊>cognitive semantic>⌋ traditions."
+    }
+   ],
+   "changed": [
+    {
+     "id": "ecpa/2217508",
+     "gold": false,
+     "base = gold": false,
+     "variant = gold": false,
+     "sentence": "looking for IBM Thinkpad you had in the past"
+    },
+    {
+     "id": "ecpa/2234708",
+     "gold": true,
+     "base = gold": false,
+     "variant = gold": false,
+     "sentence": "do you sell the sportstuff h20 playstation?"
+    },
+    {
+     "id": "ecpa/2280908",
+     "gold": true,
+     "base = gold": true,
+     "variant = gold": false,
+     "sentence": "do you sell the brand-new Siemens S40?"
+    },
+    {
+     "id": "ecpa/2282409",
+     "gold": false,
+     "base = gold": false,
+     "variant = gold": false,
+     "sentence": "the Digital Elph S100 has been recommend to me."
+    },
+    {
+     "id": "ws212/1000007201950",
+     "gold": false,
+     "base = gold": false,
+     "variant = gold": false,
+     "sentence": "In other cases, the underlying relationships can be very complex and the mathematical form of the dependencies unknown."
+    },
+    {
+     "id": "ws212/1000007202040",
+     "gold": false,
+     "base = gold": false,
+     "variant = gold": false,
+     "sentence": "There are two types of training in neural networks used by different networks, ⌊>supervised>⌋ and ⌊>unsupervised>⌋ training, with supervised being the most common one."
+    },
+    {
+     "id": "ws212/1000007400020",
+     "gold": false,
+     "base = gold": false,
+     "variant = gold": false,
+     "sentence": "⌊∗Russian∗⌋ (⌊>⌊λрусский язык¦ru¦русский язык¦Langλ⌋>⌋ ⌊↓(↓⌋⌊>⌊↓help↓⌋>⌋⌊↓•↓⌋⌊>⌊↓info↓⌋>⌋⌊↓)↓⌋, ⌊>transliteration>⌋: ⌊/⌊λrusskiy yazyk¦ru¦ALA¦russkiy yazyk¦Translλ⌋/⌋, ⌊λ⌊↓Russian pronunciation:↓⌋ ⌊>[ˈruskʲɪj jɪˈzɨk>⌋]¦ˈruskʲɪj jɪˈzɨk¦IPA-ruλ⌋) is the most geographically widespread language of ⌊>Eurasia>⌋, the most widely spoken of the ⌊>Slavic languages>⌋, and the largest ⌊>native language>⌋ in ⌊>Europe>⌋."
+    },
+    {
+     "id": "ws212/1000007400120",
+     "gold": true,
+     "base = gold": true,
+     "variant = gold": false,
+     "sentence": "Russian distinguishes between ⌊>consonant>⌋ ⌊>phoneme>⌋s with ⌊>palatal>⌋ ⌊>secondary articulation>⌋ and those without, the so-called ⌊/soft/⌋ and ⌊/hard/⌋ sounds."
+    },
+    {
+     "id": "ws212/1000007401310",
+     "gold": true,
+     "base = gold": true,
+     "variant = gold": false,
+     "sentence": "A number of rigid ⌊>spelling rule>⌋s introduced between the 1880s and 1910s have been responsible for the latter whilst trying to eliminate the former."
+    },
+    {
+     "id": "ws212/1000007401680",
+     "gold": true,
+     "base = gold": true,
+     "variant = gold": false,
+     "sentence": "He was contradicted by the philologist Grot, who distinctly heard the s lengthened or doubled)."
+    },
+    {
+     "id": "ws212/1000007600100",
+     "gold": true,
+     "base = gold": true,
+     "variant = gold": false,
+     "sentence": "The word ⌊/semantic/⌋ in its modern sense is considered to have first appeared in ⌊>French>⌋ as ⌊/sémantique/⌋ in ⌊>Michel Bréal>⌋'s 1897 book, ⌊/Essai de sémantique'./⌋"
+    },
+    {
+     "id": "ws212/1000007600280",
+     "gold": true,
+     "base = gold": true,
+     "variant = gold": false,
+     "sentence": "⌊=The dynamic turn in semantics¦3=⌋"
+    },
+    {
+     "id": "ws212/1000007600610",
+     "gold": true,
+     "base = gold": true,
+     "variant = gold": false,
+     "sentence": "For instance, the following statements use different syntaxes (languages), but result in the same semantic:"
+    }
+   ]
+  },
+  "c2l": {
+   "summary": {
+    "items compared": 2267,
+    "parsed base": 2187,
+    "parsed variant": 2185,
+    "lost": 6,
+    "lost by memory or time-out": 6,
+    "gained": 4,
+    "first MRS changed": 5,
+    "changed or gained, with gold": 3,
+    "... base first MRS = gold": 2,
+    "... variant first MRS = gold": 0,
+    "new rule in first reading": 9,
+    "memory or time-out failures base": 29,
+    "memory or time-out failures variant": 35,
+    "items with trees in both": 2193,
+    "trees grew": 247,
+    "trees shrank": 34,
+    "growth distribution": {
+     "x1-1.5": 164,
+     "x1.5-2": 44,
+     "x2-5": 29,
+     "x5-10": 6,
+     "x10+": 4
+    },
+    "max ratio": 35.49,
+    "median trees base / variant": [
+     40,
+     43
+    ],
+    "crossed 100 trees": 9,
+    "crossed 1,000 trees": 4,
+    "crossed 1,000,000 trees": 5,
+    "items over 100 trees base / variant": [
+     913,
+     921
+    ],
+    "items over 1,000,000 trees base / variant": [
+     208,
+     212
+    ],
+    "passive edges total base / variant": [
+     5022140,
+     5124078
+    ],
+    "ACE parse time total s base / variant": [
+     1580.1,
+     1163.2
+    ],
+    "per-item time change ms: median, 99th percentile, max": [
+     -11,
+     373,
+     6418
+    ],
+    "memory MB total base / variant": [
+     412828,
+     407273
+    ],
+    "memory MB max base / variant": [
+     5000,
+     5000
+    ]
+   },
+   "top growth": [
+    {
+     "id": "ws212/1000007201000",
+     "trees": [
+      755848,
+      26824693
+     ],
+     "sentence": "How well the model predicts the dependent variable based on the value of the independent variables can be assessed by using the R² statistic."
+    },
+    {
+     "id": "ws212/1000007600310",
+     "trees": [
+      277225544,
+      3678444588
+     ],
+     "sentence": "This traditional view was also unable to address many issues such as ⌊>metaphor>⌋ or associative meanings, and ⌊>semantic change>⌋, where meanings within a linguistic community change over time, and ⌊>qualia>⌋ or subjective experience."
+    },
+    {
+     "id": "ws212/1000007401220",
+     "trees": [
+      2565169,
+      33384777
+     ],
+     "sentence": "Nevertheless, the spread of ⌊>MS-DOS>⌋ and ⌊>Microsoft Windows>⌋ created chaos and ended by establishing different encodings as de-facto standards."
+    },
+    {
+     "id": "ws212/1000007401810",
+     "trees": [
+      37916012,
+      405740146
+     ],
+     "sentence": "It was soon followed by the adoption of ⌊>Christianity>⌋ in 988 and the introduction of the South Slavic ⌊>Old Church Slavonic>⌋ as the liturgical and official language."
+    },
+    {
+     "id": "ws212/1000007400120",
+     "trees": [
+      18240,
+      159584
+     ],
+     "sentence": "Russian distinguishes between ⌊>consonant>⌋ ⌊>phoneme>⌋s with ⌊>palatal>⌋ ⌊>secondary articulation>⌋ and those without, the so-called ⌊/soft/⌋ and ⌊/hard/⌋ sounds."
+    },
+    {
+     "id": "ws212/1000007401260",
+     "trees": [
+      506552080,
+      4328434512
+     ],
+     "sentence": "Certain hopes for a unification of the character encoding for the Russian alphabet are related to the ⌊>Unicode standard>⌋, specifically designed for peaceful coexistence of various languages, including even ⌊>dead language>⌋s."
+    },
+    {
+     "id": "ws212/1000007201320",
+     "trees": [
+      55,
+      348
+     ],
+     "sentence": "However the odds ratio makes the logit model easier to interpret."
+    },
+    {
+     "id": "ws212/1000007201860",
+     "trees": [
+      2842,
+      17410
+     ],
+     "sentence": "In multivariate and adaptive regression splines, ⌊>basis function>⌋s are the tool used for generalizing the search for knots."
+    },
+    {
+     "id": "ws212/1000007400800",
+     "trees": [
+      2702123904,
+      16335286306
+     ],
+     "sentence": "In the ⌊>Autonomous Republic of Crimea>⌋ in Ukraine, Russian is an officially recognized language alongside with ⌊>Crimean Tatar>⌋, but in reality, is the only language used by the government, thus being a ⌊/⌊>de facto>⌋/⌋ official language."
+    },
+    {
+     "id": "ws212/1000007401390",
+     "trees": [
+      1990872,
+      10045446
+     ],
+     "sentence": "(The ⌊/hard/⌋ consonants are often ⌊>velarized>⌋, especially before back vowels, although in some dialects the velarization is limited to hard ⌊λ/l/¦/l/¦IPAλ⌋)."
+    },
+    {
+     "id": "ecpa/2200808",
+     "trees": [
+      23,
+      113
+     ],
+     "sentence": "I saw the balck panasonic cordless phone in your catalog."
+    },
+    {
+     "id": "ws212/1000007400380",
+     "trees": [
+      466,
+      2090
+     ],
+     "sentence": "During the Soviet period, the policy toward the languages of the various other ethnic groups fluctuated in practice."
+    },
+    {
+     "id": "ws212/1000007400880",
+     "trees": [
+      55510,
+      248758
+     ],
+     "sentence": "The ⌊>northern Russian dialects>⌋ and those spoken along the ⌊>Volga River>⌋ typically pronounce unstressed ⌊λ/o/¦/o/¦IPAλ⌋ clearly (the phenomenon called ⌊>okanye>⌋/оканье)."
+    },
+    {
+     "id": "ws212/1000007600500",
+     "trees": [
+      21,
+      90
+     ],
+     "sentence": "Thus meanings are generated on the fly based on finite context."
+    },
+    {
+     "id": "ws212/1000007201270",
+     "trees": [
+      9,
+      36
+     ],
+     "sentence": "The Probit model has been around longer than the logit model."
+    }
+   ],
+   "lost": [
+    {
+     "id": "ws212/1000007201430",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "The ⌊>Box-Jenkins>⌋ methodology (1976) developed by George Box and G.M. Jenkins combines the AR and MA models to produce the ⌊>ARMA>⌋ (autoregressive moving average) model which is the cornerstone of stationary time series analysis."
+    },
+    {
+     "id": "ws212/1000007202580",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "⌊•⌊#Ghent University, Belgium: ⌊> Master of Marketing Analysis>⌋, an 8-month advanced master degree taught in English with strong emphasis on applications of predictive analytics in Analytical CRM.#⌋•⌋"
+    },
+    {
+     "id": "ws212/1000007400420",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "Similarly, in ⌊>Estonia>⌋, the Soviet-era immigrants and their Russian-speaking descendants constitute 25,6% of the country's current population and 58,6% of the native Estonian population is also able to speak Russian."
+    },
+    {
+     "id": "ws212/1000007400920",
+     "error": "ran out of RAM while building forest",
+     "sentence": "Some of these features (e.g. a ⌊>debuccalized>⌋ or ⌊>lenited>⌋ ⌊λ/g/¦/g/¦IPAλ⌋ and palatalized final ⌊λ/tʲ/¦/tʲ/¦IPAλ⌋ in 3rd person forms of verbs) are also present in modern ⌊>Ukrainian>⌋, indicating either a linguistic continuum or strong influence one way or the other."
+    },
+    {
+     "id": "ws212/1000007401940",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "Even modern readers of younger age may only experience slight difficulties understanding some words in Pushkin’s texts, since only few words used by Pushkin became archaic or changed meaning."
+    },
+    {
+     "id": "ws212/1000007600770",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "In ⌊>psychology>⌋, ⌊/⌊>semantic memory>⌋/⌋ is memory for meaning, in other words, the aspect of memory that preserves only the ⌊/gist/⌋, the general significance, of remembered experience, while ⌊>episodic memory>⌋ is memory for the ephemeral details, the individual features, or the unique particulars of experience."
+    }
+   ],
+   "gained": [
+    {
+     "id": "ecpa/2258809",
+     "sentence": "Do you sell batteris or Toshiba satellites?"
+    },
+    {
+     "id": "ecpa/2271008",
+     "sentence": "Is the toshiba satellite laptop still begin sold on your website?"
+    },
+    {
+     "id": "ws212/1000007400710",
+     "sentence": "It is also an official language of ⌊>Belarus>⌋, ⌊>Kazakhstan>⌋, ⌊>Kyrgyzstan>⌋, an unofficial but widely spoken language in ⌊>Ukraine>⌋ and the de facto official language of the ⌊>unrecognized>⌋ of ⌊>Transnistria>⌋, ⌊>South Ossetia>⌋ and ⌊>Abkhazia>⌋."
+    },
+    {
+     "id": "ws212/1000007400950",
+     "sentence": "Also, the second palatalization of ⌊>velar>⌋s did not occur there, so the so-called ⌊∗ě²∗⌋ (from the Proto-Slavonic diphthong *ai) did not cause ⌊λ/k, g, x/¦/k, g, x/¦IPAλ⌋ to shift to ⌊λ/ʦ, ʣ, s/¦/ʦ, ʣ, s/¦IPAλ⌋; therefore where ⌊>Standard Russian>⌋ has ⌊∗ц∗⌋епь (\"chain\"), the form ⌊∗к∗⌋епь ⌊λ[kʲepʲ]¦[kʲepʲ]¦IPAλ⌋ is attested in earlier texts."
+    }
+   ],
+   "changed": [
+    {
+     "id": "ecpa/2234708",
+     "gold": true,
+     "base = gold": false,
+     "variant = gold": false,
+     "sentence": "do you sell the sportstuff h20 playstation?"
+    },
+    {
+     "id": "ws212/1000007202040",
+     "gold": false,
+     "base = gold": false,
+     "variant = gold": false,
+     "sentence": "There are two types of training in neural networks used by different networks, ⌊>supervised>⌋ and ⌊>unsupervised>⌋ training, with supervised being the most common one."
+    },
+    {
+     "id": "ws212/1000007400020",
+     "gold": false,
+     "base = gold": false,
+     "variant = gold": false,
+     "sentence": "⌊∗Russian∗⌋ (⌊>⌊λрусский язык¦ru¦русский язык¦Langλ⌋>⌋ ⌊↓(↓⌋⌊>⌊↓help↓⌋>⌋⌊↓•↓⌋⌊>⌊↓info↓⌋>⌋⌊↓)↓⌋, ⌊>transliteration>⌋: ⌊/⌊λrusskiy yazyk¦ru¦ALA¦russkiy yazyk¦Translλ⌋/⌋, ⌊λ⌊↓Russian pronunciation:↓⌋ ⌊>[ˈruskʲɪj jɪˈzɨk>⌋]¦ˈruskʲɪj jɪˈzɨk¦IPA-ruλ⌋) is the most geographically widespread language of ⌊>Eurasia>⌋, the most widely spoken of the ⌊>Slavic languages>⌋, and the largest ⌊>native language>⌋ in ⌊>Europe>⌋."
+    },
+    {
+     "id": "ws212/1000007401680",
+     "gold": true,
+     "base = gold": true,
+     "variant = gold": false,
+     "sentence": "He was contradicted by the philologist Grot, who distinctly heard the s lengthened or doubled)."
+    },
+    {
+     "id": "ws212/1000007600100",
+     "gold": true,
+     "base = gold": true,
+     "variant = gold": false,
+     "sentence": "The word ⌊/semantic/⌋ in its modern sense is considered to have first appeared in ⌊>French>⌋ as ⌊/sémantique/⌋ in ⌊>Michel Bréal>⌋'s 1897 book, ⌊/Essai de sémantique'./⌋"
+    }
+   ]
+  },
+  "c2m": {
+   "summary": {
+    "items compared": 2267,
+    "parsed base": 2187,
+    "parsed variant": 2189,
+    "lost": 2,
+    "lost by memory or time-out": 2,
+    "gained": 4,
+    "first MRS changed": 3,
+    "changed or gained, with gold": 1,
+    "... base first MRS = gold": 1,
+    "... variant first MRS = gold": 0,
+    "new rule in first reading": 7,
+    "memory or time-out failures base": 29,
+    "memory or time-out failures variant": 31,
+    "items with trees in both": 2195,
+    "trees grew": 205,
+    "trees shrank": 6,
+    "growth distribution": {
+     "x1-1.5": 149,
+     "x1.5-2": 32,
+     "x2-5": 19,
+     "x5-10": 4,
+     "x10+": 1
+    },
+    "max ratio": 13.01,
+    "median trees base / variant": [
+     40,
+     43
+    ],
+    "crossed 100 trees": 6,
+    "crossed 1,000 trees": 3,
+    "crossed 1,000,000 trees": 3,
+    "items over 100 trees base / variant": [
+     913,
+     920
+    ],
+    "items over 1,000,000 trees base / variant": [
+     208,
+     212
+    ],
+    "passive edges total base / variant": [
+     5022140,
+     5145726
+    ],
+    "ACE parse time total s base / variant": [
+     1580.1,
+     1216.9
+    ],
+    "per-item time change ms: median, 99th percentile, max": [
+     -10,
+     136,
+     3974
+    ],
+    "memory MB total base / variant": [
+     412828,
+     424803
+    ],
+    "memory MB max base / variant": [
+     5000,
+     5000
+    ]
+   },
+   "top growth": [
+    {
+     "id": "ws212/1000007401220",
+     "trees": [
+      2565169,
+      33384777
+     ],
+     "sentence": "Nevertheless, the spread of ⌊>MS-DOS>⌋ and ⌊>Microsoft Windows>⌋ created chaos and ended by establishing different encodings as de-facto standards."
+    },
+    {
+     "id": "ws212/1000007401260",
+     "trees": [
+      506552080,
+      4328434512
+     ],
+     "sentence": "Certain hopes for a unification of the character encoding for the Russian alphabet are related to the ⌊>Unicode standard>⌋, specifically designed for peaceful coexistence of various languages, including even ⌊>dead language>⌋s."
+    },
+    {
+     "id": "ws212/1000007201860",
+     "trees": [
+      2842,
+      17410
+     ],
+     "sentence": "In multivariate and adaptive regression splines, ⌊>basis function>⌋s are the tool used for generalizing the search for knots."
+    },
+    {
+     "id": "ws212/1000007400800",
+     "trees": [
+      2702123904,
+      16335286306
+     ],
+     "sentence": "In the ⌊>Autonomous Republic of Crimea>⌋ in Ukraine, Russian is an officially recognized language alongside with ⌊>Crimean Tatar>⌋, but in reality, is the only language used by the government, thus being a ⌊/⌊>de facto>⌋/⌋ official language."
+    },
+    {
+     "id": "ws212/1000007400120",
+     "trees": [
+      18240,
+      102680
+     ],
+     "sentence": "Russian distinguishes between ⌊>consonant>⌋ ⌊>phoneme>⌋s with ⌊>palatal>⌋ ⌊>secondary articulation>⌋ and those without, the so-called ⌊/soft/⌋ and ⌊/hard/⌋ sounds."
+    },
+    {
+     "id": "ws212/1000007201000",
+     "trees": [
+      755848,
+      3719796
+     ],
+     "sentence": "How well the model predicts the dependent variable based on the value of the independent variables can be assessed by using the R² statistic."
+    },
+    {
+     "id": "ws212/1000007400380",
+     "trees": [
+      466,
+      2090
+     ],
+     "sentence": "During the Soviet period, the policy toward the languages of the various other ethnic groups fluctuated in practice."
+    },
+    {
+     "id": "ws212/1000007600500",
+     "trees": [
+      21,
+      90
+     ],
+     "sentence": "Thus meanings are generated on the fly based on finite context."
+    },
+    {
+     "id": "ws212/1000007401040",
+     "trees": [
+      726692,
+      2566698
+     ],
+     "sentence": "⌊#⌊>Nadsat>⌋, the fictional language spoken in '⌊>A Clockwork Orange>⌋' uses a lot of Russian words and Russian slang.#⌋"
+    },
+    {
+     "id": "ws212/1000007401480",
+     "trees": [
+      408,
+      1412
+     ],
+     "sentence": "Russian is notable for its distinction based on ⌊>palatalization>⌋ of most of the consonants."
+    },
+    {
+     "id": "ecpa/2200808",
+     "trees": [
+      23,
+      75
+     ],
+     "sentence": "I saw the balck panasonic cordless phone in your catalog."
+    },
+    {
+     "id": "ws212/1000007400630",
+     "trees": [
+      1377133510,
+      4229050270
+     ],
+     "sentence": "According to the ⌊>United States 2000 Census>⌋, Russian is the primary language spoken in the homes of over 700,000 individuals living in the United States."
+    },
+    {
+     "id": "ecpa/2266008",
+     "trees": [
+      68,
+      207
+     ],
+     "sentence": "Is the new palm pilot available yet?"
+    },
+    {
+     "id": "ecpa/2217909",
+     "trees": [
+      3,
+      9
+     ],
+     "sentence": "I'm afraid you will only sell the newer versions."
+    },
+    {
+     "id": "ws212/1000007201040",
+     "trees": [
+      52,
+      156
+     ],
+     "sentence": "Often the response variable may not be continuous but rather discrete."
+    }
+   ],
+   "lost": [
+    {
+     "id": "ws212/1000007202580",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "⌊•⌊#Ghent University, Belgium: ⌊> Master of Marketing Analysis>⌋, an 8-month advanced master degree taught in English with strong emphasis on applications of predictive analytics in Analytical CRM.#⌋•⌋"
+    },
+    {
+     "id": "ws212/1000007401940",
+     "error": "ran out of RAM while unpacking",
+     "sentence": "Even modern readers of younger age may only experience slight difficulties understanding some words in Pushkin’s texts, since only few words used by Pushkin became archaic or changed meaning."
+    }
+   ],
+   "gained": [
+    {
+     "id": "ecpa/2258809",
+     "sentence": "Do you sell batteris or Toshiba satellites?"
+    },
+    {
+     "id": "ecpa/2271008",
+     "sentence": "Is the toshiba satellite laptop still begin sold on your website?"
+    },
+    {
+     "id": "ws212/1000007400710",
+     "sentence": "It is also an official language of ⌊>Belarus>⌋, ⌊>Kazakhstan>⌋, ⌊>Kyrgyzstan>⌋, an unofficial but widely spoken language in ⌊>Ukraine>⌋ and the de facto official language of the ⌊>unrecognized>⌋ of ⌊>Transnistria>⌋, ⌊>South Ossetia>⌋ and ⌊>Abkhazia>⌋."
+    },
+    {
+     "id": "ws212/1000007400950",
+     "sentence": "Also, the second palatalization of ⌊>velar>⌋s did not occur there, so the so-called ⌊∗ě²∗⌋ (from the Proto-Slavonic diphthong *ai) did not cause ⌊λ/k, g, x/¦/k, g, x/¦IPAλ⌋ to shift to ⌊λ/ʦ, ʣ, s/¦/ʦ, ʣ, s/¦IPAλ⌋; therefore where ⌊>Standard Russian>⌋ has ⌊∗ц∗⌋епь (\"chain\"), the form ⌊∗к∗⌋епь ⌊λ[kʲepʲ]¦[kʲepʲ]¦IPAλ⌋ is attested in earlier texts."
+    }
+   ],
+   "changed": [
+    {
+     "id": "ws212/1000007202040",
+     "gold": false,
+     "base = gold": false,
+     "variant = gold": false,
+     "sentence": "There are two types of training in neural networks used by different networks, ⌊>supervised>⌋ and ⌊>unsupervised>⌋ training, with supervised being the most common one."
+    },
+    {
+     "id": "ws212/1000007400020",
+     "gold": false,
+     "base = gold": false,
+     "variant = gold": false,
+     "sentence": "⌊∗Russian∗⌋ (⌊>⌊λрусский язык¦ru¦русский язык¦Langλ⌋>⌋ ⌊↓(↓⌋⌊>⌊↓help↓⌋>⌋⌊↓•↓⌋⌊>⌊↓info↓⌋>⌋⌊↓)↓⌋, ⌊>transliteration>⌋: ⌊/⌊λrusskiy yazyk¦ru¦ALA¦russkiy yazyk¦Translλ⌋/⌋, ⌊λ⌊↓Russian pronunciation:↓⌋ ⌊>[ˈruskʲɪj jɪˈzɨk>⌋]¦ˈruskʲɪj jɪˈzɨk¦IPA-ruλ⌋) is the most geographically widespread language of ⌊>Eurasia>⌋, the most widely spoken of the ⌊>Slavic languages>⌋, and the largest ⌊>native language>⌋ in ⌊>Europe>⌋."
+    },
+    {
+     "id": "ws212/1000007600100",
+     "gold": true,
+     "base = gold": true,
+     "variant = gold": false,
+     "sentence": "The word ⌊/semantic/⌋ in its modern sense is considered to have first appeared in ⌊>French>⌋ as ⌊/sémantique/⌋ in ⌊>Michel Bréal>⌋'s 1897 book, ⌊/Essai de sémantique'./⌋"
+    }
+   ]
+  }
+ }
+}

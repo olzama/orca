@@ -5,10 +5,13 @@ Variants (TDL in data/erg-proposals/the-adjective/):
   a   status quo (data/ace/erg-2025.dat)
   c1  partitive family widened to positive adjectives (c1.tdl, c1-rules.tdl)
   c2  Arnold & Spencer style rules from predicative phrases (c2.tdl, c2-rules.tdl)
-Both c1 and c2 also load flags.tdl and flag the adjective entries that have
+  c2m c2 with each adjective's (and passive participle's) readings marked in the lexicon from the
+      usage survey (marks.tdl; values in readings.json, written by the `readings` command)
+All new variants also load flags.tdl and flag the adjective entries that have
 a listed n_-_c-pl-def_le / n_-_m-def_le entry.
 
 Commands:
+  readings                    per-lemma readings from the usage survey -> readings.json
   build VARIANT --dir DIR     copy data/erg/2025 to DIR/VARIANT (no treebanks), add the
                               variant's files, flag the lexicon, compile DIR/VARIANT.dat
   suite DAT --out JSON        parse the suite (all readings up to --n), find the intended
@@ -34,6 +37,13 @@ PROP = os.path.join(ORCA, 'data/erg-proposals/the-adjective')
 SUITE = os.path.join(ORCA, 'data/erg-proposals/the-adjective-suite.txt')
 T3 = os.path.join(ORCA, 'analysis/unify-failures/o118-test/t3-set.tsv')
 LISTED = ('n_-_c-pl-def_le', 'n_-_m-def_le')
+USAGE = os.path.join(ORCA, 'analysis/unify-failures/the-adjective/the-adjective-usage.csv')
+READINGS = os.path.join(PROP, 'readings.json')
+READINGS_LOOSE = os.path.join(PROP, 'readings-loose.json')
+VARIANT_FILES = {'c1': ('flags.tdl', 'c1.tdl', 'c1-rules.tdl'),
+                 'c2': ('flags.tdl', 'c2.tdl', 'c2-rules.tdl'),
+                 'c2m': ('flags.tdl', 'c2.tdl', 'marks.tdl', 'marks-generic.tdl', 'c2-rules.tdl'),
+                 'c2l': ('flags.tdl', 'c2.tdl', 'marks.tdl', 'c2-rules.tdl')}
 
 # rule names of the construction per variant (listed entries count too)
 ERG_PARTITIVE = {'aj_prt-det-nc_c', 'aj_prt-det-ncp_c'}   # the ERG's own comparative/superlative rules
@@ -42,6 +52,7 @@ CONSTRUCTION_RULES = {
     'c1': ERG_PARTITIVE | {'aj_prt-det-pos_c'},
     'c2': ERG_PARTITIVE | {'n_aj-hum_c', 'n_aj-abs_c', 'n_pas-hum_c', 'n_pas-abs_c'},
 }
+CONSTRUCTION_RULES['c2m'] = CONSTRUCTION_RULES['c2l'] = CONSTRUCTION_RULES['c2']
 NEW_RULES = {'aj_prt-det-pos_c', 'n_aj-hum_c', 'n_aj-abs_c', 'n_pas-hum_c', 'n_pas-abs_c'}
 
 
@@ -54,7 +65,119 @@ def entries(text):
         yield m.group(1), m.group(2), orth, m.start(), m.end()
 
 
-def flag_lexicon(src):
+def lemma_readings(row, loose=False):
+    """Readings ('H' human plural, 'A' abstract singular) a word allows, from its usage-survey row, and why.
+
+    The survey's classes (pooled human corpora, 168 million words; thresholds in its README: at least 5
+    agreement tokens after plain 'the', and at least 25% of the agreement evidence) decide H, A and HA.
+    Class N (a nominal use is attested, but its number is not) gives a reading only when the weaker evidence
+    of the same row points one way: at least 3 tokens of plural agreement, 'the X who' or 'among the X' and
+    no singular agreement (H), or at least 3 of singular agreement and none of the others (A); otherwise
+    nothing, since there is no evidence for either reading.  A noun homograph's singular agreement can be
+    the noun (|the complex is|), so it keeps only H.  Function-like words (|the former|, |the other|:
+    anaphoric), colors (the ERG's hdn_color_c makes the color nouns) and capitalized nationality words allow
+    nothing.  Classes none and rare allow nothing.  The eye check (readings-eyecheck.tsv) then removes
+    readings whose corpus examples are ellipsis, nouns or noise."""
+    flags = set(row['flags'].split())
+    cls = row['class']
+    bad = flags & {'function-like', 'color', 'capitalized'}
+    if bad:
+        return set(), 'flagged ' + '/'.join(sorted(bad))
+    if cls in ('H', 'A', 'HA'):
+        r, why = set(cls), f'class {cls}'
+    elif cls == 'N':
+        h, a = int(row['Hc']) + int(row['the_who']) + int(row['among']), int(row['Ac'])
+        r = {'H'} if h >= 3 and a == 0 else {'A'} if a >= 3 and h == 0 else ({'H', 'A'} if loose else set())
+        why = f'class N, plural/who/among {h} vs singular {a}'
+    else:
+        return set(), f'class {cls}'
+    if loose and 'noun-homograph' in flags and cls == 'N' and r == {'H', 'A'}:
+        return set(), why + ', noun homograph: tie'
+    if 'noun-homograph' in flags and 'A' in r:
+        r = r - {'A'}
+        why += ', noun homograph: A dropped'
+    return r, why
+
+
+EYECHECK = os.path.join(PROP, 'readings-eyecheck.tsv')
+
+
+def readings(a):
+    """readings.json: per adjective lemma and per participle form, the readings and the basis."""
+    import csv
+    import collections
+    removed = {}
+    for line in open(EYECHECK, encoding='utf-8'):
+        if line.strip() and not line.startswith('#'):
+            lemma, rd, why = line.rstrip('\n').split('\t')
+            removed[lemma] = (set(rd), why)
+    out = {}
+    for row in csv.DictReader(open(a.usage, encoding='utf-8')):
+        r, why = lemma_readings(row, a.loose)
+        if not a.loose and row['lemma'] in removed and r & removed[row['lemma']][0]:
+            rd, w = removed[row['lemma']]
+            why += f'; eye check removed {"".join(x for x in "HA" if x in r & rd)}: {w}'
+            r = r - rd
+        out[row['lemma']] = {'readings': ''.join(x for x in 'HA' if x in r), 'source': row['source'],
+                             'verb': row.get('verb') or '', 'class': row['class'], 'why': why,
+                             'tok': int(row['tok'])}
+    json.dump(out, open(a.out or (READINGS_LOOSE if a.loose else READINGS), 'w'), indent=0, ensure_ascii=False, sort_keys=True)
+    print(len(out), 'lemmas')
+    for k, n in sorted(collections.Counter((v['source'], v['readings'] or '-') for v in out.values()).items()):
+        print(' ', k, n)
+
+
+def participle_forms(src):
+    """verb stem -> its past participle forms (irregs.tab, else the regular forms)."""
+    sys.path.insert(0, HERE)
+    from the_adjective_usage import reg_forms
+    irr = {}
+    for f in ('irregs.tab', 'irregs-orca.tab'):
+        path = os.path.join(src, f)
+        if not os.path.exists(path):
+            continue
+        for line in open(path, encoding='utf-8'):
+            p = line.split()
+            if len(p) == 3 and not p[0].startswith(';') and p[1].startswith(('V_PSP', 'V_PAS')):
+                irr.setdefault(p[2].lower(), set()).add(p[0].lower())
+    return lambda stem: irr.get(stem) or reg_forms(stem)[1]
+
+
+def entry_marks(src, texts, table):
+    """entry name -> (--NJH, --NJA) for every adjective and verb entry."""
+    psp = participle_forms(src)
+    marks = {}
+    for t in texts.values():
+        for name, typ, orth, s, e in entries(t):
+            if not all(re.fullmatch(r"[\w'.-]+", o) for o in orth):
+                continue   # symbols such as <= >= (the entry regex does not parse them reliably; nothing to mark)
+            if typ.startswith('aj_'):
+                row = table.get(orth[0]) if len(orth) == 1 else None
+                if row is None and len(orth) == 1:
+                    # listed comparatives and superlatives (poorer, poorest): the survey counts them
+                    # under the positive lemma
+                    w = orth[0]
+                    for suf in ('er', 'est'):
+                        if w.endswith(suf):
+                            b = w[:-len(suf)]
+                            for cand in (b, b + 'e', b[:-1] + 'y' if b.endswith('i') else None,
+                                         b[:-1] if len(b) > 2 and b[-1] == b[-2] else None):
+                                if cand and cand in table and table[cand]['source'] == 'adj':
+                                    row = table[cand]
+                                    break
+            elif typ.startswith('v_'):
+                row = None
+                if len(orth) == 1:
+                    cands = [table[f] for f in psp(orth[0].lower()) if f in table]
+                    row = max(cands, key=lambda r: r['tok']) if cands else None
+            else:
+                continue
+            r = row['readings'] if row else ''
+            marks[name] = ('+' if 'H' in r else '-', '+' if 'A' in r else '-')
+    return marks
+
+
+def flag_lexicon(src, mark=None):
     lexfiles = [os.path.join(src, f) for f in ('lexicon.tdl', 'lexicon-orca.tdl')]
     texts = {f: open(f, encoding='utf-8').read() for f in lexfiles}
     listed = {}
@@ -62,26 +185,38 @@ def flag_lexicon(src):
         for name, typ, orth, s, e in entries(t):
             if typ in LISTED:
                 listed.setdefault(orth, set()).add(typ)
+    marks = entry_marks(src, texts, json.load(open(mark))) if mark else {}
     flagged = []
     for f, t in texts.items():
         out, last = [], 0
         for name, typ, orth, s, e in entries(t):
+            feats = []
             if typ.startswith('aj_') and orth in listed:
-                feats = []
                 if 'n_-_c-pl-def_le' in listed[orth]:
                     feats.append('--NOMJ-H hasmod')
                 if 'n_-_m-def_le' in listed[orth]:
                     feats.append('--NOMJ-A hasmod')
-                block = t[s:e]
-                assert block.rstrip().endswith('.'), name
-                block = (block.rstrip()[:-1] + ' &\n [ SYNSEM [ LOCAL.CAT.HEAD [ ' + ', '.join(feats) +
-                         ' ],\n            MODIFD notmod ] ].   ; O118 flag')
-                out.append(t[last:s])
-                out.append(block)
-                last = e
-                flagged.append((name, ' '.join(orth), feats))
+                flagged.append((name, ' '.join(orth), list(feats)))
+            flag = bool(feats)
+            if name in marks:
+                feats += [f'--NJH {marks[name][0]}', f'--NJA {marks[name][1]}']
+            if not feats:
+                continue
+            block = t[s:e]
+            m = re.search(r'\.[ \t]*(;[^\n]*)?$', block)
+            assert m, name
+            comment = m.group(1) or ''
+            block = (block[:m.start()].rstrip() + ' &\n [ SYNSEM [ LOCAL.CAT.HEAD [ ' + ', '.join(feats) + ' ]' +
+                     (',\n            MODIFD notmod' if flag else '') + ' ] ].   ; O118' +
+                     (' ' + comment if comment else ''))
+            out.append(t[last:s])
+            out.append(block)
+            last = e
         out.append(t[last:])
         open(f, 'w', encoding='utf-8').write(''.join(out))
+    if mark:
+        import collections
+        print('marked entries (NJH, NJA):', dict(collections.Counter(marks.values())))
     return listed, flagged
 
 
@@ -93,18 +228,18 @@ def build(a):
                         ERG + '/', src + '/'], check=True)
     eng = os.path.join(src, 'english.tdl')
     text = open(eng, encoding='utf-8').read()
-    if v != 'a':
-        for f in ('flags.tdl', f'{v}.tdl', f'{v}-rules.tdl'):
-            subprocess.run(['cp', os.path.join(PROP, f), os.path.join(src, f'the-adjective-{f}')], check=True)
+    files = VARIANT_FILES.get(v, ())
+    for f in files:
+        subprocess.run(['cp', os.path.join(PROP, f), os.path.join(src, f'the-adjective-{f}')], check=True)
     if v != 'a' and 'O118' not in text:
         anchor = ':include "letypes-orca".      ; local types for Orca, see README-orca.md'
         assert anchor in text
-        text = text.replace(anchor, anchor + f'\n:include "the-adjective-flags".      ; O118\n'
-                            f':include "the-adjective-{v}".      ; O118', 1)
-        text = text.replace(':include "constructions".',
-                            f':include "constructions".\n:include "the-adjective-{v}-rules".      ; O118', 1)
+        types = ''.join(f'\n:include "the-adjective-{f[:-4]}".      ; O118' for f in files if 'rules' not in f)
+        rules = ''.join(f'\n:include "the-adjective-{f[:-4]}".      ; O118' for f in files if 'rules' in f)
+        text = text.replace(anchor, anchor + types, 1)
+        text = text.replace(':include "constructions".', ':include "constructions".' + rules, 1)
         open(eng, 'w', encoding='utf-8').write(text)
-        listed, flagged = flag_lexicon(src)
+        listed, flagged = flag_lexicon(src, mark={'c2m': READINGS, 'c2l': READINGS_LOOSE}.get(v))
         json.dump({'listed orths': len(listed), 'flagged adjective entries': flagged},
                   open(os.path.join(a.dir, f'{v}-flags.json'), 'w'), indent=1)
         print(len(listed), 'listed orths;', len(flagged), 'adjective entries flagged')
@@ -264,7 +399,7 @@ def suite_correct(it):
 
 
 def summarize(a):
-    res = {'variants': ['a', 'c1', 'c2'], 'suite': {}, 'suite items': [], 't3': {}, 't3 items': [], 'regression': {}}
+    res = {'variants': a.variants, 'suite': {}, 'suite items': [], 't3': {}, 't3 items': [], 'regression': {}}
     suites = {v: json.load(open(os.path.join(a.results, f'suite-{v}.json'))) for v in res['variants']}
     groups = []
     for it in suites['a']:
@@ -334,22 +469,27 @@ def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest='cmd', required=True)
     b = sp.add_parser('build')
-    b.add_argument('variant', choices=('a', 'c1', 'c2'))
+    b.add_argument('variant', choices=('a', 'c1', 'c2', 'c2m', 'c2l'))
     b.add_argument('--dir', default='/mnt/kesha/grammars/o118-the-adjective')
     for name in ('suite', 't3'):
         p = sp.add_parser(name)
-        p.add_argument('variant', choices=('a', 'c1', 'c2'))
+        p.add_argument('variant', choices=('a', 'c1', 'c2', 'c2m', 'c2l'))
         p.add_argument('dat')
         p.add_argument('--src', required=True, help='grammar source directory (for lexical types)')
         p.add_argument('--out', required=True)
         p.add_argument('--n', type=int, default=500)
         p.add_argument('--suite', default=SUITE)
+    r = sp.add_parser('readings')
+    r.add_argument('--usage', default=USAGE)
+    r.add_argument('--out')
+    r.add_argument('--loose', action='store_true', help='c2l: class N without directed evidence allows both readings; no eye check')
     s = sp.add_parser('summarize')
     s.add_argument('--results', default='/mnt/kesha/grammars/o118-the-adjective/results')
+    s.add_argument('--variants', nargs='+', default=['a', 'c1', 'c2'])
     s.add_argument('--regression', nargs='*', help='report JSON files of test_erg_proposals.py')
     s.add_argument('--out', default=os.path.join(PROP, 'results.json'))
     a = ap.parse_args()
-    {'build': build, 'suite': suite, 't3': t3, 'summarize': summarize}[a.cmd](a)
+    {'build': build, 'suite': suite, 't3': t3, 'summarize': summarize, 'readings': readings}[a.cmd](a)
 
 
 if __name__ == '__main__':

@@ -1,0 +1,24 @@
+;;; -*- Mode: tdl; Coding: utf-8; -*-
+;;;
+;;; O118 variant c2m only (Orca, not ERG): the generic entries for unknown
+;;; words get no "the + adjective" reading.  Loaded after marks.tdl.
+;;;
+;;; What: the generic adjective entries (gle.tdl: generic_adj and its
+;;; comparative and superlative) and the generic passive and past-participle
+;;; verb entries get --NJH - and --NJA -.
+;;;
+;;; Why: a word the lexicon does not know has no usage evidence the grammar
+;;; can see, so by the rule "no evidence, no reading" it cannot head the
+;;; nominal.  Left open (as in c2 and c2l), the generic entries made unknown
+;;; technical words into nominals on Redwoods (|the logit model| got human
+;;; and abstract |the logit| readings, 55 trees became 348).  The cost is
+;;; that productive unknown words (|the impoverished|, |the unfamiliar|) need
+;;; a lexical entry to get the reading.
+;;;
+;;; Source: Orca roadmap O118; data/erg-proposals/the-adjective/README.md.
+
+aj_-_i-unk_le :+ [ SYNSEM.LOCAL.CAT.HEAD [ --NJH -, --NJA - ] ].
+aj_-_i-cmp-unk_le :+ [ SYNSEM.LOCAL.CAT.HEAD [ --NJH -, --NJA - ] ].
+aj_-_i-sup-unk_le :+ [ SYNSEM.LOCAL.CAT.HEAD [ --NJH -, --NJA - ] ].
+v_-_pas-unk_le :+ [ SYNSEM.LOCAL.CAT.HEAD [ --NJH -, --NJA - ] ].
+v_np*_psp-unk_le :+ [ SYNSEM.LOCAL.CAT.HEAD [ --NJH -, --NJA - ] ].

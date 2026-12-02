@@ -1,0 +1,52 @@
+;;; -*- Mode: tdl; Coding: utf-8; -*-
+;;;
+;;; O118 variant c2m (Orca, not ERG): c2 with each adjective's readings
+;;; marked in the lexicon.  Loaded in the :type block of english.tdl after
+;;; c2.tdl (the-adjective-c2.tdl); the rule instances are c2's.
+;;;
+;;; What: two head features on adjectives and verbs,
+;;;   --NJH  + if the word heads a human plural nominal (|the poor are|)
+;;;   --NJA  + if the word heads an abstract singular nominal (|the unknown is|)
+;;; and each of c2's four rules requires its own feature to be + on the
+;;; daughter's head.  scripts/the_adjective_variants.py (build c2m) writes
+;;; the values onto every adjective and verb entry of the copy's lexicon
+;;; (+ or -), from the usage survey
+;;; (analysis/unify-failures/the-adjective/the-adjective-usage.csv) by the
+;;; procedure documented in data/erg-proposals/the-adjective/README.md
+;;; ("Marking readings from usage"); the per-lemma result is readings.json.
+;;; For verbs the value is that of the verb's past participle, and it reaches
+;;; the passive VP through the passive lexical rule (addendum below).
+;;;
+;;; Why: in c2 every predicative adjective phrase and passive VP could feed
+;;; both the human and the abstract rule, so the choice between them was
+;;; left to a ranking model with no features for the new rules, and
+;;; adjectives that never head such nominals (|*the wide arose|, |*the
+;;; alleged|) fed them as well.  Marking the readings in the lexicon makes
+;;; the choice lexical, as the literature describes it (Quirk et al. 1985;
+;;; Günther 2018: which adjectives allow which reading is a lexical fact).
+;;;
+;;; Limits: words without a lexicon entry (unknown words, parsed with the
+;;; generic entries) and adjectives built by lexical rules that make a new
+;;; HEAD without copying these features leave both features open, so for
+;;; them c2m behaves like c2.
+;;;
+;;; Source: Orca roadmap O118; theory-log/0017-adjectives-heading-noun-phrases.md
+
+v_or_a :+ [ --NJH bool,
+            --NJA bool ].
+
+;; j_att_dlr builds a new HEAD: copy the marks (as flags.tdl does for its flags).
+attr_adj_lexrule :+
+  [ SYNSEM.LOCAL.CAT.HEAD [ --NJH #h, --NJA #a ],
+    DTR.SYNSEM.LOCAL.CAT.HEAD [ --NJH #h, --NJA #a ] ].
+
+;; The passive lexical rules build a new HEAD as well.
+basic_passive_verb_lexrule :+
+  [ SYNSEM.LOCAL.CAT.HEAD [ --NJH #h, --NJA #a ],
+    DTR.SYNSEM.LOCAL.CAT.HEAD [ --NJH #h, --NJA #a ] ].
+
+the_adj_nominal_hum_phrase :+
+  [ ARGS < [ SYNSEM.LOCAL.CAT.HEAD.--NJH + ] > ].
+
+the_adj_nominal_abs_phrase :+
+  [ ARGS < [ SYNSEM.LOCAL.CAT.HEAD.--NJA + ] > ].
