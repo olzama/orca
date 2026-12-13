@@ -1,0 +1,4198 @@
+{
+ "items": 2267,
+ "first: parsed base / new": [
+  2163,
+  2189
+ ],
+ "first: lost": 4,
+ "first: gained": 30,
+ "first: MRS changed": 555,
+ "first: changed items with gold, base = gold, new = gold": [
+  500,
+  254,
+  322
+ ],
+ "first: changed items": [
+  {
+   "id": "ecpa/2200509",
+   "sentence": "Are they available annd what price range do they fall in?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2200708",
+   "sentence": "My husband's birthdya is next week.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2200710",
+   "sentence": "please send information on briefcases that you have",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2201008",
+   "sentence": "I wouls like to buy a blouse and a matching skirt.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2201308",
+   "sentence": "Is there a wide screen TV in yoiur storte taht I can order.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2202108",
+   "sentence": "Last year I bought a samsonite suitcase from you, but could not find the same sixe this year.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2202210",
+   "sentence": "is it still available?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2202508",
+   "sentence": "a digital camera that work without flash",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2202908",
+   "sentence": "Yoiur customer service told you had camcorders, but I don't see them in your catalog.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2202909",
+   "sentence": "Could you confirm taht they are available.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2204508",
+   "sentence": "Please tell me about the palmtops that you sell.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2204609",
+   "sentence": "When will you have a similar collection tthis year?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2204709",
+   "sentence": "What options do i have if I decided to buy from you?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2204810",
+   "sentence": "Please advise.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2204908",
+   "sentence": "Which laptops are on sale these days?.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2205008",
+   "sentence": "My company is expanding and will need to buy lots of electronic equipment.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2205108",
+   "sentence": "If you have a digital camera for less than a hundred dollars, let me know.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2205908",
+   "sentence": "What is the top of line digital camera that you sell?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2206008",
+   "sentence": "I have had good experience with Sony TVs.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2206208",
+   "sentence": "Can you send me information on and a price list of all the camcorders that you have.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2206309",
+   "sentence": "can we have it in white instead of brown.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2206408",
+   "sentence": "My wife likes the red V neck blouse inm your catalog.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2206508",
+   "sentence": "Can I see configuration and price list of desktop computers you carry?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2206609",
+   "sentence": "Do you have it and how much does it cost?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2206709",
+   "sentence": "if you have it, how much does it cost?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2206808",
+   "sentence": "I want to know if the 2002 camcorders models are now availble or not.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2206809",
+   "sentence": "If they are not available now, when will they be?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2206908",
+   "sentence": "Desktop computer either Dell or Compaq with 128 MG RAM, 8 gg hardddisk and 17\" moniter.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2207708",
+   "sentence": "Y'all,",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2208108",
+   "sentence": "I am trying to buy a calculator for my niece to use at school.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2208311",
+   "sentence": "NOT MORE!!!",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2208312",
+   "sentence": "Do you think you have what I need?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2208610",
+   "sentence": "It's unbelievable.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2208611",
+   "sentence": "Please let me know if you do sell palmtops, and if so WHERE CAN I FIND THEM?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2209009",
+   "sentence": "It was red and came with a coupon to buy another one for half the price.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2209208",
+   "sentence": "HELP!!!!",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2209409",
+   "sentence": "Please reply soon.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2209808",
+   "sentence": "Could you please connect me to the right person who is in charge of answering customers' questions about the availability of product #761094.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2209908",
+   "sentence": "Quick question:",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2210110",
+   "sentence": "How long do I need to receive the article from you?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2210209",
+   "sentence": "Please give me the information about it.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2210309",
+   "sentence": "Please send me a confirmation of my order.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2210508",
+   "sentence": "Please let me know if you have the following items in stock for the quantities.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2210509",
+   "sentence": "Product Number:390502,104856,200513",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2210708",
+   "sentence": "I live in Japan and would like to place an order.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2210709",
+   "sentence": "Please send me a quote for what it will cost to send the following item by DHL to Japan.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2210710",
+   "sentence": "Product No.:305914",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2210711",
+   "sentence": "Quantitiy:1",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2210810",
+   "sentence": "if so, how do you ship the products?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2210909",
+   "sentence": "Product Name:SONY CLIE",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2210910",
+   "sentence": "Product No.:398581",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2210911",
+   "sentence": "Quantity:1",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2211008",
+   "sentence": "I live in Japan and would like to order some items on your web-site.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2211108",
+   "sentence": "Please send me a price quote on product no. 306591 including shipment to Japan.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2211310",
+   "sentence": "Please send me a price quote including shipment.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2211408",
+   "sentence": "Dear Customer Service:",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2211508",
+   "sentence": "I live in Japan and would like to place an order.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2211509",
+   "sentence": "Please tell me what the Shipping and Handling fees will be for send 305913 to Japan.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2211609",
+   "sentence": "When you have it, please let me know the cost of it.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2211708",
+   "sentence": "I would like to order IBM laptop computer I have seen on your web site.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2211809",
+   "sentence": "Please send me the quote for what it will cost to send it by DHL.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2211910",
+   "sentence": "When you can ship it to Japan, please send me quote for what it wiil cost to send 305681 to Japan.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2212009",
+   "sentence": "When it is possible, how do you ship it to Japan?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2212208",
+   "sentence": "I live in Japan.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2212308",
+   "sentence": "Dear Customer Service:",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2212311",
+   "sentence": "Please send me the price quote on product number 105924 including shipping to Japan.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2212408",
+   "sentence": "Dear Customer Service:",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2212410",
+   "sentence": "If it is possible to send it to Japan, I would like to know a price quote for what it will cost to send 390613 to Japan.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2213709",
+   "sentence": "Can I buy thins from you?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2214008",
+   "sentence": "Do you offer IBM Thinkpad.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2214208",
+   "sentence": "Are you an IBM Thinkpad vendor?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2215308",
+   "sentence": "I need a new laptop to replace a broken IBM Thinkpad.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2216408",
+   "sentence": "im real desperate 4 canon c-123 digital camera.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2216508",
+   "sentence": "Please can you let me know whether I can order the new version IBM Thinkpad from ECommerce.com yet?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2216608",
+   "sentence": "Inform me please whether you will still let me purchase the IBM Thinkpad at the same price next week.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2216708",
+   "sentence": "Help!",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2217108",
+   "sentence": "I want a the IBM Thinkpad at the SALE price, as advertized.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2217110",
+   "sentence": "Is the offer still available?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2217308",
+   "sentence": "When will you be stocking the new IBM Thinkpad.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2217608",
+   "sentence": "require IBM Thinkpad before xmas",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2218808",
+   "sentence": "When will you stock a 1.5Gig computer?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2219209",
+   "sentence": "Sadly, it is now out of date and I need to upgrade.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2219409",
+   "sentence": "This got bust, so I got a Panasonic model instead, but it was no good.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2219508",
+   "sentence": "I'm considering both the Casio E-12 and Panasonic F-3 calculators.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2219608",
+   "sentence": "I need a Casio calculator with graphics.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2220509",
+   "sentence": "I'm specifically interested in models 123654 and 654123.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2221608",
+   "sentence": "Looking for: 1 Ericson cell phone, model 111333, 2 Toshiba laptops, model 333111 with dvd drives, 1 TI Scientific calculator, the latest model",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2222109",
+   "sentence": "Please send me info and prices on your products.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2222209",
+   "sentence": "Please send me product descriptions.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2222608",
+   "sentence": "What brand/model computers do you have in stock for immediate shipment?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2223908",
+   "sentence": "What components, cards & devices etc., do you sell for the Toshiba laptops?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2224508",
+   "sentence": "I'm looking for an accounting calculator with paper output.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2224708",
+   "sentence": "I'm looking for a Toshiba 12345 laptop with DVD drive, 17\" monitor, and 20 gig or bigger disk drive.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2224908",
+   "sentence": "I found the Nikon 123456 digital camera with zoom on your website, but it says 1 - 3 weeks to ship.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2224910",
+   "sentence": "Maybe you can't tell me, but where do you order them from?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2225108",
+   "sentence": "Please email me when you have more Olympus cameras, model 123456, in stock.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2225410",
+   "sentence": "Please let me know.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2226308",
+   "sentence": "please inform as to availability and shipping of Nikon digital cameras",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2226408",
+   "sentence": "when would you send a Toshiba 123456 laptop if I ordered one today?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2226508",
+   "sentence": "I'm interested in Toshiba laptops, but need 4 (model # 123456) by friday ...",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2226608",
+   "sentence": "Would you be able to fedex an order of 10 Olympus digital cameras, model# 123456, by tomorrow.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2226908",
+   "sentence": "I need an Olympus camera (digital, with zoom, model 123456).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2227008",
+   "sentence": "Please send me the list of digital cameras you have in stock.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2227208",
+   "sentence": "If you have an Olympus 123456 with zoom in stock, please call me at 555-5555.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2227509",
+   "sentence": "Could you tell me whether or not you carry it.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2228008",
+   "sentence": "Can you check for me whether you carry Nokia cell phones and what ones you currently have in stock.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2228109",
+   "sentence": "I have a couple of models in mind but can't seem to find them on your website.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2228508",
+   "sentence": "Could you tell me whether you carry Toshiba laptop #123456 or if not that model one close to it.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2228809",
+   "sentence": "Thanks for your time.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2229110",
+   "sentence": "Do you have any of those in stock.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2229408",
+   "sentence": "Could you give me some information on the availability of Toshiba laptops.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2229508",
+   "sentence": "I'm trying to find a particular cell phone. Nokia 123456.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2229509",
+   "sentence": "Could you tell me whether or not you have one available.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2229708",
+   "sentence": "A friend of mine has a radar detector that says is great.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2229710",
+   "sentence": "Could you check on the avilability of Whistlers for me.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2230308",
+   "sentence": "Would it be possible to purchase an Apex DVD player online?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2230408",
+   "sentence": "I am looking for a birthday gift for my son who is a photo buff.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2230508",
+   "sentence": "I would like to purchase a Philips 13-inch Direct-view TV.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2230908",
+   "sentence": "I saw an RCA 19 in TV advertised and am wondering if you also have it in 36 in.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2231008",
+   "sentence": "Do you carry the Canon PowerShot S100 Digital ELPH?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2231109",
+   "sentence": "Are these still available?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2231208",
+   "sentence": "Please tell me how I could order your Polaroid Photomax fun flash camera.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2231408",
+   "sentence": "Please tell me if you still carry VHS players.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2231908",
+   "sentence": "I would like to know if you sell any handheld game devices.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2232708",
+   "sentence": "What is the availability of Casio palm pilots?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2233508",
+   "sentence": "Please tell me if I can get a sony turntable through you.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2233708",
+   "sentence": "What is the availability of your sony turntables?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2233808",
+   "sentence": "I am wondering if i can get one of those fancy digital cameras at your store.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2234408",
+   "sentence": "tell me if you sell sony wide screen tvs.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2234708",
+   "sentence": "do you sell the sportstuff h20 playstation?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2235508",
+   "sentence": "how is your stock of palm pilots?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2235808",
+   "sentence": "Tell me whether you carry the nokia cell phone headset.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2236408",
+   "sentence": "wondering about the availability of the gateway windows xp",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2236508",
+   "sentence": "tell me if you carry any pentiums by Dell.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2237208",
+   "sentence": "are imacs still on backorder, or are they more available now?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2237908",
+   "sentence": "I need a laptop with a couple gigs of storage and space for 512K of memory.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2238008",
+   "sentence": "Please let me know what kind of handheld devices you have available.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2238109",
+   "sentence": "If so, please send me specs.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2238210",
+   "sentence": "Please let me know.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2238608",
+   "sentence": "Please tell me whether you carry the latest Toshiba laptops.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2238708",
+   "sentence": "I am looking for a Toshiba notebook with the same feel as my current one (a Satellite Pro 430000).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2238908",
+   "sentence": "If you have any super fast laptops on hand, please send me the price and technical specs.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2239109",
+   "sentence": "A friend told me that the Apple powerbooks are unbeatable.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2239210",
+   "sentence": "If not, can you tell me where I can find them?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2239508",
+   "sentence": "Lookin' for a laptop, gotta have a snaptop, absent one I can't stop.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2240009",
+   "sentence": "Can you tell me what you offer in a way that makes sense of all this chaos.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2240508",
+   "sentence": "My Toshiba 797986 just crashed.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2240608",
+   "sentence": "I would appreciate it if you would be kind enough to send me a catalog or list of the laptops you currently have in stock.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2241609",
+   "sentence": "Please inform.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2242408",
+   "sentence": "You advertize computers on your website.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2242808",
+   "sentence": "I've been looking around for a good deal on a new laptop.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2242909",
+   "sentence": "Please let me know what's available.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2243009",
+   "sentence": "If you have any deals like this, please let me know.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2243408",
+   "sentence": "What's available these in handheld palm pilots or similar devices?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2243909",
+   "sentence": "Please let me know ASAP.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2244908",
+   "sentence": "I'm looking for a laptop that can run on battery for 12 hours without recharging.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2245008",
+   "sentence": "Tell me about radar detectors.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2245208",
+   "sentence": "When I search your website for laptops, all I see are Sonys.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2245509",
+   "sentence": "It has to be available to ship immediately and cost less than $600.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2245908",
+   "sentence": "I need a camcorder that will work in low light conditions to capture the surprise on my grandma's face when we throw her a surprise 80th birthday party.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2246709",
+   "sentence": "Can you send me information on all of the laptops you carry with pricetags under $2000?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2246810",
+   "sentence": "If so, can you send me information that will help me decide between them?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2247008",
+   "sentence": "I want to buy an ordinary, non-cordless, non-cellular, land line phone.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2247009",
+   "sentence": "Are these still available anymore?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2247508",
+   "sentence": "Please tell me about cell phones that are enabled for both PCS and text messaging.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2247708",
+   "sentence": "Please tell me about the laptops you stock.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2248308",
+   "sentence": "Please tell me about the resolution on the different digital cameras you carry.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2248710",
+   "sentence": "Please include information about battery life.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2248908",
+   "sentence": "I can't find any information about radar detectors on your website.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2249309",
+   "sentence": "What models do you recommend for first-time users?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2249508",
+   "sentence": "I need to find a PDA with a built in modem.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2249709",
+   "sentence": "Which ones do you carry and how much do they cost?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2249808",
+   "sentence": "I'm looking for information on PDAs, but whenever I send you email with a specific question, you say you don't have information on that point.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2249908",
+   "sentence": "Tell me something I don't know about Diamond PDAs.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2250308",
+   "sentence": "Please send me information about top of the line graphing calculators from HP.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2250609",
+   "sentence": "Please tell me about your cheapest models.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2250908",
+   "sentence": "Please tell me about laptops that you could ship before October 15th.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2251408",
+   "sentence": "Please tell me about the newest generation PDAs.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2251509",
+   "sentence": "Which models do you carry, how much do they cost, and what kind of warranties do they have?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2251608",
+   "sentence": "Tell me about the best cell phone in your inventory.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2251908",
+   "sentence": "If I buy three or more laptops, can you give me a discount?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2252009",
+   "sentence": "Please send product details.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2252209",
+   "sentence": "Do you have the calendars organized monthly?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2252308",
+   "sentence": "What kind of products can be found at this site?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2252408",
+   "sentence": "How can I get information on 2002 calendars?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2253308",
+   "sentence": "Were do I find product information?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2256608",
+   "sentence": "I want to be able to mount the cell phone in my car.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2257708",
+   "sentence": "I need a graphing calculator.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2257808",
+   "sentence": "What about an electric address phone books?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2259208",
+   "sentence": "It's important that I get 30 pdas for my staff by Tuesday.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2259808",
+   "sentence": "I need to get information on the availability of the Palm Pilot V.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2259908",
+   "sentence": "I'd like to get cordless phone.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2260108",
+   "sentence": "Got any Sony camcorders?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2260308",
+   "sentence": "Show me what you have in palmtops.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2260508",
+   "sentence": "Please send me a list of the digital cameras you sell that cost less than $300.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2261108",
+   "sentence": "Availability of desktop computers",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2261708",
+   "sentence": "Give me a look at your palmtops",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2261810",
+   "sentence": "model: dc4800",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2262508",
+   "sentence": "please send me information on the kinds of radar detectors you carry.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2263108",
+   "sentence": "send me a list of all the laptops you carry under $800",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2265408",
+   "sentence": "Do you have any radar detectors in stock?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2265508",
+   "sentence": "DO you carry laptops with a 15 inch screen?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2265908",
+   "sentence": "How long will the Sony vaio be available at this price?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2266908",
+   "sentence": "How is your desktop computer stock?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2267208",
+   "sentence": "If I needed a good price on a computer, would you be able to help?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2267408",
+   "sentence": "What kinda phones you got?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2268208",
+   "sentence": "Which laptop is the best buy?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2268508",
+   "sentence": "I'm trying to find out about palm pilot availability and pricing.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2268608",
+   "sentence": "Tell me about the laptops that you sell.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2269408",
+   "sentence": "Do you guys sell laptops lie the sony vaio?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2270408",
+   "sentence": "I need model 123456 sony laptop.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2272409",
+   "sentence": "I am particularly interested in model 121212.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2272411",
+   "sentence": "Sincerely, Sandy.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2272508",
+   "sentence": "You all got that cell phone made by toshiba with caller id?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2273008",
+   "sentence": "looking to find a laptop with a 12 inch screen.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2273408",
+   "sentence": "I want to purchase a notebook computer in a price range between 700 and 900 dollars.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2274011",
+   "sentence": "Thanks",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2274208",
+   "sentence": "HAVE ANY LAPTOP THAT HAVE WIRELESS NETWORKING CAPABILITIES.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2274209",
+   "sentence": "PLEASE SEND ME EMAIL OF YOUR LAPTOP PRODUCT LINE.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2274309",
+   "sentence": "Send info.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2274408",
+   "sentence": "I've been looking all around for a digital camera that can hold up 100 shots.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2274608",
+   "sentence": "Tell me you have the Canon 131313 in stock.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2275210",
+   "sentence": "Thanks",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2275809",
+   "sentence": "Tell me you have some!",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2276308",
+   "sentence": "Do any of your cell phones have memory slots for more than 250 numbers and names?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2277108",
+   "sentence": "i'm not happy with my sony digital 121212 camera because it can't store more than a 50 pictures at a time.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2277408",
+   "sentence": "i've been look'in for a calculator with large keys.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2277609",
+   "sentence": "send info on products available.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2277808",
+   "sentence": "what is the lowest priced mini-camcorder available?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2278509",
+   "sentence": "Thank you very help.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2278608",
+   "sentence": "Around when are you getting the Olympus 121212 in?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2278808",
+   "sentence": "do you have the Siemens S40.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2279008",
+   "sentence": "do you carry any tri-band cell phones?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2279608",
+   "sentence": "i had my cell phone in the washer the other night.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2279609",
+   "sentence": "help!",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2279709",
+   "sentence": "can you recommend a GSM phone for use in the Bay Area.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2279808",
+   "sentence": "any Siemens cell phones in stock yet?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2281509",
+   "sentence": "anything around $50",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2281608",
+   "sentence": "people,",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2282508",
+   "sentence": "i am wondering whether you have any S100 left in stock?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2282608",
+   "sentence": "does the S100 come in other colours than just silver?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2282609",
+   "sentence": "if so, is it the same price for the colour models?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2282808",
+   "sentence": "any S100 left in the inventory?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2282909",
+   "sentence": "do you have it in stock.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2283009",
+   "sentence": "could you ship me one within 24 hours.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2283108",
+   "sentence": "when do you expect the new Kyocera camera to become available?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2283309",
+   "sentence": "i want the brand-new Kyocera (3.3 megapixels camera in credit card format) as soon as it comes out.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2283510",
+   "sentence": "it is the one with 3.3 megapixels in a case the size of a credit card.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2284209",
+   "sentence": "i want the model with a built-in MP3 player.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2284310",
+   "sentence": "if so, how much is it with express shipping?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2284409",
+   "sentence": "what are the key differences between the Sony and the Palm?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2284708",
+   "sentence": "can you provide me with a price quote for a MP3-enabled Palm Pilots please?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2284808",
+   "sentence": "can i get a Palm with built-in MP3 for less than $400?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2285008",
+   "sentence": "do you carry any MP3-capable Palms below $400? and if so, which of them do you have in stock?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2285210",
+   "sentence": "how much for it if i ordered today?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2285308",
+   "sentence": "i amy want to get a PalmPilot.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2285609",
+   "sentence": "is it still $299 this week?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2285809",
+   "sentence": "how much is it when i order online?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2285908",
+   "sentence": "i feel i am (over)due for an upgrade of my Palm Pilit.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2285910",
+   "sentence": "if so, how much are they these days?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2286011",
+   "sentence": "i was really unhappy when i noticed the damege and tried the usual strategies, including a thorough wipe with Crest, but to no avail.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2286708",
+   "sentence": "Tell me about your HP laptops.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2286908",
+   "sentence": "Provide me information about HP laptops.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2287808",
+   "sentence": "Please provide me a status on the availability of your HP laptops.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2288408",
+   "sentence": "If you sell HP laptops, can you send me info on one?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2288809",
+   "sentence": "Are any still available?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2290308",
+   "sentence": "Could you inform me as to whether you have HP laptops for sale.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2290408",
+   "sentence": "Could you tell me whether you have HP laptops for sale.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2290608",
+   "sentence": "Tell me about your HP laptops.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2290708",
+   "sentence": "HP laptops, please?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2291308",
+   "sentence": "Do you sell HP laptops, please.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2291508",
+   "sentence": "Do you have HP laptops, please.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2291608",
+   "sentence": "Do you have HP laptops for sale, please.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2291808",
+   "sentence": "Tell me if you have HP laptops for sale.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2292608",
+   "sentence": "Please tell me where I can find HP laptops.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2293008",
+   "sentence": "Please indicate to me whether you have HP laptops.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2293208",
+   "sentence": "Tell me if you have HP laptops for sale.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2293308",
+   "sentence": "Tell me whether you have HP laptops for sale.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2294108",
+   "sentence": "Could you please send me a list of the digital cameras you sell.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2294109",
+   "sentence": "I am particularly interested in Nikon models.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2294508",
+   "sentence": "Show me the cordless phones you have.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2295508",
+   "sentence": "I want to buy a digital camera, either the Nikon 352637 or the Canon 859475.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2295908",
+   "sentence": "Please let me know whether you offer Compaq PCs.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2296608",
+   "sentence": "When could you ship the Compaq laptop to me if I ordered it today?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2296908",
+   "sentence": "You seem to be the only one who has Motorola StarTac in stock.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2297108",
+   "sentence": "Please send me availability info on Sony Vaio 354632 and Compaq Presario 748362.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2297508",
+   "sentence": "How many Canon 364758 do you have?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2297908",
+   "sentence": "Gimme a list of the laptops you have.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2298008",
+   "sentence": "Show me which cell phones you offer.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2298208",
+   "sentence": "Show laptops.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2299308",
+   "sentence": "I need to know whether you have the Compaq Presario in stock.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2299808",
+   "sentence": "Can you recommend a laptop for me?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2300009",
+   "sentence": "Please send me an overview of the models you have in stock.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2300510",
+   "sentence": "I want at least 3 megapixel, but I can't spend more than 800 bucks.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2300608",
+   "sentence": "How many Compaq Presario do you have left?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2301009",
+   "sentence": "I don't care whether it's Palm or Microsoft, whichever gives the most bang for the buck.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2301208",
+   "sentence": "What is the availability of the new Apple iMac 647384?",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2301308",
+   "sentence": "If I ordered the Nokia 647583 today, how soon could you ship it?",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ecpa/2301508",
+   "sentence": "Please update me on the availability of the new Canon camcorder model.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200010",
+   "sentence": "\u230a\u03b4Predictive analytics\u03b4\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200030",
+   "sentence": "Such predictions rarely take the form of absolute statements, and are more likely to be expressed as values that correspond to the odds of a particular event or behavior taking place in the future.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200040",
+   "sentence": "In business, predictive models exploit patterns found in historical and transactional data to identify risks and opportunities.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200090",
+   "sentence": "\u230a=Types of predictive analytics\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200130",
+   "sentence": "\u230a=Predictive models\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200170",
+   "sentence": "\u230a=Descriptive models\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200220",
+   "sentence": "Descriptive modeling tools can be utilized to develop agent based models that can simulate large number of individualized agents to predict possible futures.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200230",
+   "sentence": "\u230a=Decision models\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200240",
+   "sentence": "Decision models describe the relationship between all the elements of a decision \u2014 the known data (including results of predictive models), the decision and the forecast results of the decision \u2014 in order to predict the results of decisions involving many variables.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200270",
+   "sentence": "\u230a=Predictive analytics\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200280",
+   "sentence": "\u230a=Definition\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200310",
+   "sentence": "\u230a=Current uses\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200330",
+   "sentence": "\u230a=Analytical Customer Relationship Management (CRM)\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200360",
+   "sentence": "\u230a=Direct marketing\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200370",
+   "sentence": "Product \u230a>marketing>\u230b is constantly faced with the challenge of coping with the increasing number of competing products, different consumer preferences and the variety of methods (channels) available to interact with each consumer.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200400",
+   "sentence": "Models can be built using data from consumers\u2019 past purchasing history and past response rates for each channel.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200440",
+   "sentence": "\u230a=Cross-sell\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200490",
+   "sentence": "\u230a=Customer retention\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200520",
+   "sentence": "Businesses tend to respond to customer attrition on a reactive basis, acting only after the customer has initiated the process to terminate service.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200530",
+   "sentence": "At this stage, the chance of changing the customer\u2019s decision is almost impossible.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200580",
+   "sentence": "Predictive analytics can also predict this behavior accurately and before it occurs, so that the company can take proper actions to increase customer activity.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200590",
+   "sentence": "\u230a=Underwriting\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200670",
+   "sentence": "\u230a=Collection analytics\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200710",
+   "sentence": "Predictive analytics can help optimize the allocation of collection resources by identifying the most effective collection agencies, contact strategies, legal actions and other strategies to each customer, thus significantly increasing recovery at the same time reducing collection costs.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200720",
+   "sentence": "\u230a=Fraud detection\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200750",
+   "sentence": "These problems plague firms all across the spectrum and some examples of likely victims are \u230a>credit card issuers>\u230b, insurance companies, retail merchants, manufacturers, business to business suppliers and even services providers.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200770",
+   "sentence": "\u230a=Portfolio, product or economy level prediction\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200810",
+   "sentence": "These type of problems can be addressed by predictive analytics using Time Series techniques (see below).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200830",
+   "sentence": "\u230a=Statistical techniques\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200850",
+   "sentence": "\u230a=Regression Techniques\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200870",
+   "sentence": "The focus lies on establishing a mathematical equation as a model to represent the interactions between the different variables in consideration.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200900",
+   "sentence": "\u230a=Linear Regression Model\u00a65=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007200940",
+   "sentence": "Much of the effort in model fitting is focused on minimizing the size of the residual, as well as ensuring that it is randomly distributed with respect to the model predictions.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200960",
+   "sentence": "This is referred to as \u230a\u2217\u230a>ordinary least squares>\u230b\u2217\u230b (OLS) estimation and results in best linear unbiased estimates (BLUE) of the parameters if and only if the \u230a>Gauss-Markowitz>\u230b assumptions are satisfied.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007200980",
+   "sentence": "To do this we can check the statistical significance of the model\u2019s coefficients which can be measured using the t-statistic.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201010",
+   "sentence": "It measures predictive power of the model i.e. the proportion of the total variation in the dependent variable that is \u201cexplained\u201d (accounted for) by variation in the independent variables.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201020",
+   "sentence": "\u230a=Discrete choice models\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201030",
+   "sentence": "Multivariate regression (above) is generally used when the response variable is continuous and has an unbounded range.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201070",
+   "sentence": "Logistic regression and probit models are used when the dependent variable is \u230a>binary>\u230b.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201080",
+   "sentence": "\u230a=Logistic regression\u00a65=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201100",
+   "sentence": "The \u230a>Wald>\u230b and \u230a>likelihood-ratio test>\u230b are used to test the statistical significance of each coefficient b in the model (analogous to the t tests used in OLS regression; see above).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201120",
+   "sentence": "\u230a=Multinomial logistic regression\u00a65=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201130",
+   "sentence": "An extension of the \u230a>binary logit model>\u230b to cases where the dependent variable has more than 2 categories is the \u230a>multinomial logit model>\u230b.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201150",
+   "sentence": "The multinomial logit model is the appropriate technique in these cases, especially when the dependent variable categories are not ordered (for examples colors like red, blue, green).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201170",
+   "sentence": "\u230a=Probit regression\u00a65=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201180",
+   "sentence": "Probit models offer an alternative to logistic regression for modeling categorical dependent variables.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201190",
+   "sentence": "Even though the outcomes tend to be similar, the underlying distributions are different.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201210",
+   "sentence": "A good way to understand the key difference between probit and logit models, is to assume that there is a latent variable z.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201250",
+   "sentence": "Note that in social sciences (example economics), probit is often used to model situations where the observed variable y is continuous but takes values between 0 and 1.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201260",
+   "sentence": "\u230a=Logit vs. Probit\u00a65=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201330",
+   "sentence": "For practical purposes the only reasons for choosing the probit model over the logistic model would be:",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201340",
+   "sentence": "\u230a\u2022\u230a#There is a strong belief that the underlying distribution is normal#\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201350",
+   "sentence": "\u230a#The actual event is not a binary outcome (e.g. Bankrupt/not bankrupt) but a proportion (e.g. Proportion of population at different debt levels).#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201360",
+   "sentence": "\u230a=Time series models\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201420",
+   "sentence": "Two commonly used forms of these models are \u230a>autoregressive model>\u230bs (AR) and \u230a>moving average>\u230b (MA) models.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201430",
+   "sentence": "The \u230a>Box-Jenkins>\u230b methodology (1976) developed by George Box and G.M. Jenkins combines the AR and MA models to produce the \u230a>ARMA>\u230b (autoregressive moving average) model which is the cornerstone of stationary time series analysis.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201440",
+   "sentence": "ARIMA (autoregressive integrated moving average models) on the other hand are used to describe non-stationary time series.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201460",
+   "sentence": "Non stationary time series have a pronounced trend and do not have a constant long-run mean or variance.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201480",
+   "sentence": "The identification stage involves identifying if the series is stationary or not and the presence of seasonality by examining plots of the series, autocorrelation and partial autocorrelation functions.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201520",
+   "sentence": "In addition time series models are also used to understand inter-relationships among economic variables represented by systems of equations using VAR (vector autoregression) and structural VAR models.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201530",
+   "sentence": "\u230a=Survival or duration analysis\u00a64=\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201540",
+   "sentence": "\u230a>Survival analysis>\u230b is another name for time to event analysis.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201550",
+   "sentence": "These techniques were primarily developed in the medical and biological sciences, but they are also widely used in the social sciences like economics, as well as in engineering (reliability and failure time analysis).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201560",
+   "sentence": "Censoring and non-normality which are characteristic of survival data generate difficulty when trying to analyze the data using conventional statistical models such as multiple linear regression.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201570",
+   "sentence": "The Normal distribution, being a symmetric distribution, takes positive as well as negative values, but duration by its very nature cannot be negative and therefore normality cannot be assumed when dealing with duration/survival data.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201600",
+   "sentence": "Censoring introduces distortions into traditional statistical methods and is essentially a defect of the sample data.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201620",
+   "sentence": "In survival analysis, censored observations arise whenever the dependent variable of interest represents the time to a terminal event, and the duration of the study is limited in time.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201630",
+   "sentence": "An important concept in survival analysis is the hazard rate.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201640",
+   "sentence": "The hazard rate is defined as the probability that the event will occur at time t conditional on surviving until time t.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201650",
+   "sentence": "Another concept related to the hazard rate is the survival function which can be defined as the probability of surviving to time t.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201660",
+   "sentence": "Most models try to model the hazard rate by choosing the underlying distribution depending on the shape of the hazard function.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201680",
+   "sentence": "Some of the distributional choices in survival models are: F, gamma, Weibull, log normal, inverse normal, exponential etc.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201710",
+   "sentence": "Some of the models commonly used are Kaplan-Meier, Cox proportional hazard model (non parametric).",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201720",
+   "sentence": "\u230a=Classification and regression trees\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201730",
+   "sentence": "Classification and regression trees (CART) is a \u230a>non-parametric>\u230b technique that produces either classification or regression trees, depending on whether the dependent variable is categorical or numeric, respectively.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201770",
+   "sentence": "\u230a#Splitting stops when CART detects no further gain can be made, or some pre-set stopping rules are met#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201820",
+   "sentence": "\u230a=Multivariate adaptive regression splines\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201830",
+   "sentence": "\u230a>Multivariate adaptive regression splines>\u230b (MARS) is a \u230a>non-parametric>\u230b technique that builds flexible models by fitting \u230a>piecewise linear regression>\u230bs.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201850",
+   "sentence": "Knot is where one local regression model gives way to another and thus is the point of intersection between two splines.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201870",
+   "sentence": "Basis functions are a set of functions used to represent the information contained in one or more variables.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201890",
+   "sentence": "Multivariate and adaptive regression spline approach deliberately overfits the model and then prunes to get to the optimal model.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201910",
+   "sentence": "\u230a=Machine learning techniques\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007201930",
+   "sentence": "Today, since it includes a number of advanced statistical methods for regression and classification, it finds application in a wide variety of fields including \u230a>medical diagnostics>\u230b, \u230a>credit card fraud detection>\u230b, \u230a>face>\u230b and \u230a>speech recognition>\u230b and analysis of the \u230a>stock market>\u230b.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201940",
+   "sentence": "In certain applications it is sufficient to directly predict the dependent variable without focusing on the underlying relationships between variables.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201950",
+   "sentence": "In other cases, the underlying relationships can be very complex and the mathematical form of the dependencies unknown.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007201990",
+   "sentence": "\u230a=Neural networks\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202010",
+   "sentence": "They can be applied to problems of \u230a>prediction>\u230b, \u230a>classification>\u230b or \u230a>control>\u230b in a wide spectrum of fields such as \u230a>finance>\u230b, \u230a>cognitive psychology>\u230b/\u230a>neuroscience>\u230b, \u230a>medicine>\u230b, \u230a>engineering>\u230b, and \u230a>physics>\u230b.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202020",
+   "sentence": "Neural networks are used when the exact nature of the relationship between inputs and output is not known.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202040",
+   "sentence": "There are two types of training in neural networks used by different networks, \u230a>supervised>\u230b and \u230a>unsupervised>\u230b training, with supervised being the most common one.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202050",
+   "sentence": "Some examples of neural network training techniques are \u230a>backpropagation>\u230b, quick propagation, \u230a>conjugate gradient descent>\u230b, \u230a>projection operator>\u230b, Delta-Bar-Delta etc.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202070",
+   "sentence": "\u230a=Radial basis functions\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202120",
+   "sentence": "The most popular choice for the non-linearity is the Gaussian.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202130",
+   "sentence": "RBF networks have the advantage of not being locked into local minima as do the \u230a>feed-forward>\u230b networks such as the multilayer perceptron.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202140",
+   "sentence": "\u230a=Support vector machines\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202160",
+   "sentence": "They are learning machines that are used to perform binary classifications and regression estimations.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202170",
+   "sentence": "They commonly use kernel based methods to apply linear classification techniques to non-linear classification problems.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202180",
+   "sentence": "There are a number of types of SVM such as linear, polynomial, sigmoid etc.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202190",
+   "sentence": "\u230a=Na\u00efve Bayes\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202230",
+   "sentence": "\u230a=k-nearest neighbours\u00a64=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202260",
+   "sentence": "It involves a training set with both positive and negative values.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202270",
+   "sentence": "A new sample is classified by calculating the distance to the nearest neighbouring training case.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202290",
+   "sentence": "In the k-nearest neighbour classifier, the k nearest points are considered and the sign of the majority is used to classify the sample.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202320",
+   "sentence": "See Devroy et alt.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202330",
+   "sentence": "\u230a=Popular tools\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202360",
+   "sentence": "The difference between these tools is often in the level of customization and heavy data lifting allowed.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202370",
+   "sentence": "For traditional statistical modeling some of the popular tools are \u230a>DAP>\u230b/\u230a>SAS>\u230b, S-Plus, \u230a>PSPP>\u230b/\u230a>SPSS>\u230b and Stata.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202420",
+   "sentence": "\u230a>WEKA>\u230b is a freely available \u230a>open-source>\u230b collection of \u230a>machine learning>\u230b methods for pattern classification, regression, clustering, and some types of meta-learning, which can be used for predictive analytics.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202500",
+   "sentence": "Some of them are highly specialized (focusing, for example, on fraud detection, automatic saleslead generation or response modeling) in a specific domain (\u230a>Fair Isaac>\u230b for credit card scores) or industry verticals (MarketRx in Pharmaceutical).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202510",
+   "sentence": "Others provide predictive analytics services in support of a wide range of business problems across industry verticals (\u230a>Fifth C>\u230b).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202520",
+   "sentence": "Predictive Analytics competitions are also fairly common and often pit academics and Industry practitioners (see for example, KDD CUP).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202530",
+   "sentence": "\u230a=Conclusion\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202540",
+   "sentence": "Predictive analytics adds great value to a businesses decision making capabilities by allowing it to formulate smart policies on the basis of predictions of future outcomes.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007202560",
+   "sentence": "\u230a=Education\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202570",
+   "sentence": "Predictive analytics is taught at the following institutions:",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007202580",
+   "sentence": "\u230a\u2022\u230a#Ghent University, Belgium: \u230a> Master of Marketing Analysis>\u230b, an 8-month advanced master degree taught in English with strong emphasis on applications of predictive analytics in Analytical CRM.#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007300010",
+   "sentence": "\u230a\u03b4RapidMiner\u03b4\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007300020",
+   "sentence": "\u230a\u2217RapidMiner\u2217\u230b (formerly YALE (Yet Another Learning Environment)) is an environment for \u230a>machine learning>\u230b and \u230a>data mining>\u230b experiments.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007300030",
+   "sentence": "It allows experiments to be made up of a large number of arbitrarily nestable operators, described in \u230a>XML>\u230b files which can easily be created with RapidMiner's \u230a>graphical user interface>\u230b.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007300100",
+   "sentence": "\u230a=Properties\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007300150",
+   "sentence": "\u230a#scripting language allows for automatic large-scale experiments#\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007300170",
+   "sentence": "\u230a#\u230a>graphical user interface>\u230b, \u230a>command line>\u230b mode (\u230a>batch mode>\u230b), and \u230a>Java API>\u230b for using RapidMiner from your own programs#\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007300190",
+   "sentence": "\u230a#\u230a>plotting>\u230b facility offering a large set of high-dimensional visualization schemes for data and models#\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007300200",
+   "sentence": "\u230a#applications include \u230a>text mining>\u230b, multimedia mining, feature engineering, data stream mining and tracking drifting concepts, development of ensemble methods, and distributed data mining.#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400010",
+   "sentence": "\u230a\u03b4Russian language\u03b4\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400020",
+   "sentence": "\u230a\u2217Russian\u2217\u230b (\u230a>\u230a\u03bb\u0440\u0443\u0441\u0441\u043a\u0438\u0439 \u044f\u0437\u044b\u043a\u00a6ru\u00a6\u0440\u0443\u0441\u0441\u043a\u0438\u0439 \u044f\u0437\u044b\u043a\u00a6Lang\u03bb\u230b>\u230b\u00a0\u230a\u2193(\u2193\u230b\u230a>\u230a\u2193help\u2193\u230b>\u230b\u230a\u2193\u2022\u2193\u230b\u230a>\u230a\u2193info\u2193\u230b>\u230b\u230a\u2193)\u2193\u230b, \u230a>transliteration>\u230b: \u230a/\u230a\u03bbrusskiy yazyk\u00a6ru\u00a6ALA\u00a6russkiy yazyk\u00a6Transl\u03bb\u230b/\u230b, \u230a\u03bb\u230a\u2193Russian pronunciation:\u2193\u230b \u230a>[\u02c8rusk\u02b2\u026aj j\u026a\u02c8z\u0268k>\u230b]\u00a6\u02c8rusk\u02b2\u026aj j\u026a\u02c8z\u0268k\u00a6IPA-ru\u03bb\u230b) is the most geographically widespread language of \u230a>Eurasia>\u230b, the most widely spoken of the \u230a>Slavic languages>\u230b, and the largest \u230a>native language>\u230b in \u230a>Europe>\u230b.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400070",
+   "sentence": "It is applied as a means of coding and storage of universal knowledge \u2014 60\u201370% of all world information is published in English and Russian languages.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400120",
+   "sentence": "Russian distinguishes between \u230a>consonant>\u230b \u230a>phoneme>\u230bs with \u230a>palatal>\u230b \u230a>secondary articulation>\u230b and those without, the so-called \u230a/soft/\u230b and \u230a/hard/\u230b sounds.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400160",
+   "sentence": "According to the Institute of Russian Language of the Russian Academy of Sciences, an optional \u230a>acute accent>\u230b (\u230a/\u230a\u03bb\u0437\u043d\u0430\u043a \u0443\u0434\u0430\u0440\u0435\u043d\u0438\u044f\u00a6ru\u00a6\u0437\u043d\u0430\u043a \u0443\u0434\u0430\u0440\u0435\u043d\u0438\u044f\u00a6Lang\u03bb\u230b/\u230b) may, and sometimes should, be used to mark stress.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400180",
+   "sentence": "Acute accents are mandatory in lexical dictionaries and books intended to be used either by children or foreign readers.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400190",
+   "sentence": "\u230a=Classification\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400230",
+   "sentence": "An East Slavic \u230a>Old Novgorod dialect>\u230b, although vanished during the fifteenth or sixteenth century, is sometimes considered to have played a significant role in formation of the modern Russian language.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400240",
+   "sentence": "The vocabulary (mainly abstract and literary words), principles of word formation, and, to some extent, inflections and literary style of Russian have been also influenced by \u230a>Church Slavonic>\u230b, a developed and partly adopted form of the \u230a>South Slavic>\u230b \u230a>Old Church Slavonic>\u230b language used by the \u230a>Russian Orthodox Church>\u230b.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400270",
+   "sentence": "\u230a/For details, see \u230a>Russian phonology>\u230b and \u230a>History of the Russian language>\u230b./\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400280",
+   "sentence": "Russian phonology and syntax (especially in northern dialects) have also been influenced to some extent by the numerous Finnic languages of the \u230a>Finno-Ugric subfamily>\u230b: \u230a>Merya>\u230b, \u230a>Moksha>\u230b, \u230a>Muromian>\u230b, the language of the \u230a>Meshchera>\u230b, \u230a>Veps>\u230b, et cetera.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400290",
+   "sentence": "These languages, some of them now extinct, used to be spoken in the center and in the north of what is now the European part of Russia.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400300",
+   "sentence": "They came in contact with Eastern Slavic as far back as the early Middle Ages and eventually served as substratum for the modern Russian language.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400310",
+   "sentence": "The Russian dialects spoken north, north-east and north-west of \u230a>Moscow>\u230b have a considerable number of words of Finno-Ugric origin.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400350",
+   "sentence": "\u230a=Geographic distribution\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400360",
+   "sentence": "Russian is primarily spoken in \u230a>Russia>\u230b and, to a lesser extent, the other countries that were once constituent republics of the \u230a>USSR>\u230b.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400370",
+   "sentence": "Until \u230a>1917>\u230b, it was the sole official language of the \u230a>Russian Empire>\u230b.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400400",
+   "sentence": "Following the break-up of \u230a>1991>\u230b, several of the newly independent states have encouraged their native languages, which has partly reversed the privileged status of Russian, though its role as the language of post-Soviet national intercourse throughout the region has continued.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400420",
+   "sentence": "Similarly, in \u230a>Estonia>\u230b, the Soviet-era immigrants and their Russian-speaking descendants constitute 25,6% of the country's current population and 58,6% of the native Estonian population is also able to speak Russian.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400470",
+   "sentence": "Nevertheless more than half of the population of the \u230a>Baltic states>\u230b are able to hold a conversation in Russian and almost all have at least some familiarity with the most basic spoken and written phrases.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400480",
+   "sentence": "The Russian control of \u230a>Finland>\u230b in 1809\u20131918, however, has left few Russian speakers in Finland.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400500",
+   "sentence": "5000 (0.1%) of them are late 19th century and 20th century immigrants, and the rest are recent immigrants, who have arrived in the 90's and later.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400510",
+   "sentence": "In the twentieth century, Russian was widely taught in the schools of the members of the old \u230a>Warsaw Pact>\u230b and in other \u230a>countries>\u230b that used to be allies of the USSR.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400550",
+   "sentence": "Russian is also spoken in \u230a>Israel>\u230b by at least 750,000 ethnic \u230a>Jew>\u230bish immigrants from the former \u230a>Soviet Union>\u230b (1999 census).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400560",
+   "sentence": "The Israeli \u230a>press>\u230b and \u230a>website>\u230bs regularly publish material in Russian.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400580",
+   "sentence": "In the former two, Russian-speaking groups total over half a million.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400590",
+   "sentence": "In a number of locations they issue their own newspapers, and live in their self-sufficient neighborhoods (especially the generation of immigrants who started arriving in the early sixties).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400600",
+   "sentence": "Only about a quarter of them are ethnic Russians, however.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400620",
+   "sentence": "Afterwards the influx from the countries of the former \u230a>Soviet Union>\u230b changed the statistics somewhat.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400630",
+   "sentence": "According to the \u230a>United States 2000 Census>\u230b, Russian is the primary language spoken in the homes of over 700,000 individuals living in the United States.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400670",
+   "sentence": "Two thirds of them are actually Russian-speaking descendants of \u230a>Germans>\u230b, \u230a>Greeks>\u230b, \u230a>Jews>\u230b, \u230a>Armenians>\u230b, or \u230a>Ukrainians>\u230b who either repatriated after the \u230a>USSR>\u230b collapsed or are just looking for temporary employment.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400680",
+   "sentence": "Recent estimates of the total number of speakers of Russian:",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400690",
+   "sentence": "\u230a=Official status\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400730",
+   "sentence": "Education in Russian is still a popular choice for both Russian as a second language (RSL) and native speakers in Russia as well as many of the former Soviet republics.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400760",
+   "sentence": "Russian-language schooling is also available in Latvia, Estonia and Lithuania, but due to education reforms, a number of subjects taught in Russian are reduced at the high school level.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400800",
+   "sentence": "In the \u230a>Autonomous Republic of Crimea>\u230b in Ukraine, Russian is an officially recognized language alongside with \u230a>Crimean Tatar>\u230b, but in reality, is the only language used by the government, thus being a \u230a/\u230a>de facto>\u230b/\u230b official language.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400810",
+   "sentence": "\u230a=Dialects\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400820",
+   "sentence": "Despite leveling after 1900, especially in matters of vocabulary, a number of dialects exist in Russia.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400830",
+   "sentence": "Some linguists divide the dialects of the Russian language into two primary regional groupings, \"Northern\" and \"Southern\", with \u230a>Moscow>\u230b lying on the zone of transition between the two.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400840",
+   "sentence": "Others divide the language into three groupings, Northern, Central and Southern, with Moscow lying in the Central region.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400900",
+   "sentence": "However, in certain areas south of Moscow, e.g. in and around \u230a>Tula>\u230b, \u230a\u03bb/g/\u00a6/g/\u00a6IPA\u03bb\u230b is pronounced as in the Moscow and northern dialects unless it precedes a voiceless plosive or a pause.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400910",
+   "sentence": "In this position \u230a\u03bb/g/\u00a6/g/\u00a6IPA\u03bb\u230b is lenited and devoiced to the fricative \u230a\u03bb[x]\u00a6[x]\u00a6IPA\u03bb\u230b, e.g. \u0434\u0440\u0443\u0433 \u230a\u03bb[drux]\u00a6[drux]\u00a6IPA\u03bb\u230b (in Moscow's dialect, only \u0411\u043e\u0433 \u230a\u03bb[box]\u00a6[box]\u00a6IPA\u03bb\u230b, \u043b\u0451\u0433\u043a\u0438\u0439 \u230a\u03bb[l\u02b2\u0275x\u02b2k\u02b2\u026aj]\u00a6[l\u02b2\u0275x\u02b2k\u02b2\u026aj]\u00a6IPA\u03bb\u230b, \u043c\u044f\u0433\u043a\u0438\u0439 \u230a\u03bb[\u02c8m\u02b2\u00e6x\u02b2k\u02b2\u026aj]\u00a6[\u02c8m\u02b2\u00e6x\u02b2k\u02b2\u026aj]\u00a6IPA\u03bb\u230b and some derivatives follow this rule).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400920",
+   "sentence": "Some of these features (e.g. a \u230a>debuccalized>\u230b or \u230a>lenited>\u230b \u230a\u03bb/g/\u00a6/g/\u00a6IPA\u03bb\u230b and palatalized final \u230a\u03bb/t\u02b2/\u00a6/t\u02b2/\u00a6IPA\u03bb\u230b in 3rd person forms of verbs) are also present in modern \u230a>Ukrainian>\u230b, indicating either a linguistic continuum or strong influence one way or the other.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400930",
+   "sentence": "The city of \u230a>Veliky Novgorod>\u230b has historically displayed a feature called chokanye/tsokanye (\u0447\u043e\u043a\u0430\u043d\u044c\u0435/\u0446\u043e\u043a\u0430\u043d\u044c\u0435), where \u230a\u03bb/\u02a8/\u00a6/\u02a8/\u00a6IPA\u03bb\u230b and \u230a\u03bb/\u02a6/\u00a6/\u02a6/\u00a6IPA\u03bb\u230b were confused (this is thought to be due to influence from \u230a>Finnish>\u230b, which doesn't distinguish these sounds).",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400940",
+   "sentence": "So, \u230a\u2217\u0446\u2217\u230b\u0430\u043f\u043b\u044f (\"heron\") has been recorded as '\u0447\u0430\u043f\u043b\u044f'.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007400950",
+   "sentence": "Also, the second palatalization of \u230a>velar>\u230bs did not occur there, so the so-called \u230a\u2217\u011b\u00b2\u2217\u230b (from the Proto-Slavonic diphthong *ai) did not cause \u230a\u03bb/k, g, x/\u00a6/k, g, x/\u00a6IPA\u03bb\u230b to shift to \u230a\u03bb/\u02a6, \u02a3, s/\u00a6/\u02a6, \u02a3, s/\u00a6IPA\u03bb\u230b; therefore where \u230a>Standard Russian>\u230b has \u230a\u2217\u0446\u2217\u230b\u0435\u043f\u044c (\"chain\"), the form \u230a\u2217\u043a\u2217\u230b\u0435\u043f\u044c \u230a\u03bb[k\u02b2ep\u02b2]\u00a6[k\u02b2ep\u02b2]\u00a6IPA\u03bb\u230b is attested in earlier texts.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007400980",
+   "sentence": "Detailed mapping of Russian dialects began at the turn of the twentieth century.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401000",
+   "sentence": "The \u230a/standard language/\u230b is based on (but not identical to) the Moscow dialect.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401010",
+   "sentence": "\u230a=Derived languages\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401020",
+   "sentence": "\u230a\u2022\u230a#\u230a>Balachka>\u230b a dialect, spoken primarily by \u230a>Cossacks>\u230b, in the regions of Don, \u230a>Kuban>\u230b and \u230a>Terek>\u230b.#\u230b",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401040",
+   "sentence": "\u230a#\u230a>Nadsat>\u230b, the fictional language spoken in '\u230a>A Clockwork Orange>\u230b' uses a lot of Russian words and Russian slang.#\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401100",
+   "sentence": "\u230a#\u230a>Russenorsk>\u230b is an extinct \u230a>pidgin>\u230b language with mostly Russian vocabulary and mostly \u230a>Norwegian>\u230b grammar, used for communication between \u230a>Russians>\u230b and \u230a>Norwegian>\u230b traders in the Pomor trade in \u230a>Finnmark>\u230b and the \u230a>Kola Peninsula>\u230b.#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401110",
+   "sentence": "\u230a=Writing system\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401120",
+   "sentence": "\u230a=Alphabet\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401130",
+   "sentence": "Russian is written using a modified version of the \u230a>Cyrillic (\u043a\u0438\u0440\u0438\u043b\u043b\u0438\u0446\u0430)>\u230b alphabet.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401160",
+   "sentence": "Older letters of the Russian alphabet include <\u0463>, which merged to <\u0435> (\u230a\u03bb/e/\u00a6/e/\u00a6IPA\u03bb\u230b); <\u0456> and <\u0475>, which both merged to <\u0438>(\u230a\u03bb/i/\u00a6/i/\u00a6IPA\u03bb\u230b); <\u0473>, which merged to <\u0444> (\u230a\u03bb/f/\u00a6/f/\u00a6IPA\u03bb\u230b); and <\u0467>, which merged to <\u044f> (\u230a\u03bb/ja/\u00a6/ja/\u00a6IPA\u03bb\u230b or \u230a\u03bb/\u02b2a/\u00a6/\u02b2a/\u00a6IPA\u03bb\u230b).",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401180",
+   "sentence": "The \u230a>yer>\u230bs <\u044a> and <\u044c> originally indicated the pronunciation of \u230a/ultra-short/\u230b or \u230a/reduced/\u230b \u230a\u03bb/\u016d/\u00a6/\u016d/\u00a6IPA\u03bb\u230b, \u230a\u03bb/\u012d/\u00a6/\u012d/\u00a6IPA\u03bb\u230b.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401220",
+   "sentence": "Nevertheless, the spread of \u230a>MS-DOS>\u230b and \u230a>Microsoft Windows>\u230b created chaos and ended by establishing different encodings as de-facto standards.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401250",
+   "sentence": "Most implementations (especially old ones) of the character encoding for the Russian language are aimed at simultaneous use of English and Russian characters only and do not include support for any other language.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401260",
+   "sentence": "Certain hopes for a unification of the character encoding for the Russian alphabet are related to the \u230a>Unicode standard>\u230b, specifically designed for peaceful coexistence of various languages, including even \u230a>dead language>\u230bs.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401270",
+   "sentence": "\u230a>Unicode>\u230b also supports the letters of the \u230a>Early Cyrillic alphabet>\u230b, which have many similarities with the \u230a>Greek alphabet>\u230b.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401280",
+   "sentence": "\u230a=Orthography\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401350",
+   "sentence": "\u230a=Sounds\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401390",
+   "sentence": "(The \u230a/hard/\u230b consonants are often \u230a>velarized>\u230b, especially before back vowels, although in some dialects the velarization is limited to hard \u230a\u03bb/l/\u00a6/l/\u00a6IPA\u03bb\u230b).",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401420",
+   "sentence": "(See also: \u230a>vowel reduction in Russian>\u230b.)",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401440",
+   "sentence": "Using a formula with V standing for the nucleus (vowel) and C for each consonant the structure can be described as follows:",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401450",
+   "sentence": "(C)(C)(C)(C)V(C)(C)(C)(C)",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401460",
+   "sentence": "Clusters of four consonants are not very common, however, especially within a morpheme.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401470",
+   "sentence": "\u230a=Consonants\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401530",
+   "sentence": "\u230a=Grammar\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401560",
+   "sentence": "\u230a\u2022\u230a#a highly \u230a>synthetic>\u230b \u230a\u2217morphology\u2217\u230b#\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401570",
+   "sentence": "\u230a#a \u230a\u2217syntax\u2217\u230b that, for the literary language, is the conscious fusion of three elements:",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401580",
+   "sentence": "\u230a\u2022\u230a#a polished \u230a>vernacular>\u230b foundation;#\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401620",
+   "sentence": "The dialects show various non-standard grammatical features, some of which are archaisms or descendants of old forms since discarded by the literary language.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401630",
+   "sentence": "\u230a=Vocabulary\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401640",
+   "sentence": "See \u230a>History of the Russian language>\u230b for an account of the successive foreign influences on the Russian language.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401650",
+   "sentence": "The total number of words in Russian is difficult to reckon because of the ability to agglutinate and create manifold compounds, diminutives, etc. (see \u230a>Word Formation>\u230b under \u230a>Russian grammar>\u230b).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401660",
+   "sentence": "The number of listed words or entries in some of the major dictionaries published during the last two centuries, and the total vocabulary of \u230a>Pushkin>\u230b (who is credited with greatly augmenting and codifying literary Russian), are as follows:",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401690",
+   "sentence": "\u230a=Proverbs and sayings\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401700",
+   "sentence": "The Russian language is replete with many hundreds of proverbs (\u230a\u2217\u043f\u043e\u0441\u043b\u043e\u0432\u0438\u0446\u0430\u2217\u230b \u230a\u03bb[p\u0250\u02c8slo.v\u02b2\u026a.\u02a6\u0259]\u00a6[p\u0250\u02c8slo.v\u02b2\u026a.\u02a6\u0259]\u00a6IPA\u03bb\u230b) and sayings (\u230a\u2217\u043f\u043e\u0433\u043e\u0432\u043e\u0440\u043aa\u2217\u230b \u230a\u03bb[p\u0259.g\u0250\u02c8vo.rk\u0259]\u00a6[p\u0259.g\u0250\u02c8vo.rk\u0259]\u00a6IPA\u03bb\u230b).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401710",
+   "sentence": "These were already tabulated by the seventeenth century, and collected and studied in the nineteenth and twentieth, with the folk-tales being an especially fertile source.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401720",
+   "sentence": "\u230a=History and examples\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401730",
+   "sentence": "The history of Russian language may be divided into the following periods.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401740",
+   "sentence": "\u230a\u2022\u230a#\u230a>Kievan period and feudal breakup>\u230b#\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401750",
+   "sentence": "\u230a#\u230a>The Tatar yoke and the Grand Duchy of Lithuania>\u230b#\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401760",
+   "sentence": "\u230a#\u230a>The Moscovite period (15th\u201317th centuries)>\u230b#\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401770",
+   "sentence": "\u230a#\u230a>Empire (18th\u201319th centuries)>\u230b#\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401780",
+   "sentence": "\u230a#\u230a>Soviet period and beyond (20th century)>\u230b#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401790",
+   "sentence": "Judging by the historical records, by approximately 1000 AD the predominant ethnic group over much of modern European \u230a>Russia>\u230b, \u230a>Ukraine>\u230b, and \u230a>Belarus>\u230b was the Eastern branch of the \u230a>Slavs>\u230b, speaking a closely related group of dialects.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401800",
+   "sentence": "The political unification of this region into \u230a>Kievan Rus'>\u230b in about 880, from which modern Russia, Ukraine and Belarus trace their origins, established \u230a>Old East Slavic>\u230b as a literary and commercial language.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401810",
+   "sentence": "It was soon followed by the adoption of \u230a>Christianity>\u230b in 988 and the introduction of the South Slavic \u230a>Old Church Slavonic>\u230b as the liturgical and official language.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401820",
+   "sentence": "Borrowings and \u230a>calque>\u230bs from Byzantine \u230a>Greek>\u230b began to enter the \u230a>Old East Slavic>\u230b and spoken dialects at this time, which in their turn modified the \u230a>Old Church Slavonic>\u230b as well.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401910",
+   "sentence": "Many Russian novels of the 19th century, e.g. Lev Tolstoy\u2019s \"War and Peace\", contain entire paragraphs and even pages in French with no translation given, with an assumption that educated readers won't need one.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401920",
+   "sentence": "The modern literary language is usually considered to date from the time of \u230a>Aleksandr Pushkin>\u230b in the first third of the nineteenth century.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007401940",
+   "sentence": "Even modern readers of younger age may only experience slight difficulties understanding some words in Pushkin\u2019s texts, since only few words used by Pushkin became archaic or changed meaning.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401950",
+   "sentence": "On the other hand, many expressions used by Russian writers of the early 19th century, in particular Pushkin, \u230a>Lermontov>\u230b, \u230a>Gogol>\u230b, Griboi\u00e4dov, became proverbs or sayings which can be frequently found even in the modern Russian colloquial speech.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007401970",
+   "sentence": "Political circumstances and Soviet accomplishments in military, scientific, and technological matters (especially cosmonautics), gave Russian a world-wide prestige, especially during the middle third of the twentieth century.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007500010",
+   "sentence": "\u230a\u03b4SYSTRAN\u03b4\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007500030",
+   "sentence": "SYSTRAN has done extensive work for the \u230a>United States Department of Defense>\u230b and the \u230a>European Commission>\u230b.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007500050",
+   "sentence": "Commercial versions of SYSTRAN operate with operating systems \u230a>Microsoft Windows>\u230b (including \u230a>Windows Mobile>\u230b), \u230a>Linux>\u230b and \u230a>Solaris>\u230b.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007500060",
+   "sentence": "\u230a=History\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007500070",
+   "sentence": "With its origin in the \u230a>Georgetown>\u230b machine translation effort, SYSTRAN was one of the few machine translation systems to survive the major decrease of funding after the \u230a>ALPAC Report>\u230b of the mid-1960's.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007500080",
+   "sentence": "The company was established in \u230a>La Jolla>\u230b, \u230a>California>\u230b to work on translation of Russian to English text for the \u230a>United States Air Force>\u230b during the \"\u230a>Cold War>\u230b\".",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007500100",
+   "sentence": "The quality of the translations, although only approximate, was usually adequate for understanding content.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600010",
+   "sentence": "\u230a\u03b4Semantics\u03b4\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600100",
+   "sentence": "The word \u230a/semantic/\u230b in its modern sense is considered to have first appeared in \u230a>French>\u230b as \u230a/s\u00e9mantique/\u230b in \u230a>Michel Br\u00e9al>\u230b's 1897 book, \u230a/Essai de s\u00e9mantique'./\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600130",
+   "sentence": "\u230a=Linguistics\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600140",
+   "sentence": "In \u230a>linguistics>\u230b, \u230a\u2217semantics\u2217\u230b is the subfield that is devoted to the study of meaning, as inherent at the levels of words, phrases, sentences, and even larger units of \u230a>discourse>\u230b (referred to as \u230a/texts/\u230b).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600190",
+   "sentence": "Thus the sentence \u230a/John loves a bagel/\u230b above can be broken down into its constituents (signs), of which the unit \u230a/loves/\u230b may serve as both syntactic and semantic \u230a>head>\u230b.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600210",
+   "sentence": "Thus, the syntactic \u230a>parse>\u230b of the sentence above would now indicate \u230a/loves/\u230b as the head, and its entry in the lexicon would point to the arguments as the agent, \u230a/John/\u230b, and the object, \u230a/bagel/\u230b, with a special role for the article \"a\" (which Montague called a quantifier).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600220",
+   "sentence": "This resulted in the sentence being associated with the logical predicate \u230a/loves (John, bagel)/\u230b, thus linking semantics to \u230a>categorial grammar>\u230b models of \u230a>syntax>\u230b.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600230",
+   "sentence": "The logical predicate thus obtained would be elaborated further, e.g. using truth theory models, which ultimately relate meanings to a set of \u230a>Tarski>\u230bian universals, which may lie outside the logic.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600250",
+   "sentence": "Despite its elegance, \u230a>Montague grammar>\u230b was limited by the context-dependent variability in word sense, and led to several attempts at incorporating context, such as :",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600260",
+   "sentence": "\u230a\u2022\u230a#\u230a>situation semantics>\u230b ('80s): Truth-values are incomplete, they get assigned based on context#\u230b",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600270",
+   "sentence": "\u230a#\u230a>generative lexicon>\u230b ('90s): categories (types) are incomplete, and get assigned based on context#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600280",
+   "sentence": "\u230a=The dynamic turn in semantics\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600300",
+   "sentence": "Thus, even novel concepts were proposed to have been dormant in some sense.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600310",
+   "sentence": "This traditional view was also unable to address many issues such as \u230a>metaphor>\u230b or associative meanings, and \u230a>semantic change>\u230b, where meanings within a linguistic community change over time, and \u230a>qualia>\u230b or subjective experience.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600350",
+   "sentence": "\u230a\u2022\u230a#factors internal to language, such as the problem of resolving \u230a>indexical>\u230b or \u230a>anaphora>\u230b (e.g. \u230a/this x/\u230b, \u230a/him/\u230b, \u230a/last week/\u230b).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600360",
+   "sentence": "In these situations \"context\" serves as the input, but the interpreted utterance also modifies the context, so it is also the output.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600370",
+   "sentence": "Thus, the interpretation is necessarily dynamic and the meaning of sentences is viewed as context-change potentials instead of \u230a>propositions>\u230b.#\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600380",
+   "sentence": "\u230a#factors external to language, i.e. language is not a set of labels stuck on things, but \"a toolbox, the importance of whose elements lie in the way they function rather than their attachments to things.\"",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600390",
+   "sentence": "This view reflects the position of the later \u230a>Wittgenstein>\u230b and his famous \u230a/game/\u230b example, and is related to the positions of \u230a>Quine>\u230b, \u230a>Davidson>\u230b, and others.#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600410",
+   "sentence": "To take an example of a single word, \"red\", its meaning in a phrase such as \u230a/red book/\u230b is similar to many other usages, and can be viewed as compositional.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600420",
+   "sentence": "However, the colours implied in phrases such as \"red wine\" (very dark), and \"red hair\" (coppery), or \"red soil\", or \"red skin\" are very different.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600440",
+   "sentence": "These instances are contrastive, so \"red wine\" is so called only in comparison with the other kind of wine (which also is not \"white\" for the same reasons).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600510",
+   "sentence": "\u230a=Prototype theory\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600530",
+   "sentence": "The work of \u230a>Eleanor Rosch>\u230b and \u230a>George Lakoff>\u230b in the 1970s led to a view that natural categories are not characterizable in terms of necessary and sufficient conditions, but are graded (fuzzy at their boundaries) and inconsistent as to the status of their constituent members.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600540",
+   "sentence": "Systems of categories are not objectively \"out there\" in the world but are rooted in people's experience.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600570",
+   "sentence": "This leads to another debate (see the \u230a>Whorf-Sapir hypothesis>\u230b or \u230a>Eskimo words for snow>\u230b).",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600580",
+   "sentence": "\u230a=Computer science\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600590",
+   "sentence": "In \u230a>computer science>\u230b, where it is considered as an application of \u230a>mathematical logic>\u230b, semantics reflects the meaning of programs or functions.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600620",
+   "sentence": "\u230a\u2022\u230a#x += y; (\u230a>C>\u230b, \u230a>Java>\u230b, etc.)#\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600630",
+   "sentence": "\u230a#x := x + y; (\u230a>Pascal>\u230b)#\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600640",
+   "sentence": "\u230a#Let x = x + y; (early \u230a>BASIC>\u230b)#\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600650",
+   "sentence": "\u230a#x = x + y (most BASIC dialects, \u230a>Fortran>\u230b)#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600660",
+   "sentence": "Generally these operations would all perform an arithmetical addition of 'y' to 'x' and store the result in a variable 'x'.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600680",
+   "sentence": "\u230a\u2022\u230a#\u230a>Operational semantics>\u230b: The meaning of a construct is specified by the computation it induces when it is executed on a machine.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600690",
+   "sentence": "In particular, it is of interest \u230a/how/\u230b the effect of a computation is produced.#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600700",
+   "sentence": "\u230a\u2022\u230a#\u230a>Denotational semantics>\u230b: Meanings are modelled by mathematical objects that represent the effect of executing the constructs.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600710",
+   "sentence": "Thus \u230a/only/\u230b the effect is of interest, not how it is obtained.#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600750",
+   "sentence": "\u230a>Web Ontology Language>\u230b (OWL).",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600760",
+   "sentence": "\u230a=Psychology\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600770",
+   "sentence": "In \u230a>psychology>\u230b, \u230a/\u230a>semantic memory>\u230b/\u230b is memory for meaning, in other words, the aspect of memory that preserves only the \u230a/gist/\u230b, the general significance, of remembered experience, while \u230a>episodic memory>\u230b is memory for the ephemeral details, the individual features, or the unique particulars of experience.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600780",
+   "sentence": "Word meaning is measured by the company they keep; the relationships among words themselves in a \u230a>semantic network>\u230b.",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600790",
+   "sentence": "In a network created by people analyzing their understanding of the word (such as \u230a>Wordnet>\u230b) the links and decomposition structures of the network are few in number and kind; and include \"part of\", \"kind of\", and similar links.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600810",
+   "sentence": "Various automated technologies are being developed to compute the meaning of words: \u230a>latent semantic indexing>\u230b and \u230a>support vector machines>\u230b as well as \u230a>natural language processing>\u230b, \u230a>neural networks>\u230b and \u230a>predicate calculus>\u230b techniques.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600830",
+   "sentence": "Language structure can determine the treatment approach to drug-abusing patients. .",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007600850",
+   "sentence": "English speaking countries used the term \"drug dependence\" to describe a rather passive pathology in their patients.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007600870",
+   "sentence": "Southern European countries such as Italy and Yugoslavia utilized the concept of \"tossicomania\" (i.e. toxic mania) to describe a more acive rather than passive role of the addict.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700010",
+   "sentence": "\u230a\u03b4Sentence (linguistics)\u03b4\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700030",
+   "sentence": "Sentences are generally characterized in most languages by the presence of a \u230a>finite verb>\u230b, e.g. \"\u230a>The quick brown fox jumps over the lazy dog>\u230b\".",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700040",
+   "sentence": "\u230a=Components of a sentence\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700060",
+   "sentence": "The subject is typically a \u230a>noun phrase>\u230b, though other kinds of phrases (such as \u230a>gerund>\u230b phrases) work as well, and some languages allow subjects to be omitted.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007700070",
+   "sentence": "The predicate is a finite \u230a>verb phrase>\u230b: it's a finite verb together with zero or more \u230a>objects>\u230b, zero or more \u230a>complements>\u230b, and zero or more \u230a>adverbial>\u230bs.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700080",
+   "sentence": "See also \u230a>copula>\u230b for the consequences of this verb on the theory of sentence structure.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007700090",
+   "sentence": "\u230a=Clauses\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700120",
+   "sentence": "An independent clause consists of a subject verb and also demonstrates a complete thought: for example, \"I am sad.\"",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007700140",
+   "sentence": "\u230a=Classification\u00a62=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700160",
+   "sentence": "One traditional scheme for classifying \u230a>English>\u230b sentences is by the number and types of \u230a>finite>\u230b \u230a>clause>\u230bs:",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700200",
+   "sentence": "\u230a#A \u230a/\u230a>complex sentence>\u230b/\u230b consists of one or more independent clauses with at least one dependent clause.#\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700240",
+   "sentence": "\u230a\u2022\u230a#A \u230a/declarative sentence/\u230b or \u230a/declaration/\u230b, the most common type, commonly makes a statement: \u230a/I am going home./\u230b#\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700260",
+   "sentence": "\u230a#An \u230a/interrogative sentence/\u230b or \u230a/\u230a>question>\u230b/\u230b is commonly used to request information \u2014 \u230a/When are you going to work?/\u230b \u2014 but sometimes not; \u230a/see/\u230b \u230a>rhetorical question>\u230b.#\u230b",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007700270",
+   "sentence": "\u230a#An \u230a/exclamatory sentence/\u230b or \u230a/\u230a>exclamation>\u230b/\u230b is generally a more emphatic form of statement: \u230a/What a wonderful day this is!/\u230b#\u230b\u2022\u230b",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ws212/1000007700280",
+   "sentence": "\u230a=Major and minor sentences\u00a63=\u230b",
+   "gold": true,
+   "base = gold": true,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700370",
+   "sentence": "Other examples of minor sentences are headings (e.g. the heading of this entry), stereotyped expressions (\u230a/Hello!/\u230b), emotional expressions (\u230a/Wow!/\u230b), proverbs, etc.",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": true
+  },
+  {
+   "id": "ws212/1000007700380",
+   "sentence": "This can also include sentences which do not contain verbs (e.g. \u230a/The more, the merrier./\u230b) in order to intensify the meaning around the nouns (normally found in poetry and catchphrases) by Judee N..",
+   "gold": true,
+   "base = gold": false,
+   "new = gold": false
+  }
+ ],
+ "first: resource failures base / new": [
+  40,
+  27
+ ],
+ "first: CPU s base / new": [
+  1876.9,
+  1526.8
+ ],
+ "count: counted base / new / both": [
+  1997,
+  2002,
+  1980
+ ],
+ "count: resource failures base / new": [
+  267,
+  262
+ ],
+ "count: failure only base / only new": 2,
+ "count: readings grow / shrink / same": [
+  544,
+  860,
+  576
+ ],
+ "count: growth": 544,
+ "count: shrink": 860,
+ "count: growth ratio buckets (<=1.1, <=1.5, <=2, <=10, >10)": [
+  58,
+  236,
+  124,
+  111,
+  14
+ ],
+ "count: crossing 100": 36,
+ "count: total readings base / new": [
+  6813032,
+  5835133
+ ],
+ "count: max readings base / new": [
+  248380,
+  197759
+ ],
+ "edges: passive edges differ": 1878,
+ "edges: total passive base / new": [
+  1574162,
+  1544790
+ ],
+ "edges: total active base / new": [
+  3947446,
+  4082309
+ ],
+ "count: CPU s base / new (both counted)": [
+  2272.5,
+  2006.9
+ ],
+ "count: memory GB base / new (both counted)": [
+  284.93,
+  295.93
+ ]
+}

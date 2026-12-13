@@ -1,0 +1,117 @@
+{
+ "items": 2267,
+ "first: parsed base / new": [
+  2187,
+  2189
+ ],
+ "first: lost": [],
+ "first: gained": 2,
+ "first: MRS changed": 4,
+ "first: changed items with gold, base = gold, new = gold": [
+  0,
+  0,
+  0
+ ],
+ "first: changed items": [
+  {
+   "id": "ecpa/2205908",
+   "sentence": "What is the top of line digital camera that you sell?",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2217108",
+   "sentence": "I want a the IBM Thinkpad at the SALE price, as advertized.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2219409",
+   "sentence": "This got bust, so I got a Panasonic model instead, but it was no good.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2224708",
+   "sentence": "I'm looking for a Toshiba 12345 laptop with DVD drive, 17\" monitor, and 20 gig or bigger disk drive.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2237908",
+   "sentence": "I need a laptop with a couple gigs of storage and space for 512K of memory.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  },
+  {
+   "id": "ecpa/2242408",
+   "sentence": "You advertize computers on your website.",
+   "gold": false,
+   "base = gold": false,
+   "new = gold": false
+  }
+ ],
+ "first: resource failures base / new": [
+  27,
+  27
+ ],
+ "first: CPU s base / new": [
+  1530.4,
+  1532.8
+ ],
+ "count: counted base / new / both": [
+  2001,
+  2001,
+  2001
+ ],
+ "count: resource failures base / new": [
+  263,
+  263
+ ],
+ "count: failure only base / only new": 2,
+ "count: readings grow / shrink / same": [
+  6,
+  1,
+  1994
+ ],
+ "count: growth": 6,
+ "count: shrink": 1,
+ "count: growth ratio buckets (<=1.1, <=1.5, <=2, <=10, >10)": [
+  0,
+  1,
+  2,
+  1,
+  2
+ ],
+ "count: crossing 100": 1,
+ "count: total readings base / new": [
+  7417707,
+  7448216
+ ],
+ "count: max readings base / new": [
+  180934,
+  180934
+ ],
+ "edges: passive edges differ": 122,
+ "edges: total passive base / new": [
+  1641870,
+  1644277
+ ],
+ "edges: total active base / new": [
+  4403974,
+  4410813
+ ],
+ "count: CPU s base / new (both counted)": [
+  2573.4,
+  2576.6
+ ],
+ "count: memory GB base / new (both counted)": [
+  365.98,
+  367.89
+ ]
+}

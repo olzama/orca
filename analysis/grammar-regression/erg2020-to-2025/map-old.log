@@ -1,0 +1,9 @@
+{
+ "lexical types missing": 109,
+ "\u2026 no entry of it in the new lexicon": 69,
+ "\u2026 one type there (rename or merge)": 39,
+ "\u2026 several types there (split)": 1,
+ "rules missing": 35,
+ "\u2026 not mapped (no or several candidates)": 35
+}
+{}

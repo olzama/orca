@@ -1,0 +1,4 @@
+{"old": "/mnt/kesha/orca/data/erg/2025-release", "new": "/mnt/kesha/orca/data/erg/2025", "tagger grammar": "/mnt/kesha/orca/data/erg/2025", "tagger": "data/models/tagger-2025bothsurf-debertav3large", "cache": "data/bench/dev-debertav3large-tags.pkl", "ace": "/home/olga/delphin/tools/ACE/ace-0.9.34/ace",
+ "old commit": "f017ef8 Corrected error in Singish config file for ACE.",
+ "new commit": "6ce9cbb Local: n_-_c-indiv_le and count entries of that type for 38 abstract mass nouns used with a/an only when modified (O118 V2); no Redwoods first reading changed, one test item gained",
+ "orca commit": "d34146d", "started": "2026-12-13T20:01:35+01:00"}

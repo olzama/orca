@@ -1,0 +1,20 @@
+{
+ "tagger grammar": "/mnt/kesha/orca/data/erg/2025/english.tdl",
+ "other grammar": "/mnt/kesha/orca/data/erg/2025/english.tdl",
+ "sentences": 2062,
+ "tokens": 25848,
+ "inventory: names the tagger knows, by kind": {
+  "lexical type": 1280,
+  "lexical rule": 99,
+  "unary rule": 55,
+  "phrasal rule": 204,
+  "root condition": 92
+ },
+ "inventory: of those, missing in the other grammar": {},
+ "first guess: missing names by kind (distinct names, label uses)": {},
+ "first guess: sentences with a missing name": 0,
+ "labels repair may try: missing names by kind": {},
+ "labels repair may try: sentences with a missing name": 0,
+ "most used missing names (first guess)": [],
+ "counterparts": {}
+}

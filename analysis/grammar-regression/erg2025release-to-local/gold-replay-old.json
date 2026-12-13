@@ -1,0 +1,10 @@
+{
+ "counts": {
+  "sentences": 2062,
+  "same without properties": 1986,
+  "same with properties": 1986,
+  "same with properties and ICONS": 1986,
+  "replay or extraction failed": 76
+ },
+ "examples": []
+}

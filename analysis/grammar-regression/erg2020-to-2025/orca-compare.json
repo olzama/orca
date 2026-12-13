@@ -1,0 +1,72 @@
+{
+ "counts": {
+  "sentences": 2062,
+  "A: first guess accepted": 1398,
+  "B: first guess accepted": 1520,
+  "A: any analysis": 1771,
+  "B: any analysis": 1935,
+  "A: replays": 338251,
+  "B: replays": 357894,
+  "both analyzed": 1768,
+  "both analyzed: same MRS": 1623,
+  "B only": 167
+ },
+ "A analyzed, B not: why": {
+  "missing name or entry in B": 2,
+  "unification failure in B": 1
+ },
+ "most frequent details": {
+  "missing name or entry in B": [
+   [
+    "v_-_unacc_le: missing lexical entry for \"\u2026\"",
+    1
+   ],
+   [
+    "aj_-_i-att_le: missing lexical entry for \"\u2026\"",
+    1
+   ]
+  ],
+  "unification failure in B": [
+   [
+    "sb-hd_mc_c: ARGS.REST.FIRST.SYNSEM.LOCAL.CAT.VAL.SUBJ.FIRST.--SIND.SORT: entity & nom-event",
+    1
+   ]
+  ]
+ },
+ "examples": {
+  "missing name or entry in B": [
+   [
+    "ecpa/2222409",
+    "v_-_unacc_le: missing lexical entry for \"do.\""
+   ],
+   [
+    "ws212/1000007401220",
+    "aj_-_i-att_le: missing lexical entry for \"de - facto\""
+   ]
+  ],
+  "unification failure in B": [
+   [
+    "ws212/1000007600150",
+    "sb-hd_mc_c: ARGS.REST.FIRST.SYNSEM.LOCAL.CAT.VAL.SUBJ.FIRST.--SIND.SORT: entity & nom-event"
+   ]
+  ]
+ },
+ "all": {
+  "missing name or entry in B": [
+   [
+    "ecpa/2222409",
+    "v_-_unacc_le: missing lexical entry for \"do.\""
+   ],
+   [
+    "ws212/1000007401220",
+    "aj_-_i-att_le: missing lexical entry for \"de - facto\""
+   ]
+  ],
+  "unification failure in B": [
+   [
+    "ws212/1000007600150",
+    "sb-hd_mc_c: ARGS.REST.FIRST.SYNSEM.LOCAL.CAT.VAL.SUBJ.FIRST.--SIND.SORT: entity & nom-event"
+   ]
+  ]
+ }
+}
